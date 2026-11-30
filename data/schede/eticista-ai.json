@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "È un lavoro nato da pochi anni, e tra dieci anni sarà ancora diverso. Conta coltivare due curiosità insieme: la tecnologia e le domande su cosa è giusto.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Filosofia, informatica e diritto sono i tre pilastri: prova ad avvicinarti a tutti e tre.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "All'università",
       "testo": "Scegli una base solida, come filosofia, giurisprudenza o informatica, e aggiungi esami o progetti delle altre aree.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Specializzarti e trovare il primo ruolo",
       "testo": "Magistrale o master su etica, governance o regolazione dell'AI, poi i primi ruoli in consulenza, in un team di conformità o in un centro di ricerca.",
       "azioni": [
         "Costruisci un portfolio: analisi di casi, articoli, linee guida",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "È un ruolo in cui si arriva quasi sempre da un'altra professione: giuristi, informatici, filosofi, esperti di privacy o di qualità. Se lavori già in uno di questi campi, sei più vicino di quanto pensi.",
+    "azioni": [
+      "Proponiti per i progetti di AI della tua organizzazione",
+      "Segui un corso o un master breve su etica e regole dell'AI",
+      "Scrivi analisi di casi concreti: diventano il tuo portfolio"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Scelta dell'università",

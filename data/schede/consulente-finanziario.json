@@ -49,8 +49,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Capire come funzionano soldi, risparmio e interessi ti serve in ogni caso, qualunque lavoro sceglierai.",
       "azioni": [
@@ -60,8 +59,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Rafforza matematica ed economia e allena il modo in cui spieghi le cose agli altri.",
       "azioni": [
@@ -71,8 +69,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo il diploma",
       "testo": "Il diploma quinquennale è il titolo minimo per l'albo. Molti scelgono una laurea in economia, finanza o giurisprudenza.",
       "azioni": [
@@ -82,9 +79,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Prova valutativa e primi clienti",
       "testo": "Superi la prova valutativa, ti iscrivi all'albo e inizi a seguire i primi clienti, spesso accanto a un consulente esperto.",
       "azioni": [
         "Scegli la sezione dell'albo adatta a te",
@@ -93,6 +89,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "È una carriera in cui si entra spesso anche da adulti e da altri lavori: per l'albo servono il diploma e la prova valutativa, non una laurea specifica.",
+    "azioni": [
+      "Studia per la prova valutativa sui materiali ufficiali dell'OCF",
+      "Chiedi alle reti di consulenza se hanno percorsi per chi arriva da altri settori",
+      "Valorizza ciò che sai già: vendita, banca e contabilità sono un buon punto di partenza"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Diploma",

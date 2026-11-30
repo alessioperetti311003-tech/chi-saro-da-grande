@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Se ti piace capire come funzionano le cose e lavorare in movimento, guarda i percorsi con laboratori di impiantistica.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Impari tubazioni, raccordi, riscaldamento e sicurezza. Gli stage ti fanno vedere il lavoro vero, nelle case e nei cantieri.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo la qualifica o il diploma",
       "testo": "Lavori in un'impresa e accumuli gli anni di esperienza che servono per diventare responsabile tecnico.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Responsabile tecnico o impresa tua",
       "testo": "Puoi diventare responsabile tecnico di un'impresa o aprirne una tua, magari specializzata in impianti a basso consumo.",
       "azioni": [
         "Verifica con la Camera di commercio quale requisito hai maturato",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Puoi arrivarci anche dopo altri studi o altri lavori. Per gli impianti idrici e sanitari bastano periodi di esperienza più brevi; puoi partire da un corso per adulti o entrare in un'impresa come aiutante.",
+    "azioni": [
+      "Chiedi al Centro per l'impiego o alla tua Regione quali corsi per impianti termoidraulici sono attivi",
+      "Cerca un'impresa che ti prenda in squadra con un contratto regolare",
+      "Conserva ogni contratto: gli anni di lavoro contano per i requisiti"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Fine della terza media",

@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Se ti piace capire come funzionano siti e app, puoi iniziare a programmare già ora, anche gratis.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Costruisci piccoli progetti veri: è il modo più veloce per imparare.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo il diploma",
       "testo": "Scegli tra ITS Academy, università o ingresso in azienda, e continua a costruire il portfolio.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Specializzarti",
       "testo": "Lavori come sviluppatore e ti specializzi: front-end, back-end, full-stack, sicurezza, accessibilità.",
       "azioni": [
         "Scegli una specializzazione e approfondiscila",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti ci arrivano da altri lavori, con un ITS Academy, un corso intensivo o progetti personali.",
+    "azioni": [
+      "Inizia con HTML, CSS e JavaScript da corsi gratuiti online",
+      "Costruisci tre progetti veri da mostrare",
+      "Valuta un ITS Academy o un corso intensivo per entrare prima nel lavoro"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Fine della terza media",

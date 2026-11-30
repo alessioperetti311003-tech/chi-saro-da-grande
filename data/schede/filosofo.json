@@ -57,8 +57,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Se ti fai spesso domande sul perché delle cose, sei già sulla strada. Nei licei la filosofia si studia dal terzo anno.",
       "azioni": [
@@ -68,8 +67,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Scopri se ti appassiona davvero e allena scrittura e argomentazione.",
       "azioni": [
@@ -79,8 +77,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "All'università",
       "testo": "Laurea triennale in Filosofia e poi magistrale. Se pensi all'insegnamento, scegli fin da subito gli esami che servono per la classe di concorso.",
       "azioni": [
@@ -90,9 +87,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Dopo la magistrale",
       "testo": "È il momento di scegliere la strada: percorso abilitante e concorso per insegnare, dottorato per la ricerca, oppure azienda, editoria o etica applicata.",
       "azioni": [
         "Informati sui percorsi abilitanti da 60 crediti delle università",
@@ -101,6 +97,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Puoi avvicinarti alla filosofia anche con un'altra laurea, con esami singoli o una seconda laurea. Per insegnare serve una laurea tra quelle previste dalla classe di concorso; per gli altri sbocchi conta di più quello che sai fare con la filosofia.",
+    "azioni": [
+      "Prova un esame singolo prima di iscriverti a un corso intero",
+      "Se pensi alla scuola, controlla le classi di concorso con l'ufficio orientamento dell'università",
+      "Unisci la filosofia a ciò che sai già fare: è lì che diventa un lavoro"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Piano di studi universitario",
@@ -138,7 +143,7 @@
     "consulente-filosofico",
     "editor",
     "formatore-aziendale",
-    "hr-manager"
+    "risorse-umane"
   ],
   "fonti": [
     {

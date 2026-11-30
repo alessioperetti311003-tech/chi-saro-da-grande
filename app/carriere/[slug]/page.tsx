@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
+import { Pulsante } from "@/components/ui";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { PercorsoARitroso } from "@/components/percorso-a-ritroso";
 import {
@@ -74,7 +75,7 @@ export default async function PaginaCarriera({ params }: Props) {
 
           <h1 className="mt-3 text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">{c.nome}</h1>
           {c.altriNomi.length > 0 && (
-            <p className="mt-1 text-[15px] font-semibold text-ink-muted">Si dice anche: {c.altriNomi.join(", ")}</p>
+            <p className="mt-1 text-[15px] font-semibold text-ink-muted">Si dice anche: {c.altriNomi.slice(0, 5).join(", ")}</p>
           )}
           <p className="mt-4 text-[19px] leading-[29px]">{c.inBreve}</p>
 
@@ -91,6 +92,17 @@ export default async function PaginaCarriera({ params }: Props) {
             I colori indicano le aree di interesse più vicine a questo lavoro. Sono una prima stima: le confermeremo con il test.
           </p>
 
+          {c.specializzazioni && (
+            <div className="mt-6">
+              <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Ci si può specializzare in</p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {c.specializzazioni.map((sp) => (
+                  <li key={sp} className="rounded-pill border-2 border-line bg-surface-raised px-3 py-1 text-[14px] font-semibold">{sp}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {s ? (
             <>
               <div className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-5">
@@ -106,9 +118,9 @@ export default async function PaginaCarriera({ params }: Props) {
 
               <Blocco titolo="Il tuo percorso a ritroso" id="percorso">
                 <p className="mb-5 text-[17px] leading-[26px] text-ink-muted">
-                  Partiamo dalla meta e torniamo indietro fino a oggi. Ogni tappa ti dice cosa conta a quell'età.
+                  Partiamo dalla meta e torniamo indietro fino a dove sei. Ogni tappa ti dice cosa conta in quel momento.
                 </p>
-                <PercorsoARitroso meta={c.nome} tappe={s.percorso} />
+                <PercorsoARitroso meta={c.nome} tappe={s.percorso} cambio={s.cambioStrada} />
               </Blocco>
 
               <Blocco titolo="Le strade possibili">
@@ -212,7 +224,7 @@ export default async function PaginaCarriera({ params }: Props) {
               <div className="mt-8 rounded-md border-2 border-dashed border-ink-muted p-6">
                 <h2 className="text-[22px] font-extrabold leading-[28px]">Scheda completa in preparazione</h2>
                 <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-                  Percorso per età, requisiti e fonti li pubblichiamo solo dopo averli controllati su fonti ufficiali. Questa carriera è
+                  Il percorso passo per passo, i requisiti e le fonti li pubblichiamo solo dopo averli controllati su fonti ufficiali. Questa carriera è
                   nella lista.
                 </p>
               </div>
@@ -233,6 +245,17 @@ export default async function PaginaCarriera({ params }: Props) {
               )}
             </>
           )}
+
+          <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
+            <h2 className="text-[22px] font-extrabold leading-[28px]">Questa strada fa per te?</h2>
+            <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
+              Il percorso di consapevolezza mette a confronto i tuoi interessi, i tuoi valori e il tuo modo di lavorare con questa e con
+              altre carriere, e costruisce la strada a partire da dove sei. Arriva nel 2027.
+            </p>
+            <div className="mt-4">
+              <Pulsante href="/#come-funziona">Scopri come funziona</Pulsante>
+            </div>
+          </section>
 
           <div className="mt-6">
             <a href="/carriere" className="inline-flex items-center rounded-pill border-2 border-line bg-surface-raised px-5 py-2.5 text-[16px] font-extrabold hover:border-ink">

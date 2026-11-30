@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Usare i social non basta: il lavoro è capire perché un contenuto funziona. Inizia a guardarli con occhi diversi.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Inizia a creare per qualcuno: il giornalino della scuola, una squadra sportiva, un evento.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo il diploma",
       "testo": "Università, ITS Academy o lavoro: in ogni caso costruisci un portfolio con casi reali.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Agenzia, azienda o freelance",
       "testo": "Lavori in agenzia, in azienda o da freelance. Con l'esperienza puoi guidare la strategia digitale o un team.",
       "azioni": [
         "Specializzati: community, video, pubblicità, dati",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano ai social da altri lavori: negozio, scuola, giornalismo, grafica. Conta il portfolio, quindi parti da un progetto reale.",
+    "azioni": [
+      "Gestisci i social di una realtà che conosci, anche piccola",
+      "Segui un corso breve su strategia e pubblicità a pagamento",
+      "Racconta i risultati con i numeri: è quello che guardano i clienti"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Primo portfolio",

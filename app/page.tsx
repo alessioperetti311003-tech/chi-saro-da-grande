@@ -4,9 +4,17 @@ import { CARRIERE } from "@/lib/carriere";
 import { Logo, Omino, Pulsante, Sezione } from "@/components/ui";
 
 const TAPPE = [
-  { eta: "A 13 anni", domanda: "Che superiori scelgo?" },
-  { eta: "A 18 anni", domanda: "Che università faccio?" },
-  { eta: "A 23 anni", domanda: "E adesso, che lavoro?" },
+  { quando: "Alle medie", domanda: "Che superiori scelgo?" },
+  { quando: "Dopo il diploma", domanda: "Che università faccio?" },
+  { quando: "Dopo gli studi", domanda: "E adesso, che lavoro?" },
+  { quando: "Se cambi idea", domanda: "Da dove riparto?" },
+];
+
+const PROFILO = [
+  { titolo: "Interessi", testo: "Cosa ti piace fare. Sono le sei aree qui sotto." },
+  { titolo: "Valori", testo: "Cosa conta per te in un lavoro: autonomia, stabilità, aiutare, creare." },
+  { titolo: "Modo di lavorare", testo: "In squadra o da solo, al chiuso o all'aperto, routine o novità." },
+  { titolo: "Punti di forza", testo: "Le cose che ti vengono bene e quelle che vuoi allenare." },
 ];
 
 const PASSI = [
@@ -26,8 +34,8 @@ const PASSI = [
 
 const GENITORI = [
   {
-    titolo: "Nessuna diagnosi",
-    testo: "È uno strumento di consapevolezza, con un metodo spiegato passo per passo.",
+    titolo: "Uno strumento di consapevolezza",
+    testo: "Non dà etichette: aiuta tuo figlio a conoscersi, con un metodo spiegato passo per passo.",
   },
   {
     titolo: "Percorsi concreti",
@@ -49,7 +57,7 @@ export default function Home() {
           </a>
           <nav className="hidden gap-6 text-[15px] font-bold md:flex" aria-label="Sezioni">
             <a href="#come-funziona" className="hover:underline">Come funziona</a>
-            <a href="#aree" className="hover:underline">Le aree</a>
+            <a href="#aree" className="hover:underline">Il profilo</a>
             <a href="/carriere" className="hover:underline">Carriere</a>
             <a href="#genitori" className="hover:underline">Per i genitori</a>
           </nav>
@@ -65,13 +73,13 @@ export default function Home() {
           <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-[1.2fr_1fr]">
             <div>
               <p className="mb-5 inline-block rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[13px] font-bold">
-                Per ragazzi dai 13 ai 25 anni e per i loro genitori
+                Dalle medie al primo lavoro, e quando cambi idea
               </p>
               <h1 className="text-[48px] font-extrabold leading-[52px] tracking-tight md:text-[64px] md:leading-[66px]">
                 Parti dalla <span className="evidenzia">fine</span>.
               </h1>
               <p className="mt-5 max-w-xl text-[19px] leading-[29px] text-ink-muted">
-                Scegli il lavoro che sogni e scopri cosa fare adesso, alla tua età, per arrivarci. Non una tappa alla volta:
+                Scegli il lavoro che sogni e scopri cosa fare adesso, da dove sei, per arrivarci. Non una tappa alla volta:
                 tutta la strada.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
@@ -88,18 +96,22 @@ export default function Home() {
 
         {/* Il problema */}
         <Sezione occhiello="Il problema" titolo="Oggi l'orientamento ti fa scegliere a tappe">
-          <div className="relative grid gap-4 md:grid-cols-3">
-            {TAPPE.map((t) => (
-              <div key={t.eta} className="rounded-md border-2 border-line bg-surface-raised p-6">
-                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{t.eta}</p>
+          <div className="relative grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {TAPPE.map((t, i) => (
+              <div
+                key={t.quando}
+                className={`rounded-md border-2 p-6 ${i === TAPPE.length - 1 ? "border-dashed border-ink-muted" : "border-line bg-surface-raised"}`}
+              >
+                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{t.quando}</p>
                 <p className="mt-2 text-[22px] font-extrabold leading-[28px]">{t.domanda}</p>
               </div>
             ))}
           </div>
           <div className="sentiero my-8" aria-hidden="true" />
           <p className="max-w-3xl text-[19px] leading-[29px]">
-            Ogni volta qualcuno ti guarda un pezzo di strada. Noi partiamo dalla <span className="evidenzia font-extrabold">meta</span> e
-            ti mostriamo il percorso intero, dalla tua età di oggi al lavoro che vuoi fare.
+            Ogni volta qualcuno ti guarda un pezzo di strada, e se cambi idea si ricomincia da capo. Noi partiamo dalla{" "}
+            <span className="evidenzia font-extrabold">meta</span> e ti mostriamo il percorso intero, da dove sei oggi al lavoro che vuoi
+            fare. Non conta quanti anni hai: conta da dove parti.
           </p>
         </Sezione>
 
@@ -119,9 +131,20 @@ export default function Home() {
         </Sezione>
 
         {/* Le sei aree */}
-        <Sezione id="aree" occhiello="Le sei aree" titolo="Ognuno ha il suo mix di interessi">
-          <p className="-mt-4 mb-8 max-w-3xl text-[17px] leading-[26px] text-ink-muted">
-            Il test misura quanto ti piace ognuna di queste sei aree. Nessuna è migliore delle altre: conta la combinazione.
+        <Sezione id="aree" occhiello="Il tuo profilo" titolo="Il test guarda quattro cose, non una">
+          <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {PROFILO.map((p, i) => (
+              <div key={p.titolo} className="rounded-md border-2 border-line bg-surface-raised p-5">
+                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{i + 1}</p>
+                <h3 className="mt-1 text-[19px] font-extrabold leading-[25px]">{p.titolo}</h3>
+                <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">{p.testo}</p>
+              </div>
+            ))}
+          </div>
+          <h3 className="text-[24px] font-extrabold leading-[30px]">Gli interessi: sei aree</h3>
+          <p className="mb-8 mt-2 max-w-3xl text-[17px] leading-[26px] text-ink-muted">
+            Ognuno ha il suo mix: nessuna area è migliore delle altre. Due persone con le stesse aree possono avere valori e modi di
+            lavorare molto diversi, ed è per questo che contano tutte e quattro le cose.
           </p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {AREE.map((a) => (
@@ -166,7 +189,7 @@ export default function Home() {
         </Sezione>
 
         {/* Genitori */}
-        <Sezione id="genitori" occhiello="Per i genitori" titolo={<>Una scelta <span className="evidenzia">informata</span>, non un verdetto</>}>
+        <Sezione id="genitori" occhiello="Per i genitori" titolo={<>Una scelta <span className="evidenzia">informata</span>, presa da chi la vive</>}>
           <div className="grid gap-4 md:grid-cols-3">
             {GENITORI.map((g) => (
               <div key={g.titolo} className="rounded-md bg-surface-raised p-6 ring-2 ring-line">

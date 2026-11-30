@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Non serve una scuola particolare. Serve abituarti a notare problemi e immaginare soluzioni.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "È il momento di provare: progetti, gare e piccole iniziative insegnano più di qualsiasi teoria.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo il diploma",
       "testo": "Università o lavoro: scegli un ambiente pieno di persone che costruiscono cose.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Fondare, o imparare dentro una startup",
       "testo": "Puoi fondare, entrare come socio in una startup o lavorarci per imparare. Se la tua impresa ha i requisiti, puoi iscriverla tra le startup innovative.",
       "azioni": [
         "Verifica l'idea con clienti veri prima di investire tempo e soldi",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Non c'è un'età giusta per fondare. Chi parte dopo qualche anno di lavoro ha spesso un vantaggio: conosce un settore e i suoi problemi dall'interno.",
+    "azioni": [
+      "Parti da un problema che vedi nel tuo lavoro di oggi",
+      "Prova l'idea nel tempo libero prima di lasciare tutto",
+      "Cerca un incubatore o un acceleratore della tua zona"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Primo progetto",

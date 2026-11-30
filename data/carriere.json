@@ -4,7 +4,13 @@
     "nome": "Medico",
     "altriNomi": [
       "medico chirurgo",
-      "dottore"
+      "dottore",
+      "chirurgo",
+      "pediatra",
+      "cardiologo",
+      "psichiatra",
+      "dermatologo",
+      "medico di famiglia"
     ],
     "settore": "salute-benessere",
     "codice": "ISR",
@@ -14,7 +20,18 @@
       "albo"
     ],
     "inBreve": "Visita le persone, capisce cosa non va e decide come curarle, in ospedale, in ambulatorio o sul territorio.",
-    "scheda": true
+    "scheda": true,
+    "specializzazioni": [
+      "Medicina generale (medico di famiglia)",
+      "Chirurgia",
+      "Pediatria",
+      "Cardiologia",
+      "Psichiatria",
+      "Anestesia e rianimazione",
+      "Medicina d'emergenza-urgenza",
+      "Dermatologia",
+      "Medicina dello sport"
+    ]
   },
   {
     "slug": "infermiere",
@@ -90,7 +107,15 @@
       "albo"
     ],
     "inBreve": "Ascolta e sostiene le persone nei momenti difficili, nella scuola, nel lavoro e nella vita privata.",
-    "scheda": false
+    "scheda": false,
+    "specializzazioni": [
+      "Psicologia clinica",
+      "Psicologia del lavoro e delle organizzazioni",
+      "Psicologia scolastica",
+      "Neuropsicologia",
+      "Psicologia dello sport",
+      "Psicologia giuridica"
+    ]
   },
   {
     "slug": "ostetrico",
@@ -258,11 +283,26 @@
     "scheda": false
   },
   {
+    "slug": "osteopata",
+    "nome": "Osteopata",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "SRI",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Tratta dolori e problemi di movimento con tecniche manuali, dopo un'attenta valutazione della persona.",
+    "scheda": false
+  },
+  {
     "slug": "acconciatore",
     "nome": "Acconciatore",
     "altriNomi": [
       "parrucchiere",
       "parrucchiera",
+      "barbiere",
       "hair stylist"
     ],
     "settore": "salute-benessere",
@@ -280,7 +320,10 @@
     "slug": "biologo",
     "nome": "Biologo",
     "altriNomi": [
-      "biologa"
+      "biologa",
+      "biologo marino",
+      "genetista",
+      "microbiologo"
     ],
     "settore": "scienza-ricerca",
     "codice": "IRA",
@@ -290,7 +333,15 @@
       "albo"
     ],
     "inBreve": "Studia gli esseri viventi, dalle cellule agli ecosistemi, in laboratorio o sul campo.",
-    "scheda": false
+    "scheda": false,
+    "specializzazioni": [
+      "Biologia marina",
+      "Biologia molecolare",
+      "Genetica",
+      "Microbiologia",
+      "Ecologia",
+      "Nutrizione"
+    ]
   },
   {
     "slug": "chimico",
@@ -431,6 +482,18 @@
     "scheda": false
   },
   {
+    "slug": "astronauta",
+    "nome": "Astronauta",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "IRE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Vola nello spazio per fare esperimenti e manutenzione, dopo anni di studio e selezioni rare e difficili.",
+    "scheda": false
+  },
+  {
     "slug": "meteorologo",
     "nome": "Meteorologo",
     "altriNomi": [
@@ -463,7 +526,14 @@
       "senza-laurea"
     ],
     "inBreve": "Progetta e costruisce siti e applicazioni web, dalla parte che vedi a quella che lavora dietro.",
-    "scheda": true
+    "scheda": true,
+    "specializzazioni": [
+      "Front-end",
+      "Back-end",
+      "Full-stack",
+      "Accessibilità",
+      "E-commerce"
+    ]
   },
   {
     "slug": "sviluppatore-software",
@@ -550,7 +620,8 @@
     "nome": "Consulente di intelligenza artificiale",
     "altriNomi": [
       "AI consultant",
-      "AI specialist"
+      "AI specialist",
+      "prompt engineer"
     ],
     "settore": "tecnologia-digitale",
     "codice": "EIC",
@@ -680,7 +751,13 @@
       "digitale"
     ],
     "inBreve": "Progetta sistemi informatici complessi, dall'architettura del software all'hardware.",
-    "scheda": false
+    "scheda": false,
+    "specializzazioni": [
+      "Software",
+      "Reti",
+      "Sicurezza informatica",
+      "Intelligenza artificiale"
+    ]
   },
   {
     "slug": "product-manager",
@@ -913,6 +990,20 @@
     "scheda": false
   },
   {
+    "slug": "ingegnere-navale",
+    "nome": "Ingegnere navale",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "RIC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta navi, yacht e strutture in mare, dallo scafo agli impianti di bordo.",
+    "scheda": false
+  },
+  {
     "slug": "tecnico-manifattura-additiva",
     "nome": "Tecnico di manifattura additiva",
     "altriNomi": [
@@ -968,7 +1059,9 @@
     "altriNomi": [
       "autoriparatore",
       "meccatronico",
-      "meccanico d'auto"
+      "meccanico d'auto",
+      "elettrauto",
+      "meccanico di moto"
     ],
     "settore": "mestieri-impianti",
     "codice": "RIC",
@@ -1324,7 +1417,14 @@
       "albo"
     ],
     "inBreve": "Cura la salute degli animali domestici e da allevamento e controlla la sicurezza degli alimenti.",
-    "scheda": true
+    "scheda": true,
+    "specializzazioni": [
+      "Animali da compagnia",
+      "Cavalli",
+      "Animali da allevamento",
+      "Sicurezza degli alimenti",
+      "Fauna selvatica ed esotici"
+    ]
   },
   {
     "slug": "agronomo",
@@ -1635,6 +1735,23 @@
     "scheda": false
   },
   {
+    "slug": "animatore-turistico",
+    "nome": "Animatore turistico",
+    "altriNomi": [
+      "animatrice",
+      "animatore di villaggio"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "SEA",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Organizza giochi, sport e spettacoli per gli ospiti di villaggi, hotel e campeggi.",
+    "scheda": false
+  },
+  {
     "slug": "travel-designer",
     "nome": "Travel designer",
     "altriNomi": [
@@ -1888,19 +2005,38 @@
     "scheda": false
   },
   {
-    "slug": "hr-manager",
-    "nome": "Responsabile risorse umane",
+    "slug": "risorse-umane",
+    "nome": "Specialista delle risorse umane",
     "altriNomi": [
+      "HR",
+      "responsabile risorse umane",
       "HR manager",
-      "HR business partner"
+      "HR business partner",
+      "responsabile del personale",
+      "addetto paghe",
+      "payroll",
+      "welfare aziendale",
+      "employer branding",
+      "people & culture"
     ],
     "settore": "impresa-management",
     "codice": "SEC",
     "formazione": "laurea",
     "tipo": "consolidata",
     "etichette": [],
-    "inBreve": "Si occupa delle persone in azienda: selezione, crescita, clima e organizzazione.",
-    "scheda": false
+    "inBreve": "Si occupa delle persone in azienda: selezione, formazione, paghe, welfare, clima e organizzazione.",
+    "scheda": false,
+    "specializzazioni": [
+      "Ricerca e selezione",
+      "Formazione e sviluppo",
+      "Amministrazione del personale e paghe",
+      "Compensation & benefits",
+      "Welfare aziendale",
+      "Relazioni sindacali",
+      "People analytics",
+      "Employer branding e comunicazione interna",
+      "Diversità e inclusione"
+    ]
   },
   {
     "slug": "recruiter",
@@ -1960,6 +2096,25 @@
     "scheda": false
   },
   {
+    "slug": "commerciale",
+    "nome": "Commerciale",
+    "altriNomi": [
+      "venditore",
+      "sales",
+      "account manager",
+      "agente di commercio"
+    ],
+    "settore": "impresa-management",
+    "codice": "ESC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Trova clienti, presenta prodotti o servizi, tratta le condizioni e segue il rapporto nel tempo.",
+    "scheda": false
+  },
+  {
     "slug": "buyer",
     "nome": "Buyer",
     "altriNomi": [
@@ -1988,22 +2143,6 @@
     "scheda": false
   },
   {
-    "slug": "employer-branding",
-    "nome": "Employer branding specialist",
-    "altriNomi": [
-      "people & culture specialist"
-    ],
-    "settore": "impresa-management",
-    "codice": "ESA",
-    "formazione": "laurea",
-    "tipo": "emergente",
-    "etichette": [
-      "digitale"
-    ],
-    "inBreve": "Racconta perché un'azienda è un buon posto in cui lavorare e cura l'esperienza di chi ci lavora.",
-    "scheda": false
-  },
-  {
     "slug": "social-media-manager",
     "nome": "Social media manager",
     "altriNomi": [
@@ -2027,6 +2166,9 @@
     "altriNomi": [
       "creator",
       "youtuber",
+      "influencer",
+      "streamer",
+      "tiktoker",
       "creatore di contenuti"
     ],
     "settore": "marketing-comunicazione",
@@ -2116,7 +2258,14 @@
       "albo"
     ],
     "inBreve": "Cerca notizie, verifica i fatti e li racconta su giornali, TV, radio e online.",
-    "scheda": false
+    "scheda": false,
+    "specializzazioni": [
+      "Cronaca",
+      "Sport",
+      "Esteri",
+      "Scienza e tecnologia",
+      "Giornalismo digitale e dati"
+    ]
   },
   {
     "slug": "marketing-manager",
@@ -2339,7 +2488,13 @@
   {
     "slug": "musicista",
     "nome": "Musicista",
-    "altriNomi": [],
+    "altriNomi": [
+      "cantante",
+      "cantautore",
+      "rapper",
+      "chitarrista",
+      "pianista"
+    ],
     "settore": "arte-design-spettacolo",
     "codice": "ASE",
     "formazione": "afam",
@@ -2483,6 +2638,24 @@
     "scheda": false
   },
   {
+    "slug": "make-up-artist",
+    "nome": "Make-up artist",
+    "altriNomi": [
+      "truccatore",
+      "truccatrice"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "ASE",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Trucca persone per spettacoli, set fotografici, moda ed eventi, adattando il trucco a luci e telecamere.",
+    "scheda": false
+  },
+  {
     "slug": "tatuatore",
     "nome": "Tatuatore",
     "altriNomi": [],
@@ -2509,7 +2682,15 @@
       "albo"
     ],
     "inBreve": "Progetta edifici e spazi, dalla casa al quartiere, e segue i lavori fino alla fine.",
-    "scheda": true
+    "scheda": true,
+    "specializzazioni": [
+      "Progettazione",
+      "Restauro",
+      "Urbanistica",
+      "Paesaggio",
+      "Interni",
+      "Sostenibilità ed efficienza energetica"
+    ]
   },
   {
     "slug": "geometra",
@@ -2646,7 +2827,15 @@
       "albo"
     ],
     "inBreve": "Difende e consiglia persone e aziende nelle questioni legali, in tribunale e fuori.",
-    "scheda": false
+    "scheda": false,
+    "specializzazioni": [
+      "Diritto penale",
+      "Diritto civile e di famiglia",
+      "Diritto del lavoro",
+      "Diritto d'impresa",
+      "Diritto delle tecnologie e privacy",
+      "Diritto internazionale"
+    ]
   },
   {
     "slug": "magistrato",
@@ -2722,6 +2911,20 @@
     "scheda": false
   },
   {
+    "slug": "criminologo",
+    "nome": "Criminologo",
+    "altriNomi": [
+      "criminologa"
+    ],
+    "settore": "diritto-istituzioni",
+    "codice": "ISE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia i reati, chi li commette e come prevenirli, collaborando con tribunali, carceri, servizi e ricerca.",
+    "scheda": false
+  },
+  {
     "slug": "consulente-privacy",
     "nome": "Consulente privacy",
     "altriNomi": [
@@ -2768,7 +2971,14 @@
       "concorso"
     ],
     "inBreve": "Insegna una materia a scuola, prepara lezioni e segue la crescita di ogni studente.",
-    "scheda": false
+    "scheda": false,
+    "specializzazioni": [
+      "Materie letterarie",
+      "Matematica e scienze",
+      "Lingue straniere",
+      "Materie tecniche",
+      "Scienze motorie"
+    ]
   },
   {
     "slug": "maestro-primaria",
@@ -2856,6 +3066,22 @@
       "in-proprio"
     ],
     "inBreve": "Aiuta ragazzi e adulti a capire i propri interessi e a scegliere studi e lavoro.",
+    "scheda": false
+  },
+  {
+    "slug": "docente-sostegno",
+    "nome": "Insegnante di sostegno",
+    "altriNomi": [
+      "docente di sostegno"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SAI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Accompagna a scuola gli studenti con disabilità e costruisce con la classe un percorso su misura.",
     "scheda": false
   },
   {
@@ -3044,6 +3270,40 @@
     "scheda": false
   },
   {
+    "slug": "esperto-scienze-forensi",
+    "nome": "Esperto di scienze forensi",
+    "altriNomi": [
+      "polizia scientifica",
+      "investigatore scientifico",
+      "CSI"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Analizza tracce e prove di un reato con metodi scientifici, in laboratorio e sul campo.",
+    "scheda": false
+  },
+  {
+    "slug": "pilota-militare",
+    "nome": "Pilota militare",
+    "altriNomi": [
+      "pilota dell'Aeronautica"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "RIE",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Pilota aerei o elicotteri delle forze armate, dopo l'accademia e un lungo addestramento al volo.",
+    "scheda": false
+  },
+  {
     "slug": "analista-osint",
     "nome": "Analista OSINT",
     "altriNomi": [
@@ -3178,6 +3438,22 @@
     "tipo": "consolidata",
     "etichette": [],
     "inBreve": "Conduce navi o ne gestisce i motori, vivendo a bordo per lunghi periodi.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-manutenzione-aeronautica",
+    "nome": "Tecnico di manutenzione aeronautica",
+    "altriNomi": [
+      "manutentore aeronautico"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Controlla e ripara aerei ed elicotteri seguendo procedure precise, perché volino in sicurezza.",
     "scheda": false
   },
   {
@@ -3420,7 +3696,13 @@
     "slug": "atleta",
     "nome": "Atleta professionista",
     "altriNomi": [
-      "sportivo professionista"
+      "sportivo professionista",
+      "calciatore",
+      "calciatrice",
+      "pallavolista",
+      "tennista",
+      "nuotatore",
+      "ciclista"
     ],
     "settore": "sport",
     "codice": "RES",
@@ -3471,6 +3753,25 @@
     "tipo": "consolidata",
     "etichette": [],
     "inBreve": "Gestisce società, eventi o carriere di atleti, tra contratti, sponsor e organizzazione.",
+    "scheda": false
+  },
+  {
+    "slug": "giocatore-esport",
+    "nome": "Giocatore professionista di esport",
+    "altriNomi": [
+      "pro player",
+      "gamer professionista"
+    ],
+    "settore": "sport",
+    "codice": "RIE",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Gareggia nei videogiochi a livello professionistico, con squadre, allenatori e tornei dal vivo e online.",
     "scheda": false
   },
   {

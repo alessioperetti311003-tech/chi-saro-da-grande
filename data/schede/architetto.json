@@ -49,8 +49,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Se ti piace disegnare, costruire e osservare le città, l'architettura unisce arte, tecnica e matematica.",
       "azioni": [
@@ -60,8 +59,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Allena disegno, logica e cultura generale: sono utili per la prova di ammissione.",
       "azioni": [
@@ -71,8 +69,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo il diploma",
       "testo": "Sostieni la prova di ammissione dell'università che hai scelto e inizi il corso.",
       "azioni": [
@@ -82,9 +79,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Esame di Stato e primi progetti",
       "testo": "Ti laurei, fai esperienza in uno studio e sostieni l'esame di Stato per iscriverti all'albo.",
       "azioni": [
         "Scegli tra sezione A (laurea magistrale) e sezione B (architetto iunior)",
@@ -93,6 +89,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Per diventare architetto serve la laurea in Architettura, quindi si riparte dall'ammissione. Con una laurea vicina, come ingegneria edile o design, alcuni esami possono essere riconosciuti. Se ti interessa progettare spazi senza firmare progetti, guarda interior design o BIM.",
+    "azioni": [
+      "Leggi il bando dell'università che ti interessa: spiega anche come entrare se hai già una laurea",
+      "Chiedi quali esami del tuo percorso potrebbero essere riconosciuti",
+      "Prepara un portfolio: aiuta anche quando riparti"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Estate dopo la maturità",

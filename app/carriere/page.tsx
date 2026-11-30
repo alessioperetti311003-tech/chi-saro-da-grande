@@ -9,10 +9,8 @@ export const metadata: Metadata = {
 };
 
 export default function PaginaCarriere() {
-  const schede = CARRIERE.filter((c) => c.scheda).length;
-  const emergenti = CARRIERE.filter((c) => c.tipo === "emergente").length;
-  const voci = CARRIERE.map(({ slug, nome, altriNomi, settore, codice, tipo, inBreve, scheda }) => ({
-    slug, nome, altriNomi, settore, codice, tipo, inBreve, scheda,
+  const voci = CARRIERE.map(({ slug, nome, altriNomi, settore, codice, tipo, inBreve, scheda, specializzazioni }) => ({
+    slug, nome, altriNomi, settore, codice, tipo, inBreve, scheda, specializzazioni: specializzazioni ?? [],
   }));
 
   return (
@@ -25,8 +23,8 @@ export default function PaginaCarriere() {
             Scegli la <span className="evidenzia">meta</span>
           </h1>
           <p className="mt-4 max-w-3xl text-[18px] leading-[28px] text-ink-muted">
-            {CARRIERE.length} carriere in {SETTORI.length} settori: dai mestieri che esistono da sempre ai {emergenti} lavori nati
-            negli ultimi anni. Le schede complete, con il percorso per età e le fonti ufficiali, sono {schede} e crescono una alla volta.
+            Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Le
+            schede complete hanno il percorso passo per passo e le fonti ufficiali, e crescono una alla volta.
           </p>
           <div className="mt-8">
             <Catalogo carriere={voci} settori={SETTORI} />

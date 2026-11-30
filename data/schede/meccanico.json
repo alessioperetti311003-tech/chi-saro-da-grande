@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Se ti appassionano motori e tecnologia, cerca scuole con officine e laboratori ben attrezzati.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Impari meccanica ed elettronica dei veicoli. Gli stage in officina sono il momento in cui il mestiere diventa reale.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo la qualifica o il diploma",
       "testo": "Entri in officina come dipendente o apprendista. Con il titolo giusto, o con l'esperienza, puoi diventare responsabile tecnico.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Specializzarti o aprire un'officina",
       "testo": "Puoi specializzarti, guidare un'officina o aprirne una tua, nella sezione che ti interessa.",
       "azioni": [
         "Scegli tra meccatronica, carrozzeria e gommista",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano in officina dopo altri lavori. Le strade per diventare responsabile tecnico valgono a qualsiasi età: un corso regionale più un anno di lavoro, oppure tre anni di attività nel settore.",
+    "azioni": [
+      "Cerca i corsi regionali di qualificazione per autoriparatori",
+      "Entra in un'officina anche come aiutante, con un contratto regolare",
+      "Punta su ibrido ed elettrico: servono persone formate"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Fine della terza media",

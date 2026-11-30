@@ -53,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Stai per scegliere la scuola superiore. Per questo mestiere non c'è una sola porta giusta: conta che la scuola abbia laboratori veri.",
       "azioni": [
@@ -64,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Impari elettrotecnica, sicurezza e impianti. Gli stage sono il momento in cui capisci se il lavoro in cantiere fa per te.",
       "azioni": [
@@ -75,8 +73,7 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
+      "fase": "formazione",
       "titolo": "Dopo la qualifica o il diploma",
       "testo": "Entri in un'impresa e fai esperienza. Gli anni come dipendente di un'impresa del settore contano per poter diventare, un giorno, responsabile tecnico.",
       "azioni": [
@@ -86,9 +83,8 @@
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
+      "fase": "lavoro",
+      "titolo": "Responsabile tecnico o impresa tua",
       "testo": "Con l'esperienza richiesta puoi diventare responsabile tecnico di un'impresa e firmare i tuoi lavori, oppure aprire un'attività tua.",
       "azioni": [
         "Verifica con la Camera di commercio quale requisito hai maturato",
@@ -97,6 +93,15 @@
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Puoi arrivarci anche dopo altri studi o altri lavori. Con un diploma tecnico nel settore ti servono meno anni di esperienza; se no, puoi partire da un corso di formazione professionale per adulti o entrare in un'impresa come aiutante.",
+    "azioni": [
+      "Chiedi al Centro per l'impiego o alla tua Regione quali corsi per installatori sono attivi",
+      "Cerca un'impresa che ti prenda in squadra con un contratto regolare",
+      "Conserva ogni contratto: gli anni di lavoro contano per i requisiti"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Fine della terza media",

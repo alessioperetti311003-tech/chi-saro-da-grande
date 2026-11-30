@@ -45,8 +45,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Se ami gli animali, è il momento di capire se ti piace anche la scienza che c'è dietro.",
       "azioni": [
@@ -56,8 +55,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Prepara biologia, chimica e fisica: sono le materie del semestre di accesso.",
       "azioni": [
@@ -67,28 +65,35 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
-      "titolo": "Dopo il diploma",
-      "testo": "Ti iscrivi al semestre di accesso scegliendo Medicina veterinaria. Se superi gli esami e rientri in graduatoria, prosegui nel corso.",
+      "fase": "formazione",
+      "titolo": "Il semestre e i cinque anni di corso",
+      "testo": "Ti iscrivi al semestre di accesso scegliendo Medicina veterinaria. Se superi gli esami e rientri in graduatoria, prosegui nel corso, con il tirocinio pratico-valutativo dentro.",
       "azioni": [
         "Controlla scadenze e regole sul sito del Ministero dell'Università",
         "Guarda in quali università è attivo il corso",
-        "Informati sui corsi affini nel caso non entri subito"
+        "Durante il tirocinio prova ambiti diversi"
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
-      "testo": "Sei nel pieno del corso: tirocinio pratico-valutativo e scelta dell'ambito in cui lavorare.",
+      "fase": "lavoro",
+      "titolo": "Dopo la laurea",
+      "testo": "La prova finale ti abilita. Scegli l'ambito: clinica, allevamenti, sanità pubblica, industria o ricerca.",
       "azioni": [
-        "Prova ambiti diversi durante il tirocinio",
-        "Pensa se preferisci clinica, allevamenti o sanità pubblica",
-        "Costruisci contatti con cliniche e strutture"
+        "Fai esperienza in una clinica o in una struttura che ti interessa",
+        "Valuta master o scuole di specializzazione per l'ambito che scegli",
+        "Costruisci contatti con cliniche e servizi veterinari"
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Puoi iniziare Medicina veterinaria anche dopo un altro percorso: ti iscrivi al semestre come chi esce dalla maturità.",
+    "azioni": [
+      "Chiedi alla segreteria quali esami già sostenuti potrebbero essere riconosciuti: decide ogni università",
+      "Ripassa fisica, chimica e biologia",
+      "Se vuoi lavorare con gli animali in tempi più brevi, guarda anche educatore cinofilo o allevamento"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Estate dopo la maturità",

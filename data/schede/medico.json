@@ -1,7 +1,7 @@
 {
   "slug": "medico",
   "verificatoIl": "2026-11-30",
-  "accesso": "Professione regolamentata: serve la laurea magistrale abilitante in Medicina e chirurgia e l'iscrizione all'Ordine.",
+  "accesso": "Professione regolamentata: servono la laurea magistrale abilitante in Medicina e chirurgia e l'iscrizione all'Ordine. Per lavorare nel Servizio sanitario nazionale serve quasi sempre anche una specializzazione o il corso di medicina generale.",
   "cosaFa": "Il medico previene e cura le malattie. Ascolta il paziente, lo visita, chiede esami, capisce qual è il problema e sceglie la terapia. Può lavorare in ospedale, in ambulatorio come medico di famiglia, nella ricerca o nella sanità pubblica. Ogni specializzazione è quasi un lavoro diverso: dal chirurgo al pediatra, dallo psichiatra al medico dello sport.",
   "giornataTipo": "Dipende molto da dove lavori. In reparto si parte con il giro visite, si discutono i casi con i colleghi, si aggiornano le cartelle e si parla con i familiari; ci sono turni di notte e nei weekend. Il medico di famiglia passa la giornata tra ambulatorio e visite a domicilio. In ogni caso si studia per tutta la carriera.",
   "doveLavora": [
@@ -40,7 +40,11 @@
     },
     {
       "nome": "Specializzazione",
-      "testo": "Dopo la laurea, di solito si entra in una scuola di specializzazione con un concorso nazionale, oppure si segue il corso di formazione in medicina generale per diventare medico di famiglia."
+      "testo": "Per i posti da medico dipendente nel Servizio sanitario nazionale serve la specializzazione nella disciplina: si entra nelle scuole di specializzazione con un concorso nazionale."
+    },
+    {
+      "nome": "Medicina generale",
+      "testo": "Per diventare medico di famiglia nel Servizio sanitario nazionale serve il diploma del corso triennale di formazione specifica in medicina generale, con un concorso regionale."
     },
     {
       "nome": "Ricerca",
@@ -49,8 +53,7 @@
   ],
   "percorso": [
     {
-      "da": 13,
-      "a": 14,
+      "fase": "medie",
       "titolo": "In terza media",
       "testo": "Medicina è lontana, ma le basi si costruiscono adesso: metodo di studio e curiosità per le scienze.",
       "azioni": [
@@ -60,8 +63,7 @@
       ]
     },
     {
-      "da": 15,
-      "a": 17,
+      "fase": "superiori",
       "titolo": "Alle superiori",
       "testo": "Ora conta prepararti su biologia, chimica e fisica, le materie degli esami del semestre di accesso.",
       "azioni": [
@@ -71,28 +73,35 @@
       ]
     },
     {
-      "da": 18,
-      "a": 21,
-      "titolo": "Dopo il diploma",
-      "testo": "Ti iscrivi al semestre di accesso su Universitaly. Se superi gli esami e rientri in graduatoria, prosegui nel corso di Medicina.",
+      "fase": "formazione",
+      "titolo": "Il semestre e i sei anni di corso",
+      "testo": "Ti iscrivi al semestre di accesso su Universitaly. Se superi gli esami e rientri in graduatoria, prosegui nel corso; negli ultimi anni arriva il tirocinio pratico-valutativo.",
       "azioni": [
         "Controlla date e modalità sul sito del Ministero: per l'a.a. 2026/27 le domande si presentavano dal 13 luglio al 3 agosto 2026",
         "Prepara gli esami di fisica, chimica e biologia",
-        "Informati sui corsi affini a cui puoi passare se non entri"
+        "Durante il tirocinio scegli i reparti pensando a cosa ti interessa davvero"
       ]
     },
     {
-      "da": 22,
-      "a": 25,
-      "titolo": "Dopo i 22 anni",
-      "testo": "Sei a metà o verso la fine del corso: arrivano il tirocinio pratico-valutativo e la scelta della specializzazione.",
+      "fase": "lavoro",
+      "titolo": "Dopo la laurea: la specializzazione",
+      "testo": "Con la laurea sei abilitato, ma per lavorare nel Servizio sanitario nazionale quasi tutti proseguono: scuola di specializzazione o corso di medicina generale, entrambi con un concorso.",
       "azioni": [
-        "Scegli i reparti di tirocinio pensando a cosa ti interessa davvero",
         "Informati presto sul concorso per le scuole di specializzazione",
-        "Valuta anche ricerca, sanità pubblica e medicina generale"
+        "Se vuoi fare il medico di famiglia, guarda il bando della tua Regione per il corso di medicina generale",
+        "Valuta anche ricerca e sanità pubblica"
       ]
     }
   ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Puoi iniziare Medicina anche dopo un altro corso di laurea o qualche anno di lavoro: ti iscrivi al semestre come chi esce dalla maturità. Il percorso è lungo, quindi conviene sceglierlo con calma e con un piano.",
+    "azioni": [
+      "Chiedi alla segreteria quali esami già sostenuti potrebbero essere riconosciuti: decide ogni università",
+      "Ripassa fisica, chimica e biologia anche se le hai studiate anni fa",
+      "Guarda anche le professioni sanitarie vicine, come infermiere o fisioterapista: lauree triennali che portano prima al lavoro in sanità"
+    ]
+  },
   "momentiDecisivi": [
     {
       "quando": "Estate dopo la maturità",
@@ -108,7 +117,7 @@
     },
     {
       "quando": "Dopo la laurea",
-      "cosa": "Concorso per la specializzazione o per il corso di medicina generale."
+      "cosa": "Concorso nazionale per la specializzazione o concorso regionale per il corso di medicina generale."
     }
   ],
   "regole": [
@@ -123,9 +132,17 @@
     {
       "testo": "La laurea magistrale a ciclo unico in Medicina e chirurgia (classe LM-41) abilita all'esercizio della professione, dopo il giudizio di idoneità del tirocinio pratico-valutativo svolto durante il corso.",
       "fonte": 3
+    },
+    {
+      "testo": "Per i concorsi da dirigente medico nel Servizio sanitario nazionale servono la laurea in Medicina e chirurgia e la specializzazione nella disciplina del posto, o in una disciplina equipollente o affine (DPR 483/1997).",
+      "fonte": 4
+    },
+    {
+      "testo": "Per lavorare come medico di medicina generale nel Servizio sanitario nazionale serve il diploma del corso triennale di formazione specifica in medicina generale (D.Lgs. 368/1999).",
+      "fonte": 5
     }
   ],
-  "durataFormazione": "6 anni di laurea, poi di solito alcuni anni di specializzazione o il corso di medicina generale.",
+  "durataFormazione": "6 anni di laurea, poi la scuola di specializzazione oppure i 3 anni del corso di medicina generale.",
   "prospettive": "La medicina offre strade molto diverse: ospedale, territorio, ricerca, sanità pubblica, cooperazione internazionale. È un percorso lungo e impegnativo, con grande responsabilità verso le persone.",
   "carriereVicine": [
     "odontoiatra",
@@ -150,6 +167,16 @@
       "titolo": "Medico chirurgo: laurea abilitante (art. 102 DL 18/2020)",
       "ente": "Università di Bari",
       "url": "https://www.uniba.it/it/didattica/esami-di-stato/area-medico-sanitaria/anno-2020/medico-chirurgo/seconda-sessione"
+    },
+    {
+      "titolo": "Bando di concorso per dirigente medico: requisiti di ammissione (DPR 483/1997)",
+      "ente": "Bollettino ufficiale della Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2007/36/concorsi/00000013.htm"
+    },
+    {
+      "titolo": "Corso di formazione specifica in medicina generale: guida per lo studente",
+      "ente": "Regione Emilia-Romagna",
+      "url": "https://salute.regione.emilia-romagna.it/normativa-e-documentazione/materiale-informativo/archivio/manuali/corso-di-formazione-specifica-in-medicina-generale-guida-per-lo-studente"
     }
   ]
 }

@@ -11,6 +11,7 @@ const carriere = leggi("carriere.json");
 
 const FORMAZIONI = ["qualifica", "diploma", "its", "laurea", "laurea-magistrale", "dottorato", "afam", "varia"];
 const ETICHETTE = ["senza-laurea", "in-proprio", "digitale", "green", "concorso", "albo"];
+const FASI = ["medie", "superiori", "formazione", "lavoro"];
 const PAROLE_VIETATE = [/test psicologic/i, /attitudinal/i, /diagnos/i, /verdett/i];
 
 const errori = [];
@@ -37,6 +38,8 @@ for (const c of carriere) {
   if (!["consolidata", "emergente"].includes(c.tipo)) errore(dove, `tipo sconosciuto: ${c.tipo}`);
   for (const e of c.etichette) if (!ETICHETTE.includes(e)) errore(dove, `etichetta sconosciuta: ${e}`);
   if (!c.inBreve || c.inBreve.length > 160) errore(dove, "inBreve mancante o più lungo di 160 caratteri");
+  if (c.specializzazioni !== undefined && (!Array.isArray(c.specializzazioni) || c.specializzazioni.length === 0))
+    errore(dove, "specializzazioni deve essere una lista non vuota, oppure non esserci");
   controllaTesto(dove, c);
 }
 
@@ -69,15 +72,13 @@ for (const slug of fileSchede) {
   });
   for (const v of s.carriereVicine ?? []) if (!slugCarriere.has(v)) errore(dove, `carriera vicina sconosciuta: ${v}`);
 
-  // Il percorso deve coprire tutte le età dai 13 ai 25 anni, senza buchi.
-  const tappe = [...(s.percorso ?? [])].sort((a, b) => a.da - b.da);
-  let atteso = 13;
-  for (const t of tappe) {
-    if (t.da !== atteso) errore(dove, `il percorso salta o ripete l'età ${atteso}`);
-    if (t.a < t.da || !t.titolo || !t.testo || !t.azioni?.length) errore(dove, `tappa ${t.da}-${t.a} incompleta`);
-    atteso = t.a + 1;
-  }
-  if (atteso !== 26) errore(dove, "il percorso deve arrivare a 25 anni");
+  // Il percorso segue la situazione, non l'età: una tappa per fase, in quest'ordine.
+  const fasi = (s.percorso ?? []).map((t) => t.fase);
+  if (fasi.join(",") !== FASI.join(",")) errore(dove, `il percorso deve avere le fasi ${FASI.join(", ")} in quest'ordine`);
+  for (const t of s.percorso ?? []) if (!t.titolo || !t.testo || !t.azioni?.length) errore(dove, `tappa ${t.fase} incompleta`);
+  const cs = s.cambioStrada;
+  if (!cs || !FASI.includes(cs.riparteDa) || !cs.testo || !cs.azioni?.length)
+    errore(dove, "manca cambioStrada completo (riparteDa, testo, azioni)");
   controllaTesto(dove, s);
 }
 

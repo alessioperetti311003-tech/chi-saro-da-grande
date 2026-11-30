@@ -22,9 +22,13 @@ export type Carriera = {
   etichette: Etichetta[];
   inBreve: string;
   scheda: boolean;
+  specializzazioni?: string[];
 };
 
-export type Tappa = { da: number; a: number; titolo: string; testo: string; azioni: string[] };
+// Il percorso segue la situazione di chi legge, non l'età.
+export type Fase = "medie" | "superiori" | "formazione" | "lavoro";
+export type Tappa = { fase: Fase; titolo: string; testo: string; azioni: string[] };
+export type CambioStrada = { riparteDa: Fase; testo: string; azioni: string[] };
 export type Fonte = { titolo: string; ente: string; url: string };
 
 export type Scheda = {
@@ -38,6 +42,7 @@ export type Scheda = {
   valori: string[];
   strade: { nome: string; testo: string }[];
   percorso: Tappa[];
+  cambioStrada: CambioStrada;
   momentiDecisivi: { quando: string; cosa: string }[];
   regole: { testo: string; fonte: number }[];
   durataFormazione: string;

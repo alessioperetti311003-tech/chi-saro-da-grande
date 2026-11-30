@@ -23,12 +23,21 @@ Qui vivono i dati del catalogo. Il sito legge questi file al momento della build
 | `etichette` | `digitale`, `green`, `in-proprio` (mostrate sempre); `senza-laurea`, `albo`, `concorso` (uso interno, riguardano i requisiti). |
 | `inBreve` | Una frase originale, al massimo 160 caratteri. |
 | `scheda` | `true` solo se esiste `schede/<slug>.json`. |
+| `specializzazioni` | Facoltativo. Le strade dentro la stessa professione (per esempio Pediatria per il medico). Si mostrano su ogni pagina e la ricerca le trova. |
+
+### Quando aggiungere una carriera, e quando no
+
+Una nuova voce entra nel catalogo solo se vale almeno una di queste cose: i ragazzi la cercano con quel nome, la strada per arrivarci è davvero diversa, oppure c'è una domanda di lavoro concreta. Altrimenti si usa uno strumento più leggero:
+
+- un **altro nome** in `altriNomi`, se è lo stesso lavoro detto in un altro modo (calciatore → atleta);
+- una **specializzazione**, se è un ramo della stessa professione con la stessa strada di partenza (welfare aziendale → risorse umane).
 
 ## Una scheda completa (`schede/<slug>.json`)
 
-`accesso`, `cosaFa`, `giornataTipo`, `doveLavora`, `competenze` (tecniche e trasversali), `valori`, `strade`, `percorso`, `momentiDecisivi`, `regole`, `durataFormazione`, `prospettive`, `carriereVicine`, `fonti`, `verificatoIl`.
+`accesso`, `cosaFa`, `giornataTipo`, `doveLavora`, `competenze` (tecniche e trasversali), `valori`, `strade`, `percorso`, `cambioStrada`, `momentiDecisivi`, `regole`, `durataFormazione`, `prospettive`, `carriereVicine`, `fonti`, `verificatoIl`.
 
-- `percorso` ha una tappa per fascia d'età e deve coprire dai 13 ai 25 anni senza buchi (oggi: 13–14, 15–17, 18–21, 22–25).
+- `percorso` segue la situazione di chi legge, non l'età: una tappa per fase, in quest'ordine: `medie`, `superiori`, `formazione` (dopo il diploma: università, ITS, corsi, primi anni di apprendistato), `lavoro` (dopo gli studi). Nei testi non si scrivono età: chi è fuori corso o riparte deve potersi riconoscere.
+- `cambioStrada` è per chi riparte da un altro percorso, a qualsiasi età: `riparteDa` (la fase da cui ricominciare), `testo` e `azioni`. Tono concreto, mai «hai sbagliato».
 - Ogni voce di `regole` cita una fonte con il suo numero nell'elenco `fonti` (si parte da 1).
 - `verificatoIl` è la data in cui hai controllato le fonti, nel formato `AAAA-MM-GG`.
 
