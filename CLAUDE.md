@@ -1,0 +1,29 @@
+# Chi Sarò Da Grande — regole del progetto
+
+Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. Slogan: «Parti dalla fine.» Il founder è Alessio; il codice si scrive in vibe coding con Claude.
+
+## Stack
+
+- Next.js 15 (App Router, TypeScript), Tailwind CSS 4, font Nunito da `@fontsource/nunito`.
+- Ogni push su `main` va online su Vercel: https://chi-saro-da-grande.vercel.app
+- Prima di ogni push: `npm run build` deve passare.
+
+## Testi
+
+- Tutto il sito è in italiano. Si dà del «tu» ai ragazzi; con i genitori tono adulto e rassicurante.
+- Frasi brevi e concrete, niente emoji, niente superlativi, niente frasi che mettono ansia.
+- Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento è un «percorso di consapevolezza» o «profilo di orientamento».
+- Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
+
+## Stile
+
+- Usa solo i token in `app/globals.css`: `surface`, `surface-raised`, `ink`, `ink-muted`, `line`, `highlight`, `on-dark` e i sei `area-*`.
+- `highlight` è l'unico colore del brand: evidenziatore (`.evidenzia`) su 1–3 parole per schermata, pulsante principale, la meta. Testo sopra sempre `ink`.
+- I colori delle aree compaiono solo quando si parla di quell'area. Testo sopra: `on-dark` per realistica, investigativa, artistica, intraprendente; `ink` per sociale e convenzionale.
+- Card `rounded-md`, pulsanti e badge `rounded-pill`, niente ombre forti né gradienti.
+- Omini: tavola 120 × 160, tratto `ink` spesso 6, testa senza volto, sentiero tratteggiato sotto i piedi, un solo colore di area, niente armi né stereotipi di genere. I file sono in `public/brand/omini/`.
+
+## Privacy
+
+- Il pubblico comprende minori: raccogliere solo i dati indispensabili, niente tracciamento pubblicitario, font e risorse serviti dal sito stesso.
+- Il sito resta `noindex` finché non decidiamo di aprirlo a Google.
