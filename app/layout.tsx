@@ -8,7 +8,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Chi Sarò Da Grande — Parti dalla fine.",
   description:
-    "Scegli il lavoro che vuoi fare e scopri cosa fare adesso, alla tua età, per arrivarci. Orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori.",
+    "Scegli il lavoro che vuoi fare e scopri cosa fare adesso, da dove sei, per arrivarci. Dalle medie al primo lavoro, e quando cambi idea.",
   // Sito in costruzione: fuori dai motori di ricerca fino alla pubblicazione delle schede.
   robots: { index: false, follow: false },
 };

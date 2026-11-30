@@ -165,7 +165,7 @@ export default function Home() {
         {/* Carriere */}
         <Sezione id="carriere" occhiello="Le carriere" titolo="Un omino per ogni carriera">
           <p className="-mt-4 mb-8 max-w-3xl text-[17px] leading-[26px] text-ink-muted">
-            Ogni carriera ha la sua pagina. Le schede complete raccontano cosa si fa davvero, le strade per arrivarci e cosa conta alla tua età, con le fonti ufficiali.
+            Ogni carriera ha la sua pagina. Le schede complete raccontano cosa si fa davvero, le strade per arrivarci e cosa conta da dove sei, con le fonti ufficiali.
           </p>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {CARRIERE_VETRINA.map((c) => {
