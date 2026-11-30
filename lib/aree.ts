@@ -1,0 +1,89 @@
+// Le sei aree di interesse (modello di Holland), con i colori del design system.
+// Le classi Tailwind sono scritte per intero perché Tailwind le trovi nel codice.
+
+export type Area = {
+  slug: string;
+  nome: string;
+  tecnico: string;
+  descrizione: string;
+  esempi: string[];
+  sfondo: string;
+  testo: string;
+  bordo: string;
+};
+
+export const AREE: Area[] = [
+  {
+    slug: "realistica",
+    nome: "Fare e costruire",
+    tecnico: "Realistica",
+    descrizione: "Ti piace usare le mani e gli strumenti, stare in movimento, vedere un risultato concreto.",
+    esempi: ["Poliziotto", "Elettricista", "Ingegnere civile"],
+    sfondo: "bg-area-realistica",
+    testo: "text-on-dark",
+    bordo: "border-area-realistica",
+  },
+  {
+    slug: "investigativa",
+    nome: "Capire e scoprire",
+    tecnico: "Investigativa",
+    descrizione: "Ti piace fare domande, analizzare, capire come funzionano le cose fino in fondo.",
+    esempi: ["Medico", "Biologo", "Data scientist"],
+    sfondo: "bg-area-investigativa",
+    testo: "text-on-dark",
+    bordo: "border-area-investigativa",
+  },
+  {
+    slug: "artistica",
+    nome: "Creare ed esprimere",
+    tecnico: "Artistica",
+    descrizione: "Ti piace inventare, disegnare, scrivere, dare forma alle idee a modo tuo.",
+    esempi: ["Designer", "Architetto", "Fotografo"],
+    sfondo: "bg-area-artistica",
+    testo: "text-on-dark",
+    bordo: "border-area-artistica",
+  },
+  {
+    slug: "sociale",
+    nome: "Aiutare e insegnare",
+    tecnico: "Sociale",
+    descrizione: "Ti piace stare con le persone, ascoltarle, spiegare, prenderti cura degli altri.",
+    esempi: ["Insegnante", "Infermiere", "Psicologo"],
+    sfondo: "bg-area-sociale",
+    testo: "text-ink",
+    bordo: "border-area-sociale",
+  },
+  {
+    slug: "intraprendente",
+    nome: "Guidare e convincere",
+    tecnico: "Intraprendente",
+    descrizione: "Ti piace prendere l'iniziativa, organizzare un gruppo, lanciare progetti e venderli.",
+    esempi: ["Manager", "Startupper", "Avvocato"],
+    sfondo: "bg-area-intraprendente",
+    testo: "text-on-dark",
+    bordo: "border-area-intraprendente",
+  },
+  {
+    slug: "convenzionale",
+    nome: "Organizzare e gestire",
+    tecnico: "Convenzionale",
+    descrizione: "Ti piacciono l'ordine, i numeri, i dati precisi, i processi che funzionano.",
+    esempi: ["Commercialista", "Analista finanziario", "Responsabile logistica"],
+    sfondo: "bg-area-convenzionale",
+    testo: "text-ink",
+    bordo: "border-area-convenzionale",
+  },
+];
+
+export const areaDaSlug = (slug: string) => AREE.find((a) => a.slug === slug)!;
+
+// Carriere in vetrina: un omino per carriera, con la sua area.
+export const CARRIERE_VETRINA = [
+  { nome: "Medico", omino: "omino-medico", area: "investigativa", oggetti: "camice e stetoscopio" },
+  { nome: "Poliziotto", omino: "omino-poliziotto", area: "realistica", oggetti: "berretto e distintivo" },
+  { nome: "Designer", omino: "omino-designer", area: "artistica", oggetti: "basco e matita" },
+  { nome: "Insegnante", omino: "omino-insegnante", area: "sociale", oggetti: "libro e bacchetta" },
+  { nome: "Manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta e valigetta" },
+  { nome: "Startupper", omino: "omino-startupper", area: "intraprendente", oggetti: "felpa, occhiali da sole e laptop" },
+  { nome: "Commercialista", omino: "omino-commercialista", area: "convenzionale", oggetti: "occhiali e calcolatrice" },
+];

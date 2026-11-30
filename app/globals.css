@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Token dal design system «Chi Sarò Da Grande» */
+@theme {
+  --color-surface: #fffcf5;
+  --color-surface-raised: #ffffff;
+  --color-ink: #1e1b18;
+  --color-ink-muted: #5e5850;
+  --color-line: #e6dfd3;
+  --color-highlight: #ffd23f;
+  --color-on-dark: #ffffff;
+
+  --color-area-realistica: #2e7d4f;
+  --color-area-investigativa: #2563a8;
+  --color-area-artistica: #b8357a;
+  --color-area-sociale: #d9622b;
+  --color-area-intraprendente: #6a3fa0;
+  --color-area-convenzionale: #b8860b;
+
+  --font-sans: "Nunito", ui-rounded, system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-pill: 999px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* L'evidenziatore del brand: dietro 1–3 parole chiave per schermata */
+.evidenzia {
+  background: var(--color-highlight);
+  border-radius: var(--radius-sm);
+  padding: 0 0.15em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Il sentiero tratteggiato, firma del brand */
+.sentiero {
+  height: 5px;
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--color-ink) 0 8px,
+    transparent 8px 20px
+  );
+  border-radius: var(--radius-pill);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
