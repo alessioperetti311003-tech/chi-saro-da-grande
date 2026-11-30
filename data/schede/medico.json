@@ -1,0 +1,155 @@
+{
+  "slug": "medico",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Professione regolamentata: serve la laurea magistrale abilitante in Medicina e chirurgia e l'iscrizione all'Ordine.",
+  "cosaFa": "Il medico previene e cura le malattie. Ascolta il paziente, lo visita, chiede esami, capisce qual è il problema e sceglie la terapia. Può lavorare in ospedale, in ambulatorio come medico di famiglia, nella ricerca o nella sanità pubblica. Ogni specializzazione è quasi un lavoro diverso: dal chirurgo al pediatra, dallo psichiatra al medico dello sport.",
+  "giornataTipo": "Dipende molto da dove lavori. In reparto si parte con il giro visite, si discutono i casi con i colleghi, si aggiornano le cartelle e si parla con i familiari; ci sono turni di notte e nei weekend. Il medico di famiglia passa la giornata tra ambulatorio e visite a domicilio. In ogni caso si studia per tutta la carriera.",
+  "doveLavora": [
+    "Ospedali pubblici e privati",
+    "Ambulatori di medicina generale",
+    "Pronto soccorso ed emergenza",
+    "Università e centri di ricerca",
+    "Organizzazioni umanitarie e sanità pubblica"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Biologia, chimica e fisiologia",
+      "Clinica medica",
+      "Farmacologia",
+      "Lettura di esami e immagini",
+      "Procedure pratiche"
+    ],
+    "trasversali": [
+      "Ascolto ed empatia",
+      "Gestione dello stress",
+      "Lavoro in squadra",
+      "Decisioni sotto pressione",
+      "Studio continuo"
+    ]
+  },
+  "valori": [
+    "Prendersi cura degli altri",
+    "Capire come funziona il corpo",
+    "Responsabilità",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Medicina e chirurgia (LM-41)",
+      "testo": "Laurea magistrale a ciclo unico di sei anni, con il tirocinio pratico-valutativo inserito nel corso: la laurea abilita alla professione."
+    },
+    {
+      "nome": "Specializzazione",
+      "testo": "Dopo la laurea, di solito si entra in una scuola di specializzazione con un concorso nazionale, oppure si segue il corso di formazione in medicina generale per diventare medico di famiglia."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Con un dottorato puoi dedicarti alla ricerca, in Italia o all'estero."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Medicina è lontana, ma le basi si costruiscono adesso: metodo di studio e curiosità per le scienze.",
+      "azioni": [
+        "Scegli una scuola dove biologia, chimica e matematica si studiano bene; molti scelgono un liceo, ma non è l'unica strada",
+        "Allena il metodo di studio: ti servirà per molti anni",
+        "Prova attività in cui ti prendi cura degli altri"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Ora conta prepararti su biologia, chimica e fisica, le materie degli esami del semestre di accesso.",
+      "azioni": [
+        "Rafforza biologia, chimica e fisica",
+        "Fai volontariato in ambito sanitario o con associazioni di soccorso",
+        "Segui le notizie del Ministero dell'Università: le regole di accesso cambiano spesso"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Ti iscrivi al semestre di accesso su Universitaly. Se superi gli esami e rientri in graduatoria, prosegui nel corso di Medicina.",
+      "azioni": [
+        "Controlla date e modalità sul sito del Ministero: per l'a.a. 2026/27 le domande si presentavano dal 13 luglio al 3 agosto 2026",
+        "Prepara gli esami di fisica, chimica e biologia",
+        "Informati sui corsi affini a cui puoi passare se non entri"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Sei a metà o verso la fine del corso: arrivano il tirocinio pratico-valutativo e la scelta della specializzazione.",
+      "azioni": [
+        "Scegli i reparti di tirocinio pensando a cosa ti interessa davvero",
+        "Informati presto sul concorso per le scuole di specializzazione",
+        "Valuta anche ricerca, sanità pubblica e medicina generale"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Estate dopo la maturità",
+      "cosa": "Iscrizione al semestre di accesso su Universitaly."
+    },
+    {
+      "quando": "Fine del semestre",
+      "cosa": "Esami di fisica, chimica e biologia: i risultati decidono chi prosegue nel corso."
+    },
+    {
+      "quando": "Ultimi anni di corso",
+      "cosa": "Tirocinio pratico-valutativo: con la laurea arriva l'abilitazione."
+    },
+    {
+      "quando": "Dopo la laurea",
+      "cosa": "Concorso per la specializzazione o per il corso di medicina generale."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'a.a. 2026/27 l'accesso a Medicina e chirurgia passa dal «semestre aperto» (nei decreti chiamato anche semestre filtro): ci si iscrive liberamente e si sostengono esami di fisica, chimica e biologia.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per l'a.a. 2026/27 la domanda di iscrizione al semestre si presentava sul portale Universitaly dal 13 luglio al 3 agosto 2026, scegliendo tra Medicina e chirurgia, Odontoiatria e Medicina veterinaria.",
+      "fonte": 2
+    },
+    {
+      "testo": "La laurea magistrale a ciclo unico in Medicina e chirurgia (classe LM-41) abilita all'esercizio della professione, dopo il giudizio di idoneità del tirocinio pratico-valutativo svolto durante il corso.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "6 anni di laurea, poi di solito alcuni anni di specializzazione o il corso di medicina generale.",
+  "prospettive": "La medicina offre strade molto diverse: ospedale, territorio, ricerca, sanità pubblica, cooperazione internazionale. È un percorso lungo e impegnativo, con grande responsabilità verso le persone.",
+  "carriereVicine": [
+    "odontoiatra",
+    "infermiere",
+    "farmacista",
+    "veterinario",
+    "psicologo",
+    "ingegnere-biomedico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Medicina, al via le iscrizioni al Semestre aperto (13 luglio 2026)",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/lunedi-13072026/medicina-al-le-iscrizioni-al-semestre-aperto"
+    },
+    {
+      "titolo": "Allegato 1 al DM 10 luglio 2026, n. 941: iscrizione al semestre per Medicina, Odontoiatria e Medicina veterinaria",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/sites/default/files/2026-07/All.%201%20al%20D.M.%2010-07-2026%20n.%20941.pdf"
+    },
+    {
+      "titolo": "Medico chirurgo: laurea abilitante (art. 102 DL 18/2020)",
+      "ente": "Università di Bari",
+      "url": "https://www.uniba.it/it/didattica/esami-di-stato/area-medico-sanitaria/anno-2020/medico-chirurgo/seconda-sessione"
+    }
+  ]
+}

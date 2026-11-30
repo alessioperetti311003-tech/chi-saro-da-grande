@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/valida-dati.mjs",
     "build": "next build",
+    "valida": "node scripts/valida-dati.mjs",
     "start": "next start",
     "lint": "next lint"
   },

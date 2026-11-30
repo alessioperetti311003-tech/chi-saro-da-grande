@@ -1,0 +1,146 @@
+{
+  "slug": "consulente-finanziario",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Professione regolamentata: servono il diploma, una prova valutativa e l'iscrizione all'albo unico tenuto dall'OCF.",
+  "cosaFa": "Il consulente finanziario aiuta persone e famiglie a gestire i risparmi. Capisce i loro obiettivi, come comprare una casa, pagare gli studi dei figli o prepararsi alla pensione, valuta quanto rischio sono disposte a correre e propone come investire. Segue i clienti nel tempo, spiega cosa succede sui mercati e aggiorna le scelte.",
+  "giornataTipo": "Molti incontri con i clienti, in ufficio, a casa loro o in videochiamata. Il resto del tempo si studiano i mercati, si preparano proposte e si curano i documenti richiesti dalle regole. Chi lavora con una rete di consulenza deve anche cercare nuovi clienti.",
+  "doveLavora": [
+    "Reti di consulenza finanziaria e banche",
+    "Società di consulenza finanziaria",
+    "In proprio, come consulente autonomo",
+    "Società di gestione del risparmio",
+    "Compagnie assicurative"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Matematica finanziaria",
+      "Mercati e strumenti finanziari",
+      "Diritto del mercato finanziario",
+      "Fisco, previdenza e assicurazioni",
+      "Pianificazione finanziaria"
+    ],
+    "trasversali": [
+      "Affidabilità e riservatezza",
+      "Comunicazione chiara",
+      "Capacità di vendita",
+      "Costanza",
+      "Etica"
+    ]
+  },
+  "valori": [
+    "Aiutare le persone nelle scelte importanti",
+    "Indipendenza",
+    "Guadagno legato ai risultati",
+    "Relazioni a lungo termine"
+  ],
+  "strade": [
+    {
+      "nome": "Laurea in economia o materie affini",
+      "testo": "Non è obbligatoria, ma è la strada più comune e aiuta a preparare la prova valutativa."
+    },
+    {
+      "nome": "Ingresso in banca o in una rete",
+      "testo": "Molti iniziano come assistenti o nei percorsi di formazione delle reti di consulenza."
+    },
+    {
+      "nome": "Consulente autonomo",
+      "testo": "Con l'esperienza puoi lavorare in modo indipendente, pagato direttamente dal cliente."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Capire come funzionano soldi, risparmio e interessi ti serve in ogni caso, qualunque lavoro sceglierai.",
+      "azioni": [
+        "Scegli la scuola che ti piace: a questo lavoro si arriva da molti indirizzi",
+        "Prova a tenere un piccolo budget delle tue spese",
+        "Chiedi in famiglia come si decide cosa fare con i risparmi"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Rafforza matematica ed economia e allena il modo in cui spieghi le cose agli altri.",
+      "azioni": [
+        "Partecipa a progetti di educazione finanziaria a scuola",
+        "Leggi le pagine di economia di un quotidiano",
+        "Impara la differenza tra risparmiare, investire e speculare"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Il diploma quinquennale è il titolo minimo per l'albo. Molti scelgono una laurea in economia, finanza o giurisprudenza.",
+      "azioni": [
+        "Durante l'università fai uno stage in banca o in una rete di consulenza",
+        "Studia per la prova valutativa sui materiali ufficiali dell'OCF",
+        "Valuta quando sostenere la prova: si tiene in più sessioni ogni anno"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Superi la prova valutativa, ti iscrivi all'albo e inizi a seguire i primi clienti, spesso accanto a un consulente esperto.",
+      "azioni": [
+        "Scegli la sezione dell'albo adatta a te",
+        "Costruisci la tua rete di contatti",
+        "Tieni il passo con l'aggiornamento professionale richiesto"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Diploma",
+      "cosa": "Il diploma quinquennale è il requisito minimo di studio."
+    },
+    {
+      "quando": "Prova valutativa",
+      "cosa": "La superi una volta sola; poi puoi chiedere l'iscrizione all'albo."
+    },
+    {
+      "quando": "Scelta del modello",
+      "cosa": "Lavorare con una rete o una banca, oppure in modo autonomo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per iscriverti all'albo serve almeno un diploma di scuola secondaria superiore di durata quinquennale, o quadriennale integrato dal corso annuale previsto dalla legge.",
+      "fonte": 1
+    },
+    {
+      "testo": "Serve anche superare una prova valutativa indetta dall'Organismo che tiene l'albo, salvo i casi di esonero previsti.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo unico è tenuto dall'OCF, che vigila sui consulenti abilitati all'offerta fuori sede, sui consulenti autonomi e sulle società di consulenza finanziaria.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Almeno il diploma; spesso da 3 a 5 anni di università, più la preparazione alla prova.",
+  "prospettive": "Con l'esperienza puoi seguire clienti più complessi, guidare un team o lavorare come consulente autonomo. La fiducia dei clienti si costruisce in anni: è un lavoro che premia la costanza.",
+  "carriereVicine": [
+    "analista-finanziario",
+    "bancario",
+    "educatore-finanziario",
+    "commercialista",
+    "agente-assicurativo",
+    "esperto-fintech"
+  ],
+  "fonti": [
+    {
+      "titolo": "Regolamento sui requisiti di onorabilità e professionalità per l'iscrizione all'albo (DM Tesoro 472/1998)",
+      "ente": "CONSOB",
+      "url": "https://www.consob.it/documents/1912911/1944242/mt_1998_472.pdf/4c3a8585-c95a-0caf-2314-7a9150b3a9e7"
+    },
+    {
+      "titolo": "Presentazione della Relazione annuale dell'OCF, intervento del 7 luglio 2026",
+      "ente": "CONSOB",
+      "url": "https://www.consob.it/documents/d/asset-library-1912910/intervento-comporti-relazione-ocf-7-luglio-2026"
+    }
+  ]
+}

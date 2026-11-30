@@ -1,0 +1,150 @@
+{
+  "slug": "sviluppatore-web",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Non serve un titolo obbligatorio: contano competenze dimostrabili e progetti. Le norme UNI 11621 descrivono i profili del web e permettono una certificazione volontaria.",
+  "cosaFa": "Lo sviluppatore web costruisce siti e applicazioni che funzionano nel browser. Il front-end è la parte che vedi e con cui interagisci; il back-end è la parte che gestisce dati, utenti e pagamenti. Si può lavorare su una delle due o su entrambe (full-stack). Oggi gran parte del lavoro si fa insieme a strumenti di intelligenza artificiale che aiutano a scrivere e controllare il codice.",
+  "giornataTipo": "Una breve riunione con il team per decidere le priorità, poi ore di lavoro concentrato: scrivere codice, provarlo, correggere errori, rivedere il lavoro dei colleghi. Spesso si lavora da remoto o in modo ibrido, con designer, product manager e clienti.",
+  "doveLavora": [
+    "Software house e agenzie digitali",
+    "Startup",
+    "Uffici IT di aziende di ogni settore",
+    "In proprio, come freelance",
+    "Enti pubblici e università"
+  ],
+  "competenze": {
+    "tecniche": [
+      "HTML, CSS e JavaScript",
+      "Un framework moderno",
+      "Basi di database",
+      "Git e lavoro in team sul codice",
+      "Accessibilità e sicurezza web"
+    ],
+    "trasversali": [
+      "Logica",
+      "Pazienza nel risolvere errori",
+      "Studio continuo",
+      "Comunicazione con chi non è tecnico",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Creare cose che usano in tanti",
+    "Flessibilità e lavoro da remoto",
+    "Imparare sempre",
+    "Logica e creatività insieme"
+  ],
+  "strade": [
+    {
+      "nome": "ITS Academy",
+      "testo": "Percorsi biennali post diploma nell'area delle tecnologie dell'informazione, con molte ore in azienda."
+    },
+    {
+      "nome": "Università",
+      "testo": "Informatica, ingegneria informatica o corsi affini danno basi più ampie, utili per crescere verso ruoli complessi."
+    },
+    {
+      "nome": "Istituto tecnico",
+      "testo": "L'indirizzo Informatica e telecomunicazioni ti fa programmare già durante le superiori."
+    },
+    {
+      "nome": "Da autodidatta o con un bootcamp",
+      "testo": "Molti imparano con corsi online e progetti personali, poi entrano in azienda con un portfolio."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Se ti piace capire come funzionano siti e app, puoi iniziare a programmare già ora, anche gratis.",
+      "azioni": [
+        "Valuta un istituto tecnico informatico o un liceo scientifico, anche con l'opzione scienze applicate",
+        "Prova a creare una pagina web con HTML e CSS",
+        "Partecipa a un corso o a un club di coding"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Costruisci piccoli progetti veri: è il modo più veloce per imparare.",
+      "azioni": [
+        "Crea il sito di un'associazione o di un evento",
+        "Impara JavaScript e Git, il sistema per lavorare in team sul codice",
+        "Partecipa a hackathon o gare di informatica"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Scegli tra ITS Academy, università o ingresso in azienda, e continua a costruire il portfolio.",
+      "azioni": [
+        "Pubblica i tuoi progetti online",
+        "Fai uno stage in una software house o in una startup",
+        "Usa gli assistenti AI per programmare, senza smettere di capire il codice"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Lavori come sviluppatore e ti specializzi: front-end, back-end, full-stack, sicurezza, accessibilità.",
+      "azioni": [
+        "Scegli una specializzazione e approfondiscila",
+        "Contribuisci a progetti open source",
+        "Valuta una certificazione volontaria se lavori con la pubblica amministrazione o con grandi clienti"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Un istituto tecnico informatico ti fa programmare subito; un liceo ti dà basi più ampie."
+    },
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "ITS Academy, università o lavoro: tre strade diverse, tutte valide."
+    },
+    {
+      "quando": "Primo lavoro",
+      "cosa": "Il primo team in cui entri conta molto per come impari a lavorare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le norme UNI 11621 definiscono i profili professionali dell'ICT; la parte 3 riguarda le professioni del web, come lo sviluppatore front-end.",
+      "fonte": 1
+    },
+    {
+      "testo": "Gli ITS Academy fanno parte del Sistema terziario di istruzione tecnologica superiore istituito dalla legge 15 luglio 2022, n. 99.",
+      "fonte": 2
+    },
+    {
+      "testo": "I percorsi biennali degli ITS Academy durano 4 semestri, tra 1800 e 2000 ore; una delle aree tecnologiche è quella delle tecnologie dell'informazione, della comunicazione e dei dati.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da 2 anni (ITS Academy) a 5 anni (università), oppure un percorso da autodidatta.",
+  "prospettive": "Gli strumenti di AI stanno cambiando il modo di programmare. Conta sempre di più saper capire un problema, progettare la soluzione e verificare il codice.",
+  "carriereVicine": [
+    "sviluppatore-software",
+    "sviluppatore-app",
+    "ux-ui-designer",
+    "cloud-engineer",
+    "seo-specialist",
+    "specialista-automazione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Le professioni ICT: profili professionali (UNI 11621)",
+      "ente": "AgID",
+      "url": "https://www.agid.gov.it/sites/default/files/repository_files/professioni-ict.pdf"
+    },
+    {
+      "titolo": "Istituti Tecnologici Superiori (ITS Academy)",
+      "ente": "Regione Friuli Venezia Giulia",
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/istruzione-ricerca/studiare/FOGLIA18/"
+    }
+  ]
+}

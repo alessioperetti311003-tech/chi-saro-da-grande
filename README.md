@@ -25,9 +25,15 @@ Poi apri http://localhost:3000.
 | Percorso | Cosa contiene |
 | --- | --- |
 | `app/page.tsx` | La pagina iniziale |
+| `app/carriere/` | Catalogo delle carriere (`/carriere`) e pagina di ogni carriera (`/carriere/<slug>`) |
+| `data/` | Settori, indice delle carriere e schede complete in JSON (vedi `data/LEGGIMI.md`) |
+| `scripts/valida-dati.mjs` | Controllo del catalogo, gira prima di ogni build (`npm run valida`) |
 | `app/globals.css` | Token di colore, raggi e font; evidenziatore e sentiero tratteggiato |
 | `components/ui.tsx` | Logo, pulsanti, omini, sezioni |
+| `components/catalogo.tsx` | Ricerca e filtri del catalogo |
+| `components/percorso-a-ritroso.tsx` | Il percorso dalla meta all'età di oggi |
 | `lib/aree.ts` | Le sei aree di interesse e le carriere in vetrina |
+| `lib/carriere.ts` | Tipi e funzioni per leggere il catalogo |
 | `public/brand/` | Marchio e omini in SVG |
 
 ## Regole del brand

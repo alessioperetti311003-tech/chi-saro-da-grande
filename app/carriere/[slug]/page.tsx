@@ -1,0 +1,247 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { notFound } from "next/navigation";
+import { Intestazione, PieDiPagina } from "@/components/cornice";
+import { PercorsoARitroso } from "@/components/percorso-a-ritroso";
+import {
+  CARRIERE,
+  ETICHETTE_PUBBLICHE,
+  areeDaCodice,
+  carrieraDaSlug,
+  dataEstesa,
+  schedaDaSlug,
+  settoreDaSlug,
+} from "@/lib/carriere";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return CARRIERE.map((c) => ({ slug: c.slug }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const c = carrieraDaSlug((await params).slug);
+  if (!c) return {};
+  return { title: `${c.nome} — Chi Sarò Da Grande`, description: c.inBreve };
+}
+
+function Blocco({ titolo, id, children }: { titolo: string; id?: string; children: ReactNode }) {
+  return (
+    <section id={id} className="scroll-mt-20 border-t-2 border-line py-8">
+      <h2 className="mb-4 text-[24px] font-extrabold leading-[30px] md:text-[28px] md:leading-[34px]">{titolo}</h2>
+      {children}
+    </section>
+  );
+}
+
+function Elenco({ voci }: { voci: string[] }) {
+  return (
+    <ul className="list-disc space-y-1.5 pl-5 text-[17px] leading-[26px]">
+      {voci.map((v) => (
+        <li key={v}>{v}</li>
+      ))}
+    </ul>
+  );
+}
+
+export default async function PaginaCarriera({ params }: Props) {
+  const { slug } = await params;
+  const c = carrieraDaSlug(slug);
+  if (!c) notFound();
+  const settore = settoreDaSlug(c.settore);
+  const aree = areeDaCodice(c.codice);
+  const s = c.scheda ? schedaDaSlug(c.slug) : null;
+  const etichette = c.etichette.map((e) => ETICHETTE_PUBBLICHE[e]).filter(Boolean) as string[];
+  const vicine = (s?.carriereVicine ?? [])
+    .map((v) => carrieraDaSlug(v))
+    .filter((v): v is NonNullable<typeof v> => Boolean(v));
+  const stessoSettore = CARRIERE.filter((x) => x.settore === c.settore && x.slug !== c.slug)
+    .sort((a, b) => Number(b.scheda) - Number(a.scheda))
+    .slice(0, 6);
+
+  return (
+    <>
+      <Intestazione />
+      <main className="px-6 pb-16 pt-8">
+        <article className="mx-auto max-w-3xl">
+          <nav aria-label="Sei in" className="text-[14px] font-semibold text-ink-muted">
+            <a href="/carriere" className="underline">Carriere</a>
+            <span aria-hidden="true"> / </span>
+            <a href={`/carriere?settore=${settore.slug}`} className="underline">{settore.nome}</a>
+          </nav>
+
+          <h1 className="mt-3 text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">{c.nome}</h1>
+          {c.altriNomi.length > 0 && (
+            <p className="mt-1 text-[15px] font-semibold text-ink-muted">Si dice anche: {c.altriNomi.join(", ")}</p>
+          )}
+          <p className="mt-4 text-[19px] leading-[29px]">{c.inBreve}</p>
+
+          <div className="mt-5 flex flex-wrap gap-2">
+            {aree.map((a) => (
+              <span key={a.slug} className={`${a.sfondo} ${a.testo} rounded-pill px-3 py-1 text-[13px] font-bold`}>{a.nome}</span>
+            ))}
+            {c.tipo === "emergente" && <span className="rounded-pill border-2 border-ink px-3 py-1 text-[13px] font-bold">Lavoro emergente</span>}
+            {etichette.map((e) => (
+              <span key={e} className="rounded-pill border-2 border-line px-3 py-1 text-[13px] font-bold">{e}</span>
+            ))}
+          </div>
+          <p className="mt-2 text-[13px] text-ink-muted">
+            I colori indicano le aree di interesse più vicine a questo lavoro. Sono una prima stima: le confermeremo con il test.
+          </p>
+
+          {s ? (
+            <>
+              <div className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-5">
+                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Come si accede</p>
+                <p className="mt-1 text-[17px] leading-[26px]">{s.accesso}</p>
+              </div>
+
+              <Blocco titolo="Cosa fa">
+                <p className="text-[17px] leading-[27px]">{s.cosaFa}</p>
+                <h3 className="mt-6 text-[19px] font-extrabold">Una giornata tipo</h3>
+                <p className="mt-2 text-[17px] leading-[27px]">{s.giornataTipo}</p>
+              </Blocco>
+
+              <Blocco titolo="Il tuo percorso a ritroso" id="percorso">
+                <p className="mb-5 text-[17px] leading-[26px] text-ink-muted">
+                  Partiamo dalla meta e torniamo indietro fino a oggi. Ogni tappa ti dice cosa conta a quell'età.
+                </p>
+                <PercorsoARitroso meta={c.nome} tappe={s.percorso} />
+              </Blocco>
+
+              <Blocco titolo="Le strade possibili">
+                <div className="grid gap-3 sm:grid-cols-2">
+                  {s.strade.map((st) => (
+                    <div key={st.nome} className="rounded-md border-2 border-line bg-surface-raised p-4">
+                      <h3 className="text-[18px] font-extrabold leading-[24px]">{st.nome}</h3>
+                      <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">{st.testo}</p>
+                    </div>
+                  ))}
+                </div>
+              </Blocco>
+
+              <Blocco titolo="I momenti decisivi">
+                <ol className="space-y-3">
+                  {s.momentiDecisivi.map((m) => (
+                    <li key={m.quando} className="rounded-md bg-surface-raised p-4 ring-2 ring-line">
+                      <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{m.quando}</p>
+                      <p className="mt-1 text-[17px] leading-[26px]">{m.cosa}</p>
+                    </li>
+                  ))}
+                </ol>
+              </Blocco>
+
+              <Blocco titolo="Cosa dicono le regole">
+                <ul className="space-y-3 text-[17px] leading-[26px]">
+                  {s.regole.map((r) => (
+                    <li key={r.testo} className="border-l-4 border-ink pl-4">
+                      {r.testo}{" "}
+                      <a href={`#fonte-${r.fonte}`} className="text-[14px] font-bold underline" aria-label={`Fonte ${r.fonte}`}>
+                        [{r.fonte}]
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-[15px] text-ink-muted">Le regole cambiano: prima di una scelta importante controlla sempre la fonte ufficiale.</p>
+              </Blocco>
+
+              <Blocco titolo="Dove lavora e cosa conta">
+                <div className="grid gap-6 sm:grid-cols-2">
+                  <div>
+                    <h3 className="mb-2 text-[19px] font-extrabold">Dove lavora</h3>
+                    <Elenco voci={s.doveLavora} />
+                  </div>
+                  <div>
+                    <h3 className="mb-2 text-[19px] font-extrabold">Ti piacerà se per te contano</h3>
+                    <Elenco voci={s.valori} />
+                  </div>
+                </div>
+              </Blocco>
+
+              <Blocco titolo="Competenze">
+                <div className="grid gap-6 sm:grid-cols-2">
+                  <div>
+                    <h3 className="mb-2 text-[19px] font-extrabold">Tecniche</h3>
+                    <Elenco voci={s.competenze.tecniche} />
+                  </div>
+                  <div>
+                    <h3 className="mb-2 text-[19px] font-extrabold">Trasversali</h3>
+                    <Elenco voci={s.competenze.trasversali} />
+                  </div>
+                </div>
+              </Blocco>
+
+              <Blocco titolo="Tempi e prospettive">
+                <h3 className="text-[19px] font-extrabold">Quanto dura la formazione</h3>
+                <p className="mt-1 text-[17px] leading-[26px]">{s.durataFormazione}</p>
+                <h3 className="mt-5 text-[19px] font-extrabold">Prospettive</h3>
+                <p className="mt-1 text-[17px] leading-[26px]">{s.prospettive}</p>
+              </Blocco>
+
+              {vicine.length > 0 && (
+                <Blocco titolo="Carriere vicine">
+                  <ul className="flex flex-wrap gap-2">
+                    {vicine.map((v) => (
+                      <li key={v.slug}>
+                        <a href={`/carriere/${v.slug}`} className="inline-block rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[15px] font-bold hover:border-ink">
+                          {v.nome}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </Blocco>
+              )}
+
+              <Blocco titolo="Fonti" id="fonti">
+                <ol className="space-y-2 text-[15px] leading-[22px]">
+                  {s.fonti.map((f, i) => (
+                    <li key={f.url} id={`fonte-${i + 1}`} className="scroll-mt-24">
+                      <span className="font-bold">[{i + 1}]</span>{" "}
+                      <a href={f.url} className="underline" target="_blank" rel="noopener noreferrer">{f.titolo}</a>
+                      <span className="text-ink-muted"> · {f.ente}</span>
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-4 text-[14px] font-semibold text-ink-muted">Informazioni verificate il {dataEstesa(s.verificatoIl)}. I testi della scheda sono nostri.</p>
+              </Blocco>
+            </>
+          ) : (
+            <>
+              <div className="mt-8 rounded-md border-2 border-dashed border-ink-muted p-6">
+                <h2 className="text-[22px] font-extrabold leading-[28px]">Scheda completa in preparazione</h2>
+                <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
+                  Percorso per età, requisiti e fonti li pubblichiamo solo dopo averli controllati su fonti ufficiali. Questa carriera è
+                  nella lista.
+                </p>
+              </div>
+              {stessoSettore.length > 0 && (
+                <Blocco titolo={`Altre carriere in ${settore.nome}`}>
+                  <ul className="grid gap-3 sm:grid-cols-2">
+                    {stessoSettore.map((v) => (
+                      <li key={v.slug}>
+                        <a href={`/carriere/${v.slug}`} className="block h-full rounded-md border-2 border-line bg-surface-raised p-4 hover:border-ink">
+                          <span className="block text-[17px] font-extrabold">{v.nome}</span>
+                          <span className="mt-1 block text-[15px] leading-[22px] text-ink-muted">{v.inBreve}</span>
+                          {v.scheda && <span className="mt-2 inline-block rounded-pill border-2 border-ink px-2.5 py-0.5 text-[12px] font-bold">Scheda completa</span>}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </Blocco>
+              )}
+            </>
+          )}
+
+          <div className="mt-6">
+            <a href="/carriere" className="inline-flex items-center rounded-pill border-2 border-line bg-surface-raised px-5 py-2.5 text-[16px] font-extrabold hover:border-ink">
+              Torna al catalogo
+            </a>
+          </div>
+        </article>
+      </main>
+      <PieDiPagina />
+    </>
+  );
+}

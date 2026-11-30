@@ -1,0 +1,153 @@
+{
+  "slug": "idraulico",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Puoi lavorare come dipendente subito dopo la formazione. Per firmare i lavori di un'impresa serve un responsabile tecnico con requisiti precisi.",
+  "cosaFa": "L'idraulico installa e ripara gli impianti dell'acqua: tubature, sanitari, scarichi, e spesso anche caldaie e impianti di riscaldamento. Lavora nelle nuove costruzioni, nelle ristrutturazioni e nelle emergenze, come una perdita o un tubo rotto. Oggi lavora sempre più spesso con pompe di calore e sistemi per risparmiare acqua ed energia.",
+  "giornataTipo": "Si parte con il furgone pieno di attrezzi e raccordi. La mattina può essere dedicata a un bagno da rifare, il pomeriggio a una caldaia da controllare o a una perdita da trovare dietro una parete. Si lavora spesso da soli o in coppia, a contatto diretto con le famiglie.",
+  "doveLavora": [
+    "Imprese termoidrauliche",
+    "In proprio, come artigiano",
+    "Imprese edili e di ristrutturazione",
+    "Aziende di manutenzione di condomini e uffici",
+    "Centri di assistenza per caldaie e pompe di calore"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lettura di progetti di impianti",
+      "Raccordi, saldature e tubazioni",
+      "Riscaldamento e pompe di calore",
+      "Norme di sicurezza",
+      "Ricerca di guasti e perdite"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Problem solving",
+      "Puntualità",
+      "Rapporto con i clienti",
+      "Calma nelle urgenze"
+    ]
+  },
+  "valori": [
+    "Lavorare con le mani",
+    "Essere utile nelle emergenze",
+    "Indipendenza",
+    "Risultati concreti"
+  ],
+  "strade": [
+    {
+      "nome": "Formazione professionale (IeFP)",
+      "testo": "Percorsi di tre o quattro anni per operatore termoidraulico, con laboratorio e stage in impresa."
+    },
+    {
+      "nome": "Istituto professionale",
+      "testo": "L'indirizzo Manutenzione e assistenza tecnica dà basi su impianti e sicurezza e apre anche all'ITS Academy."
+    },
+    {
+      "nome": "Apprendistato",
+      "testo": "Impari il mestiere lavorando accanto a un idraulico esperto, alternando lavoro e formazione."
+    },
+    {
+      "nome": "ITS Academy",
+      "testo": "Percorsi biennali su energia ed edifici per specializzarti in impianti a basso consumo."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Se ti piace capire come funzionano le cose e lavorare in movimento, guarda i percorsi con laboratori di impiantistica.",
+      "azioni": [
+        "Visita centri di formazione professionale e istituti professionali",
+        "Chiedi se esiste un percorso per operatore termoidraulico",
+        "Parla con un idraulico che conosci: com'è la sua giornata?"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Impari tubazioni, raccordi, riscaldamento e sicurezza. Gli stage ti fanno vedere il lavoro vero, nelle case e nei cantieri.",
+      "azioni": [
+        "Fai stage in imprese diverse",
+        "Impara le basi di pompe di calore e solare termico",
+        "Allena la precisione: un raccordo fatto male è una perdita"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo la qualifica o il diploma",
+      "testo": "Lavori in un'impresa e accumuli gli anni di esperienza che servono per diventare responsabile tecnico.",
+      "azioni": [
+        "Conserva contratti e attestati per dimostrare gli anni di lavoro",
+        "Informati sulle certificazioni richieste per lavorare su gas e gas refrigeranti",
+        "Valuta un ITS Academy su energia ed edifici"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Puoi diventare responsabile tecnico di un'impresa o aprirne una tua, magari specializzata in impianti a basso consumo.",
+      "azioni": [
+        "Verifica con la Camera di commercio quale requisito hai maturato",
+        "Scegli una specializzazione: riscaldamento, idrosanitario, gas",
+        "Impara a fare preventivi e a gestire i clienti"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Scelta tra formazione professionale, istituto professionale o tecnico."
+    },
+    {
+      "quando": "Primi anni di lavoro",
+      "cosa": "Gli anni da dipendente servono per maturare i requisiti di responsabile tecnico."
+    },
+    {
+      "quando": "Apertura di un'impresa",
+      "cosa": "Segnalazione alla Camera di commercio con l'indicazione del responsabile tecnico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per installare impianti, un'impresa deve avere un titolare o un responsabile tecnico con uno dei requisiti dell'art. 4 del DM 37/2008.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per i soli impianti idrici e sanitari i periodi di esperienza sono più brevi: diploma o qualifica di scuola secondaria nel settore più almeno 1 anno da dipendente di un'impresa del settore, oppure titolo di formazione professionale più almeno 2 anni.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per riscaldamento, climatizzazione e gas valgono i periodi ordinari: 2 anni con il diploma o la qualifica, 4 anni con il titolo di formazione professionale.",
+      "fonte": 2
+    },
+    {
+      "testo": "In alternativa bastano una laurea in materia tecnica specifica, oppure almeno 3 anni come operaio installatore specializzato in un'impresa abilitata.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola, più gli anni di esperienza richiesti dal requisito che scegli.",
+  "prospettive": "Ristrutturazioni, efficienza energetica e pompe di calore portano lavoro specializzato. Chi conosce bene sia l'idraulica sia il riscaldamento ha più strade aperte, anche per aprire un'impresa propria.",
+  "carriereVicine": [
+    "frigorista",
+    "elettricista",
+    "installatore-fotovoltaico",
+    "muratore",
+    "tecnico-manutenzione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida all'attività di impiantistica (DM 37/2008), aggiornata al 4 marzo 2026",
+      "ente": "Camera di Commercio di Genova",
+      "url": "https://www.ge.camcom.gov.it/it/avvia/attivita-con-requisiti/copy_of_imprese-di-impiantistica/guida-impiantistica-rev-4-3-2026.pdf/view"
+    },
+    {
+      "titolo": "Guida per gli impiantisti 2024",
+      "ente": "Camera di Commercio di Salerno",
+      "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
+    }
+  ]
+}

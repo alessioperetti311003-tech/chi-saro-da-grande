@@ -1,0 +1,150 @@
+{
+  "slug": "founder-startup",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Per fondare un'impresa non serve un titolo di studio specifico. Servono competenze, una squadra e un problema reale da risolvere.",
+  "cosaFa": "Il founder fonda una startup: un'impresa nuova che prova a risolvere un problema in modo innovativo e a crescere in fretta. All'inizio fa un po' di tutto: parla con i possibili clienti, costruisce la prima versione del prodotto, cerca i soci giusti e i soldi per partire. Se l'impresa cresce, diventa soprattutto la persona che guida il team e decide la direzione.",
+  "giornataTipo": "Non c'è una giornata uguale all'altra. La mattina un incontro con un cliente per capire cosa non funziona, il pomeriggio una revisione del prodotto con il team, la sera una presentazione a un investitore o a un incubatore. C'è molta incertezza: molte startup chiudono, e imparare dagli errori fa parte del lavoro.",
+  "doveLavora": [
+    "La propria startup",
+    "Incubatori e acceleratori",
+    "Startup di altri, come primo dipendente o socio",
+    "Programmi di innovazione di grandi aziende",
+    "Università, con spin-off della ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Verificare un'idea con i clienti",
+      "Basi di business plan e finanza",
+      "Prodotto digitale e tecnologia",
+      "Vendita e marketing",
+      "Ricerca di finanziamenti"
+    ],
+    "trasversali": [
+      "Tolleranza al rischio",
+      "Leadership",
+      "Resilienza",
+      "Capacità di convincere",
+      "Imparare in fretta"
+    ]
+  },
+  "valori": [
+    "Costruire qualcosa di tuo",
+    "Autonomia",
+    "Innovazione",
+    "Impatto"
+  ],
+  "strade": [
+    {
+      "nome": "Studi tecnici, economici o di design",
+      "testo": "Ingegneria, informatica, economia e design sono le basi più frequenti, ma molti founder vengono da studi diversi."
+    },
+    {
+      "nome": "Lavorare prima in una startup",
+      "testo": "Entrare nei primi anni in una startup ti insegna come si costruisce un'impresa, con meno rischio."
+    },
+    {
+      "nome": "Associazioni e incubatori universitari",
+      "testo": "Junior enterprise, club di imprenditorialità, hackathon e incubatori universitari sono palestre per provarci presto."
+    },
+    {
+      "nome": "Spin-off della ricerca",
+      "testo": "Dopo un dottorato puoi trasformare un risultato di ricerca in un'impresa."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Non serve una scuola particolare. Serve abituarti a notare problemi e immaginare soluzioni.",
+      "azioni": [
+        "Scegli la scuola che ti incuriosisce di più: le competenze arriveranno da più parti",
+        "Prova a vendere qualcosa che hai fatto tu, anche di piccolo",
+        "Impara le basi della programmazione o del design"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "È il momento di provare: progetti, gare e piccole iniziative insegnano più di qualsiasi teoria.",
+      "azioni": [
+        "Partecipa a programmi di impresa simulata o a hackathon per studenti",
+        "Lancia un progetto con amici: un evento, un sito, un servizio",
+        "Impara a parlare in pubblico e a presentare un'idea"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Università o lavoro: scegli un ambiente pieno di persone che costruiscono cose.",
+      "azioni": [
+        "Entra in una junior enterprise o in un club di imprenditorialità",
+        "Partecipa agli eventi degli incubatori della tua città",
+        "Cerca un cofondatore con competenze diverse dalle tue"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Puoi fondare, entrare come socio in una startup o lavorarci per imparare. Se la tua impresa ha i requisiti, puoi iscriverla tra le startup innovative.",
+      "azioni": [
+        "Verifica l'idea con clienti veri prima di investire tempo e soldi",
+        "Informati sulle agevolazioni per le startup innovative sul sito del Ministero delle imprese",
+        "Cerca incubatori e acceleratori certificati"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto",
+      "cosa": "Lanciare qualcosa di piccolo ti dice se ti piace davvero costruire da zero."
+    },
+    {
+      "quando": "Scelta dei soci",
+      "cosa": "Con chi fondi conta quanto l'idea."
+    },
+    {
+      "quando": "Costituzione della società",
+      "cosa": "Da qui puoi chiedere lo status di startup innovativa, se hai i requisiti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per la legge italiana (DL 179/2012, art. 25, modificato dalla legge 193/2024) una «startup innovativa» è un'impresa che rispetta requisiti precisi, tra cui essere una micro, piccola o media impresa e avere al massimo 5 anni di vita.",
+      "fonte": 1
+    },
+    {
+      "testo": "Lo status si ottiene con un'autocertificazione del legale rappresentante e l'iscrizione nella sezione speciale del Registro delle imprese; da lì si accede alle agevolazioni previste.",
+      "fonte": 1
+    },
+    {
+      "testo": "Esistono anche incubatori e acceleratori certificati, definiti dalla stessa norma e da un decreto ministeriale del 20 dicembre 2024.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Nessuna durata fissa: molti founder partono durante o dopo l'università.",
+  "prospettive": "Fondare una startup è una strada ad alto rischio. Le competenze che sviluppi però valgono ovunque: chi ha esperienza in startup è cercato anche dalle aziende tradizionali.",
+  "carriereVicine": [
+    "imprenditore",
+    "product-manager",
+    "venture-capital-analyst",
+    "growth-marketer",
+    "consulente-ai",
+    "sviluppatore-software"
+  ],
+  "fonti": [
+    {
+      "titolo": "Start-up innovative",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/start-up-innovative"
+    },
+    {
+      "titolo": "Incubatori certificati",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/start-up-innovative/incubatori-certificati"
+    }
+  ]
+}

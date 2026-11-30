@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import { AREE, CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
+import { CARRIERE } from "@/lib/carriere";
 import { Logo, Omino, Pulsante, Sezione } from "@/components/ui";
 
 const TAPPE = [
@@ -49,7 +50,7 @@ export default function Home() {
           <nav className="hidden gap-6 text-[15px] font-bold md:flex" aria-label="Sezioni">
             <a href="#come-funziona" className="hover:underline">Come funziona</a>
             <a href="#aree" className="hover:underline">Le aree</a>
-            <a href="#carriere" className="hover:underline">Carriere</a>
+            <a href="/carriere" className="hover:underline">Carriere</a>
             <a href="#genitori" className="hover:underline">Per i genitori</a>
           </nav>
           <a href="#come-funziona" className="rounded-pill border-2 border-ink bg-highlight px-4 py-1.5 text-[14px] font-extrabold md:hidden">
@@ -75,7 +76,7 @@ export default function Home() {
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Pulsante href="#come-funziona">Scopri come funziona</Pulsante>
-                <Pulsante href="#carriere" variante="secondario">Esplora le carriere</Pulsante>
+                <Pulsante href="/carriere" variante="secondario">Esplora le carriere</Pulsante>
               </div>
               <p className="mt-4 text-[14px] font-semibold text-ink-muted">Il test arriva nel 2027. Intanto guardati intorno.</p>
             </div>
@@ -141,25 +142,26 @@ export default function Home() {
         {/* Carriere */}
         <Sezione id="carriere" occhiello="Le carriere" titolo="Un omino per ogni carriera">
           <p className="-mt-4 mb-8 max-w-3xl text-[17px] leading-[26px] text-ink-muted">
-            Ogni carriera avrà la sua scheda: cosa si fa davvero, le strade per arrivarci e cosa conta alla tua età.
+            Ogni carriera ha la sua pagina. Le schede complete raccontano cosa si fa davvero, le strade per arrivarci e cosa conta alla tua età, con le fonti ufficiali.
           </p>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {CARRIERE_VETRINA.map((c) => {
               const a = areaDaSlug(c.area);
+              const voce = CARRIERE.find((x) => x.slug === c.slug);
               return (
-                <article key={c.nome} className="flex flex-col items-center rounded-md border-2 border-line bg-surface-raised p-4 text-center">
+                <a key={c.nome} href={`/carriere/${c.slug}`} className="flex flex-col items-center rounded-md border-2 border-line bg-surface-raised p-4 text-center transition-colors hover:border-ink">
                   <Omino nome={c.omino} alt={`${c.nome}: ${c.oggetti}`} className="h-32 w-auto" />
                   <h3 className="mt-2 text-[18px] font-extrabold">{c.nome}</h3>
                   <span className={`${a.sfondo} ${a.testo} mt-2 rounded-pill px-3 py-0.5 text-[12px] font-bold`}>{a.nome}</span>
-                  <p className="mt-3 text-[13px] font-semibold text-ink-muted">Scheda in arrivo</p>
-                </article>
+                  <p className="mt-3 text-[13px] font-semibold text-ink-muted">{voce?.scheda ? "Scheda completa" : "Apri la pagina"}</p>
+                </a>
               );
             })}
-            <article className="flex flex-col items-center justify-center rounded-md border-2 border-dashed border-ink-muted p-4 text-center">
+            <a href="/carriere" className="flex flex-col items-center justify-center rounded-md border-2 border-dashed border-ink-muted p-4 text-center transition-colors hover:border-ink">
               <Omino nome="omino-base" alt="Un omino senza oggetti: la prossima carriera" className="h-32 w-auto opacity-60" />
               <p className="mt-2 text-[16px] font-extrabold">E molte altre</p>
-              <p className="mt-1 text-[13px] font-semibold text-ink-muted">30 schede al lancio</p>
-            </article>
+              <p className="mt-1 text-[13px] font-semibold text-ink-muted">{CARRIERE.length} carriere nel catalogo</p>
+            </a>
           </div>
         </Sezione>
 
@@ -180,10 +182,10 @@ export default function Home() {
           <div className="mx-auto max-w-5xl rounded-md bg-ink px-6 py-10 text-on-dark md:px-12">
             <p className="text-[13px] font-bold uppercase tracking-wider text-highlight">Stiamo costruendo la strada</p>
             <h2 className="mt-2 text-[28px] font-extrabold leading-[34px] md:text-[36px] md:leading-[42px]">
-              Il test e le prime 30 schede carriera arrivano nel 2027.
+              Il test arriva nel 2027. Il catalogo delle carriere cresce già adesso.
             </h2>
             <p className="mt-3 max-w-2xl text-[17px] leading-[26px] text-on-dark/80">
-              Torna a trovarci: aggiungiamo il percorso un pezzo alla volta.
+              Ogni scheda completa esce solo dopo aver controllato le fonti ufficiali. Torna a trovarci.
             </p>
           </div>
         </section>

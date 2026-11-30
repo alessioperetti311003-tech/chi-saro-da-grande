@@ -1,0 +1,147 @@
+{
+  "slug": "veterinario",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Professione regolamentata: serve la laurea magistrale abilitante in Medicina veterinaria e l'iscrizione all'Ordine.",
+  "cosaFa": "Il medico veterinario cura la salute degli animali: cani e gatti, cavalli, animali esotici e animali da allevamento. Ma non solo: controlla che carne, latte e uova siano sicuri, previene le malattie che passano dagli animali alle persone e lavora per il benessere animale.",
+  "giornataTipo": "In un ambulatorio per animali da compagnia la giornata è fatta di visite, vaccini, piccoli interventi e telefonate con proprietari preoccupati. Chi segue gli allevamenti passa molte ore in auto e nelle stalle. Chi lavora nella sanità pubblica fa controlli e ispezioni. Spesso ci sono reperibilità ed emergenze.",
+  "doveLavora": [
+    "Ambulatori e cliniche veterinarie",
+    "Allevamenti e aziende zootecniche",
+    "Servizi veterinari delle aziende sanitarie",
+    "Industria alimentare e farmaceutica",
+    "Zoo, centri di recupero della fauna, ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Anatomia e fisiologia animale",
+      "Clinica e chirurgia",
+      "Igiene e sicurezza degli alimenti",
+      "Farmacologia veterinaria",
+      "Benessere animale"
+    ],
+    "trasversali": [
+      "Sangue freddo",
+      "Comunicazione con i proprietari",
+      "Resistenza fisica",
+      "Precisione",
+      "Empatia"
+    ]
+  },
+  "valori": [
+    "Amore per gli animali",
+    "Scienza applicata",
+    "Tutela della salute pubblica",
+    "Lavoro concreto"
+  ],
+  "strade": [
+    {
+      "nome": "Medicina veterinaria (LM-42)",
+      "testo": "Laurea magistrale a ciclo unico di cinque anni, con un tirocinio pratico-valutativo interno: l'esame finale abilita alla professione."
+    },
+    {
+      "nome": "Dopo la laurea",
+      "testo": "Puoi approfondire un ambito, come la clinica degli animali da compagnia, i cavalli o la sicurezza alimentare, con scuole di specializzazione, master o dottorato."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Se ami gli animali, è il momento di capire se ti piace anche la scienza che c'è dietro.",
+      "azioni": [
+        "Scegli una scuola in cui biologia e chimica si studiano bene",
+        "Fai esperienze con gli animali: rifugi, maneggi, aziende agricole",
+        "Chiedi a un veterinario com'è davvero la sua giornata"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Prepara biologia, chimica e fisica: sono le materie del semestre di accesso.",
+      "azioni": [
+        "Rafforza le materie scientifiche",
+        "Fai volontariato in un rifugio o uno stage in una clinica veterinaria",
+        "Partecipa agli open day dei corsi di Medicina veterinaria"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Ti iscrivi al semestre di accesso scegliendo Medicina veterinaria. Se superi gli esami e rientri in graduatoria, prosegui nel corso.",
+      "azioni": [
+        "Controlla scadenze e regole sul sito del Ministero dell'Università",
+        "Guarda in quali università è attivo il corso",
+        "Informati sui corsi affini nel caso non entri subito"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Sei nel pieno del corso: tirocinio pratico-valutativo e scelta dell'ambito in cui lavorare.",
+      "azioni": [
+        "Prova ambiti diversi durante il tirocinio",
+        "Pensa se preferisci clinica, allevamenti o sanità pubblica",
+        "Costruisci contatti con cliniche e strutture"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Estate dopo la maturità",
+      "cosa": "Iscrizione al semestre di accesso su Universitaly, scegliendo Medicina veterinaria."
+    },
+    {
+      "quando": "Fine del semestre",
+      "cosa": "Esami di fisica, chimica e biologia e graduatoria."
+    },
+    {
+      "quando": "Ultimo anno",
+      "cosa": "Prova finale con valore di esame di Stato abilitante."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'a.a. 2026/27 l'accesso a Medicina veterinaria passa dallo stesso semestre di Medicina e chirurgia: al momento dell'iscrizione su Universitaly si sceglie la classe LM-42.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il corso dura 5 anni, vale 300 crediti ed è ad accesso programmato a livello nazionale.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per la legge 8 novembre 2021, n. 163, l'esame finale della laurea magistrale in Medicina veterinaria abilita all'esercizio della professione; almeno 30 crediti sono dedicati a un tirocinio pratico-valutativo interno al corso.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "5 anni di laurea; dopo, eventuali specializzazioni o master.",
+  "prospettive": "Oltre alla clinica per animali da compagnia ci sono la sanità pubblica, la sicurezza alimentare, l'industria e la ricerca: ambiti meno conosciuti ma con molte possibilità.",
+  "carriereVicine": [
+    "agronomo",
+    "biologo",
+    "tecnologo-alimentare",
+    "educatore-cinofilo",
+    "medico",
+    "allevatore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Allegato 1 al DM 10 luglio 2026, n. 941: iscrizione al semestre per Medicina, Odontoiatria e Medicina veterinaria",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/sites/default/files/2026-07/All.%201%20al%20D.M.%2010-07-2026%20n.%20941.pdf"
+    },
+    {
+      "titolo": "Regolamento del corso di laurea magistrale in Medicina veterinaria (LM-42)",
+      "ente": "Università di Messina",
+      "url": "https://medicina-veterinaria.cdl.unime.it/sites/cdl04/files/2025-02/Regolamento%20LM-42%20MEDICINA%20VETERINARIA%20Laurea%20abilitante.pdf"
+    },
+    {
+      "titolo": "Legge 8 novembre 2021, n. 163: titoli universitari abilitanti",
+      "ente": "Normattiva",
+      "url": "https://www.normattiva.it/eli/id/2021/11/19/21G00176/CONSOLIDATED/20240508"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "elettricista",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Puoi lavorare come dipendente subito dopo la formazione. Per firmare i lavori di un'impresa serve un responsabile tecnico con requisiti precisi.",
+  "cosaFa": "L'elettricista progetta, installa e ripara gli impianti elettrici: prese, luci, quadri, citofoni, reti dati e, sempre più spesso, impianti fotovoltaici e colonnine di ricarica. Lavora in case, negozi, cantieri e aziende. Alla fine di ogni impianto, l'impresa installatrice rilascia una dichiarazione di conformità: un documento che garantisce che il lavoro rispetta le regole.",
+  "giornataTipo": "La giornata inizia presto: si caricano materiali e attrezzi sul furgone e si parte verso il primo cantiere. Si leggono gli schemi, si passano i cavi, si montano quadri e prese, si fanno le misure di sicurezza. Nel pomeriggio può arrivare un'urgenza, un guasto da trovare in poco tempo. Si sta molto in piedi, a volte su scale o in spazi stretti.",
+  "doveLavora": [
+    "Imprese di installazione impianti",
+    "In proprio, come artigiano",
+    "Aziende industriali, nella manutenzione",
+    "Cantieri edili e ristrutturazioni",
+    "Aziende dell'energia e del fotovoltaico"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lettura di schemi elettrici",
+      "Norme di sicurezza elettrica",
+      "Uso di strumenti di misura",
+      "Domotica e impianti smart",
+      "Fotovoltaico e sistemi di accumulo"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Problem solving",
+      "Autonomia",
+      "Rapporto con i clienti",
+      "Senso di responsabilità"
+    ]
+  },
+  "valori": [
+    "Vedere subito il risultato del proprio lavoro",
+    "Lavorare con le mani",
+    "Indipendenza",
+    "Essere utile in modo concreto"
+  ],
+  "strade": [
+    {
+      "nome": "Formazione professionale (IeFP)",
+      "testo": "Percorsi di tre o quattro anni con molte ore di laboratorio e stage in azienda, che rilasciano una qualifica o un diploma professionale."
+    },
+    {
+      "nome": "Istituto tecnico o professionale",
+      "testo": "Indirizzi come Elettronica ed elettrotecnica o Manutenzione e assistenza tecnica danno basi più ampie e aprono anche a ITS Academy e università."
+    },
+    {
+      "nome": "Apprendistato",
+      "testo": "Puoi imparare il mestiere lavorando in un'impresa, alternando lavoro e formazione."
+    },
+    {
+      "nome": "ITS Academy",
+      "testo": "Dopo il diploma, un percorso biennale su energia, automazione o edilizia sostenibile prepara a ruoli tecnici più specializzati."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Stai per scegliere la scuola superiore. Per questo mestiere non c'è una sola porta giusta: conta che la scuola abbia laboratori veri.",
+      "azioni": [
+        "Visita gli open day di istituti professionali, tecnici e centri di formazione professionale",
+        "Chiedi di vedere i laboratori di elettrotecnica",
+        "Se ti piace smontare le cose per capire come funzionano, è un buon segnale"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Impari elettrotecnica, sicurezza e impianti. Gli stage sono il momento in cui capisci se il lavoro in cantiere fa per te.",
+      "azioni": [
+        "Sfrutta al massimo stage ed esperienze scuola-lavoro in impresa",
+        "Impara a leggere uno schema elettrico",
+        "Interessati a fotovoltaico e domotica, dove il mestiere sta cambiando"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo la qualifica o il diploma",
+      "testo": "Entri in un'impresa e fai esperienza. Gli anni come dipendente di un'impresa del settore contano per poter diventare, un giorno, responsabile tecnico.",
+      "azioni": [
+        "Cerca un'impresa che ti faccia lavorare su impianti diversi",
+        "Conserva contratti e attestati: ti serviranno per dimostrare gli anni di lavoro",
+        "Valuta un ITS Academy se vuoi specializzarti"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Con l'esperienza richiesta puoi diventare responsabile tecnico di un'impresa e firmare i tuoi lavori, oppure aprire un'attività tua.",
+      "azioni": [
+        "Verifica con la Camera di commercio quale requisito hai maturato",
+        "Specializzati: impianti industriali, fotovoltaico, domotica, colonnine di ricarica",
+        "Se vuoi metterti in proprio, impara anche preventivi, fatture e gestione dei clienti"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Scelta tra istruzione professionale, istruzione tecnica e formazione professionale regionale."
+    },
+    {
+      "quando": "Primi anni di lavoro",
+      "cosa": "Gli anni da dipendente in un'impresa del settore servono per maturare i requisiti di responsabile tecnico."
+    },
+    {
+      "quando": "Apertura di un'impresa",
+      "cosa": "L'attività si avvia con una segnalazione alla Camera di commercio, indicando chi ha i requisiti tecnico-professionali."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per installare impianti, un'impresa deve avere un titolare o un responsabile tecnico con i requisiti tecnico-professionali dell'art. 4 del DM 37/2008. Ne basta uno tra quelli che seguono.",
+      "fonte": 1
+    },
+    {
+      "testo": "Laurea in una materia tecnica specifica.",
+      "fonte": 2
+    },
+    {
+      "testo": "Diploma o qualifica di scuola secondaria con specializzazione nel settore, più almeno 2 anni continuativi come dipendente di un'impresa del settore.",
+      "fonte": 2
+    },
+    {
+      "testo": "Titolo di formazione professionale, più almeno 4 anni consecutivi come dipendente di un'impresa del settore.",
+      "fonte": 2
+    },
+    {
+      "testo": "Almeno 3 anni come operaio installatore specializzato in un'impresa abilitata; non contano gli anni da apprendista e da operaio qualificato.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola, più gli anni di esperienza richiesti dal requisito che scegli.",
+  "prospettive": "Gli impianti elettrici servono ovunque. Fotovoltaico, pompe di calore, auto elettriche e case connesse portano nuovo lavoro specializzato. Con l'esperienza puoi diventare responsabile tecnico, capo squadra o aprire la tua impresa.",
+  "carriereVicine": [
+    "installatore-fotovoltaico",
+    "tecnico-domotica",
+    "frigorista",
+    "tecnico-automazione",
+    "idraulico",
+    "tecnico-mobilita-elettrica"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida all'attività di impiantistica (DM 37/2008), aggiornata al 4 marzo 2026",
+      "ente": "Camera di Commercio di Genova",
+      "url": "https://www.ge.camcom.gov.it/it/avvia/attivita-con-requisiti/copy_of_imprese-di-impiantistica/guida-impiantistica-rev-4-3-2026.pdf/view"
+    },
+    {
+      "titolo": "Guida per gli impiantisti 2024",
+      "ente": "Camera di Commercio di Salerno",
+      "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
+    }
+  ]
+}

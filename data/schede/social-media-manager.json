@@ -1,0 +1,155 @@
+{
+  "slug": "social-media-manager",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Non serve un titolo obbligatorio né un albo: è una professione non organizzata in ordini o collegi. Contano portfolio e risultati.",
+  "cosaFa": "Il social media manager gestisce la presenza di un'azienda, un ente o una persona sui social network. Decide la strategia, pianifica i contenuti, li crea o li coordina, risponde alla community e misura i risultati. Deve conoscere il pubblico, il linguaggio di ogni piattaforma e gli obiettivi di chi lo ha scelto: vendere, farsi conoscere o informare.",
+  "giornataTipo": "Si parte dai dati di ieri: cosa ha funzionato e cosa no. Poi si scrivono post, si preparano grafiche e video, si risponde a commenti e messaggi. Ci sono riunioni con i clienti o con il marketing e momenti di urgenza, quando un contenuto va male o una notizia cambia i piani.",
+  "doveLavora": [
+    "Agenzie di comunicazione e marketing",
+    "Uffici marketing delle aziende",
+    "In proprio, come freelance",
+    "Enti pubblici, musei e organizzazioni non profit",
+    "Redazioni e media digitali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Strategia di contenuti",
+      "Scrittura per i social",
+      "Grafica e video di base",
+      "Analisi dei dati e dei risultati",
+      "Pubblicità a pagamento sulle piattaforme"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Ascolto del pubblico",
+      "Calma nelle crisi",
+      "Organizzazione",
+      "Curiosità per le tendenze"
+    ]
+  },
+  "valori": [
+    "Creare e comunicare",
+    "Lavoro dinamico",
+    "Vedere subito l'effetto di ciò che fai",
+    "Flessibilità"
+  ],
+  "strade": [
+    {
+      "nome": "Università",
+      "testo": "Scienze della comunicazione, marketing, economia o lettere, con stage in agenzia."
+    },
+    {
+      "nome": "Corsi professionalizzanti e ITS Academy",
+      "testo": "Percorsi brevi e pratici su comunicazione e marketing digitale."
+    },
+    {
+      "nome": "Da autodidatta",
+      "testo": "Molti iniziano gestendo i profili di associazioni o piccole attività e costruiscono un portfolio."
+    },
+    {
+      "nome": "Certificazione volontaria",
+      "testo": "La norma UNI 11483 descrive i requisiti del comunicatore professionale e permette di certificarsi, se vuoi."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Usare i social non basta: il lavoro è capire perché un contenuto funziona. Inizia a guardarli con occhi diversi.",
+      "azioni": [
+        "Scegli una scuola che ti fa scrivere e creare: molti indirizzi vanno bene",
+        "Osserva il profilo di un marchio che ti piace e chiediti cosa vuole ottenere",
+        "Impara a usare i social in modo sicuro: privacy e reputazione contano anche nel lavoro"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Inizia a creare per qualcuno: il giornalino della scuola, una squadra sportiva, un evento.",
+      "azioni": [
+        "Gestisci i social di un progetto scolastico",
+        "Impara le basi di grafica e montaggio video",
+        "Inizia a leggere i dati: visualizzazioni, salvataggi, condivisioni"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Università, ITS Academy o lavoro: in ogni caso costruisci un portfolio con casi reali.",
+      "azioni": [
+        "Fai uno stage in agenzia o nell'ufficio marketing di un'azienda",
+        "Studia le campagne a pagamento sulle principali piattaforme",
+        "Scegli un settore che ti appassiona: moda, sport, cultura, tecnologia"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Lavori in agenzia, in azienda o da freelance. Con l'esperienza puoi guidare la strategia digitale o un team.",
+      "azioni": [
+        "Specializzati: community, video, pubblicità, dati",
+        "Valuta una certificazione volontaria se lavori con clienti grandi",
+        "Aggiornati di continuo: piattaforme e regole cambiano spesso"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Primo portfolio",
+      "cosa": "Il primo progetto reale che puoi mostrare vale più di molti attestati."
+    },
+    {
+      "quando": "Primo stage",
+      "cosa": "In agenzia vedi molti clienti diversi; in azienda impari un settore a fondo."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Dopo qualche anno conviene scegliere un ambito in cui diventare riconoscibile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le professioni non organizzate in ordini o collegi sono regolate dalla legge 14 gennaio 2013, n. 4: le associazioni professionali possono rilasciare ai propri iscritti un attestato di qualità e qualificazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "La norma tecnica UNI 11483:2021 definisce i requisiti del comunicatore professionale, in linea con la legge 4/2013; la certificazione è volontaria.",
+      "fonte": 2
+    },
+    {
+      "testo": "Alcune Regioni hanno inserito il «Social media manager» nei propri repertori di profili professionali, per esempio la Lombardia nel 2019.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da pochi mesi a 5 anni: conta più il portfolio del titolo.",
+  "prospettive": "Quasi ogni organizzazione comunica sui social, ma la concorrenza è alta: fanno la differenza la specializzazione e la capacità di dimostrare i risultati con i dati.",
+  "carriereVicine": [
+    "content-creator",
+    "community-manager",
+    "digital-marketing",
+    "copywriter",
+    "graphic-designer",
+    "growth-marketer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "UNI 11483:2021, la nuova edizione della norma sul comunicatore professionale",
+      "ente": "UNI",
+      "url": "https://www.uni.com/wp-content/uploads/locandina_ComunicatoriProfessionali_30set-1.pdf"
+    },
+    {
+      "titolo": "Decreto n. 8453 del 13 maggio 2019: nuovi profili per la comunicazione e il marketing digitale",
+      "ente": "Regione Lombardia (pubblicato da INAPP)",
+      "url": "https://www.inapp.gov.it/wp-content/uploads/NORMATIVA/2019/Regionale/20190513_Decreto_n.8453_LO.pdf"
+    }
+  ]
+}

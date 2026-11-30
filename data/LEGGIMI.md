@@ -1,0 +1,47 @@
+# Catalogo delle carriere
+
+Qui vivono i dati del catalogo. Il sito legge questi file al momento della build; `scripts/valida-dati.mjs` li controlla prima di ogni `npm run build` e ferma la build se qualcosa non torna. Puoi lanciarlo da solo con `npm run valida`.
+
+## I file
+
+| File | Cosa contiene |
+|---|---|
+| `settori.json` | I 19 settori del catalogo (slug, nome, descrizione). |
+| `carriere.json` | L'indice di tutte le carriere, una voce per carriera. |
+| `schede/<slug>.json` | Le schede complete, solo per le carriere verificate. |
+
+## Una voce dell'indice (`carriere.json`)
+
+| Campo | Significato |
+|---|---|
+| `slug` | Identificativo nell'indirizzo, minuscolo con trattini: `social-media-manager`. |
+| `nome`, `altriNomi` | Nome principale e altri modi in cui lo cercano i ragazzi (servono alla ricerca). |
+| `settore` | Uno degli slug di `settori.json`. |
+| `codice` | Da 2 a 3 lettere RIASEC, dalla più forte: R realistica, I investigativa, A artistica, S sociale, E intraprendente, C convenzionale. È una stima provvisoria finché non tariamo il test. |
+| `formazione` | Formazione tipica: `qualifica`, `diploma`, `its`, `laurea`, `laurea-magistrale`, `dottorato`, `afam`, `varia`. Uso interno: sul sito non si mostra finché la scheda non è verificata. |
+| `tipo` | `consolidata` o `emergente`. |
+| `etichette` | `digitale`, `green`, `in-proprio` (mostrate sempre); `senza-laurea`, `albo`, `concorso` (uso interno, riguardano i requisiti). |
+| `inBreve` | Una frase originale, al massimo 160 caratteri. |
+| `scheda` | `true` solo se esiste `schede/<slug>.json`. |
+
+## Una scheda completa (`schede/<slug>.json`)
+
+`accesso`, `cosaFa`, `giornataTipo`, `doveLavora`, `competenze` (tecniche e trasversali), `valori`, `strade`, `percorso`, `momentiDecisivi`, `regole`, `durataFormazione`, `prospettive`, `carriereVicine`, `fonti`, `verificatoIl`.
+
+- `percorso` ha una tappa per fascia d'età e deve coprire dai 13 ai 25 anni senza buchi (oggi: 13–14, 15–17, 18–21, 22–25).
+- Ogni voce di `regole` cita una fonte con il suo numero nell'elenco `fonti` (si parte da 1).
+- `verificatoIl` è la data in cui hai controllato le fonti, nel formato `AAAA-MM-GG`.
+
+## Regole per scrivere
+
+1. Testi originali. Atlante delle Professioni, AlmaLaurea, Wanter e INAPP si leggono per capire, non si copiano. I contenuti INAPP sono CC BY-NC: al massimo li linkiamo.
+2. Requisiti, corsi, concorsi, date e numeri vanno solo nelle schede, con una fonte ufficiale (ministeri, Camere di commercio, università, enti, Gazzetta Ufficiale, EUR-Lex) e la data di verifica.
+3. Si dà del tu ai ragazzi, frasi brevi, niente superlativi, niente frasi che mettono ansia.
+4. Mai le parole «test psicologico», «attitudinale», «diagnosi», «verdetto»: il controllo automatico le blocca.
+5. Quando una regola cambia, aggiorna la scheda e la data di verifica nello stesso momento.
+
+## Aggiungere una carriera
+
+1. Aggiungi la voce in `carriere.json` con `"scheda": false`.
+2. Per la scheda completa crea `schede/<slug>.json` partendo da una scheda esistente simile, poi metti `"scheda": true`.
+3. Lancia `npm run valida` e poi `npm run build`.

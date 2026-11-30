@@ -1,0 +1,152 @@
+{
+  "slug": "meccanico",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Puoi lavorare in officina come dipendente dopo la formazione. Per guidare un'officina serve un responsabile tecnico con requisiti precisi.",
+  "cosaFa": "Il meccanico, oggi chiamato anche meccatronico, trova e ripara i guasti di auto, moto e veicoli commerciali. Lavora su motore, freni, sospensioni e impianti elettrici ed elettronici, usando sempre più spesso strumenti collegati al computer di bordo. Con le auto ibride ed elettriche il mestiere sta cambiando molto.",
+  "giornataTipo": "In officina si parte dagli appuntamenti: tagliandi, freni, cambio gomme. Poi arriva un'auto con una spia accesa e bisogna capire il problema: si collega lo strumento elettronico, si leggono i codici di errore, si prova. Una parte del lavoro è spiegare al cliente cosa è successo e quanto costa ripararlo.",
+  "doveLavora": [
+    "Officine indipendenti",
+    "Officine autorizzate delle case automobilistiche",
+    "In proprio, con un'officina tua",
+    "Flotte aziendali e noleggi",
+    "Officine di mezzi pesanti, moto o macchine agricole"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Meccanica del motore e della trasmissione",
+      "Strumenti elettronici di controllo",
+      "Impianti elettrici dei veicoli",
+      "Sicurezza sui veicoli ibridi ed elettrici",
+      "Attrezzature d'officina"
+    ],
+    "trasversali": [
+      "Ragionamento logico",
+      "Pazienza",
+      "Precisione",
+      "Onestà con i clienti",
+      "Voglia di aggiornarsi"
+    ]
+  },
+  "valori": [
+    "Risolvere problemi concreti",
+    "Lavorare con le mani e con la tecnologia",
+    "Indipendenza",
+    "Passione per i motori"
+  ],
+  "strade": [
+    {
+      "nome": "Formazione professionale (IeFP)",
+      "testo": "Percorsi per operatore alla riparazione dei veicoli a motore, con officina e stage."
+    },
+    {
+      "nome": "Istituto professionale o tecnico",
+      "testo": "Manutenzione e assistenza tecnica, oppure Meccanica, meccatronica ed energia: basi più ampie e diploma quinquennale."
+    },
+    {
+      "nome": "Apprendistato in officina",
+      "testo": "Impari lavorando, accanto a meccanici esperti."
+    },
+    {
+      "nome": "ITS Academy",
+      "testo": "Percorsi biennali sulla mobilità sostenibile per specializzarti su veicoli ibridi ed elettrici."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Se ti appassionano motori e tecnologia, cerca scuole con officine e laboratori ben attrezzati.",
+      "azioni": [
+        "Visita centri di formazione professionale e istituti con indirizzo manutenzione",
+        "Chiedi se la scuola lavora anche su auto ibride o elettriche",
+        "Guarda come lavora un'officina vicino a casa"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Impari meccanica ed elettronica dei veicoli. Gli stage in officina sono il momento in cui il mestiere diventa reale.",
+      "azioni": [
+        "Fai stage in officine diverse",
+        "Studia l'elettronica: oggi conta quanto la meccanica",
+        "Informati sulla sicurezza per i veicoli elettrici"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo la qualifica o il diploma",
+      "testo": "Entri in officina come dipendente o apprendista. Con il titolo giusto, o con l'esperienza, puoi diventare responsabile tecnico.",
+      "azioni": [
+        "Scegli un'officina che ti faccia crescere sugli strumenti elettronici",
+        "Conserva contratti e attestati degli anni di lavoro",
+        "Valuta i corsi di specializzazione delle case automobilistiche"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Puoi specializzarti, guidare un'officina o aprirne una tua, nella sezione che ti interessa.",
+      "azioni": [
+        "Scegli tra meccatronica, carrozzeria e gommista",
+        "Specializzati su ibrido ed elettrico",
+        "Se apri un'officina, impara anche gestione e preventivi"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Scelta tra formazione professionale, istituto professionale o istituto tecnico."
+    },
+    {
+      "quando": "Diploma o qualifica",
+      "cosa": "Il livello del titolo che ottieni cambia quanta esperienza ti servirà per diventare responsabile tecnico."
+    },
+    {
+      "quando": "Apertura di un'officina",
+      "cosa": "Serve un responsabile tecnico con i requisiti previsti dalla legge."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'autoriparazione si divide in tre sezioni: meccatronica, carrozzeria e gommista (legge 122/1992, modificata dalla legge 224/2012).",
+      "fonte": 1
+    },
+    {
+      "testo": "Il responsabile tecnico può avere un titolo di studio attinente al settore. Per i diplomi ottenuti dal 2013 conta il livello: un titolo di livello EQF 4 basta da solo, uno di livello EQF 3 richiede anche 1 anno di esperienza.",
+      "fonte": 1
+    },
+    {
+      "testo": "Oppure: attestato di un corso regionale teorico-pratico di qualificazione, o promozione al quarto anno di un istituto tecnico industriale con specializzazione attinente, più 1 anno di attività nel settore negli ultimi 5 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Oppure: 3 anni di attività nel settore negli ultimi 5 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Servono anche requisiti di onorabilità, come l'assenza di condanne definitive per alcuni reati.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola; con alcuni titoli serve anche un anno di esperienza.",
+  "prospettive": "Il passaggio a ibrido ed elettrico cambia il mestiere: chi sa lavorare sull'elettronica e sui veicoli elettrici ha più strade aperte, anche nelle flotte aziendali e nella mobilità condivisa.",
+  "carriereVicine": [
+    "carrozziere",
+    "gommista",
+    "tecnico-mobilita-elettrica",
+    "tecnico-automazione",
+    "riparatore-elettronica"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida per le imprese di autoriparazione",
+      "ente": "Camera di Commercio di Genova",
+      "url": "https://www.ge.camcom.gov.it/it/elementi-homepage/notizie/guida-autoriparatori.pdf/view"
+    }
+  ]
+}

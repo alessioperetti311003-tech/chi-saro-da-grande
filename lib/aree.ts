@@ -58,7 +58,7 @@ export const AREE: Area[] = [
     nome: "Guidare e convincere",
     tecnico: "Intraprendente",
     descrizione: "Ti piace prendere l'iniziativa, organizzare un gruppo, lanciare progetti e venderli.",
-    esempi: ["Manager", "Startupper", "Avvocato"],
+    esempi: ["Manager", "Founder di startup", "Avvocato"],
     sfondo: "bg-area-intraprendente",
     testo: "text-on-dark",
     bordo: "border-area-intraprendente",
@@ -79,11 +79,11 @@ export const areaDaSlug = (slug: string) => AREE.find((a) => a.slug === slug)!;
 
 // Carriere in vetrina: un omino per carriera, con la sua area.
 export const CARRIERE_VETRINA = [
-  { nome: "Medico", omino: "omino-medico", area: "investigativa", oggetti: "camice e stetoscopio" },
-  { nome: "Poliziotto", omino: "omino-poliziotto", area: "realistica", oggetti: "berretto e distintivo" },
-  { nome: "Designer", omino: "omino-designer", area: "artistica", oggetti: "basco e matita" },
-  { nome: "Insegnante", omino: "omino-insegnante", area: "sociale", oggetti: "libro e bacchetta" },
-  { nome: "Manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta e valigetta" },
-  { nome: "Startupper", omino: "omino-startupper", area: "intraprendente", oggetti: "felpa, occhiali da sole e laptop" },
-  { nome: "Commercialista", omino: "omino-commercialista", area: "convenzionale", oggetti: "occhiali e calcolatrice" },
+  { nome: "Medico", slug: "medico", omino: "omino-medico", area: "investigativa", oggetti: "camice e stetoscopio" },
+  { nome: "Poliziotto", slug: "poliziotto", omino: "omino-poliziotto", area: "realistica", oggetti: "berretto e distintivo" },
+  { nome: "Designer", slug: "designer", omino: "omino-designer", area: "artistica", oggetti: "basco e matita" },
+  { nome: "Insegnante", slug: "insegnante", omino: "omino-insegnante", area: "sociale", oggetti: "libro e bacchetta" },
+  { nome: "Manager", slug: "manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta e valigetta" },
+  { nome: "Founder di startup", slug: "founder-startup", omino: "omino-startupper", area: "intraprendente", oggetti: "felpa, occhiali da sole e laptop" },
+  { nome: "Commercialista", slug: "commercialista", omino: "omino-commercialista", area: "convenzionale", oggetti: "occhiali e calcolatrice" },
 ];

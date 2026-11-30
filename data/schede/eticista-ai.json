@@ -1,0 +1,154 @@
+{
+  "slug": "eticista-ai",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Non c'è un albo né un titolo obbligatorio: contano studi, competenze ed esperienze. I nomi del ruolo cambiano da un'organizzazione all'altra.",
+  "cosaFa": "L'eticista dell'intelligenza artificiale aiuta aziende, enti pubblici e centri di ricerca a sviluppare e usare l'AI in modo giusto. Si chiede chi può essere danneggiato da un sistema, se tratta tutti allo stesso modo, se le persone capiscono quando parlano con una macchina, e traduce queste domande in regole, controlli e scelte di progetto. Con le leggi europee sull'AI questo lavoro si intreccia sempre di più con il rispetto delle norme.",
+  "giornataTipo": "Riunioni con chi sviluppa i sistemi per capire come funzionano e quali dati usano. Analisi dei rischi, scrittura di linee guida interne, formazione ai colleghi. Si lavora spesso con giuristi, ingegneri e responsabili della privacy. Una parte del tempo serve a seguire leggi, standard e casi di cronaca.",
+  "doveLavora": [
+    "Aziende tecnologiche e startup di AI",
+    "Grandi aziende che usano l'AI, come banche, assicurazioni e sanità",
+    "Società di consulenza",
+    "Enti pubblici e autorità di controllo",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Etica e filosofia morale",
+      "Basi di machine learning e di dati",
+      "Regolamento europeo sull'AI e protezione dei dati",
+      "Valutazione dei rischi e dei pregiudizi nei dati",
+      "Scrittura di linee guida"
+    ],
+    "trasversali": [
+      "Pensiero critico",
+      "Mediazione tra punti di vista diversi",
+      "Chiarezza con chi non è esperto",
+      "Coraggio di dire no",
+      "Curiosità tecnologica"
+    ]
+  },
+  "valori": [
+    "Una tecnologia al servizio delle persone",
+    "Giustizia ed equità",
+    "Lavorare su temi nuovi",
+    "Impatto sulla società"
+  ],
+  "strade": [
+    {
+      "nome": "Dalla filosofia",
+      "testo": "Laurea in Filosofia con attenzione all'etica, poi basi tecniche su dati e machine learning e una specializzazione in etica o governance dell'AI."
+    },
+    {
+      "nome": "Dal diritto",
+      "testo": "Giurisprudenza e specializzazione in diritto delle tecnologie, privacy e regolazione dell'AI."
+    },
+    {
+      "nome": "Dall'informatica",
+      "testo": "Laurea in informatica o data science e approfondimento su AI responsabile, equità degli algoritmi e spiegabilità."
+    },
+    {
+      "nome": "Ruoli vicini",
+      "testo": "AI governance specialist, responsible AI lead, consulente di conformità all'AI Act: spesso è lo stesso lavoro con un nome diverso."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "È un lavoro nato da pochi anni, e tra dieci anni sarà ancora diverso. Conta coltivare due curiosità insieme: la tecnologia e le domande su cosa è giusto.",
+      "azioni": [
+        "Scegli una scuola dove puoi studiare sia materie scientifiche sia umanistiche",
+        "Quando usi un'app o un'AI, chiediti: chi l'ha decisa così, e perché?",
+        "Prova le basi della programmazione"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Filosofia, informatica e diritto sono i tre pilastri: prova ad avvicinarti a tutti e tre.",
+      "azioni": [
+        "Partecipa a dibattiti su tecnologia ed etica",
+        "Segui un corso introduttivo online di machine learning",
+        "Leggi le notizie su come l'AI viene regolata in Europa"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "All'università",
+      "testo": "Scegli una base solida, come filosofia, giurisprudenza o informatica, e aggiungi esami o progetti delle altre aree.",
+      "azioni": [
+        "Cerca corsi di etica dell'AI o di diritto delle tecnologie",
+        "Lavora a un progetto con studenti di altre facoltà",
+        "Scrivi la tesi su un caso concreto di AI"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Magistrale o master su etica, governance o regolazione dell'AI, poi i primi ruoli in consulenza, in un team di conformità o in un centro di ricerca.",
+      "azioni": [
+        "Costruisci un portfolio: analisi di casi, articoli, linee guida",
+        "Cerca tirocini in team di AI responsabile o di conformità",
+        "Resta aggiornato: regole e standard cambiano ogni anno"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta dell'università",
+      "cosa": "La base che scegli (filosofia, diritto, informatica) decide da quale lato entrerai nel ruolo."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Un master o una magistrale su AI ed etica rende il profilo riconoscibile."
+    },
+    {
+      "quando": "Primo lavoro",
+      "cosa": "Spesso si entra da ruoli vicini, come privacy, conformità o ricerca, e ci si sposta dopo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Regolamento (UE) 2024/1689 sull'intelligenza artificiale (AI Act) è in vigore dal 1° agosto 2024 e si applica per tappe.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2 febbraio 2025 si applicano i divieti su alcune pratiche di AI e le norme sull'alfabetizzazione in materia di AI.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2 agosto 2026 si applica la maggior parte delle norme. Alcune scadenze, come quelle sui sistemi ad alto rischio, sono state riviste nel 2026: controlla sempre il calendario ufficiale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il testo ufficiale del regolamento è pubblicato su EUR-Lex.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Di solito 5 anni di università, più un master o un dottorato per i ruoli più specialistici.",
+  "prospettive": "L'applicazione delle regole europee sull'AI rende queste competenze utili in molte organizzazioni. Le posizioni sono ancora poche e hanno nomi diversi: per questo conviene avere anche una base solida in un'altra professione.",
+  "carriereVicine": [
+    "filosofo",
+    "consulente-privacy",
+    "consulente-ai",
+    "giurista-impresa",
+    "data-scientist",
+    "linguista-computazionale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Calendario per l'attuazione della normativa dell'UE sull'IA",
+      "ente": "Commissione europea, AI Act Service Desk",
+      "url": "https://ai-act-service-desk.ec.europa.eu/it/ai-act/timeline/calendario-lattuazione-della-normativa-dellue-sullia"
+    },
+    {
+      "titolo": "Regolamento (UE) 2024/1689 sull'intelligenza artificiale",
+      "ente": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+    }
+  ]
+}

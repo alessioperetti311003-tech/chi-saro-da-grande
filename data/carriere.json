@@ -1,0 +1,3492 @@
+[
+  {
+    "slug": "medico",
+    "nome": "Medico",
+    "altriNomi": [
+      "medico chirurgo",
+      "dottore"
+    ],
+    "settore": "salute-benessere",
+    "codice": "ISR",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Visita le persone, capisce cosa non va e decide come curarle, in ospedale, in ambulatorio o sul territorio.",
+    "scheda": true
+  },
+  {
+    "slug": "infermiere",
+    "nome": "Infermiere",
+    "altriNomi": [
+      "infermiera"
+    ],
+    "settore": "salute-benessere",
+    "codice": "SIC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Assiste i pazienti ogni giorno: somministra le terapie, controlla come stanno e lavora in squadra con i medici.",
+    "scheda": false
+  },
+  {
+    "slug": "odontoiatra",
+    "nome": "Odontoiatra",
+    "altriNomi": [
+      "dentista"
+    ],
+    "settore": "salute-benessere",
+    "codice": "IRS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Cura denti e bocca: previene i problemi, ripara, estrae e progetta apparecchi e protesi.",
+    "scheda": false
+  },
+  {
+    "slug": "farmacista",
+    "nome": "Farmacista",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "ICS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Conosce a fondo i farmaci, li consiglia e li prepara, e aiuta le persone a usarli nel modo giusto.",
+    "scheda": false
+  },
+  {
+    "slug": "fisioterapista",
+    "nome": "Fisioterapista",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "SRI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Aiuta le persone a recuperare il movimento dopo un infortunio, un intervento o una malattia.",
+    "scheda": false
+  },
+  {
+    "slug": "psicologo",
+    "nome": "Psicologo",
+    "altriNomi": [
+      "psicologa"
+    ],
+    "settore": "salute-benessere",
+    "codice": "SIA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Ascolta e sostiene le persone nei momenti difficili, nella scuola, nel lavoro e nella vita privata.",
+    "scheda": false
+  },
+  {
+    "slug": "ostetrico",
+    "nome": "Ostetrica",
+    "altriNomi": [
+      "ostetrico"
+    ],
+    "settore": "salute-benessere",
+    "codice": "SIR",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Accompagna la gravidanza, il parto e i primi giorni dopo la nascita, insieme alla famiglia.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-radiologia",
+    "nome": "Tecnico di radiologia medica",
+    "altriNomi": [
+      "TSRM"
+    ],
+    "settore": "salute-benessere",
+    "codice": "RIS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Esegue radiografie, TAC e risonanze con macchinari complessi, curando la sicurezza del paziente.",
+    "scheda": false
+  },
+  {
+    "slug": "logopedista",
+    "nome": "Logopedista",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "SIA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Lavora con bambini e adulti che hanno difficoltà a parlare, comunicare o deglutire.",
+    "scheda": false
+  },
+  {
+    "slug": "dietista",
+    "nome": "Dietista",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "ISC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Costruisce piani alimentari per persone sane e malate, insieme a medici e altri professionisti.",
+    "scheda": false
+  },
+  {
+    "slug": "nutrizionista",
+    "nome": "Biologo nutrizionista",
+    "altriNomi": [
+      "nutrizionista"
+    ],
+    "settore": "salute-benessere",
+    "codice": "ISE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Studia l'alimentazione delle persone e propone piani nutrizionali su misura.",
+    "scheda": false
+  },
+  {
+    "slug": "igienista-dentale",
+    "nome": "Igienista dentale",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "SRI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Si occupa di pulizia e prevenzione per denti e gengive e insegna come prendersene cura.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-laboratorio-biomedico",
+    "nome": "Tecnico di laboratorio biomedico",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "IRC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Analizza campioni di sangue e tessuti: i suoi risultati aiutano i medici a capire cosa succede.",
+    "scheda": false
+  },
+  {
+    "slug": "psicoterapeuta",
+    "nome": "Psicoterapeuta",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "SIA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Accompagna le persone in un percorso di cura psicologica lungo e strutturato.",
+    "scheda": false
+  },
+  {
+    "slug": "operatore-socio-sanitario",
+    "nome": "Operatore socio-sanitario",
+    "altriNomi": [
+      "OSS"
+    ],
+    "settore": "salute-benessere",
+    "codice": "SRC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Aiuta nella cura quotidiana di persone non autosufficienti, in ospedale, nelle residenze o a casa.",
+    "scheda": false
+  },
+  {
+    "slug": "ottico",
+    "nome": "Ottico",
+    "altriNomi": [
+      "optometrista"
+    ],
+    "settore": "salute-benessere",
+    "codice": "RCS",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Controlla la vista, prepara occhiali e lenti a contatto e consiglia i clienti in negozio.",
+    "scheda": false
+  },
+  {
+    "slug": "estetista",
+    "nome": "Estetista",
+    "altriNomi": [],
+    "settore": "salute-benessere",
+    "codice": "ASR",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Si prende cura della pelle e del benessere del corpo con trattamenti estetici.",
+    "scheda": false
+  },
+  {
+    "slug": "acconciatore",
+    "nome": "Acconciatore",
+    "altriNomi": [
+      "parrucchiere",
+      "parrucchiera",
+      "hair stylist"
+    ],
+    "settore": "salute-benessere",
+    "codice": "ARE",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Taglia, colora e acconcia i capelli, ascoltando il cliente e proponendo uno stile.",
+    "scheda": false
+  },
+  {
+    "slug": "biologo",
+    "nome": "Biologo",
+    "altriNomi": [
+      "biologa"
+    ],
+    "settore": "scienza-ricerca",
+    "codice": "IRA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Studia gli esseri viventi, dalle cellule agli ecosistemi, in laboratorio o sul campo.",
+    "scheda": false
+  },
+  {
+    "slug": "chimico",
+    "nome": "Chimico",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Studia la materia e le sue trasformazioni per creare materiali, farmaci o processi nuovi.",
+    "scheda": false
+  },
+  {
+    "slug": "fisico",
+    "nome": "Fisico",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "IRA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Cerca le leggi che regolano la natura, con esperimenti, calcoli e simulazioni.",
+    "scheda": false
+  },
+  {
+    "slug": "geologo",
+    "nome": "Geologo",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo",
+      "green"
+    ],
+    "inBreve": "Studia rocce, suolo e acqua per prevenire frane e alluvioni e cercare risorse naturali.",
+    "scheda": false
+  },
+  {
+    "slug": "matematico",
+    "nome": "Matematico",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "ICA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Risolve problemi astratti e costruisce modelli usati in finanza, informatica e ricerca.",
+    "scheda": false
+  },
+  {
+    "slug": "statistico",
+    "nome": "Statistico",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "ICE",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Raccoglie e interpreta dati per capire fenomeni sociali, economici o sanitari.",
+    "scheda": false
+  },
+  {
+    "slug": "astrofisico",
+    "nome": "Astrofisico",
+    "altriNomi": [
+      "astronomo"
+    ],
+    "settore": "scienza-ricerca",
+    "codice": "IRA",
+    "formazione": "dottorato",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia stelle, galassie e l'origine dell'universo, con telescopi e satelliti.",
+    "scheda": false
+  },
+  {
+    "slug": "biotecnologo",
+    "nome": "Biotecnologo",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Usa organismi viventi e tecniche genetiche per sviluppare farmaci, alimenti o materiali.",
+    "scheda": false
+  },
+  {
+    "slug": "ricercatore-universitario",
+    "nome": "Ricercatore universitario",
+    "altriNomi": [
+      "ricercatrice",
+      "docente universitario"
+    ],
+    "settore": "scienza-ricerca",
+    "codice": "IAS",
+    "formazione": "dottorato",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Fa ricerca su un tema, pubblica i risultati e insegna all'università.",
+    "scheda": false
+  },
+  {
+    "slug": "divulgatore-scientifico",
+    "nome": "Divulgatore scientifico",
+    "altriNomi": [
+      "comunicatore della scienza"
+    ],
+    "settore": "scienza-ricerca",
+    "codice": "AIS",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Racconta la scienza in modo chiaro a tutti, con video, articoli, podcast ed eventi.",
+    "scheda": false
+  },
+  {
+    "slug": "bioinformatico",
+    "nome": "Bioinformatico",
+    "altriNomi": [],
+    "settore": "scienza-ricerca",
+    "codice": "ICR",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Usa la programmazione per analizzare dati biologici, come il DNA.",
+    "scheda": false
+  },
+  {
+    "slug": "meteorologo",
+    "nome": "Meteorologo",
+    "altriNomi": [
+      "climatologo"
+    ],
+    "settore": "scienza-ricerca",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "green"
+    ],
+    "inBreve": "Studia l'atmosfera per prevedere il tempo e capire come cambia il clima.",
+    "scheda": false
+  },
+  {
+    "slug": "sviluppatore-web",
+    "nome": "Sviluppatore web",
+    "altriNomi": [
+      "web developer",
+      "creazione siti web",
+      "programmatore web"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "ICA",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "senza-laurea"
+    ],
+    "inBreve": "Progetta e costruisce siti e applicazioni web, dalla parte che vedi a quella che lavora dietro.",
+    "scheda": true
+  },
+  {
+    "slug": "sviluppatore-software",
+    "nome": "Sviluppatore software",
+    "altriNomi": [
+      "programmatore",
+      "software engineer"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "ICR",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Scrive il codice dei programmi che usiamo ogni giorno, dai gestionali ai servizi online.",
+    "scheda": false
+  },
+  {
+    "slug": "sviluppatore-app",
+    "nome": "Sviluppatore di app",
+    "altriNomi": [
+      "app developer"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "ICA",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Crea le app per smartphone e tablet, curando che siano veloci e facili da usare.",
+    "scheda": false
+  },
+  {
+    "slug": "data-analyst",
+    "nome": "Data analyst",
+    "altriNomi": [
+      "analista dei dati"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "CIE",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Trasforma i dati di un'organizzazione in grafici e risposte utili per decidere.",
+    "scheda": false
+  },
+  {
+    "slug": "data-scientist",
+    "nome": "Data scientist",
+    "altriNomi": [],
+    "settore": "tecnologia-digitale",
+    "codice": "ICR",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Costruisce modelli statistici e di machine learning per prevedere comportamenti e risultati.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-machine-learning",
+    "nome": "Ingegnere di machine learning",
+    "altriNomi": [
+      "AI engineer",
+      "ML engineer"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Progetta, addestra e mette in funzione sistemi di intelligenza artificiale.",
+    "scheda": false
+  },
+  {
+    "slug": "consulente-ai",
+    "nome": "Consulente di intelligenza artificiale",
+    "altriNomi": [
+      "AI consultant",
+      "AI specialist"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "EIC",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "in-proprio"
+    ],
+    "inBreve": "Aiuta aziende ed enti a capire dove l'AI è utile e a introdurla nel modo giusto.",
+    "scheda": false
+  },
+  {
+    "slug": "esperto-cybersecurity",
+    "nome": "Esperto di cybersecurity",
+    "altriNomi": [
+      "analista di sicurezza informatica",
+      "ethical hacker"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "ICR",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Protegge reti, dati e sistemi dagli attacchi informatici e indaga quando qualcosa va storto.",
+    "scheda": false
+  },
+  {
+    "slug": "cloud-engineer",
+    "nome": "Cloud engineer",
+    "altriNomi": [
+      "sistemista",
+      "DevOps engineer"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "RIC",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Gestisce i server e i servizi cloud su cui girano siti e app, tenendoli sempre attivi.",
+    "scheda": false
+  },
+  {
+    "slug": "ux-ui-designer",
+    "nome": "UX/UI designer",
+    "altriNomi": [
+      "product designer",
+      "designer di interfacce"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "AIE",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Progetta come funzionano e come appaiono app e siti, partendo da come le persone li usano.",
+    "scheda": false
+  },
+  {
+    "slug": "game-developer",
+    "nome": "Sviluppatore di videogiochi",
+    "altriNomi": [
+      "game developer",
+      "game programmer"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "IAR",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Programma le meccaniche, la grafica e la fisica dei videogiochi.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-informatico",
+    "nome": "Tecnico informatico",
+    "altriNomi": [
+      "help desk",
+      "tecnico IT"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "RCI",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "senza-laurea"
+    ],
+    "inBreve": "Installa, configura e ripara computer e reti e aiuta chi ha problemi con la tecnologia.",
+    "scheda": false
+  },
+  {
+    "slug": "specialista-automazione",
+    "nome": "Specialista di automazione no-code",
+    "altriNomi": [
+      "automation specialist",
+      "no-code developer"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "ICE",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "senza-laurea"
+    ],
+    "inBreve": "Collega strumenti digitali e AI per automatizzare il lavoro ripetitivo di uffici e aziende.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-informatico",
+    "nome": "Ingegnere informatico",
+    "altriNomi": [],
+    "settore": "tecnologia-digitale",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo",
+      "digitale"
+    ],
+    "inBreve": "Progetta sistemi informatici complessi, dall'architettura del software all'hardware.",
+    "scheda": false
+  },
+  {
+    "slug": "product-manager",
+    "nome": "Product manager digitale",
+    "altriNomi": [
+      "product owner"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "EIC",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Decide cosa deve fare un prodotto digitale e coordina chi lo costruisce.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-reti",
+    "nome": "Tecnico di reti e telecomunicazioni",
+    "altriNomi": [
+      "tecnico della fibra"
+    ],
+    "settore": "tecnologia-digitale",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "senza-laurea"
+    ],
+    "inBreve": "Installa e mantiene reti in fibra, antenne e impianti che ci tengono connessi.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-meccanico",
+    "nome": "Ingegnere meccanico",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "RIC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta macchine, motori e impianti, dal disegno alla prova sul campo.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-civile",
+    "nome": "Ingegnere civile",
+    "altriNomi": [
+      "ingegnere strutturista"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "RIC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta e controlla ponti, strade ed edifici che devono durare e restare sicuri.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-gestionale",
+    "nome": "Ingegnere gestionale",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "ECI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Organizza processi, costi e produzione per far funzionare meglio un'azienda.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-biomedico",
+    "nome": "Ingegnere biomedico",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "IRS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta dispositivi e tecnologie per la salute, come protesi e apparecchi medici.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-aerospaziale",
+    "nome": "Ingegnere aerospaziale",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta aerei, satelliti e componenti che devono funzionare in condizioni estreme.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-elettronico",
+    "nome": "Ingegnere elettronico",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta circuiti, sensori e sistemi elettronici presenti in quasi ogni oggetto.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-robotico",
+    "nome": "Ingegnere robotico",
+    "altriNomi": [
+      "esperto di robotica"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [],
+    "inBreve": "Progetta robot e sistemi automatici per fabbriche, ospedali e logistica.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-automazione",
+    "nome": "Tecnico di automazione industriale",
+    "altriNomi": [
+      "meccatronico industriale"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Programma e mantiene le linee automatiche e i robot delle fabbriche.",
+    "scheda": false
+  },
+  {
+    "slug": "operatore-cnc",
+    "nome": "Operatore di macchine a controllo numerico",
+    "altriNomi": [
+      "operatore CNC",
+      "fresatore",
+      "tornitore"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "RCI",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Programma e usa macchine che lavorano il metallo con grande precisione.",
+    "scheda": false
+  },
+  {
+    "slug": "saldatore",
+    "nome": "Saldatore",
+    "altriNomi": [],
+    "settore": "ingegneria-industria",
+    "codice": "RC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Unisce parti metalliche con diverse tecniche di saldatura, in officina o in cantiere.",
+    "scheda": false
+  },
+  {
+    "slug": "disegnatore-cad",
+    "nome": "Disegnatore tecnico CAD",
+    "altriNomi": [
+      "progettista CAD"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "RCA",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "digitale"
+    ],
+    "inBreve": "Trasforma idee e calcoli in disegni tecnici e modelli 3D da mandare in produzione.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-manutenzione",
+    "nome": "Tecnico di manutenzione industriale",
+    "altriNomi": [
+      "manutentore"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "RIC",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Controlla e ripara macchinari e impianti perché la produzione non si fermi.",
+    "scheda": false
+  },
+  {
+    "slug": "controllo-qualita",
+    "nome": "Addetto al controllo qualità",
+    "altriNomi": [
+      "quality specialist"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "CRI",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Verifica che prodotti e processi rispettino gli standard previsti.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-manifattura-additiva",
+    "nome": "Tecnico di manifattura additiva",
+    "altriNomi": [
+      "esperto di stampa 3D"
+    ],
+    "settore": "ingegneria-industria",
+    "codice": "RIA",
+    "formazione": "its",
+    "tipo": "emergente",
+    "etichette": [],
+    "inBreve": "Progetta e produce pezzi con la stampa 3D, dai prototipi ai componenti finiti.",
+    "scheda": false
+  },
+  {
+    "slug": "elettricista",
+    "nome": "Elettricista",
+    "altriNomi": [
+      "installatore elettrico",
+      "impiantista elettrico"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RIC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Installa e ripara impianti elettrici in case, negozi e aziende, rispettando le norme di sicurezza.",
+    "scheda": true
+  },
+  {
+    "slug": "idraulico",
+    "nome": "Idraulico",
+    "altriNomi": [
+      "termoidraulico",
+      "impiantista idraulico"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RCI",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Installa e ripara tubature, sanitari e impianti dell'acqua, spesso anche il riscaldamento.",
+    "scheda": true
+  },
+  {
+    "slug": "meccanico",
+    "nome": "Meccanico",
+    "altriNomi": [
+      "autoriparatore",
+      "meccatronico",
+      "meccanico d'auto"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RIC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Trova e risolve i guasti di auto e moto, con attrezzi meccanici e strumenti elettronici.",
+    "scheda": true
+  },
+  {
+    "slug": "carrozziere",
+    "nome": "Carrozziere",
+    "altriNomi": [],
+    "settore": "mestieri-impianti",
+    "codice": "RAC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Ripara e vernicia la carrozzeria dei veicoli dopo urti e danni.",
+    "scheda": false
+  },
+  {
+    "slug": "gommista",
+    "nome": "Gommista",
+    "altriNomi": [],
+    "settore": "mestieri-impianti",
+    "codice": "RCE",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Monta, ripara e controlla pneumatici e cerchi, curando la sicurezza su strada.",
+    "scheda": false
+  },
+  {
+    "slug": "falegname",
+    "nome": "Falegname",
+    "altriNomi": [
+      "ebanista"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RAC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Lavora il legno per costruire o restaurare mobili, porte e strutture su misura.",
+    "scheda": false
+  },
+  {
+    "slug": "muratore",
+    "nome": "Muratore",
+    "altriNomi": [
+      "operaio edile"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Costruisce e ristruttura muri, solai e strutture in cantiere, lavorando in squadra.",
+    "scheda": false
+  },
+  {
+    "slug": "piastrellista",
+    "nome": "Piastrellista",
+    "altriNomi": [
+      "posatore"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RAC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Posa piastrelle e pavimenti con precisione, curando finiture e geometrie.",
+    "scheda": false
+  },
+  {
+    "slug": "pittore-edile",
+    "nome": "Imbianchino e decoratore",
+    "altriNomi": [
+      "pittore edile",
+      "decoratore"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RAC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Tinteggia e decora pareti e superfici, dentro e fuori dagli edifici.",
+    "scheda": false
+  },
+  {
+    "slug": "fabbro",
+    "nome": "Fabbro",
+    "altriNomi": [
+      "carpentiere metallico"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Lavora il ferro per realizzare cancelli, ringhiere e strutture metalliche.",
+    "scheda": false
+  },
+  {
+    "slug": "frigorista",
+    "nome": "Tecnico di climatizzazione",
+    "altriNomi": [
+      "frigorista",
+      "tecnico caldaie"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RIC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio",
+      "green"
+    ],
+    "inBreve": "Installa e mantiene condizionatori, pompe di calore e caldaie.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-domotica",
+    "nome": "Tecnico di domotica",
+    "altriNomi": [
+      "installatore smart home"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "emergente",
+    "etichette": [
+      "senza-laurea",
+      "digitale"
+    ],
+    "inBreve": "Rende case ed edifici intelligenti collegando luci, sensori e impianti a un unico sistema.",
+    "scheda": false
+  },
+  {
+    "slug": "riparatore-elettronica",
+    "nome": "Tecnico riparatore di dispositivi elettronici",
+    "altriNomi": [
+      "riparatore di smartphone"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RIC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Ripara smartphone, computer ed elettrodomestici, dando una seconda vita agli oggetti.",
+    "scheda": false
+  },
+  {
+    "slug": "sarto",
+    "nome": "Sarto",
+    "altriNomi": [
+      "sarta",
+      "modellista"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "RAC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Taglia e cuce abiti su misura e fa riparazioni e modifiche.",
+    "scheda": false
+  },
+  {
+    "slug": "orafo",
+    "nome": "Orafo",
+    "altriNomi": [
+      "gioielliere"
+    ],
+    "settore": "mestieri-impianti",
+    "codice": "ARC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Progetta e realizza gioielli lavorando metalli preziosi e pietre.",
+    "scheda": false
+  },
+  {
+    "slug": "energy-manager",
+    "nome": "Energy manager",
+    "altriNomi": [
+      "esperto in gestione dell'energia"
+    ],
+    "settore": "ambiente-energia",
+    "codice": "IEC",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "green"
+    ],
+    "inBreve": "Analizza i consumi di aziende ed enti e propone come ridurre sprechi e costi.",
+    "scheda": false
+  },
+  {
+    "slug": "installatore-fotovoltaico",
+    "nome": "Installatore di impianti fotovoltaici",
+    "altriNomi": [
+      "installatore di pannelli solari"
+    ],
+    "settore": "ambiente-energia",
+    "codice": "RIC",
+    "formazione": "qualifica",
+    "tipo": "emergente",
+    "etichette": [
+      "green",
+      "senza-laurea"
+    ],
+    "inBreve": "Monta e collega pannelli solari e sistemi di accumulo su tetti e terreni.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-ambientale",
+    "nome": "Tecnico ambientale",
+    "altriNomi": [],
+    "settore": "ambiente-energia",
+    "codice": "IRC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "green"
+    ],
+    "inBreve": "Misura l'inquinamento di aria, acqua e suolo e controlla che le regole siano rispettate.",
+    "scheda": false
+  },
+  {
+    "slug": "ingegnere-ambientale",
+    "nome": "Ingegnere ambientale",
+    "altriNomi": [],
+    "settore": "ambiente-energia",
+    "codice": "IRC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "green",
+      "albo"
+    ],
+    "inBreve": "Progetta soluzioni per depurare, bonificare e proteggere il territorio.",
+    "scheda": false
+  },
+  {
+    "slug": "esperto-sostenibilita",
+    "nome": "Esperto di sostenibilità",
+    "altriNomi": [
+      "sustainability manager",
+      "ESG specialist"
+    ],
+    "settore": "ambiente-energia",
+    "codice": "EIS",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "green"
+    ],
+    "inBreve": "Aiuta le aziende a ridurre il loro impatto e a raccontarlo con dati verificabili.",
+    "scheda": false
+  },
+  {
+    "slug": "naturalista",
+    "nome": "Naturalista",
+    "altriNomi": [],
+    "settore": "ambiente-energia",
+    "codice": "IRA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "green"
+    ],
+    "inBreve": "Studia piante, animali e ambienti naturali e lavora per proteggerli.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-economia-circolare",
+    "nome": "Tecnico dell'economia circolare",
+    "altriNomi": [
+      "esperto di gestione dei rifiuti"
+    ],
+    "settore": "ambiente-energia",
+    "codice": "RIC",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "green"
+    ],
+    "inBreve": "Progetta sistemi per recuperare, riusare e riciclare materiali e rifiuti.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-mobilita-elettrica",
+    "nome": "Tecnico della mobilità elettrica",
+    "altriNomi": [
+      "installatore di colonnine di ricarica"
+    ],
+    "settore": "ambiente-energia",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "emergente",
+    "etichette": [
+      "green",
+      "senza-laurea"
+    ],
+    "inBreve": "Installa e mantiene colonnine di ricarica e sistemi per veicoli elettrici.",
+    "scheda": false
+  },
+  {
+    "slug": "veterinario",
+    "nome": "Veterinario",
+    "altriNomi": [
+      "medico veterinario"
+    ],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "IRS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Cura la salute degli animali domestici e da allevamento e controlla la sicurezza degli alimenti.",
+    "scheda": true
+  },
+  {
+    "slug": "agronomo",
+    "nome": "Agronomo",
+    "altriNomi": [
+      "dottore agronomo"
+    ],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "IRE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo",
+      "green"
+    ],
+    "inBreve": "Consiglia le aziende agricole su coltivazioni, terreni e sostenibilità.",
+    "scheda": false
+  },
+  {
+    "slug": "imprenditore-agricolo",
+    "nome": "Imprenditore agricolo",
+    "altriNomi": [
+      "agricoltore"
+    ],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "REC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "green"
+    ],
+    "inBreve": "Gestisce un'azienda agricola: coltiva, alleva, vende e spesso accoglie visitatori.",
+    "scheda": false
+  },
+  {
+    "slug": "allevatore",
+    "nome": "Allevatore",
+    "altriNomi": [],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "RCE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Cura ogni giorno gli animali da allevamento, dalla salute all'alimentazione.",
+    "scheda": false
+  },
+  {
+    "slug": "enologo",
+    "nome": "Enologo",
+    "altriNomi": [],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "IRA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Segue la produzione del vino, dalla vendemmia alla bottiglia.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnologo-alimentare",
+    "nome": "Tecnologo alimentare",
+    "altriNomi": [],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "IRC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta e controlla la produzione degli alimenti perché siano sicuri e buoni.",
+    "scheda": false
+  },
+  {
+    "slug": "educatore-cinofilo",
+    "nome": "Educatore cinofilo",
+    "altriNomi": [
+      "addestratore di cani"
+    ],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "SRE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Insegna ai cani e ai loro proprietari a vivere bene insieme.",
+    "scheda": false
+  },
+  {
+    "slug": "toelettatore",
+    "nome": "Toelettatore",
+    "altriNomi": [],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "RAE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Lava, tosa e cura il pelo di cani e gatti.",
+    "scheda": false
+  },
+  {
+    "slug": "giardiniere",
+    "nome": "Giardiniere",
+    "altriNomi": [
+      "manutentore del verde"
+    ],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "RAC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "green",
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Progetta e cura giardini, parchi e aree verdi in ogni stagione.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-agricoltura-precisione",
+    "nome": "Tecnico di agricoltura di precisione",
+    "altriNomi": [
+      "agritech"
+    ],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "emergente",
+    "etichette": [
+      "green",
+      "digitale"
+    ],
+    "inBreve": "Usa droni, sensori e dati per coltivare meglio con meno acqua e meno prodotti chimici.",
+    "scheda": false
+  },
+  {
+    "slug": "apicoltore",
+    "nome": "Apicoltore",
+    "altriNomi": [],
+    "settore": "agricoltura-animali-cibo",
+    "codice": "RIE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "green",
+      "senza-laurea"
+    ],
+    "inBreve": "Alleva api, produce miele e aiuta la salute dell'ambiente.",
+    "scheda": false
+  },
+  {
+    "slug": "cuoco",
+    "nome": "Cuoco",
+    "altriNomi": [
+      "chef"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "RAE",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Prepara i piatti di un ristorante, organizza la cucina e inventa nuove ricette.",
+    "scheda": false
+  },
+  {
+    "slug": "pasticcere",
+    "nome": "Pasticcere",
+    "altriNomi": [],
+    "settore": "ristorazione-turismo",
+    "codice": "RAC",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Prepara dolci, torte e pane con tecnica e precisione.",
+    "scheda": false
+  },
+  {
+    "slug": "pizzaiolo",
+    "nome": "Pizzaiolo",
+    "altriNomi": [],
+    "settore": "ristorazione-turismo",
+    "codice": "RE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Prepara impasti e cuoce pizze, spesso a contatto diretto con i clienti.",
+    "scheda": false
+  },
+  {
+    "slug": "barista",
+    "nome": "Barista",
+    "altriNomi": [
+      "bartender"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "SER",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Prepara caffè, bevande e cocktail e cura l'accoglienza al bancone.",
+    "scheda": false
+  },
+  {
+    "slug": "addetto-sala",
+    "nome": "Addetto di sala",
+    "altriNomi": [
+      "cameriere",
+      "cameriera"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "SER",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Accoglie i clienti al ristorante, serve ai tavoli e coordina il servizio.",
+    "scheda": false
+  },
+  {
+    "slug": "sommelier",
+    "nome": "Sommelier",
+    "altriNomi": [],
+    "settore": "ristorazione-turismo",
+    "codice": "AES",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Conosce i vini, li consiglia ai clienti e li abbina ai piatti.",
+    "scheda": false
+  },
+  {
+    "slug": "receptionist",
+    "nome": "Receptionist d'albergo",
+    "altriNomi": [
+      "addetto al ricevimento"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "CSE",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Accoglie gli ospiti di un hotel, gestisce le prenotazioni e risolve i loro problemi.",
+    "scheda": false
+  },
+  {
+    "slug": "hotel-manager",
+    "nome": "Direttore d'albergo",
+    "altriNomi": [
+      "hotel manager"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "ESC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Dirige un hotel: personale, conti, qualità del servizio e promozione.",
+    "scheda": false
+  },
+  {
+    "slug": "guida-turistica",
+    "nome": "Guida turistica",
+    "altriNomi": [],
+    "settore": "ristorazione-turismo",
+    "codice": "SAE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Accompagna i visitatori in città, musei e luoghi d'arte raccontandone la storia.",
+    "scheda": false
+  },
+  {
+    "slug": "event-planner",
+    "nome": "Organizzatore di eventi",
+    "altriNomi": [
+      "event planner",
+      "wedding planner"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "EAS",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Progetta e coordina eventi, matrimoni e congressi in ogni dettaglio.",
+    "scheda": false
+  },
+  {
+    "slug": "travel-designer",
+    "nome": "Travel designer",
+    "altriNomi": [
+      "consulente di viaggio"
+    ],
+    "settore": "ristorazione-turismo",
+    "codice": "ESA",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "in-proprio"
+    ],
+    "inBreve": "Crea viaggi su misura, seguendo i desideri di ogni cliente.",
+    "scheda": false
+  },
+  {
+    "slug": "consulente-finanziario",
+    "nome": "Consulente finanziario",
+    "altriNomi": [
+      "consulente di investimenti",
+      "promotore finanziario"
+    ],
+    "settore": "economia-finanza",
+    "codice": "ECS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Aiuta persone e famiglie a gestire i risparmi e a scegliere come investirli.",
+    "scheda": true
+  },
+  {
+    "slug": "commercialista",
+    "nome": "Commercialista",
+    "altriNomi": [
+      "dottore commercialista"
+    ],
+    "settore": "economia-finanza",
+    "codice": "CEI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo",
+      "in-proprio"
+    ],
+    "inBreve": "Segue conti, tasse e bilanci di aziende e persone e le consiglia nelle scelte economiche.",
+    "scheda": false
+  },
+  {
+    "slug": "consulente-lavoro",
+    "nome": "Consulente del lavoro",
+    "altriNomi": [],
+    "settore": "economia-finanza",
+    "codice": "CES",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo",
+      "in-proprio"
+    ],
+    "inBreve": "Gestisce contratti, buste paga e rapporti di lavoro per conto delle aziende.",
+    "scheda": false
+  },
+  {
+    "slug": "revisore-legale",
+    "nome": "Revisore legale",
+    "altriNomi": [
+      "auditor"
+    ],
+    "settore": "economia-finanza",
+    "codice": "CIE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Controlla che i bilanci delle aziende siano corretti e veritieri.",
+    "scheda": false
+  },
+  {
+    "slug": "analista-finanziario",
+    "nome": "Analista finanziario",
+    "altriNomi": [],
+    "settore": "economia-finanza",
+    "codice": "ICE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia aziende e mercati per capire se conviene investire.",
+    "scheda": false
+  },
+  {
+    "slug": "impiegato-amministrativo",
+    "nome": "Impiegato amministrativo",
+    "altriNomi": [
+      "contabile"
+    ],
+    "settore": "economia-finanza",
+    "codice": "CE",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Registra fatture, pagamenti e documenti e tiene in ordine i conti di un ufficio.",
+    "scheda": false
+  },
+  {
+    "slug": "bancario",
+    "nome": "Consulente bancario",
+    "altriNomi": [
+      "impiegato di banca"
+    ],
+    "settore": "economia-finanza",
+    "codice": "ECS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Segue i clienti di una banca su conti, prestiti, mutui e risparmi.",
+    "scheda": false
+  },
+  {
+    "slug": "attuario",
+    "nome": "Attuario",
+    "altriNomi": [],
+    "settore": "economia-finanza",
+    "codice": "ICE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Usa matematica e statistica per calcolare rischi e prezzi di assicurazioni e pensioni.",
+    "scheda": false
+  },
+  {
+    "slug": "agente-assicurativo",
+    "nome": "Agente assicurativo",
+    "altriNomi": [
+      "broker assicurativo"
+    ],
+    "settore": "economia-finanza",
+    "codice": "ESC",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Propone e gestisce polizze assicurative per persone e aziende.",
+    "scheda": false
+  },
+  {
+    "slug": "esperto-fintech",
+    "nome": "Esperto di fintech",
+    "altriNomi": [],
+    "settore": "economia-finanza",
+    "codice": "IEC",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Lavora su servizi finanziari digitali: pagamenti, app di risparmio, piattaforme di investimento.",
+    "scheda": false
+  },
+  {
+    "slug": "risk-manager",
+    "nome": "Risk manager",
+    "altriNomi": [],
+    "settore": "economia-finanza",
+    "codice": "CIE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Individua i rischi a cui è esposta un'azienda e propone come ridurli.",
+    "scheda": false
+  },
+  {
+    "slug": "educatore-finanziario",
+    "nome": "Educatore finanziario",
+    "altriNomi": [],
+    "settore": "economia-finanza",
+    "codice": "SEC",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Insegna a ragazzi e adulti a gestire soldi, debiti e risparmi con consapevolezza.",
+    "scheda": false
+  },
+  {
+    "slug": "imprenditore",
+    "nome": "Imprenditore",
+    "altriNomi": [
+      "titolare d'impresa"
+    ],
+    "settore": "impresa-management",
+    "codice": "ESC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Avvia e guida un'impresa: decide cosa offrire e a chi, e si assume il rischio.",
+    "scheda": false
+  },
+  {
+    "slug": "founder-startup",
+    "nome": "Founder di startup",
+    "altriNomi": [
+      "start-upper",
+      "startupper",
+      "fondatore di startup"
+    ],
+    "settore": "impresa-management",
+    "codice": "EIA",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "in-proprio",
+      "digitale"
+    ],
+    "inBreve": "Fonda un'impresa nuova che vuole crescere in fretta con un'idea innovativa, spesso tecnologica.",
+    "scheda": true
+  },
+  {
+    "slug": "manager",
+    "nome": "Manager",
+    "altriNomi": [
+      "dirigente d'azienda"
+    ],
+    "settore": "impresa-management",
+    "codice": "ECS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Guida un team o un'area di un'azienda, fissa obiettivi e prende decisioni.",
+    "scheda": false
+  },
+  {
+    "slug": "project-manager",
+    "nome": "Project manager",
+    "altriNomi": [],
+    "settore": "impresa-management",
+    "codice": "ECS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Pianifica un progetto, coordina le persone e lo porta a termine nei tempi e nel budget.",
+    "scheda": false
+  },
+  {
+    "slug": "hr-manager",
+    "nome": "Responsabile risorse umane",
+    "altriNomi": [
+      "HR manager",
+      "HR business partner"
+    ],
+    "settore": "impresa-management",
+    "codice": "SEC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Si occupa delle persone in azienda: selezione, crescita, clima e organizzazione.",
+    "scheda": false
+  },
+  {
+    "slug": "recruiter",
+    "nome": "Recruiter",
+    "altriNomi": [
+      "talent acquisition specialist",
+      "selezionatore del personale"
+    ],
+    "settore": "impresa-management",
+    "codice": "ESC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Cerca e seleziona le persone giuste per i posti di lavoro di un'azienda.",
+    "scheda": false
+  },
+  {
+    "slug": "formatore-aziendale",
+    "nome": "Formatore aziendale",
+    "altriNomi": [
+      "learning & development specialist"
+    ],
+    "settore": "impresa-management",
+    "codice": "SEA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Progetta e conduce percorsi di formazione per far crescere le competenze dei lavoratori.",
+    "scheda": false
+  },
+  {
+    "slug": "consulente-aziendale",
+    "nome": "Consulente di direzione",
+    "altriNomi": [
+      "management consultant"
+    ],
+    "settore": "impresa-management",
+    "codice": "EIC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Analizza i problemi di un'azienda e propone soluzioni concrete ai vertici.",
+    "scheda": false
+  },
+  {
+    "slug": "business-analyst",
+    "nome": "Business analyst",
+    "altriNomi": [],
+    "settore": "impresa-management",
+    "codice": "ICE",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Studia processi e dati di un'azienda per capire cosa migliorare.",
+    "scheda": false
+  },
+  {
+    "slug": "buyer",
+    "nome": "Buyer",
+    "altriNomi": [
+      "responsabile acquisti"
+    ],
+    "settore": "impresa-management",
+    "codice": "ECS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Sceglie fornitori e prodotti, tratta i prezzi e gestisce gli acquisti di un'azienda.",
+    "scheda": false
+  },
+  {
+    "slug": "venture-capital-analyst",
+    "nome": "Analista di venture capital",
+    "altriNomi": [
+      "investment analyst"
+    ],
+    "settore": "impresa-management",
+    "codice": "EIC",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [],
+    "inBreve": "Valuta le startup in cerca di investimenti e aiuta a decidere su quali puntare.",
+    "scheda": false
+  },
+  {
+    "slug": "employer-branding",
+    "nome": "Employer branding specialist",
+    "altriNomi": [
+      "people & culture specialist"
+    ],
+    "settore": "impresa-management",
+    "codice": "ESA",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Racconta perché un'azienda è un buon posto in cui lavorare e cura l'esperienza di chi ci lavora.",
+    "scheda": false
+  },
+  {
+    "slug": "social-media-manager",
+    "nome": "Social media manager",
+    "altriNomi": [
+      "responsabile social",
+      "SMM"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "AES",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "senza-laurea"
+    ],
+    "inBreve": "Gestisce i profili social di un'azienda o di un ente: strategia, contenuti, community e risultati.",
+    "scheda": true
+  },
+  {
+    "slug": "content-creator",
+    "nome": "Content creator",
+    "altriNomi": [
+      "creator",
+      "youtuber",
+      "creatore di contenuti"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "AES",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Crea video, post e contenuti per un pubblico online, spesso lavorando con i marchi.",
+    "scheda": false
+  },
+  {
+    "slug": "digital-marketing",
+    "nome": "Digital marketing specialist",
+    "altriNomi": [
+      "esperto di marketing digitale"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "ECA",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Pianifica campagne online e misura i risultati per far conoscere e vendere un prodotto.",
+    "scheda": false
+  },
+  {
+    "slug": "seo-specialist",
+    "nome": "SEO specialist",
+    "altriNomi": [],
+    "settore": "marketing-comunicazione",
+    "codice": "ICE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "senza-laurea"
+    ],
+    "inBreve": "Fa in modo che un sito compaia tra i primi risultati quando le persone cercano online.",
+    "scheda": false
+  },
+  {
+    "slug": "copywriter",
+    "nome": "Copywriter",
+    "altriNomi": [],
+    "settore": "marketing-comunicazione",
+    "codice": "AEI",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "in-proprio"
+    ],
+    "inBreve": "Scrive testi brevi ed efficaci per pubblicità, siti, social e campagne.",
+    "scheda": false
+  },
+  {
+    "slug": "ufficio-stampa",
+    "nome": "Addetto stampa",
+    "altriNomi": [
+      "PR specialist",
+      "relazioni pubbliche"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "ESA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Cura i rapporti con giornalisti e media e prepara comunicati e interviste.",
+    "scheda": false
+  },
+  {
+    "slug": "giornalista",
+    "nome": "Giornalista",
+    "altriNomi": [
+      "reporter"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "AES",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Cerca notizie, verifica i fatti e li racconta su giornali, TV, radio e online.",
+    "scheda": false
+  },
+  {
+    "slug": "marketing-manager",
+    "nome": "Marketing manager",
+    "altriNomi": [],
+    "settore": "marketing-comunicazione",
+    "codice": "ECA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Decide come un'azienda si presenta al mercato: prodotti, prezzi, canali e campagne.",
+    "scheda": false
+  },
+  {
+    "slug": "community-manager",
+    "nome": "Community manager",
+    "altriNomi": [],
+    "settore": "marketing-comunicazione",
+    "codice": "SEA",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Fa crescere e anima una comunità online intorno a un marchio, un progetto o un'idea.",
+    "scheda": false
+  },
+  {
+    "slug": "growth-marketer",
+    "nome": "Growth marketer",
+    "altriNomi": [
+      "growth hacker",
+      "performance marketer"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "EIC",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Prova di continuo nuove idee e usa i dati per far crescere utenti e vendite.",
+    "scheda": false
+  },
+  {
+    "slug": "podcaster",
+    "nome": "Podcaster",
+    "altriNomi": [],
+    "settore": "marketing-comunicazione",
+    "codice": "AES",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Progetta, registra e pubblica podcast, costruendo un pubblico che ascolta con costanza.",
+    "scheda": false
+  },
+  {
+    "slug": "ecommerce-manager",
+    "nome": "E-commerce manager",
+    "altriNomi": [],
+    "settore": "marketing-comunicazione",
+    "codice": "ECI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Gestisce un negozio online: catalogo, vendite, spedizioni e campagne.",
+    "scheda": false
+  },
+  {
+    "slug": "traduttore",
+    "nome": "Traduttore e interprete",
+    "altriNomi": [
+      "traduttrice",
+      "interprete"
+    ],
+    "settore": "marketing-comunicazione",
+    "codice": "ASC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Traduce testi o discorsi da una lingua all'altra rispettandone senso e tono.",
+    "scheda": false
+  },
+  {
+    "slug": "designer",
+    "nome": "Designer",
+    "altriNomi": [
+      "designer di prodotto",
+      "industrial designer"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AER",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Progetta oggetti, spazi o comunicazioni unendo funzione, estetica e produzione.",
+    "scheda": false
+  },
+  {
+    "slug": "graphic-designer",
+    "nome": "Graphic designer",
+    "altriNomi": [
+      "grafico"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AEC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "in-proprio"
+    ],
+    "inBreve": "Crea loghi, impaginati, manifesti e immagini per comunicare un messaggio.",
+    "scheda": false
+  },
+  {
+    "slug": "fashion-designer",
+    "nome": "Fashion designer",
+    "altriNomi": [
+      "stilista"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AER",
+    "formazione": "afam",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Disegna collezioni di abiti e accessori, dalla ricerca alla sfilata.",
+    "scheda": false
+  },
+  {
+    "slug": "illustratore",
+    "nome": "Illustratore",
+    "altriNomi": [
+      "illustratrice"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "ARI",
+    "formazione": "afam",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Disegna immagini per libri, giornali, pubblicità e app.",
+    "scheda": false
+  },
+  {
+    "slug": "fotografo",
+    "nome": "Fotografo",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "ARE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Racconta persone, luoghi e prodotti con le immagini, in studio o sul campo.",
+    "scheda": false
+  },
+  {
+    "slug": "videomaker",
+    "nome": "Videomaker",
+    "altriNomi": [
+      "filmmaker",
+      "video editor"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "ARE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale",
+      "in-proprio"
+    ],
+    "inBreve": "Gira e monta video per aziende, eventi, social e cinema.",
+    "scheda": false
+  },
+  {
+    "slug": "motion-designer",
+    "nome": "Animatore 3D e motion designer",
+    "altriNomi": [
+      "animatore"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AIR",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Dà movimento a grafiche, personaggi e oggetti per film, giochi e pubblicità.",
+    "scheda": false
+  },
+  {
+    "slug": "attore",
+    "nome": "Attore",
+    "altriNomi": [
+      "attrice"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AES",
+    "formazione": "afam",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Interpreta personaggi a teatro, al cinema, in TV e nel doppiaggio.",
+    "scheda": false
+  },
+  {
+    "slug": "musicista",
+    "nome": "Musicista",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "ASE",
+    "formazione": "afam",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Suona, compone o canta, dal vivo o in studio, e spesso insegna musica.",
+    "scheda": false
+  },
+  {
+    "slug": "regista",
+    "nome": "Regista",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "AES",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Guida la realizzazione di un film, uno spettacolo o una serie, dall'idea al set.",
+    "scheda": false
+  },
+  {
+    "slug": "sceneggiatore",
+    "nome": "Sceneggiatore",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "AIS",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Scrive le storie e i dialoghi di film, serie e videogiochi.",
+    "scheda": false
+  },
+  {
+    "slug": "scrittore",
+    "nome": "Scrittore",
+    "altriNomi": [
+      "autore",
+      "autrice"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AIS",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Scrive romanzi, racconti o saggi e lavora con editori e lettori.",
+    "scheda": false
+  },
+  {
+    "slug": "fumettista",
+    "nome": "Fumettista",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "ARI",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Inventa storie e personaggi e li disegna in forma di fumetto.",
+    "scheda": false
+  },
+  {
+    "slug": "tecnico-audio",
+    "nome": "Tecnico del suono",
+    "altriNomi": [
+      "fonico",
+      "sound engineer"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "RAI",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Registra, mixa e gestisce l'audio di concerti, film, podcast e studi.",
+    "scheda": false
+  },
+  {
+    "slug": "ballerino",
+    "nome": "Ballerino",
+    "altriNomi": [
+      "danzatore",
+      "danzatrice"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "ARS",
+    "formazione": "afam",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Si esprime con il corpo in spettacoli di danza, musical, video e televisione.",
+    "scheda": false
+  },
+  {
+    "slug": "producer-musicale",
+    "nome": "Producer musicale",
+    "altriNomi": [
+      "DJ",
+      "beatmaker"
+    ],
+    "settore": "arte-design-spettacolo",
+    "codice": "AEI",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale",
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Crea basi e brani al computer e cura il suono finale delle canzoni.",
+    "scheda": false
+  },
+  {
+    "slug": "game-designer",
+    "nome": "Game designer",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "AIE",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Inventa le regole, i livelli e l'esperienza di un videogioco.",
+    "scheda": false
+  },
+  {
+    "slug": "restauratore",
+    "nome": "Restauratore di beni culturali",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "RAI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Ripara e conserva opere d'arte e oggetti storici con tecniche scientifiche.",
+    "scheda": false
+  },
+  {
+    "slug": "tatuatore",
+    "nome": "Tatuatore",
+    "altriNomi": [],
+    "settore": "arte-design-spettacolo",
+    "codice": "ARE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Progetta e realizza tatuaggi lavorando con cura su igiene e sicurezza.",
+    "scheda": false
+  },
+  {
+    "slug": "architetto",
+    "nome": "Architetto",
+    "altriNomi": [],
+    "settore": "architettura-territorio",
+    "codice": "AIR",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta edifici e spazi, dalla casa al quartiere, e segue i lavori fino alla fine.",
+    "scheda": true
+  },
+  {
+    "slug": "geometra",
+    "nome": "Geometra",
+    "altriNomi": [],
+    "settore": "architettura-territorio",
+    "codice": "RCE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Misura terreni ed edifici, progetta piccoli interventi e segue pratiche e cantieri.",
+    "scheda": false
+  },
+  {
+    "slug": "urbanista",
+    "nome": "Urbanista",
+    "altriNomi": [
+      "pianificatore territoriale"
+    ],
+    "settore": "architettura-territorio",
+    "codice": "IAE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Progetta come crescono e cambiano città e territori: trasporti, verde, servizi.",
+    "scheda": false
+  },
+  {
+    "slug": "interior-designer",
+    "nome": "Interior designer",
+    "altriNomi": [
+      "arredatore"
+    ],
+    "settore": "architettura-territorio",
+    "codice": "AER",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Progetta gli interni di case, negozi e uffici: spazi, luci, materiali e arredi.",
+    "scheda": false
+  },
+  {
+    "slug": "paesaggista",
+    "nome": "Paesaggista",
+    "altriNomi": [
+      "architetto del paesaggio"
+    ],
+    "settore": "architettura-territorio",
+    "codice": "AIR",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo",
+      "green"
+    ],
+    "inBreve": "Progetta parchi, giardini e paesaggi pensando a persone, natura e clima.",
+    "scheda": false
+  },
+  {
+    "slug": "bim-specialist",
+    "nome": "BIM specialist",
+    "altriNomi": [],
+    "settore": "architettura-territorio",
+    "codice": "RIC",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Costruisce modelli digitali degli edifici che servono a progettarli e costruirli meglio.",
+    "scheda": false
+  },
+  {
+    "slug": "agente-immobiliare",
+    "nome": "Agente immobiliare",
+    "altriNomi": [],
+    "settore": "architettura-territorio",
+    "codice": "ESC",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Aiuta a vendere, comprare e affittare case e locali, seguendo la trattativa.",
+    "scheda": false
+  },
+  {
+    "slug": "topografo-droni",
+    "nome": "Topografo e rilevatore con droni",
+    "altriNomi": [
+      "rilevatore"
+    ],
+    "settore": "architettura-territorio",
+    "codice": "RIC",
+    "formazione": "its",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Misura il territorio con GPS, laser e droni per creare mappe e modelli 3D.",
+    "scheda": false
+  },
+  {
+    "slug": "capo-cantiere",
+    "nome": "Capo cantiere",
+    "altriNomi": [],
+    "settore": "architettura-territorio",
+    "codice": "REC",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Organizza il lavoro in cantiere: squadre, materiali, tempi e sicurezza.",
+    "scheda": false
+  },
+  {
+    "slug": "avvocato",
+    "nome": "Avvocato",
+    "altriNomi": [
+      "avvocata"
+    ],
+    "settore": "diritto-istituzioni",
+    "codice": "EIS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Difende e consiglia persone e aziende nelle questioni legali, in tribunale e fuori.",
+    "scheda": false
+  },
+  {
+    "slug": "magistrato",
+    "nome": "Magistrato",
+    "altriNomi": [
+      "giudice",
+      "pubblico ministero"
+    ],
+    "settore": "diritto-istituzioni",
+    "codice": "IES",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Decide le cause o guida le indagini, applicando la legge in modo imparziale.",
+    "scheda": false
+  },
+  {
+    "slug": "notaio",
+    "nome": "Notaio",
+    "altriNomi": [],
+    "settore": "diritto-istituzioni",
+    "codice": "CEI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Garantisce che atti importanti, come compravendite e testamenti, siano validi e sicuri.",
+    "scheda": false
+  },
+  {
+    "slug": "funzionario-pubblico",
+    "nome": "Funzionario pubblico",
+    "altriNomi": [],
+    "settore": "diritto-istituzioni",
+    "codice": "CES",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Lavora negli enti pubblici per far funzionare servizi, regole e progetti per i cittadini.",
+    "scheda": false
+  },
+  {
+    "slug": "diplomatico",
+    "nome": "Diplomatico",
+    "altriNomi": [],
+    "settore": "diritto-istituzioni",
+    "codice": "ESI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Rappresenta l'Italia all'estero e cura i rapporti con gli altri Paesi.",
+    "scheda": false
+  },
+  {
+    "slug": "giurista-impresa",
+    "nome": "Giurista d'impresa",
+    "altriNomi": [
+      "legal counsel"
+    ],
+    "settore": "diritto-istituzioni",
+    "codice": "EIC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Segue gli aspetti legali di un'azienda, dai contratti alla tutela dei marchi.",
+    "scheda": false
+  },
+  {
+    "slug": "consulente-privacy",
+    "nome": "Consulente privacy",
+    "altriNomi": [
+      "DPO",
+      "responsabile della protezione dei dati"
+    ],
+    "settore": "diritto-istituzioni",
+    "codice": "CIE",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Aiuta aziende ed enti a proteggere i dati personali e a rispettare le regole sulla privacy.",
+    "scheda": false
+  },
+  {
+    "slug": "funzionario-ue",
+    "nome": "Funzionario dell'Unione europea",
+    "altriNomi": [],
+    "settore": "diritto-istituzioni",
+    "codice": "ESI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Lavora nelle istituzioni europee su leggi, programmi e politiche comuni.",
+    "scheda": false
+  },
+  {
+    "slug": "insegnante",
+    "nome": "Insegnante",
+    "altriNomi": [
+      "professore",
+      "professoressa",
+      "docente"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SAI",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Insegna una materia a scuola, prepara lezioni e segue la crescita di ogni studente.",
+    "scheda": false
+  },
+  {
+    "slug": "maestro-primaria",
+    "nome": "Maestro di scuola primaria",
+    "altriNomi": [
+      "maestra",
+      "insegnante elementare"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SAC",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Insegna ai bambini della primaria a leggere, scrivere, contare e stare insieme.",
+    "scheda": false
+  },
+  {
+    "slug": "educatore-infanzia",
+    "nome": "Educatore dell'infanzia",
+    "altriNomi": [
+      "educatrice di asilo nido"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SAR",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Cura e accompagna la crescita dei bambini da 0 a 3 anni.",
+    "scheda": false
+  },
+  {
+    "slug": "educatore-professionale",
+    "nome": "Educatore professionale",
+    "altriNomi": [
+      "educatore socio-pedagogico"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SAE",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Progetta attività educative con ragazzi, persone fragili o con disabilità.",
+    "scheda": false
+  },
+  {
+    "slug": "assistente-sociale",
+    "nome": "Assistente sociale",
+    "altriNomi": [],
+    "settore": "educazione-sociale",
+    "codice": "SEI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "albo"
+    ],
+    "inBreve": "Aiuta persone e famiglie in difficoltà a trovare servizi, sostegno e soluzioni.",
+    "scheda": false
+  },
+  {
+    "slug": "pedagogista",
+    "nome": "Pedagogista",
+    "altriNomi": [],
+    "settore": "educazione-sociale",
+    "codice": "SIA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Progetta e coordina interventi educativi in scuole, servizi e comunità.",
+    "scheda": false
+  },
+  {
+    "slug": "orientatore",
+    "nome": "Orientatore",
+    "altriNomi": [
+      "career coach",
+      "consulente di carriera"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SEA",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Aiuta ragazzi e adulti a capire i propri interessi e a scegliere studi e lavoro.",
+    "scheda": false
+  },
+  {
+    "slug": "mediatore-culturale",
+    "nome": "Mediatore interculturale",
+    "altriNomi": [],
+    "settore": "educazione-sociale",
+    "codice": "SAE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Facilita il dialogo tra persone di culture e lingue diverse, in scuole, ospedali e uffici.",
+    "scheda": false
+  },
+  {
+    "slug": "animatore-socioeducativo",
+    "nome": "Animatore socio-educativo",
+    "altriNomi": [
+      "animatore"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SAE",
+    "formazione": "qualifica",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Organizza giochi, laboratori e attività di gruppo per bambini, ragazzi e anziani.",
+    "scheda": false
+  },
+  {
+    "slug": "tutor-apprendimento",
+    "nome": "Tutor dell'apprendimento",
+    "altriNomi": [
+      "tutor DSA"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SIA",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Aiuta gli studenti a trovare un metodo di studio adatto a loro.",
+    "scheda": false
+  },
+  {
+    "slug": "instructional-designer",
+    "nome": "Instructional designer",
+    "altriNomi": [
+      "progettista e-learning"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "AIS",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Progetta corsi online e materiali didattici digitali che funzionano davvero.",
+    "scheda": false
+  },
+  {
+    "slug": "operatore-terzo-settore",
+    "nome": "Progettista del terzo settore",
+    "altriNomi": [
+      "project manager ONG",
+      "fundraiser"
+    ],
+    "settore": "educazione-sociale",
+    "codice": "SEC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Progetta e gestisce iniziative sociali per associazioni, cooperative e ONG.",
+    "scheda": false
+  },
+  {
+    "slug": "poliziotto",
+    "nome": "Poliziotto",
+    "altriNomi": [
+      "agente di Polizia di Stato",
+      "poliziotta"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "RES",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Previene e contrasta i reati, aiuta i cittadini e garantisce la sicurezza pubblica.",
+    "scheda": false
+  },
+  {
+    "slug": "carabiniere",
+    "nome": "Carabiniere",
+    "altriNomi": [],
+    "settore": "sicurezza-difesa",
+    "codice": "RES",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Protegge cittadini e territorio come forza di polizia a ordinamento militare.",
+    "scheda": false
+  },
+  {
+    "slug": "vigile-del-fuoco",
+    "nome": "Vigile del fuoco",
+    "altriNomi": [
+      "pompiere"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "RSI",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Interviene in incendi, incidenti e calamità per salvare persone e mettere in sicurezza.",
+    "scheda": false
+  },
+  {
+    "slug": "militare",
+    "nome": "Militare delle forze armate",
+    "altriNomi": [
+      "soldato",
+      "volontario in ferma"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "RSE",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Lavora nell'Esercito, nella Marina o nell'Aeronautica, in Italia e in missioni internazionali.",
+    "scheda": false
+  },
+  {
+    "slug": "ufficiale",
+    "nome": "Ufficiale delle forze armate",
+    "altriNomi": [],
+    "settore": "sicurezza-difesa",
+    "codice": "ERS",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Guida reparti e persone nelle forze armate, dopo una formazione in accademia.",
+    "scheda": false
+  },
+  {
+    "slug": "polizia-locale",
+    "nome": "Agente di polizia locale",
+    "altriNomi": [
+      "vigile urbano"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "SEC",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Controlla traffico, commercio ed edilizia nel Comune e aiuta i cittadini.",
+    "scheda": false
+  },
+  {
+    "slug": "finanziere",
+    "nome": "Finanziere",
+    "altriNomi": [
+      "Guardia di Finanza"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "CER",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "concorso"
+    ],
+    "inBreve": "Contrasta evasione fiscale, frodi e traffici illeciti.",
+    "scheda": false
+  },
+  {
+    "slug": "analista-osint",
+    "nome": "Analista OSINT",
+    "altriNomi": [
+      "analista di intelligence"
+    ],
+    "settore": "sicurezza-difesa",
+    "codice": "ICE",
+    "formazione": "laurea",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Raccoglie e analizza informazioni pubbliche online per aziende, media e istituzioni.",
+    "scheda": false
+  },
+  {
+    "slug": "pilota",
+    "nome": "Pilota di linea",
+    "altriNomi": [
+      "pilota di aereo"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "RIE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Pilota aerei che trasportano passeggeri o merci, seguendo procedure molto precise.",
+    "scheda": false
+  },
+  {
+    "slug": "assistente-volo",
+    "nome": "Assistente di volo",
+    "altriNomi": [
+      "hostess",
+      "steward"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "SER",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Cura la sicurezza e il comfort dei passeggeri a bordo degli aerei.",
+    "scheda": false
+  },
+  {
+    "slug": "controllore-volo",
+    "nome": "Controllore del traffico aereo",
+    "altriNomi": [],
+    "settore": "trasporti-logistica",
+    "codice": "RIC",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Guida da terra gli aerei in decollo, atterraggio e volo, evitando ogni rischio.",
+    "scheda": false
+  },
+  {
+    "slug": "autotrasportatore",
+    "nome": "Autista di mezzi pesanti",
+    "altriNomi": [
+      "camionista",
+      "autotrasportatore"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "RC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea",
+      "in-proprio"
+    ],
+    "inBreve": "Trasporta merci su camion e mezzi pesanti, in Italia e all'estero.",
+    "scheda": false
+  },
+  {
+    "slug": "macchinista",
+    "nome": "Macchinista ferroviario",
+    "altriNomi": [],
+    "settore": "trasporti-logistica",
+    "codice": "RCI",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Guida treni passeggeri o merci, controllando sicurezza e orari.",
+    "scheda": false
+  },
+  {
+    "slug": "supply-chain-manager",
+    "nome": "Supply chain manager",
+    "altriNomi": [
+      "logistics manager",
+      "responsabile logistica"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "ECR",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Organizza il viaggio delle merci dal fornitore al cliente, riducendo tempi e costi.",
+    "scheda": false
+  },
+  {
+    "slug": "magazziniere",
+    "nome": "Operatore di magazzino",
+    "altriNomi": [
+      "magazziniere"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "RC",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "senza-laurea"
+    ],
+    "inBreve": "Riceve, controlla e spedisce le merci in magazzini e centri logistici.",
+    "scheda": false
+  },
+  {
+    "slug": "ufficiale-marina-mercantile",
+    "nome": "Ufficiale della marina mercantile",
+    "altriNomi": [
+      "ufficiale di coperta",
+      "ufficiale di macchina"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "REI",
+    "formazione": "diploma",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Conduce navi o ne gestisce i motori, vivendo a bordo per lunghi periodi.",
+    "scheda": false
+  },
+  {
+    "slug": "pilota-droni",
+    "nome": "Pilota di droni",
+    "altriNomi": [
+      "operatore UAS"
+    ],
+    "settore": "trasporti-logistica",
+    "codice": "RIC",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Fa volare droni per riprese, rilievi, ispezioni e consegne.",
+    "scheda": false
+  },
+  {
+    "slug": "filosofo",
+    "nome": "Filosofo",
+    "altriNomi": [
+      "laureato in filosofia"
+    ],
+    "settore": "cultura-pensiero",
+    "codice": "AIS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Ragiona sulle grandi domande e insegna, ricerca, scrive o porta il pensiero critico in aziende e istituzioni.",
+    "scheda": true
+  },
+  {
+    "slug": "eticista-ai",
+    "nome": "Eticista dell'intelligenza artificiale",
+    "altriNomi": [
+      "eticista dell'AI",
+      "AI ethicist",
+      "esperto di AI responsabile",
+      "AI governance specialist"
+    ],
+    "settore": "cultura-pensiero",
+    "codice": "IAS",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Aiuta chi sviluppa o usa l'AI a farlo in modo giusto, trasparente e rispettoso delle regole.",
+    "scheda": true
+  },
+  {
+    "slug": "archeologo",
+    "nome": "Archeologo",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "IRA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Scava, studia e interpreta i resti del passato per ricostruire come vivevano le persone.",
+    "scheda": false
+  },
+  {
+    "slug": "storico",
+    "nome": "Storico",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "IAS",
+    "formazione": "dottorato",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Ricerca e interpreta documenti e fonti per capire e raccontare il passato.",
+    "scheda": false
+  },
+  {
+    "slug": "bibliotecario",
+    "nome": "Bibliotecario",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "CSA",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Organizza libri e risorse e aiuta le persone a trovare ciò che cercano.",
+    "scheda": false
+  },
+  {
+    "slug": "archivista",
+    "nome": "Archivista",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "CIA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Conserva e ordina documenti storici e moderni perché restino consultabili.",
+    "scheda": false
+  },
+  {
+    "slug": "curatore-museale",
+    "nome": "Curatore museale",
+    "altriNomi": [
+      "conservatore"
+    ],
+    "settore": "cultura-pensiero",
+    "codice": "AIE",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia le collezioni di un museo e progetta mostre e percorsi di visita.",
+    "scheda": false
+  },
+  {
+    "slug": "storico-arte",
+    "nome": "Storico dell'arte",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "AIS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia le opere d'arte e il loro contesto e lo racconta in musei, scuole e media.",
+    "scheda": false
+  },
+  {
+    "slug": "linguista-computazionale",
+    "nome": "Linguista computazionale",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "IAC",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Unisce lingue e informatica per insegnare ai computer a capire e scrivere testi.",
+    "scheda": false
+  },
+  {
+    "slug": "editor",
+    "nome": "Editor",
+    "altriNomi": [
+      "redattore editoriale"
+    ],
+    "settore": "cultura-pensiero",
+    "codice": "AIC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Sceglie, legge e migliora i testi prima che diventino libri o articoli.",
+    "scheda": false
+  },
+  {
+    "slug": "antropologo",
+    "nome": "Antropologo",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "IAS",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia culture e comunità osservandole da vicino, anche nelle aziende e nelle città.",
+    "scheda": false
+  },
+  {
+    "slug": "sociologo",
+    "nome": "Sociologo",
+    "altriNomi": [],
+    "settore": "cultura-pensiero",
+    "codice": "ISA",
+    "formazione": "laurea-magistrale",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Studia come vivono, si organizzano e cambiano i gruppi e le società.",
+    "scheda": false
+  },
+  {
+    "slug": "consulente-filosofico",
+    "nome": "Consulente filosofico",
+    "altriNomi": [
+      "philosophical counselor"
+    ],
+    "settore": "cultura-pensiero",
+    "codice": "SAI",
+    "formazione": "laurea-magistrale",
+    "tipo": "emergente",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Aiuta persone e organizzazioni a chiarire domande e decisioni con gli strumenti della filosofia.",
+    "scheda": false
+  },
+  {
+    "slug": "personal-trainer",
+    "nome": "Personal trainer",
+    "altriNomi": [
+      "istruttore fitness"
+    ],
+    "settore": "sport",
+    "codice": "SRE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio",
+      "senza-laurea"
+    ],
+    "inBreve": "Allena le persone una a una con programmi su misura per salute e prestazioni.",
+    "scheda": false
+  },
+  {
+    "slug": "chinesiologo",
+    "nome": "Chinesiologo",
+    "altriNomi": [
+      "laureato in scienze motorie"
+    ],
+    "settore": "sport",
+    "codice": "SRI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Progetta attività fisica adatta a ogni età, per la salute, la scuola o lo sport.",
+    "scheda": false
+  },
+  {
+    "slug": "allenatore",
+    "nome": "Allenatore",
+    "altriNomi": [
+      "coach sportivo"
+    ],
+    "settore": "sport",
+    "codice": "SER",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Prepara squadre e atleti, sceglie la tattica e li fa crescere tecnicamente.",
+    "scheda": false
+  },
+  {
+    "slug": "atleta",
+    "nome": "Atleta professionista",
+    "altriNomi": [
+      "sportivo professionista"
+    ],
+    "settore": "sport",
+    "codice": "RES",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Si allena ogni giorno per competere ad alto livello nella propria disciplina.",
+    "scheda": false
+  },
+  {
+    "slug": "preparatore-atletico",
+    "nome": "Preparatore atletico",
+    "altriNomi": [],
+    "settore": "sport",
+    "codice": "RSI",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Cura forza, resistenza e prevenzione degli infortuni di atleti e squadre.",
+    "scheda": false
+  },
+  {
+    "slug": "match-analyst",
+    "nome": "Match analyst",
+    "altriNomi": [
+      "analista sportivo"
+    ],
+    "settore": "sport",
+    "codice": "ICE",
+    "formazione": "varia",
+    "tipo": "emergente",
+    "etichette": [
+      "digitale"
+    ],
+    "inBreve": "Analizza video e dati delle partite per aiutare allenatori e atleti a migliorare.",
+    "scheda": false
+  },
+  {
+    "slug": "manager-sportivo",
+    "nome": "Manager sportivo",
+    "altriNomi": [
+      "procuratore sportivo",
+      "direttore sportivo"
+    ],
+    "settore": "sport",
+    "codice": "ESC",
+    "formazione": "laurea",
+    "tipo": "consolidata",
+    "etichette": [],
+    "inBreve": "Gestisce società, eventi o carriere di atleti, tra contratti, sponsor e organizzazione.",
+    "scheda": false
+  },
+  {
+    "slug": "maestro-sci",
+    "nome": "Maestro di sci",
+    "altriNomi": [
+      "istruttore di sci"
+    ],
+    "settore": "sport",
+    "codice": "RSE",
+    "formazione": "varia",
+    "tipo": "consolidata",
+    "etichette": [
+      "in-proprio"
+    ],
+    "inBreve": "Insegna a sciare a bambini e adulti, curando tecnica e sicurezza in montagna.",
+    "scheda": false
+  }
+]

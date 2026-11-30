@@ -1,0 +1,160 @@
+{
+  "slug": "architetto",
+  "verificatoIl": "2026-11-30",
+  "accesso": "Professione regolamentata: servono la laurea, l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "L'architetto progetta edifici e spazi: case, scuole, musei, piazze, quartieri. Parte da un bisogno, lo trasforma in un progetto con disegni e modelli, lo fa approvare e segue il cantiere fino alla fine. Si occupa anche di restauro, di riuso di edifici esistenti, di risparmio energetico e del rapporto tra costruito e paesaggio.",
+  "giornataTipo": "Molte ore al computer tra disegni, modelli 3D e documenti. Poi riunioni con clienti, ingegneri e imprese, sopralluoghi in cantiere, pratiche con il Comune. All'inizio della carriera si lavora spesso negli studi di altri, imparando sul campo.",
+  "doveLavora": [
+    "Studi di architettura",
+    "In proprio, come libero professionista",
+    "Imprese di costruzione e società di ingegneria",
+    "Uffici tecnici di Comuni e Regioni",
+    "Aziende di design e allestimento"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione architettonica",
+      "Disegno e modellazione 3D (CAD, BIM)",
+      "Storia dell'architettura",
+      "Normativa edilizia e urbanistica",
+      "Materiali e tecnologie sostenibili"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Visione d'insieme",
+      "Ascolto del cliente",
+      "Gestione dei progetti",
+      "Pazienza con la burocrazia"
+    ]
+  },
+  "valori": [
+    "Creare qualcosa che resta",
+    "Bellezza e funzione insieme",
+    "Impatto sulle città",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Architettura a ciclo unico (LM-4)",
+      "testo": "Laurea magistrale di cinque anni, ad accesso programmato nazionale con una prova di ammissione."
+    },
+    {
+      "nome": "Triennale più magistrale",
+      "testo": "Una laurea triennale in Scienze dell'architettura seguita da una magistrale in Architettura."
+    },
+    {
+      "nome": "Architetto iunior",
+      "testo": "Con la laurea triennale puoi sostenere l'esame di Stato per la sezione B dell'albo, con competenze più limitate."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Se ti piace disegnare, costruire e osservare le città, l'architettura unisce arte, tecnica e matematica.",
+      "azioni": [
+        "Valuta scuole dove disegno, storia dell'arte e matematica hanno spazio: liceo scientifico, liceo artistico (indirizzo Architettura e ambiente) o istituto tecnico Costruzioni, ambiente e territorio",
+        "Guarda come sono fatti gli edifici che frequenti ogni giorno",
+        "Prova a disegnare la pianta della tua camera"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Allena disegno, logica e cultura generale: sono utili per la prova di ammissione.",
+      "azioni": [
+        "Impara un programma di disegno 3D",
+        "Visita mostre di architettura e cantieri aperti",
+        "Partecipa agli open day dei corsi di Architettura"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "Dopo il diploma",
+      "testo": "Sostieni la prova di ammissione dell'università che hai scelto e inizi il corso.",
+      "azioni": [
+        "Leggi il bando dell'università che ti interessa: date e posti cambiano ogni anno",
+        "Durante gli studi partecipa a concorsi di progettazione e workshop",
+        "Cerca un tirocinio in uno studio"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "Ti laurei, fai esperienza in uno studio e sostieni l'esame di Stato per iscriverti all'albo.",
+      "azioni": [
+        "Scegli tra sezione A (laurea magistrale) e sezione B (architetto iunior)",
+        "Specializzati: restauro, sostenibilità, BIM, paesaggio",
+        "Costruisci un portfolio dei tuoi progetti"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Estate dopo la maturità",
+      "cosa": "Prova di ammissione ai corsi di Architettura."
+    },
+    {
+      "quando": "Dopo la laurea",
+      "cosa": "Esame di Stato: le sessioni sono di solito due all'anno, a luglio e a novembre."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Da qui puoi firmare i progetti come professionista."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea magistrale a ciclo unico in Architettura è ad accesso programmato a livello nazionale (legge 264/1999): si entra con una prova di ammissione.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per l'a.a. 2026/27 modalità e contenuti della prova sono stati fissati dal decreto ministeriale n. 706 del 4 giugno 2026; i posti sono stabiliti con un decreto successivo.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per esercitare servono l'esame di Stato e l'iscrizione all'albo: sezione A con la laurea magistrale, sezione B (architetto iunior) con la laurea triennale.",
+      "fonte": 3
+    },
+    {
+      "testo": "Nel 2026 l'esame di Stato è iniziato il 27 luglio e il 16 novembre per la sezione A, il 31 luglio e il 20 novembre per la sezione B.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "5 anni di università, più l'esame di Stato.",
+  "prospettive": "Il lavoro si sta spostando verso il recupero di edifici esistenti, l'efficienza energetica e la progettazione digitale (BIM). Specializzarsi presto aiuta a distinguersi.",
+  "carriereVicine": [
+    "urbanista",
+    "interior-designer",
+    "paesaggista",
+    "ingegnere-civile",
+    "bim-specialist",
+    "geometra"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il Ministro firma il decreto con le modalità delle prove di ammissione ad Architettura (5 giugno 2026)",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/venerdi-05062026/universita-il-ministro-bernini-firma-decreto-con-modalita-delle-prove-di"
+    },
+    {
+      "titolo": "Bando di ammissione al corso di laurea magistrale a ciclo unico in Architettura, a.a. 2026/2027",
+      "ente": "Università di Trieste",
+      "url": "https://repo.units.it/docs/units_LM5-AR03A_bando-ammissione_it.pdf"
+    },
+    {
+      "titolo": "A luglio e a novembre le sessioni d'esame per l'abilitazione alle professioni (28 maggio 2026)",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-28052026/universita-luglio-e-novembre-le-sessioni-desame-labilitazione-allesercizio"
+    },
+    {
+      "titolo": "Esami di Stato 2026: procedura di iscrizione e date",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://www.uniroma1.it/it/pagina/esami-di-stato-procedura-di-iscrizione-e-informazioni-sessione-corso"
+    }
+  ]
+}

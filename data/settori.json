@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "salute-benessere",
+    "nome": "Salute e benessere",
+    "descrizione": "Prendersi cura del corpo e della mente delle persone."
+  },
+  {
+    "slug": "scienza-ricerca",
+    "nome": "Scienza e ricerca",
+    "descrizione": "Scoprire come funziona il mondo, in laboratorio e sul campo."
+  },
+  {
+    "slug": "tecnologia-digitale",
+    "nome": "Tecnologia, dati e AI",
+    "descrizione": "Costruire software, analizzare dati e far funzionare l'intelligenza artificiale."
+  },
+  {
+    "slug": "ingegneria-industria",
+    "nome": "Ingegneria e industria",
+    "descrizione": "Progettare e produrre macchine, impianti e oggetti."
+  },
+  {
+    "slug": "mestieri-impianti",
+    "nome": "Mestieri e impianti",
+    "descrizione": "Installare, riparare e costruire con le mani e con la tecnica."
+  },
+  {
+    "slug": "ambiente-energia",
+    "nome": "Ambiente ed energia",
+    "descrizione": "Proteggere il territorio e cambiare il modo in cui produciamo energia."
+  },
+  {
+    "slug": "agricoltura-animali-cibo",
+    "nome": "Agricoltura, animali e cibo",
+    "descrizione": "Coltivare, allevare, curare gli animali e produrre cibo sicuro."
+  },
+  {
+    "slug": "ristorazione-turismo",
+    "nome": "Ristorazione e turismo",
+    "descrizione": "Accogliere le persone, cucinare e far scoprire i luoghi."
+  },
+  {
+    "slug": "economia-finanza",
+    "nome": "Economia e finanza",
+    "descrizione": "Gestire soldi, conti e investimenti di persone e aziende."
+  },
+  {
+    "slug": "impresa-management",
+    "nome": "Impresa e management",
+    "descrizione": "Fondare, guidare e organizzare imprese e persone."
+  },
+  {
+    "slug": "marketing-comunicazione",
+    "nome": "Marketing e comunicazione",
+    "descrizione": "Raccontare idee e prodotti e farli arrivare alle persone."
+  },
+  {
+    "slug": "arte-design-spettacolo",
+    "nome": "Arte, design e spettacolo",
+    "descrizione": "Creare immagini, oggetti, storie, musica e spettacoli."
+  },
+  {
+    "slug": "architettura-territorio",
+    "nome": "Architettura e territorio",
+    "descrizione": "Progettare edifici, città e paesaggi."
+  },
+  {
+    "slug": "diritto-istituzioni",
+    "nome": "Diritto e istituzioni",
+    "descrizione": "Applicare le leggi e far funzionare lo Stato e le istituzioni."
+  },
+  {
+    "slug": "educazione-sociale",
+    "nome": "Educazione e sociale",
+    "descrizione": "Insegnare, educare e sostenere chi è in difficoltà."
+  },
+  {
+    "slug": "sicurezza-difesa",
+    "nome": "Sicurezza e difesa",
+    "descrizione": "Proteggere le persone, il territorio e il Paese."
+  },
+  {
+    "slug": "trasporti-logistica",
+    "nome": "Trasporti e logistica",
+    "descrizione": "Spostare persone e merci in sicurezza, per terra, mare e aria."
+  },
+  {
+    "slug": "cultura-pensiero",
+    "nome": "Cultura e pensiero",
+    "descrizione": "Studiare idee, storia, lingue e culture e metterle al servizio del presente."
+  },
+  {
+    "slug": "sport",
+    "nome": "Sport",
+    "descrizione": "Allenare, gareggiare e far crescere atleti e squadre."
+  }
+]

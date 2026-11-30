@@ -1,0 +1,155 @@
+{
+  "slug": "filosofo",
+  "verificatoIl": "2026-11-30",
+  "accesso": "«Filosofo» non è una professione regolamentata. Lo sono alcune strade che partono dalla filosofia, come l'insegnamento nella scuola.",
+  "cosaFa": "Chi studia filosofia impara a fare domande precise, a costruire argomenti e a smontare quelli deboli. Filosofo non è un solo lavoro ma un modo di lavorare che si porta in molti posti: la scuola, l'università, l'editoria, la comunicazione, le risorse umane, la consulenza, l'etica applicata alla medicina, alle imprese e all'intelligenza artificiale.",
+  "giornataTipo": "Dipende dalla strada. Chi insegna prepara lezioni, spiega, corregge e segue i ragazzi. Chi fa ricerca legge, scrive, discute ai convegni e insegna all'università. Chi lavora in un'organizzazione usa il pensiero critico per scrivere, formare persone, analizzare problemi o valutare l'impatto etico di un progetto.",
+  "doveLavora": [
+    "Scuole secondarie di secondo grado",
+    "Università e centri di ricerca",
+    "Case editrici, giornali e media",
+    "Aziende: risorse umane, formazione, comunicazione",
+    "Comitati etici, enti pubblici e organizzazioni non profit"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Storia della filosofia",
+      "Logica e argomentazione",
+      "Etica e filosofia politica",
+      "Scrittura di testi complessi",
+      "Lettura critica delle fonti"
+    ],
+    "trasversali": [
+      "Pensiero critico",
+      "Chiarezza",
+      "Ascolto",
+      "Curiosità",
+      "Autonomia nello studio"
+    ]
+  },
+  "valori": [
+    "Capire il perché delle cose",
+    "Libertà di pensiero",
+    "Insegnare e condividere",
+    "Incidere sulle idee del proprio tempo"
+  ],
+  "strade": [
+    {
+      "nome": "Insegnamento",
+      "testo": "Con la laurea magistrale in Scienze filosofiche (LM-78) e i crediti richiesti puoi puntare alle classi A-19 (Filosofia e storia) e A-18 (Filosofia e scienze umane), dopo il percorso abilitante e il concorso."
+    },
+    {
+      "nome": "Ricerca universitaria",
+      "testo": "Dottorato, poi assegni e posizioni da ricercatore: una strada lunga e selettiva."
+    },
+    {
+      "nome": "Impresa e organizzazioni",
+      "testo": "Risorse umane, formazione, comunicazione ed etica d'impresa cercano persone capaci di ragionare e scrivere bene."
+    },
+    {
+      "nome": "Etica applicata",
+      "testo": "Bioetica, etica dell'intelligenza artificiale, sostenibilità: campi in cui il metodo filosofico serve in modo diretto."
+    },
+    {
+      "nome": "Editoria e divulgazione",
+      "testo": "Redazione, traduzione, editing, podcast e canali di divulgazione."
+    }
+  ],
+  "percorso": [
+    {
+      "da": 13,
+      "a": 14,
+      "titolo": "In terza media",
+      "testo": "Se ti fai spesso domande sul perché delle cose, sei già sulla strada. Nei licei la filosofia si studia dal terzo anno.",
+      "azioni": [
+        "Guarda i licei in cui la filosofia è nel programma: classico, scientifico, scienze umane, linguistico, artistico",
+        "Discuti e argomenta: anche un dibattito in classe è filosofia",
+        "Tieni un quaderno delle domande che ti fai"
+      ]
+    },
+    {
+      "da": 15,
+      "a": 17,
+      "titolo": "Alle superiori",
+      "testo": "Scopri se ti appassiona davvero e allena scrittura e argomentazione.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di filosofia o a gare di dibattito",
+        "Scrivi: un blog, il giornalino della scuola, brevi saggi",
+        "Esplora le applicazioni: etica, politica, intelligenza artificiale"
+      ]
+    },
+    {
+      "da": 18,
+      "a": 21,
+      "titolo": "All'università",
+      "testo": "Laurea triennale in Filosofia e poi magistrale. Se pensi all'insegnamento, scegli fin da subito gli esami che servono per la classe di concorso.",
+      "azioni": [
+        "Per la A-19 pianifica i crediti in discipline storiche; per la A-18 quelli in psicologia, pedagogia e sociologia",
+        "Fai esperienze fuori dall'aula: tutorato, associazioni, stage in azienda o in redazione",
+        "Scopri se ti piace la ricerca scrivendo una tesi seria"
+      ]
+    },
+    {
+      "da": 22,
+      "a": 25,
+      "titolo": "Dopo i 22 anni",
+      "testo": "È il momento di scegliere la strada: percorso abilitante e concorso per insegnare, dottorato per la ricerca, oppure azienda, editoria o etica applicata.",
+      "azioni": [
+        "Informati sui percorsi abilitanti da 60 crediti delle università",
+        "Valuta i bandi di dottorato in Italia e all'estero",
+        "Racconta con chiarezza cosa sai fare con la filosofia: è la tua forza sul mercato"
+      ]
+    }
+  ],
+  "momentiDecisivi": [
+    {
+      "quando": "Piano di studi universitario",
+      "cosa": "I crediti che scegli decidono a quali classi di concorso potrai accedere."
+    },
+    {
+      "quando": "Dopo la magistrale",
+      "cosa": "Scelta tra percorso abilitante, dottorato o ingresso nel mondo del lavoro."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Per entrare di ruolo nella scuola serve un concorso pubblico nazionale."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per insegnare nella scuola secondaria servono: la laurea magistrale con i crediti richiesti dalla classe di concorso, un percorso universitario abilitante da almeno 60 crediti, un concorso pubblico nazionale e un anno di prova in servizio.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per la classe A-18 (Filosofia e scienze umane) servono almeno 72 crediti nei settori M-STO, M-PED, M-PSI e SPS.",
+      "fonte": 1
+    },
+    {
+      "testo": "I percorsi abilitanti da 60 crediti sono regolati dal DPCM 4 agosto 2023 e sono attivati dalle università per ciascuna classe, come la A-19.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "5 anni di università; per insegnare si aggiunge il percorso abilitante, per la ricerca almeno 3 anni di dottorato.",
+  "prospettive": "La filosofia non porta a un solo lavoro, e questo è insieme un limite e una forza: chi la unisce a un'altra competenza, come scuola, impresa, tecnologia o comunicazione, trova più strade.",
+  "carriereVicine": [
+    "eticista-ai",
+    "insegnante",
+    "ricercatore-universitario",
+    "consulente-filosofico",
+    "editor",
+    "formatore-aziendale",
+    "hr-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Requisiti per l'accesso all'insegnamento per i laureati in Filosofia",
+      "ente": "Università di Parma",
+      "url": "https://corsi-prod-new.unipr.it/sites/default/files/2024-02/Requisiti%20per%20l%27accesso%20all%27insegnamento.pdf"
+    },
+    {
+      "titolo": "Classe di abilitazione A-19 Filosofia e storia: percorso da 60 CFU (DPCM 4 agosto 2023)",
+      "ente": "Università di Chieti-Pescara",
+      "url": "https://www.unich.it/sites/default/files/2026-03/A19_0.pdf"
+    }
+  ]
+}
