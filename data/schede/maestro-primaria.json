@@ -1,0 +1,189 @@
+{
+  "slug": "maestro-primaria",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve la laurea magistrale a ciclo unico in Scienze della formazione primaria, che è abilitante. L'accesso è a numero programmato.",
+  "cosaFa": "Il maestro insegna ai bambini della scuola primaria a leggere, scrivere, contare, osservare il mondo e stare insieme agli altri. Prepara le attività, le adatta a ogni bambino, valuta i progressi e lavora con colleghi e famiglie. Con la stessa laurea si può insegnare anche nella scuola dell'infanzia.",
+  "giornataTipo": "La mattina in classe: una lezione di italiano, un'attività di matematica con il materiale concreto, la ricreazione da seguire. Il pomeriggio può esserci la programmazione con le colleghe, un colloquio con una famiglia, la correzione dei quaderni. Ogni giorno qualcosa non va come previsto e bisogna adattarsi.",
+  "doveLavora": [
+    "Scuole primarie statali",
+    "Scuole dell'infanzia",
+    "Scuole paritarie",
+    "Servizi educativi e doposcuola",
+    "Editoria scolastica e didattica digitale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Didattica delle discipline",
+      "Psicologia dello sviluppo",
+      "Inclusione e bisogni educativi speciali",
+      "Valutazione degli apprendimenti",
+      "Strumenti digitali per la classe"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Creatività",
+      "Comunicazione con le famiglie",
+      "Organizzazione",
+      "Lavoro in team"
+    ]
+  },
+  "valori": [
+    "Accompagnare la crescita dei bambini",
+    "Fare la differenza nella vita di qualcuno",
+    "Creatività ogni giorno",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Scuola primaria",
+      "testo": "Insegnamento di più materie, spesso in team con altre insegnanti."
+    },
+    {
+      "nome": "Scuola dell'infanzia",
+      "testo": "Il lavoro con i bambini più piccoli, centrato sul gioco e sulla scoperta."
+    },
+    {
+      "nome": "Sostegno",
+      "testo": "Con una specializzazione dedicata si segue la classe con un'attenzione particolare agli alunni con disabilità."
+    },
+    {
+      "nome": "Didattica e materiali",
+      "testo": "Progettare libri, giochi e strumenti per la scuola, anche digitali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Non serve una scuola precisa, ma conta arrivare con buone basi in italiano e matematica.",
+      "azioni": [
+        "Valuta il liceo delle scienze umane, dove studi pedagogia e psicologia",
+        "Fai l'animatore in oratorio, ai centri estivi o nello sport",
+        "Chiedi alle tue ex maestre com'è il loro lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prepara la prova di ammissione, che verifica competenze linguistiche, logiche e matematiche. Fai esperienze con i bambini.",
+      "azioni": [
+        "Allenati su comprensione del testo e ragionamento logico",
+        "Cura l'inglese: una certificazione può aiutare",
+        "Fai esperienze di animazione e doposcuola"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Cinque anni di università con laboratori e tirocinio nelle scuole. Il titolo abilita all'insegnamento nella primaria e nell'infanzia.",
+      "azioni": [
+        "Prendi i tirocini come prove di lavoro vero",
+        "Costruisci un archivio di attività e materiali",
+        "Scegli la tesi su un tema che userai in classe"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Dopo la laurea",
+      "testo": "Con il titolo puoi fare supplenze e partecipare ai concorsi per entrare di ruolo. I primi anni spesso cambi scuola.",
+      "azioni": [
+        "Iscriviti alle graduatorie per le supplenze",
+        "Segui i bandi di concorso",
+        "Continua a formarti su inclusione e didattica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può diventare maestro anche dopo un'altra laurea o dopo anni di lavoro: si riparte dalla prova di ammissione. Se hai già una laurea in ambito educativo, chiedi se puoi entrare in un anno successivo al primo: la prova resta comunque.",
+    "azioni": [
+      "Controlla il bando di ammissione della tua università",
+      "Chiedi quali esami possono essere riconosciuti",
+      "Valuta come conciliare frequenza, tirocinio e lavoro"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Ultimo anno di superiori",
+      "cosa": "Iscrizione e preparazione alla prova di ammissione nazionale."
+    },
+    {
+      "quando": "Tirocini",
+      "cosa": "Le esperienze nelle scuole ti mostrano il lavoro vero, anno dopo anno."
+    },
+    {
+      "quando": "Dopo la laurea",
+      "cosa": "Supplenze, graduatorie e concorsi per entrare di ruolo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea magistrale a ciclo unico in Scienze della formazione primaria (classe LM-85 bis) ha valore abilitante per l'insegnamento nella scuola primaria e nella scuola dell'infanzia.",
+      "fonte": 2
+    },
+    {
+      "testo": "Il corso dura 5 anni e vale 300 CFU.",
+      "fonte": 3
+    },
+    {
+      "testo": "L'accesso è a numero programmato nazionale: per l'anno accademico 2026/2027 la prova si è svolta l'11 settembre 2026.",
+      "fonte": 4
+    },
+    {
+      "testo": "Modalità e contenuti della prova sono fissati da un decreto del Ministero dell'università e della ricerca: per il 2026/2027 il DM 3 luglio 2026, n. 931.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "5 anni di università, con tirocinio nelle scuole.",
+  "prospettive": "Il titolo è abilitante e permette di lavorare subito con supplenze. Per un posto stabile nella scuola statale si passa dai concorsi. Le competenze su inclusione e didattica digitale sono sempre più richieste.",
+  "carriereVicine": [
+    "educatore-infanzia",
+    "docente-sostegno",
+    "insegnante",
+    "pedagogista",
+    "tutor-apprendimento",
+    "animatore-socioeducativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto ministeriale 3 luglio 2026, n. 931: prove di ammissione a Scienze della formazione primaria",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/sites/default/files/2026-07/Decreto%20Ministeriale%20n.%20931%20del%2003-07-2026.pdf"
+    },
+    {
+      "titolo": "Regolamento didattico di Scienze della formazione primaria, coorte 2026/2027",
+      "ente": "Università di Milano-Bicocca",
+      "url": "https://elearning.unimib.it/pluginfile.php/2163723/mod_resource/content/1/Reg_Scienze%20della%20formazione%20primaria_26_27.pdf"
+    },
+    {
+      "titolo": "Regolamento didattico di Scienze della formazione primaria, 2025",
+      "ente": "Università di Milano-Bicocca",
+      "url": "https://elearning.unimib.it/pluginfile.php/1925827/mod_resource/content/1/Reg.%20Did.%202025%20Scienze%20della%20formazione%20primaria.pdf"
+    },
+    {
+      "titolo": "Bando di ammissione a Scienze della formazione primaria, a.a. 2026/2027",
+      "ente": "Università della Campania Luigi Vanvitelli",
+      "url": "https://www.dilbec.unicampania.it/dipartimento/avvisi/4754-corso-di-laurea-magistrale-a-ciclo-unico-in-scienze-della-formazione-primaria-a-a-2026-2027-bando-di-ammissione"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Maestra Giulia",
+      "descrizione": "Una maestra di primaria condivide attività, strumenti digitali e video sul concorso.",
+      "url": "https://www.youtube.com/channel/UCtamQ8mZCsp7BzgEZzVzRfQ"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "maestra Ilaria",
+      "descrizione": "Didattica dell'italiano per la primaria, con una playlist dedicata agli insegnanti.",
+      "url": "https://www.youtube.com/channel/UCR1hKKZjcIN4KO5Yd6NHiag"
+    },
+    {
+      "tipo": "sito",
+      "titolo": "Orizzonte Scuola",
+      "descrizione": "Notizie su concorsi, graduatorie e novità della scuola.",
+      "url": "https://www.orizzontescuola.it"
+    }
+  ]
+}

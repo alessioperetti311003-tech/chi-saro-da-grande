@@ -1,0 +1,190 @@
+{
+  "slug": "fisioterapista",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve la laurea in Fisioterapia, a numero programmato. La prova finale abilita alla professione; per lavorare devi iscriverti all'Albo dei fisioterapisti.",
+  "cosaFa": "Il fisioterapista aiuta le persone a recuperare il movimento e a gestire il dolore dopo un infortunio, un intervento, una malattia neurologica o con l'età. Valuta come si muove la persona, decide con lei gli obiettivi e costruisce un programma di esercizi e trattamenti. Insegna anche come prevenire nuovi problemi.",
+  "giornataTipo": "Una serie di sedute, ognuna con una persona diversa: un atleta dopo un intervento al ginocchio, un anziano che deve tornare a camminare, una persona dopo un ictus. Si osserva, si misura, si guida l'esercizio, si corregge, si annotano i progressi. È un lavoro fisico, in piedi e a contatto con le persone.",
+  "doveLavora": [
+    "Ospedali e centri di riabilitazione",
+    "Studi privati, da solo o in équipe",
+    "Società sportive",
+    "Residenze per anziani e assistenza domiciliare",
+    "Centri per l'età evolutiva"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Anatomia e fisiologia del movimento",
+      "Valutazione funzionale",
+      "Esercizio terapeutico",
+      "Terapia manuale",
+      "Lettura degli studi scientifici"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Capacità di motivare",
+      "Ascolto",
+      "Osservazione",
+      "Lavoro in équipe"
+    ]
+  },
+  "valori": [
+    "Vedere le persone migliorare",
+    "Movimento e sport",
+    "Lavoro a contatto con le persone",
+    "Basi scientifiche solide"
+  ],
+  "strade": [
+    {
+      "nome": "Sport",
+      "testo": "Recupero dagli infortuni e prevenzione, con squadre e atleti di ogni livello."
+    },
+    {
+      "nome": "Neurologia",
+      "testo": "Riabilitazione dopo ictus, traumi o malattie del sistema nervoso."
+    },
+    {
+      "nome": "Età evolutiva",
+      "testo": "Lavoro con bambini e ragazzi, spesso insieme a famiglie e scuole."
+    },
+    {
+      "nome": "Muscoli e articolazioni",
+      "testo": "Mal di schiena, problemi di spalla e ginocchio: la parte più comune nella libera professione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Serve un diploma di scuola superiore, qualsiasi indirizzo. Conta arrivare con buone basi scientifiche.",
+      "azioni": [
+        "Valuta un liceo o un istituto tecnico con biologia e fisica solide",
+        "Se fai sport, osserva il lavoro dei fisioterapisti della tua squadra",
+        "Chiedi a un fisioterapista cosa gli piace e cosa no del suo lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prepara la prova di ammissione delle professioni sanitarie: i posti per Fisioterapia sono pochi rispetto alle domande.",
+      "azioni": [
+        "Allenati con le simulazioni della prova",
+        "Approfondisci anatomia e biologia",
+        "Fai volontariato con persone anziane o con disabilità"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Tre anni di università con molto tirocinio. Studi anatomia, valutazione e trattamento, e lavori presto con i pazienti.",
+      "azioni": [
+        "Prendi ogni tirocinio come un'occasione per capire l'ambito giusto",
+        "Impara a leggere gli studi scientifici, anche in inglese",
+        "Cura il rapporto con i tutor: sono la tua prima rete"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Dopo la laurea",
+      "testo": "Ti iscrivi all'Albo e lavori come dipendente o in libera professione. Con master e corsi ti specializzi.",
+      "azioni": [
+        "Iscriviti all'Albo dell'Ordine del tuo territorio",
+        "Scegli un ambito e formati con fonti serie",
+        "Se lavori in proprio impara a gestire clienti e fatture"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ci si arriva anche dopo Scienze motorie, un'altra laurea o anni di lavoro. Si riparte dalla prova di ammissione: le esperienze nello sport o nell'assistenza aiutano.",
+    "azioni": [
+      "Controlla il bando della prova nella tua università",
+      "Chiedi quali esami possono essere riconosciuti",
+      "Valuta come conciliare frequenza e lavoro"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Ultimo anno di superiori",
+      "cosa": "Iscrizione e preparazione alla prova di ammissione delle professioni sanitarie."
+    },
+    {
+      "quando": "Tirocini",
+      "cosa": "Scopri quale ambito ti appassiona: sport, neurologia, età evolutiva, anziani."
+    },
+    {
+      "quando": "Dopo la laurea",
+      "cosa": "Iscrizione all'Albo e scelta tra lavoro dipendente e libera professione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'accesso a Fisioterapia passa dalla prova di ammissione delle professioni sanitarie, con posti programmati.",
+      "fonte": 3
+    },
+    {
+      "testo": "La prova finale delle lauree delle professioni sanitarie ha valore di esame di Stato abilitante.",
+      "fonte": 4
+    },
+    {
+      "testo": "L'iscrizione all'Albo dell'Ordine dei fisioterapisti è obbligatoria per esercitare in Italia. Il nuovo Albo è in vigore dal 1° febbraio 2023.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'iscrizione all'albo è obbligatoria anche per chi lavora come dipendente pubblico (legge 1° febbraio 2006, n. 43).",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "3 anni di laurea, poi corsi e master per specializzarti.",
+  "prospettive": "La riabilitazione serve a tutte le età: sport, invecchiamento della popolazione, malattie croniche. Molti fisioterapisti lavorano in libera professione e costruiscono nel tempo una propria clientela.",
+  "carriereVicine": [
+    "osteopata",
+    "chinesiologo",
+    "preparatore-atletico",
+    "logopedista",
+    "infermiere",
+    "personal-trainer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Come iscriversi all'Albo dell'Ordine dei fisioterapisti",
+      "ente": "Ordine dei Fisioterapisti di Catanzaro (FNOFI)",
+      "url": "https://fnofi.it/ofi-catanzaro/wp-content/uploads/sites/14/2024/01/ISCRIZIONE-ALLALBO-DELLORDINE-PROFESSIONALE-1.pdf"
+    },
+    {
+      "titolo": "Legge 1° febbraio 2006, n. 43",
+      "ente": "Università di Firenze, corso di laurea in Fisioterapia",
+      "url": "https://www.fisioterapia.unifi.it/upload/sub/Legge%201%20febbraio%202006.pdf"
+    },
+    {
+      "titolo": "Bando di ammissione ai corsi di laurea delle professioni sanitarie, a.a. 2026/2027",
+      "ente": "Università di Parma",
+      "url": "https://www.unipr.it/sites/default/files/2026-08/BANDO%20PROF.SAN_.%202026_rev1.pdf"
+    },
+    {
+      "titolo": "Laurea in Infermieristica: la prova finale delle professioni sanitarie",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/laurea/Infermieristica-Ravenna/prova-finale"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Il Fisioterapista Online",
+      "descrizione": "Divulgazione scientifica su dolore, riabilitazione e differenze tra professioni sanitarie.",
+      "url": "https://www.youtube.com/c/MarcoSalafia"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "SAFIOS",
+      "descrizione": "Una fisioterapista e osteopata parla di salute e anche di orientamento alla professione.",
+      "url": "https://www.youtube.com/@elisagobbetti"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "FisioScience",
+      "descrizione": "Fisioterapia basata sulle prove di efficacia, con molte ore di formazione gratuita.",
+      "url": "https://www.youtube.com/@FisioScience",
+      "nota": "È una realtà che organizza anche formazione a pagamento."
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "content-creator",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non servono titoli o albi: contano i contenuti che pubblichi e il pubblico che costruisci. Chi supera certe soglie di pubblico deve rispettare regole precise di AGCOM.",
+  "cosaFa": "Il content creator ha un'idea, la trasforma in video, foto, testi o podcast e la pubblica per un pubblico online. Scrive, registra, monta, legge i numeri per capire cosa funziona, risponde alla community. Spesso lavora con i marchi: in quel caso la pubblicità deve essere chiara e riconoscibile.",
+  "giornataTipo": "Una giornata può essere dedicata alle riprese, una al montaggio, una alle idee e ai rapporti con i brand. Ogni giorno si risponde ai commenti e si guardano le statistiche. Non ci sono orari fissi, e questo è insieme libertà e fatica.",
+  "doveLavora": [
+    "In proprio, con i tuoi canali",
+    "Agenzie di creator e di marketing",
+    "Redazioni digitali e media",
+    "Aziende, nella comunicazione sui social",
+    "Case di produzione di podcast e video"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura per video e social",
+      "Ripresa e montaggio",
+      "Analisi delle statistiche",
+      "Regole sulla pubblicità online",
+      "Basi di fiscalità per chi lavora in proprio"
+    ],
+    "trasversali": [
+      "Costanza",
+      "Creatività",
+      "Autoironia e gestione delle critiche",
+      "Organizzazione",
+      "Capacità di negoziare con i brand"
+    ]
+  },
+  "valori": [
+    "Esprimersi",
+    "Libertà",
+    "Costruire una community",
+    "Fare impresa"
+  ],
+  "strade": [
+    {
+      "nome": "Divulgazione",
+      "testo": "Spiegare un tema che conosci bene: scienza, storia, finanza, lavoro."
+    },
+    {
+      "nome": "Intrattenimento",
+      "testo": "Comicità, gaming, storie: conta trovare una voce riconoscibile."
+    },
+    {
+      "nome": "Brand e agenzie",
+      "testo": "Creare contenuti per aziende, senza dover essere il volto del canale."
+    },
+    {
+      "nome": "Podcast e formati lunghi",
+      "testo": "Interviste e approfondimenti, spesso con una squadra dietro."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se ti piace raccontare, inizia a farlo in sicurezza: con l'aiuto di un adulto, senza mostrare dati personali.",
+      "azioni": [
+        "Scegli una scuola dove scrivere, creare e presentare",
+        "Sperimenta con video brevi su un tema che conosci",
+        "Impara le regole di privacy e sicurezza online"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Costruisci le basi: scrivere bene, riprendere, montare, parlare in pubblico. Scegli un tema e approfondiscilo.",
+      "azioni": [
+        "Crea un progetto con costanza, anche piccolo",
+        "Impara un programma di montaggio",
+        "Studia come si segnala la pubblicità nei contenuti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Non c'è una formazione obbligatoria. Una laurea o un corso in comunicazione, design o cinema aiuta, e una competenza in un tema ti rende unico.",
+      "azioni": [
+        "Studia qualcosa che ti dia contenuti da raccontare",
+        "Collabora con altri creator o con un'agenzia",
+        "Impara le basi di contratti e fiscalità"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Farne un lavoro",
+      "testo": "Quando i contenuti diventano un reddito servono una gestione fiscale corretta, contratti chiari con i brand e il rispetto delle regole AGCOM.",
+      "azioni": [
+        "Apri la posizione fiscale corretta con l'aiuto di un commercialista",
+        "Diversifica le entrate: brand, prodotti, servizi",
+        "Proteggi la tua salute mentale: pause e confini"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti creator iniziano mentre fanno un altro lavoro, raccontando proprio quello che sanno fare. È una strada che si può aprire a qualsiasi età.",
+    "azioni": [
+      "Scegli un tema legato alla tua esperienza",
+      "Pubblica con costanza per alcuni mesi prima di giudicare",
+      "Tieni separati i guadagni e chiedi consiglio a un commercialista"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto",
+      "cosa": "Scegli un tema e un formato e provaci con costanza."
+    },
+    {
+      "quando": "Primi guadagni",
+      "cosa": "Serve una gestione fiscale corretta e la pubblicità va dichiarata."
+    },
+    {
+      "quando": "Crescita del pubblico",
+      "cosa": "Oltre certe soglie si diventa influencer rilevanti, con obblighi specifici."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "AGCOM ha approvato linee guida e un codice di condotta per gli influencer con la delibera n. 197/25/CONS.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il codice di condotta si applica agli influencer «rilevanti», cioè a chi supera le soglie fissate dalle linee guida, e a ogni contenuto che pubblicano.",
+      "fonte": 2
+    },
+    {
+      "testo": "Anche chi non supera le soglie deve rispettare alcune norme del Testo unico dei servizi di media audiovisivi.",
+      "fonte": 2
+    },
+    {
+      "testo": "AGCOM pubblica linee guida, codice di condotta e risposte alle domande frequenti in una pagina dedicata.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Non c'è un percorso fisso: servono mesi o anni di pubblicazione costante.",
+  "prospettive": "Il settore è grande ma molto competitivo, e i guadagni sono spesso irregolari. Le competenze che si sviluppano, come scrittura, video, analisi e community, servono anche nelle aziende e nelle agenzie.",
+  "carriereVicine": [
+    "social-media-manager",
+    "videomaker",
+    "podcaster",
+    "community-manager",
+    "copywriter",
+    "giornalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Delibera n. 197/25/CONS: modifiche alle linee guida e codice di condotta per gli influencer",
+      "ente": "AGCOM",
+      "url": "https://www.agcom.it/sites/default/files/provvedimenti/delibera/2025/197_25_cons_delibera.pdf"
+    },
+    {
+      "titolo": "Allegato B alla delibera 197/25/CONS: codice di condotta per gli influencer",
+      "ente": "AGCOM",
+      "url": "https://www.agcom.it/sites/default/files/media/allegato/2025/197_25_cons_allegato%20B_codice.pdf"
+    },
+    {
+      "titolo": "Influencer: linee guida, codice di condotta e FAQ",
+      "ente": "AGCOM",
+      "url": "https://www.agcom.it/influencer-linee-guida-codice-di-condotta-e-faq"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Marcello Ascani",
+      "descrizione": "Da creator a imprenditore: come si costruisce un lavoro con i contenuti.",
+      "url": "https://www.youtube.com/@marcelloascani"
+    },
+    {
+      "tipo": "sito",
+      "titolo": "AGCOM: le regole per gli influencer",
+      "descrizione": "Linee guida, codice di condotta e domande frequenti.",
+      "url": "https://www.agcom.it/influencer-linee-guida-codice-di-condotta-e-faq"
+    }
+  ]
+}

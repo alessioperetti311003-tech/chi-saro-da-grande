@@ -208,8 +208,12 @@ export default function Home() {
               Il test arriva nel 2027. Il catalogo delle carriere cresce già adesso.
             </h2>
             <p className="mt-3 max-w-2xl text-[17px] leading-[26px] text-on-dark/80">
-              Ogni scheda completa esce solo dopo aver controllato le fonti ufficiali. Torna a trovarci.
+              Ogni scheda completa esce solo dopo aver controllato le fonti ufficiali. Se fai uno di questi lavori, o conosci un canale che lo
+              racconta bene, puoi aiutarci a scriverle.
             </p>
+            <div className="mt-6">
+              <Pulsante href="/contribuisci">Contribuisci alle schede</Pulsante>
+            </div>
           </div>
         </section>
       </main>

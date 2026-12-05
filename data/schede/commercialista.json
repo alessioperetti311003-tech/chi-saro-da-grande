@@ -1,0 +1,179 @@
+{
+  "slug": "commercialista",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve una laurea magistrale in economia, 18 mesi di tirocinio e l'esame di Stato. Con la triennale si può diventare esperto contabile.",
+  "cosaFa": "Il commercialista segue conti, tasse e bilanci di aziende, professionisti e famiglie. Prepara le dichiarazioni dei redditi, tiene la contabilità, controlla le scadenze fiscali, aiuta ad aprire un'attività e consiglia nelle scelte economiche: investire, assumere, crescere, vendere.",
+  "giornataTipo": "In studio, al computer, con molte scadenze sul calendario. Una mattina può servire a chiudere un bilancio, il pomeriggio a incontrare un cliente che vuole aprire la partita IVA. Nei periodi delle dichiarazioni il lavoro aumenta molto.",
+  "doveLavora": [
+    "Studi professionali, piccoli o grandi",
+    "In proprio",
+    "Società di revisione e consulenza",
+    "Uffici amministrativi e finanziari di aziende",
+    "Enti pubblici e collegi sindacali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Contabilità e bilancio",
+      "Diritto tributario",
+      "Diritto societario",
+      "Software gestionali e fogli di calcolo",
+      "Pianificazione finanziaria"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Rispetto delle scadenze",
+      "Riservatezza",
+      "Spiegare cose complesse in modo semplice",
+      "Affidabilità"
+    ]
+  },
+  "valori": [
+    "Ordine e precisione",
+    "Aiutare le imprese a crescere",
+    "Autonomia professionale",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Fisco e contabilità",
+      "testo": "Dichiarazioni, adempimenti e consulenza fiscale per imprese e privati."
+    },
+    {
+      "nome": "Consulenza d'impresa",
+      "testo": "Piani d'impresa, crisi aziendali, operazioni straordinarie."
+    },
+    {
+      "nome": "Revisione",
+      "testo": "Controllo dei bilanci, spesso con un'ulteriore abilitazione da revisore legale."
+    },
+    {
+      "nome": "Esperto contabile",
+      "testo": "Con la laurea triennale e l'esame dedicato, ci si iscrive alla sezione B dell'albo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se ti piace mettere ordine nei numeri e capire come funzionano i soldi, sei sulla strada giusta.",
+      "azioni": [
+        "Valuta un istituto tecnico economico o un liceo",
+        "Prova a gestire un piccolo budget, per esempio la paghetta",
+        "Chiedi a un commercialista come è la sua giornata"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia aziendale, diritto e matematica sono le basi. Inizia a capire come si legge un bilancio.",
+      "azioni": [
+        "Partecipa a progetti di educazione finanziaria o di impresa simulata",
+        "Fai un'esperienza di alternanza in uno studio",
+        "Allena l'uso dei fogli di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Laurea triennale in economia e magistrale nelle classi LM-56 o LM-77. Il tirocinio può iniziare in parte durante gli studi.",
+      "azioni": [
+        "Scegli esami di fisco, bilancio e diritto societario",
+        "Informati sulle convenzioni tra la tua università e l'Ordine per anticipare il tirocinio",
+        "Cerca uno studio dove imparare davvero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Tirocinio ed esame",
+      "testo": "Completi 18 mesi di tirocinio, superi l'esame di Stato e ti iscrivi all'albo. Poi lavori in uno studio o ne apri uno tuo.",
+      "azioni": [
+        "Conserva tutta la documentazione del tirocinio",
+        "Preparati per l'esame con simulazioni",
+        "Scegli un ambito in cui specializzarti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare a questa professione anche da altri lavori amministrativi o contabili. Serve la laurea richiesta: se ne hai già una in economia, potresti partire dalla magistrale.",
+    "azioni": [
+      "Verifica se la tua laurea dà accesso alle classi LM-56 o LM-77",
+      "Valuta corsi compatibili con il lavoro",
+      "Cerca uno studio in cui fare il tirocinio mentre studi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Serve una laurea magistrale nelle classi LM-56 o LM-77."
+    },
+    {
+      "quando": "Tirocinio",
+      "cosa": "18 mesi in uno studio, di cui almeno 12 dopo la laurea magistrale."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Superato l'esame, l'iscrizione alla sezione A dell'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'esame di Stato da dottore commercialista serve una laurea magistrale nelle classi LM-56 o LM-77, o nelle corrispondenti lauree specialistiche.",
+      "fonte": 1
+    },
+    {
+      "testo": "Serve anche un tirocinio di 18 mesi, di cui un anno svolto dopo la laurea magistrale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il tirocinio si svolge presso un professionista iscritto da almeno cinque anni nella sezione A dell'albo.",
+      "fonte": 3
+    },
+    {
+      "testo": "L'albo ha due sezioni: alla A, con il titolo di dottore commercialista, si accede con la laurea magistrale; alla B, con il titolo di esperto contabile, con la laurea triennale. In entrambi i casi serve l'esame di Stato.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "5 anni di università (3 più 2), 18 mesi di tirocinio e l'esame di Stato.",
+  "prospettive": "Ogni impresa ha bisogno di qualcuno che segua conti e tasse. Il lavoro sta cambiando con la digitalizzazione: crescono la consulenza, l'analisi dei dati e la sostenibilità.",
+  "carriereVicine": [
+    "revisore-legale",
+    "consulente-lavoro",
+    "analista-finanziario",
+    "consulente-aziendale",
+    "consulente-finanziario",
+    "impiegato-amministrativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Dottore commercialista: requisiti per l'esame di Stato",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://www.uniroma1.it/it/node/24813"
+    },
+    {
+      "titolo": "Linee guida per l'esame di Stato 2026, dottore commercialista",
+      "ente": "Università di Cassino e del Lazio Meridionale",
+      "url": "https://www.unicas.it/media/fo4kqy1g/linee-guida-presentazione-domanda-dott-comm-2026.pdf"
+    },
+    {
+      "titolo": "Dottore commercialista, esperto contabile, revisore legale",
+      "ente": "Università Ca' Foscari Venezia",
+      "url": "https://www.unive.it/pag/10159/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Laura Rubini Commercialista",
+      "descrizione": "Partita IVA, regime forfettario e contributi spiegati da una commercialista.",
+      "url": "https://www.youtube.com/channel/UCMcfu8Irw85JHd-rHpw3BtA",
+      "nota": "Vende anche corsi e strumenti a pagamento."
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Caggegi & Mazzeo Commercialisti",
+      "descrizione": "Uno studio di commercialisti spiega fisco e contabilità con esempi concreti.",
+      "url": "https://www.youtube.com/channel/UCxV90OimxmhrxVTpAJvZ4CA"
+    }
+  ]
+}

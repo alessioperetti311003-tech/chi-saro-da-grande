@@ -1,0 +1,191 @@
+{
+  "slug": "avvocato",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve la laurea magistrale in Giurisprudenza, poi 18 mesi di tirocinio e l'esame di Stato. Dopo l'esame ti iscrivi all'albo degli avvocati.",
+  "cosaFa": "L'avvocato assiste e difende persone, aziende ed enti. Dà pareri prima che nasca un problema, scrive contratti, cerca accordi e, quando serve, rappresenta i clienti davanti al giudice. Gran parte del lavoro si fa alla scrivania: studiare leggi e sentenze, scrivere atti, preparare le udienze.",
+  "giornataTipo": "La mattina può iniziare in tribunale per un'udienza. Poi si torna in studio: telefonate e incontri con i clienti, ricerca di sentenze, scrittura di un atto con una scadenza precisa. Le scadenze sono tante e non si possono mancare.",
+  "doveLavora": [
+    "Studi legali, piccoli o grandi",
+    "In proprio",
+    "Uffici legali di aziende e banche",
+    "Enti pubblici e organizzazioni internazionali",
+    "Associazioni e terzo settore"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto civile, penale e amministrativo",
+      "Scrittura di atti e contratti",
+      "Ricerca di leggi e sentenze",
+      "Procedura e scadenze",
+      "Deontologia forense"
+    ],
+    "trasversali": [
+      "Argomentare",
+      "Scrivere in modo preciso",
+      "Negoziare",
+      "Gestire lo stress",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Giustizia e diritti",
+    "Sfida intellettuale",
+    "Autonomia",
+    "Aiutare le persone in momenti difficili"
+  ],
+  "strade": [
+    {
+      "nome": "Penale",
+      "testo": "Difesa delle persone accusate di reati e tutela delle vittime."
+    },
+    {
+      "nome": "Civile e famiglia",
+      "testo": "Contratti, eredità, separazioni, risarcimenti."
+    },
+    {
+      "nome": "Impresa e lavoro",
+      "testo": "Contratti commerciali, società, rapporti di lavoro, spesso in studi grandi o in azienda."
+    },
+    {
+      "nome": "Tecnologie e privacy",
+      "testo": "Dati personali, intelligenza artificiale, proprietà intellettuale: un ambito in crescita."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Non serve una scuola precisa. Contano lettura, scrittura e la capacità di ragionare su un problema da più lati.",
+      "azioni": [
+        "Valuta un liceo, dove allenerai molto scrittura e argomentazione",
+        "Partecipa a dibattiti o al consiglio di classe",
+        "Leggi notizie di cronaca e chiediti quali regole entrano in gioco"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Allena lo studio di testi lunghi e la scrittura argomentativa. Inizia a capire quale lato del diritto ti incuriosisce.",
+      "azioni": [
+        "Partecipa a simulazioni di processi o di Parlamento",
+        "Vai agli open day di Giurisprudenza",
+        "Prova a seguire un'udienza pubblica in tribunale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma e la laurea",
+      "testo": "Fai la laurea magistrale a ciclo unico in Giurisprudenza, poi il tirocinio in uno studio legale con i corsi obbligatori per i tirocinanti.",
+      "azioni": [
+        "Scegli la tesi in un ambito che ti piacerebbe praticare",
+        "Cerca con cura lo studio in cui fare la pratica: conta quanto ti fanno lavorare",
+        "Iscriviti al registro dei praticanti presso il tuo Ordine"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Esame e primi anni",
+      "testo": "Superi l'esame di Stato, ti iscrivi all'albo e inizi come collaboratore di uno studio o in azienda. Con il tempo scegli una specializzazione.",
+      "azioni": [
+        "Prepara le prove scritte su pareri e atti, con i codici annotati",
+        "Specializzati in un ambito preciso",
+        "Costruisci la tua rete di contatti e clienti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare all'avvocatura anche dopo un'altra laurea o anni di lavoro: si riparte da Giurisprudenza. L'esperienza in un settore, come sanità, tecnologia o impresa, può diventare la tua specializzazione.",
+    "azioni": [
+      "Chiedi alla tua università quali esami possono essere riconosciuti",
+      "Valuta i corsi compatibili con il lavoro",
+      "Scegli una specializzazione legata a ciò che conosci già"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "Iscrizione a Giurisprudenza, laurea magistrale a ciclo unico."
+    },
+    {
+      "quando": "Dopo la laurea",
+      "cosa": "Tirocinio forense di 18 mesi e corsi obbligatori."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Due prove scritte e una orale, una sola sessione all'anno."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la laurea serve un tirocinio forense obbligatorio di 18 mesi (legge 31 dicembre 2012, n. 247, articolo 41).",
+      "fonte": 2
+    },
+    {
+      "testo": "Il tirocinio si svolge sotto la vigilanza del Consiglio dell'Ordine degli avvocati: per esempio, un periodo di pratica all'estero va autorizzato dall'Ordine.",
+      "fonte": 3
+    },
+    {
+      "testo": "Oltre alla pratica in studio, il tirocinante frequenta corsi di formazione obbligatori per l'accesso alla professione (articolo 43 della stessa legge).",
+      "fonte": 4
+    },
+    {
+      "testo": "Dal 2026 l'esame di Stato si svolge in una sola sessione all'anno e comprende due prove scritte e una prova orale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le prove scritte si svolgono in presenza, con il solo aiuto dei codici annotati con la giurisprudenza.",
+      "fonte": 1
+    },
+    {
+      "testo": "Questa struttura dell'esame viene dal decreto-legge 12 giugno 2026, n. 100, convertito nella legge 7 agosto 2026, n. 145.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "5 anni di università, 18 mesi di tirocinio e l'esame di Stato.",
+  "prospettive": "Il numero di avvocati in Italia è alto e i primi anni possono essere economicamente difficili. Chi si specializza in ambiti richiesti, come impresa, lavoro, tecnologie e privacy, ha più strade, anche in azienda.",
+  "carriereVicine": [
+    "magistrato",
+    "notaio",
+    "giurista-impresa",
+    "consulente-privacy",
+    "consulente-lavoro",
+    "funzionario-pubblico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto 3 settembre 2026: sessione di esami per l'iscrizione negli albi degli avvocati, anno 2026",
+      "ente": "Ministero della Giustizia",
+      "url": "https://www.giustizia.it/giustizia/page/it/provvedimento_ministeriale_selezionato?contentId=SDC1519988"
+    },
+    {
+      "titolo": "Scheda sulla formazione degli avvocati in Italia",
+      "ente": "Portale europeo della giustizia elettronica",
+      "url": "https://e-justice.europa.eu/sites/default/files/2016-01/Italy_factsheet_v3_web_EU_it.pdf"
+    },
+    {
+      "titolo": "Domande frequenti sul tirocinio forense",
+      "ente": "Ordine degli Avvocati di Torino",
+      "url": "https://www.ordineavvocatitorino.it/sites/default/files/documents/Praticanti/faq%20praticanti%20ultima%20versione.pdf"
+    },
+    {
+      "titolo": "Corso obbligatorio per tirocinanti avvocati: domande frequenti",
+      "ente": "Ordine degli Avvocati di Milano",
+      "url": "https://www.ordineavvocatimilano.it/media/CHATBOX%20-%20MODULISTICA/CORSO-OBBLIGATORIO-TIROCINANTI/FAQ_aprile2024.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Angelo Greco",
+      "descrizione": "Un avvocato spiega la legge nella vita di tutti i giorni.",
+      "url": "https://www.youtube.com/@AngeloGreco"
+    },
+    {
+      "tipo": "sito",
+      "titolo": "Brocardi: l'articolo 41 della legge forense",
+      "descrizione": "Il testo commentato dell'articolo che regola il tirocinio per diventare avvocato.",
+      "url": "https://brocardi.it/legge-professione-forense/titolo-iv/capo-i/art41.html"
+    }
+  ]
+}

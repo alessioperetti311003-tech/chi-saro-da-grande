@@ -1,6 +1,6 @@
 # Chi Sarò Da Grande
 
-Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. Lo slogan è **«Parti dalla fine.»**: scegli il lavoro che vuoi fare e scopri cosa fare adesso, alla tua età, per arrivarci.
+Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. Lo slogan è **«Parti dalla fine.»**: scegli il lavoro che vuoi fare e scopri cosa fare adesso, da dove sei, per arrivarci.
 
 Online: https://chi-saro-da-grande.vercel.app (fuori da Google finché il sito è in costruzione).
 
@@ -26,12 +26,14 @@ Poi apri http://localhost:3000.
 | --- | --- |
 | `app/page.tsx` | La pagina iniziale |
 | `app/carriere/` | Catalogo delle carriere (`/carriere`) e pagina di ogni carriera (`/carriere/<slug>`) |
+| `app/contribuisci/`, `app/api/proposte/` | Proposte di modifica alle schede, revisionate prima di andare online (vedi `docs/PROPOSTE.md`) |
+| `components/proponi.tsx`, `components/modulo-proposta.tsx` | Banner «Proponi una modifica», link di approfondimento e modulo |
 | `data/` | Settori, indice delle carriere e schede complete in JSON (vedi `data/LEGGIMI.md`) |
 | `scripts/valida-dati.mjs` | Controllo del catalogo, gira prima di ogni build (`npm run valida`) |
 | `app/globals.css` | Token di colore, raggi e font; evidenziatore e sentiero tratteggiato |
 | `components/ui.tsx` | Logo, pulsanti, omini, sezioni |
 | `components/catalogo.tsx` | Ricerca e filtri del catalogo |
-| `components/percorso-a-ritroso.tsx` | Il percorso dalla meta all'età di oggi |
+| `components/percorso-a-ritroso.tsx` | Il percorso dalla meta alla situazione di chi legge |
 | `lib/aree.ts` | Le sei aree di interesse e le carriere in vetrina |
 | `lib/carriere.ts` | Tipi e funzioni per leggere il catalogo |
 | `public/brand/` | Marchio e omini in SVG |

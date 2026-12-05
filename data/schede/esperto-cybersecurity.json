@@ -1,0 +1,181 @@
+{
+  "slug": "esperto-cybersecurity",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non c'è un albo né un titolo obbligatorio: contano competenze dimostrabili, esperienza e certificazioni. Si arriva da ITS Academy, università o percorsi da autodidatta.",
+  "cosaFa": "L'esperto di cybersecurity protegge reti, dati e sistemi dagli attacchi informatici. Cerca le vulnerabilità prima dei criminali, controlla cosa succede sulle reti, risponde agli incidenti, scrive regole e forma le persone a comportarsi in modo sicuro. Lavora anche sulle norme che obbligano le organizzazioni a proteggersi.",
+  "giornataTipo": "In un centro di monitoraggio si analizzano allarmi e si decide quali sono veri. In un team di test si prova ad attaccare un sistema, con il permesso del cliente, per scoprirne i punti deboli. In consulenza si scrivono piani e si spiegano i rischi ai manager. Quando c'è un incidente, la giornata cambia di colpo.",
+  "doveLavora": [
+    "Aziende di consulenza e sicurezza informatica",
+    "Banche, assicurazioni, energia, sanità",
+    "Pubblica amministrazione e forze dell'ordine",
+    "Startup e aziende tecnologiche",
+    "In proprio, come consulente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Reti e sistemi operativi",
+      "Analisi dei log e degli incidenti",
+      "Test di sicurezza",
+      "Crittografia di base",
+      "Norme sulla sicurezza, come NIS2"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Etica",
+      "Pensiero analitico",
+      "Calma nelle emergenze",
+      "Spiegare i rischi a chi non è tecnico"
+    ]
+  },
+  "valori": [
+    "Proteggere persone e organizzazioni",
+    "Sfide continue",
+    "Imparare sempre",
+    "Lavoro richiesto"
+  ],
+  "strade": [
+    {
+      "nome": "Difesa e monitoraggio",
+      "testo": "Analista in un centro operativo di sicurezza: si sorvegliano le reti e si rilevano gli attacchi."
+    },
+    {
+      "nome": "Test e attacco etico",
+      "testo": "Penetration tester: si cercano le vulnerabilità con il permesso del cliente."
+    },
+    {
+      "nome": "Governance e conformità",
+      "testo": "Regole, rischi e norme come la NIS2, spesso vicino al management."
+    },
+    {
+      "nome": "Indagini digitali",
+      "testo": "Analisi forense di dispositivi e reti, anche per le autorità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se ti piace capire come funzionano computer e reti, valuta una scuola dove li studi davvero.",
+      "azioni": [
+        "Valuta un istituto tecnico informatico o un liceo scientifico",
+        "Impara a proteggere i tuoi account con password forti e doppio fattore",
+        "Prova le prime sfide di programmazione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Studia reti, programmazione e sistemi. Inizia a esercitarti in ambienti legali pensati per imparare.",
+      "azioni": [
+        "Partecipa alle competizioni scolastiche di cybersecurity",
+        "Allenati solo su piattaforme e laboratori autorizzati",
+        "Impara le basi di Linux"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Scegli tra ITS Academy, informatica o ingegneria informatica, o corsi magistrali dedicati alla sicurezza.",
+      "azioni": [
+        "Fai un tirocinio in un'azienda di sicurezza",
+        "Valuta le prime certificazioni riconosciute dal settore",
+        "Costruisci un portfolio di esercizi e relazioni"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Specializzarti",
+      "testo": "Inizi spesso in un centro di monitoraggio o come junior in consulenza, poi scegli una specializzazione.",
+      "azioni": [
+        "Scegli tra difesa, test, governance o indagini",
+        "Aggiornati di continuo: minacce e strumenti cambiano ogni mese",
+        "Studia le norme europee e italiane sulla sicurezza"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano alla cybersecurity da altri ruoli informatici, come sistemista o sviluppatore, o anche da studi giuridici, per la parte di norme e conformità.",
+    "azioni": [
+      "Parti dalle basi di reti e sistemi",
+      "Valuta un ITS Academy o un corso intensivo",
+      "Se vieni dal diritto, guarda governance e privacy"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Un istituto tecnico informatico ti fa lavorare subito su reti e sistemi."
+    },
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "ITS Academy, università o lavoro con formazione: tutte strade valide."
+    },
+    {
+      "quando": "Primo lavoro",
+      "cosa": "La scelta tra difesa, attacco etico, governance e indagini."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il decreto legislativo 4 settembre 2024, n. 138, ha recepito la direttiva europea NIS2; l'Agenzia per la cybersicurezza nazionale ne cura l'attuazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le norme UNI 11621 descrivono i profili professionali dell'ICT e permettono una certificazione volontaria.",
+      "fonte": 2
+    },
+    {
+      "testo": "Gli ITS Academy offrono percorsi biennali tra 1800 e 2000 ore; una delle aree tecnologiche è quella delle tecnologie dell'informazione, della comunicazione e dei dati.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da 2 anni (ITS Academy) a 5 anni (università), più aggiornamento continuo.",
+  "prospettive": "Con le nuove norme europee molte organizzazioni devono rafforzare la sicurezza, e servono persone preparate in aziende e pubblica amministrazione. È un campo in cui si impara per tutta la carriera.",
+  "carriereVicine": [
+    "tecnico-reti",
+    "analista-osint",
+    "cloud-engineer",
+    "consulente-privacy",
+    "ingegnere-informatico",
+    "esperto-scienze-forensi"
+  ],
+  "fonti": [
+    {
+      "titolo": "Relazione sull'attività svolta dall'Agenzia per la cybersicurezza nazionale, anno 2024",
+      "ente": "Camera dei deputati",
+      "url": "https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/218/004/INTERO.pdf"
+    },
+    {
+      "titolo": "Le professioni ICT: profili professionali (UNI 11621)",
+      "ente": "AgID",
+      "url": "https://www.agid.gov.it/sites/default/files/repository_files/professioni-ict.pdf"
+    },
+    {
+      "titolo": "Istituti Tecnologici Superiori (ITS Academy)",
+      "ente": "Regione Friuli Venezia Giulia",
+      "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/istruzione-ricerca/studiare/FOGLIA18/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Hackerpunk",
+      "descrizione": "Tecniche di ethical hacking spiegate da un pentester.",
+      "url": "https://www.youtube.com/channel/UCiAAq1h_ehRaw3gi09zlRoQ",
+      "nota": "L'autore vende anche un ebook."
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Hacklog",
+      "descrizione": "Serie su sicurezza informatica ed ethical hacking.",
+      "url": "https://www.youtube.com/@hacklog"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Collegio ICM del Politecnico di Torino",
+      "descrizione": "I corsi di ingegneria informatica, data science e cybersecurity raccontati dall'università.",
+      "url": "https://www.youtube.com/channel/UCdBV46wLdXYtbOdrJy3Je3Q"
+    }
+  ]
+}

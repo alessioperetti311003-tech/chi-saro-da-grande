@@ -154,5 +154,19 @@
       "ente": "Camera di Commercio di Salerno",
       "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "video",
+      "titolo": "Operatore di impianti termoidraulici",
+      "descrizione": "Un centro di formazione professionale racconta il percorso dopo la terza media per diventare idraulico.",
+      "url": "https://www.youtube.com/watch?v=DeD7Dj3cHTI"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "GT Il giornale del termoidraulico",
+      "descrizione": "La rivista del settore: impianti, novità e reportage su come si installa.",
+      "url": "https://www.youtube.com/channel/UC-LpK5OcjLBdgM8IBCPDsFQ"
+    }
   ]
 }

@@ -30,6 +30,14 @@ export type Fase = "medie" | "superiori" | "formazione" | "lavoro";
 export type Tappa = { fase: Fase; titolo: string; testo: string; azioni: string[] };
 export type CambioStrada = { riparteDa: Fase; testo: string; azioni: string[] };
 export type Fonte = { titolo: string; ente: string; url: string };
+// Link per andare oltre la scheda: canali, video, podcast e siti. Solo link, niente contenuti incorporati.
+export type Approfondimento = {
+  tipo: "canale" | "video" | "podcast" | "sito";
+  titolo: string;
+  descrizione: string;
+  url: string;
+  nota?: string; // per esempio: l'autore vende anche corsi
+};
 
 export type Scheda = {
   slug: string;
@@ -49,6 +57,8 @@ export type Scheda = {
   prospettive: string;
   carriereVicine: string[];
   fonti: Fonte[];
+  approfondimenti: Approfondimento[];
+  grazieA?: string[]; // nomi o nickname di chi ha proposto modifiche approvate
 };
 
 export const SETTORI = settoriJson as Settore[];

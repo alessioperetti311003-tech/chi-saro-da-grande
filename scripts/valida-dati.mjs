@@ -13,6 +13,7 @@ const FORMAZIONI = ["qualifica", "diploma", "its", "laurea", "laurea-magistrale"
 const ETICHETTE = ["senza-laurea", "in-proprio", "digitale", "green", "concorso", "albo"];
 const FASI = ["medie", "superiori", "formazione", "lavoro"];
 const PAROLE_VIETATE = [/test psicologic/i, /attitudinal/i, /diagnos/i, /verdett/i];
+const TIPI_APPROFONDIMENTO = ["canale", "video", "podcast", "sito"];
 
 const errori = [];
 const errore = (dove, msg) => errori.push(`${dove}: ${msg}`);
@@ -71,6 +72,23 @@ for (const slug of fileSchede) {
       errore(dove, `la regola ${i + 1} non cita una fonte esistente`);
   });
   for (const v of s.carriereVicine ?? []) if (!slugCarriere.has(v)) errore(dove, `carriera vicina sconosciuta: ${v}`);
+
+  // Approfondimenti: link esterni per andare oltre la scheda. Almeno due, solo https, niente doppioni.
+  const app = s.approfondimenti;
+  if (!Array.isArray(app) || app.length < 2) errore(dove, "approfondimenti deve avere almeno 2 link");
+  const visti = new Set();
+  (app ?? []).forEach((a, i) => {
+    const n = `approfondimento ${i + 1}`;
+    if (!TIPI_APPROFONDIMENTO.includes(a.tipo)) errore(dove, `${n}: tipo sconosciuto (${a.tipo})`);
+    if (!a.titolo || !a.descrizione) errore(dove, `${n}: servono titolo e descrizione`);
+    if (a.descrizione && a.descrizione.length > 140) errore(dove, `${n}: descrizione più lunga di 140 caratteri`);
+    if (!/^https:\/\//.test(a.url ?? "")) errore(dove, `${n}: indirizzo non https`);
+    if (visti.has(a.url)) errore(dove, `${n}: link ripetuto`);
+    visti.add(a.url);
+    if (a.nota !== undefined && typeof a.nota !== "string") errore(dove, `${n}: la nota deve essere un testo`);
+  });
+  if (s.grazieA !== undefined && (!Array.isArray(s.grazieA) || s.grazieA.some((g) => typeof g !== "string" || !g.trim() || g.length > 40)))
+    errore(dove, "grazieA deve essere una lista di nomi di al massimo 40 caratteri");
 
   // Il percorso segue la situazione, non l'età: una tappa per fase, in quest'ordine.
   const fasi = (s.percorso ?? []).map((t) => t.fase);

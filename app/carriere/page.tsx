@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Catalogo } from "@/components/catalogo";
+import { Pulsante } from "@/components/ui";
 import { CARRIERE, SETTORI } from "@/lib/carriere";
 
 export const metadata: Metadata = {
@@ -28,6 +29,13 @@ export default function PaginaCarriere() {
           </p>
           <div className="mt-8">
             <Catalogo carriere={voci} settori={SETTORI} />
+          </div>
+          <div className="mt-10 flex flex-col gap-4 rounded-md border-2 border-dashed border-ink-muted p-6 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <h2 className="text-[20px] font-extrabold leading-[26px]">Manca un lavoro, o una scheda ti serve completa?</h2>
+              <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">Dillo a noi: le carriere e le schede più richieste arrivano per prime.</p>
+            </div>
+            <Pulsante href="/contribuisci?tipo=nuova-carriera#modulo" variante="secondario">Proponi una carriera</Pulsante>
           </div>
         </div>
       </main>

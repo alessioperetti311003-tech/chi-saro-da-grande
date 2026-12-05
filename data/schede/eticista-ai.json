@@ -155,5 +155,25 @@
       "ente": "EUR-Lex",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "video",
+      "titolo": "Paolo Benanti: che cos'è un algoritmo",
+      "descrizione": "Un esperto di etica delle tecnologie spiega dove il machine learning incontra l'etica.",
+      "url": "https://www.youtube.com/watch?v=ksGF2Uf3Y0A"
+    },
+    {
+      "tipo": "video",
+      "titolo": "Algoretica, conversazione sull'etica degli algoritmi",
+      "descrizione": "Paolo Benanti in dialogo al festivalfilosofia.",
+      "url": "https://www.youtube.com/watch?v=eUOnmzF7o3c"
+    },
+    {
+      "tipo": "podcast",
+      "titolo": "Algoritmi, il podcast di Datapizza",
+      "descrizione": "Notizie e discussioni su tecnologia, dati e intelligenza artificiale.",
+      "url": "https://www.youtube.com/playlist?list=PL7x1PPPyq2gnjQebV-tVhELmSQarVw6PU"
+    }
   ]
 }

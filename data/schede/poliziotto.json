@@ -1,0 +1,169 @@
+{
+  "slug": "poliziotto",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Si entra con un concorso pubblico da allievo agente. Servono il diploma e i requisiti di età del bando, poi un corso di formazione.",
+  "cosaFa": "Il poliziotto previene e contrasta i reati e aiuta le persone in difficoltà. Pattuglia le strade, interviene sulle chiamate di emergenza, raccoglie denunce, fa indagini, controlla il traffico, protegge eventi e persone. Il lavoro cambia molto a seconda del reparto: strada, investigazioni, scientifica, polizia postale, stradale, di frontiera.",
+  "giornataTipo": "Si lavora a turni, anche di notte e nei festivi. Un turno di volante comincia con il briefing, poi il giro di controllo e le chiamate dalla centrale: una lite, un incidente, un furto. Al rientro si scrivono le relazioni. In un ufficio investigativo invece si analizzano documenti, telefoni e testimonianze.",
+  "doveLavora": [
+    "Questure e commissariati",
+    "Polizia stradale e ferroviaria",
+    "Polizia postale e delle comunicazioni",
+    "Polizia scientifica",
+    "Reparti speciali e di frontiera"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto e procedura penale di base",
+      "Tecniche operative e di sicurezza",
+      "Primo soccorso",
+      "Redazione di atti e verbali",
+      "Strumenti informatici"
+    ],
+    "trasversali": [
+      "Sangue freddo",
+      "Senso della giustizia",
+      "Lavoro in squadra",
+      "Rispetto delle regole",
+      "Capacità di mediare"
+    ]
+  },
+  "valori": [
+    "Proteggere le persone",
+    "Servizio allo Stato",
+    "Lavoro dinamico",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Agente",
+      "testo": "Il ruolo di ingresso, dopo il concorso e il corso di formazione."
+    },
+    {
+      "nome": "Vice ispettore",
+      "testo": "Un concorso diverso, con compiti di coordinamento e di indagine."
+    },
+    {
+      "nome": "Commissario",
+      "testo": "Il ruolo direttivo, a cui si accede con la laurea magistrale e un concorso specifico."
+    },
+    {
+      "nome": "Ruoli tecnici",
+      "testo": "Informatici, medici, psicologi, ingegneri, tecnici di laboratorio: specialisti al servizio della Polizia."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per il concorso da agente serve un diploma di scuola superiore che permette di iscriversi all'università. Qualsiasi indirizzo va bene.",
+      "azioni": [
+        "Scegli una scuola dove riesci a diplomarti con serenità",
+        "Fai sport con continuità: le prove fisiche ci sono",
+        "Informati sulle diverse specialità della Polizia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diplomati e mantieni una condotta corretta: i requisiti morali e di condotta contano davvero. Inizia a seguire i bandi.",
+      "azioni": [
+        "Allena resistenza e forma fisica",
+        "Studia educazione civica e Costituzione",
+        "Segui le pagine ufficiali dei concorsi della Polizia di Stato"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Partecipi al concorso: di solito una prova scritta, prove di efficienza fisica e accertamenti di idoneità. Se vinci, frequenti il corso da allievo agente.",
+      "azioni": [
+        "Preparati sulle materie della prova scritta",
+        "Controlla bene i limiti di età e le scadenze del bando",
+        "Valuta anche altri corpi, come Carabinieri, Guardia di Finanza o Polizia locale"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Dopo il corso presti giuramento e vieni assegnato a un reparto. Con l'esperienza e altri concorsi interni puoi specializzarti e crescere.",
+      "azioni": [
+        "Chiedi di conoscere le specialità che ti interessano",
+        "Partecipa ai concorsi interni per crescere di ruolo",
+        "Continua a formarti, per esempio in informatica o lingue"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Il concorso da agente ha un limite di età preciso. Se lo hai superato, guarda i ruoli tecnici, che per alcune figure non hanno limiti, oppure altri corpi e la Polizia locale, che hanno bandi propri.",
+    "azioni": [
+      "Leggi con attenzione i requisiti di età di ogni bando",
+      "Valuta i ruoli tecnici se hai una laurea o competenze specifiche",
+      "Guarda i concorsi della Polizia locale del tuo comune"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Diploma",
+      "cosa": "È il titolo di studio richiesto per il concorso da agente."
+    },
+    {
+      "quando": "Uscita del bando",
+      "cosa": "Controlla requisiti, scadenze e materie della prova."
+    },
+    {
+      "quando": "Corso di formazione",
+      "cosa": "Dopo il concorso, il corso da allievo agente e l'assegnazione a un reparto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per il concorso da allievo agente bisogna aver compiuto 18 anni e non aver compiuto 26 anni alla scadenza del bando. Il limite si alza fino a 3 anni in base al servizio militare effettivamente prestato.",
+      "fonte": 1
+    },
+    {
+      "testo": "Serve un diploma di istruzione secondaria di secondo grado che permetta l'iscrizione all'università.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per l'accesso ai ruoli tecnici non ci sono limiti di età.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Diploma di scuola superiore, poi il concorso e il corso da allievo agente.",
+  "prospettive": "La Polizia di Stato bandisce concorsi con regolarità. Una volta dentro, si cresce con concorsi interni e ci si può specializzare in molti reparti, compresi quelli legati al digitale.",
+  "carriereVicine": [
+    "carabiniere",
+    "polizia-locale",
+    "finanziere",
+    "vigile-del-fuoco",
+    "esperto-scienze-forensi",
+    "criminologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Requisiti per il concorso da allievo agente",
+      "ente": "Polizia di Stato",
+      "url": "https://poliziadistato.it/articolo/pdf/1123"
+    },
+    {
+      "titolo": "Requisiti di accesso ai ruoli ordinari e tecnici",
+      "ente": "Polizia di Stato",
+      "url": "https://poliziadistato.it/articolo/pdf/1190"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Polizia di Stato",
+      "descrizione": "Il canale ufficiale: operazioni, iniziative e cerimonie.",
+      "url": "https://www.youtube.com/@poliziadistato"
+    },
+    {
+      "tipo": "sito",
+      "titolo": "Concorsi online della Polizia di Stato",
+      "descrizione": "Il portale ufficiale per candidarsi ai concorsi.",
+      "url": "https://concorsionline.poliziadistato.it"
+    }
+  ]
+}

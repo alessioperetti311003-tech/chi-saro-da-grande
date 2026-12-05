@@ -47,7 +47,7 @@
       "albo"
     ],
     "inBreve": "Assiste i pazienti ogni giorno: somministra le terapie, controlla come stanno e lavora in squadra con i medici.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "odontoiatra",
@@ -91,7 +91,7 @@
       "albo"
     ],
     "inBreve": "Aiuta le persone a recuperare il movimento dopo un infortunio, un intervento o una malattia.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "psicologo",
@@ -107,7 +107,7 @@
       "albo"
     ],
     "inBreve": "Ascolta e sostiene le persone nei momenti difficili, nella scuola, nel lavoro e nella vita privata.",
-    "scheda": false,
+    "scheda": true,
     "specializzazioni": [
       "Psicologia clinica",
       "Psicologia del lavoro e delle organizzazioni",
@@ -314,7 +314,7 @@
       "in-proprio"
     ],
     "inBreve": "Taglia, colora e acconcia i capelli, ascoltando il cliente e proponendo uno stile.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "biologo",
@@ -596,7 +596,7 @@
       "digitale"
     ],
     "inBreve": "Costruisce modelli statistici e di machine learning per prevedere comportamenti e risultati.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "ingegnere-machine-learning",
@@ -649,7 +649,7 @@
       "digitale"
     ],
     "inBreve": "Protegge reti, dati e sistemi dagli attacchi informatici e indaga quando qualcosa va storto.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "cloud-engineer",
@@ -804,7 +804,7 @@
       "albo"
     ],
     "inBreve": "Progetta macchine, motori e impianti, dal disegno alla prova sul campo.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "ingegnere-civile",
@@ -1598,7 +1598,7 @@
       "senza-laurea"
     ],
     "inBreve": "Prepara i piatti di un ristorante, organizza la cucina e inventa nuove ricette.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "pasticcere",
@@ -1800,7 +1800,7 @@
       "in-proprio"
     ],
     "inBreve": "Segue conti, tasse e bilanci di aziende e persone e le consiglia nelle scelte economiche.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "consulente-lavoro",
@@ -2025,7 +2025,7 @@
     "tipo": "consolidata",
     "etichette": [],
     "inBreve": "Si occupa delle persone in azienda: selezione, formazione, paghe, welfare, clima e organizzazione.",
-    "scheda": false,
+    "scheda": true,
     "specializzazioni": [
       "Ricerca e selezione",
       "Formazione e sviluppo",
@@ -2181,7 +2181,7 @@
       "senza-laurea"
     ],
     "inBreve": "Crea video, post e contenuti per un pubblico online, spesso lavorando con i marchi.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "digital-marketing",
@@ -2258,7 +2258,7 @@
       "albo"
     ],
     "inBreve": "Cerca notizie, verifica i fatti e li racconta su giornali, TV, radio e online.",
-    "scheda": false,
+    "scheda": true,
     "specializzazioni": [
       "Cronaca",
       "Sport",
@@ -2389,7 +2389,7 @@
       "in-proprio"
     ],
     "inBreve": "Crea loghi, impaginati, manifesti e immagini per comunicare un messaggio.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "fashion-designer",
@@ -2827,7 +2827,7 @@
       "albo"
     ],
     "inBreve": "Difende e consiglia persone e aziende nelle questioni legali, in tribunale e fuori.",
-    "scheda": false,
+    "scheda": true,
     "specializzazioni": [
       "Diritto penale",
       "Diritto civile e di famiglia",
@@ -2971,7 +2971,7 @@
       "concorso"
     ],
     "inBreve": "Insegna una materia a scuola, prepara lezioni e segue la crescita di ogni studente.",
-    "scheda": false,
+    "scheda": true,
     "specializzazioni": [
       "Materie letterarie",
       "Matematica e scienze",
@@ -2995,7 +2995,7 @@
       "concorso"
     ],
     "inBreve": "Insegna ai bambini della primaria a leggere, scrivere, contare e stare insieme.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "educatore-infanzia",
@@ -3174,7 +3174,7 @@
       "concorso"
     ],
     "inBreve": "Previene e contrasta i reati, aiuta i cittadini e garantisce la sicurezza pubblica.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "carabiniere",
@@ -3710,7 +3710,7 @@
     "tipo": "consolidata",
     "etichette": [],
     "inBreve": "Si allena ogni giorno per competere ad alto livello nella propria disciplina.",
-    "scheda": false
+    "scheda": true
   },
   {
     "slug": "preparatore-atletico",

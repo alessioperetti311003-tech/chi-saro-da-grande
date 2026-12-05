@@ -178,5 +178,25 @@
       "ente": "Regione Emilia-Romagna",
       "url": "https://salute.regione.emilia-romagna.it/normativa-e-documentazione/materiale-informativo/archivio/manuali/corso-di-formazione-specifica-in-medicina-generale-guida-per-lo-studente"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Alberto Molteni MD",
+      "descrizione": "Un medico chirurgo risponde alle domande di studenti e colleghi sul percorso in medicina.",
+      "url": "https://www.youtube.com/channel/UCjDRyypIMi9UsKhOWBAWgGg"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Arianna Doro",
+      "descrizione": "La vita dopo la laurea in medicina: specializzazione, primi lavori, scelte.",
+      "url": "https://www.youtube.com/channel/UCSTkbpxmehCqVGfQVqvzA8Q"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "H3 Medicine",
+      "descrizione": "Medicina spiegata in modo chiaro da un medico, con le fonti citate.",
+      "url": "https://www.youtube.com/channel/UCC5joA-v7bFYutvjLCd5G-w"
+    }
   ]
 }

@@ -1,0 +1,179 @@
+{
+  "slug": "psicologo",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve la laurea magistrale in Psicologia, che oggi è abilitante: la prova finale comprende una prova pratica. Con la laurea puoi iscriverti all'Albo degli psicologi.",
+  "cosaFa": "Lo psicologo studia come pensiamo, cosa proviamo e come ci comportiamo, e usa queste conoscenze per aiutare persone, gruppi e organizzazioni. Fa colloqui e valutazioni, accompagna percorsi di sostegno, progetta interventi di prevenzione nelle scuole e lavora sul benessere nelle aziende. Non prescrive farmaci: quello è compito del medico.",
+  "giornataTipo": "Dipende molto dall'ambito. In uno studio la giornata è fatta di colloqui di circa un'ora, con pause per scrivere note e preparare l'incontro successivo. In azienda si progettano selezioni, formazione e indagini sul clima. A scuola si incontrano studenti, insegnanti e famiglie. In tutti i casi si ascolta molto e si scrive molto.",
+  "doveLavora": [
+    "Studi privati, da solo o con altri professionisti",
+    "Servizi sanitari pubblici e strutture convenzionate",
+    "Scuole e servizi educativi",
+    "Aziende e società di consulenza, nelle risorse umane",
+    "Cooperative, comunità e terzo settore",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di colloquio",
+      "Strumenti di valutazione psicologica",
+      "Metodi di ricerca e statistica",
+      "Codice deontologico",
+      "Psicologia dello sviluppo e del lavoro"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Empatia senza perdere lucidità",
+      "Riservatezza",
+      "Scrittura chiara",
+      "Reggere le emozioni degli altri"
+    ]
+  },
+  "valori": [
+    "Aiutare le persone a stare meglio",
+    "Capire come funziona la mente",
+    "Relazioni profonde",
+    "Studiare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Psicologia clinica",
+      "testo": "Il lavoro con il disagio psicologico: valutazione, sostegno e prevenzione. Chi sceglie la psicoterapia continua a formarsi dopo l'abilitazione."
+    },
+    {
+      "nome": "Lavoro e organizzazioni",
+      "testo": "Selezione, formazione, benessere e clima nelle aziende. È la strada che incontra le risorse umane."
+    },
+    {
+      "nome": "Scuola e sviluppo",
+      "testo": "Sportelli d'ascolto, orientamento, difficoltà di apprendimento, lavoro con famiglie e insegnanti."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Esperimenti, dati e pubblicazioni, in università o in centri di ricerca, spesso dopo un dottorato."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Non serve una scuola precisa per diventare psicologo. Scegli una superiore dove studi volentieri: dopo ti aspettano cinque anni di università.",
+      "azioni": [
+        "Valuta il liceo delle scienze umane, dove la psicologia la incontri già",
+        "Se ti interessa un'altra scuola va bene lo stesso: all'università si parte da zero",
+        "Ascolta qualche divulgatore serio di psicologia per capire se ti appassiona"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Allena lettura, scrittura e un po' di matematica: a Psicologia si studiano anche statistica e metodi di ricerca.",
+      "azioni": [
+        "Non trascurare la matematica: statistica è un esame vero",
+        "Fai volontariato con bambini, anziani o persone fragili",
+        "Vai agli open day dei corsi di Psicologia e chiedi come funziona l'accesso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Fai la laurea triennale in Scienze e tecniche psicologiche e poi la magistrale in Psicologia. Il tirocinio pratico valutativo è dentro i due corsi.",
+      "azioni": [
+        "Scegli la magistrale in base all'ambito che ti attira: clinica, lavoro, sviluppo, neuropsicologia",
+        "Prendi sul serio il tirocinio: è lì che capisci quale lavoro vuoi fare",
+        "Cerca esperienze di ricerca con i docenti se pensi al dottorato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Dopo la laurea abilitante",
+      "testo": "Ti iscrivi all'Albo e scegli dove lavorare. I primi anni sono spesso fatti di più collaborazioni insieme e di formazione continua.",
+      "azioni": [
+        "Chiedi l'iscrizione all'Albo dell'Ordine della tua regione",
+        "Valuta se specializzarti, per esempio in psicoterapia",
+        "Costruisci una rete di colleghi con cui confrontarti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ci si arriva anche da altri studi o dopo anni di lavoro. Si riparte dalla triennale in Scienze e tecniche psicologiche, o dalla magistrale se la tua laurea dà i requisiti di accesso. L'esperienza che hai già, in azienda o nel sociale, può diventare il tuo ambito.",
+    "azioni": [
+      "Controlla nei bandi delle università quali requisiti chiedono per la magistrale",
+      "Cerca corsi con orari compatibili con il lavoro",
+      "Scegli un ambito che valorizzi quello che sai già fare"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "Iscrizione alla triennale in Scienze e tecniche psicologiche."
+    },
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Decidi l'ambito: clinica, lavoro e organizzazioni, sviluppo, neuropsicologia."
+    },
+    {
+      "quando": "Fine della magistrale",
+      "cosa": "Prova finale abilitante e iscrizione all'Albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Con la legge 8 novembre 2021, n. 163, la laurea magistrale in Psicologia (classe LM-51) abilita alla professione di psicologo: l'esame finale comprende una prova pratica valutativa.",
+      "fonte": 2
+    },
+    {
+      "testo": "La laurea magistrale vale 120 CFU, di cui 20 di tirocinio pratico valutativo e 16 per la prova finale abilitante.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il tirocinio pratico valutativo si divide tra i due corsi: 10 CFU (250 ore) nella triennale e 20 CFU (500 ore) nella magistrale.",
+      "fonte": 3
+    },
+    {
+      "testo": "Dopo la laurea abilitante ci si può iscrivere all'Albo regionale degli psicologi.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "5 anni di università (3 più 2), tirocinio compreso. Chi sceglie la psicoterapia continua a studiare dopo.",
+  "prospettive": "Gli psicologi lavorano in contesti sempre più diversi: scuole, aziende, sport, servizi digitali. All'inizio il lavoro è spesso diviso tra più collaborazioni: conta specializzarsi e costruirsi una rete.",
+  "carriereVicine": [
+    "psicoterapeuta",
+    "pedagogista",
+    "orientatore",
+    "risorse-umane",
+    "assistente-sociale",
+    "educatore-professionale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Regolamento didattico della laurea magistrale in Psicologia (LM-51), coorte 2025/2026",
+      "ente": "Università di Catania",
+      "url": "https://www.unict.it/sites/default/files/files/regolamenti_didattici_25_26/lauree_magistrali/LM%2051%20R_Psicologia.pdf"
+    },
+    {
+      "titolo": "Ordinamento della laurea magistrale in Psicologia (LM-51)",
+      "ente": "Università di Trento",
+      "url": "https://www.unitn.it/sites/default/files/2024-11/Psicologia%20LM51.pdf"
+    },
+    {
+      "titolo": "Il tirocinio pratico valutativo nella laurea abilitante in Psicologia (4 maggio 2026)",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/s/3424/p/it/tpv/presentazione-bertini-tpv-4-maggio-2026.pdf/@@download/file/Presentazione%20Bertini%20TPV%204%20maggio%202026.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Psicologia nell'Angolo",
+      "descrizione": "Uno psicologo clinico approfondisce temi clinici e relazionali con un approccio rigoroso.",
+      "url": "https://www.youtube.com/@Psicoloangolo"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Psicologa Elisa Filippi",
+      "descrizione": "Video di ripasso sui temi della psicologia generale, pensati anche per chi la studia.",
+      "url": "https://www.youtube.com/channel/UCJRVzKpBF3wNBXxw39TF_Mw"
+    }
+  ]
+}

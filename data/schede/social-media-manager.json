@@ -156,5 +156,20 @@
       "ente": "Regione Lombardia (pubblicato da INAPP)",
       "url": "https://www.inapp.gov.it/wp-content/uploads/NORMATIVA/2019/Regionale/20190513_Decreto_n.8453_LO.pdf"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "podcast",
+      "titolo": "Marketers Podcast",
+      "descrizione": "Il podcast di Dario Vignali e Marketers per creativi e professionisti del digitale.",
+      "url": "https://www.youtube.com/playlist?list=PLMmnVEU0odDikJ-b3mgMZ-H3pBvbnE9Gd",
+      "nota": "Marketers vende anche corsi a pagamento."
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Will Media",
+      "descrizione": "Un esempio di informazione pensata per i social e per un pubblico giovane.",
+      "url": "https://www.youtube.com/@willmedia"
+    }
   ]
 }

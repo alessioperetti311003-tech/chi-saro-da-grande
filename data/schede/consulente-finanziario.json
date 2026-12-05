@@ -147,5 +147,20 @@
       "ente": "CONSOB",
       "url": "https://www.consob.it/documents/d/asset-library-1912910/intervento-comporti-relazione-ocf-7-luglio-2026"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Quello che conta",
+      "descrizione": "Il portale pubblico di educazione finanziaria, assicurativa e previdenziale del Comitato Edufin.",
+      "url": "https://www.quellocheconta.gov.it"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Mr. RIP",
+      "descrizione": "Finanza personale e investimenti spiegati da un ex ingegnere di Google.",
+      "url": "https://www.youtube.com/@mr_rip",
+      "nota": "Nei video ci sono link di affiliazione a servizi finanziari."
+    }
   ]
 }

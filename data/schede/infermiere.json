@@ -1,0 +1,194 @@
+{
+  "slug": "infermiere",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve la laurea in Infermieristica, a numero programmato. La prova finale vale come esame di Stato: con la laurea ti iscrivi all'albo e puoi lavorare.",
+  "cosaFa": "L'infermiere è responsabile dell'assistenza alle persone malate o fragili. Somministra le terapie, controlla i parametri, medica le ferite, osserva come cambia la situazione e avvisa il medico quando serve. Spiega ai pazienti e alle famiglie cosa sta succedendo e come prendersi cura di sé a casa. Lavora in squadra con medici, operatori socio-sanitari e altri professionisti.",
+  "giornataTipo": "In reparto si lavora a turni, anche di notte e nei festivi. Il turno inizia con il passaggio di consegne: chi esce racconta a chi entra come stanno i pazienti. Poi giro delle terapie, controlli, medicazioni, emergenze da gestire, documentazione da aggiornare. Si sta molto in piedi e si prendono decisioni rapide.",
+  "doveLavora": [
+    "Ospedali pubblici e privati",
+    "Pronto soccorso ed emergenza territoriale",
+    "Assistenza domiciliare e case di comunità",
+    "Residenze per anziani",
+    "Scuole, aziende e ambulatori",
+    "In libera professione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Assistenza infermieristica di base e avanzata",
+      "Somministrazione dei farmaci",
+      "Gestione delle emergenze",
+      "Prevenzione delle infezioni",
+      "Documentazione clinica"
+    ],
+    "trasversali": [
+      "Calma sotto pressione",
+      "Lavoro in squadra",
+      "Empatia",
+      "Precisione",
+      "Capacità di spiegare in modo semplice"
+    ]
+  },
+  "valori": [
+    "Prendersi cura degli altri",
+    "Essere utile ogni giorno",
+    "Lavoro concreto e vario",
+    "Stabilità e possibilità di lavorare anche all'estero"
+  ],
+  "strade": [
+    {
+      "nome": "Area critica ed emergenza",
+      "testo": "Pronto soccorso, terapia intensiva, ambulanza: ritmi alti e decisioni rapide."
+    },
+    {
+      "nome": "Territorio e famiglia",
+      "testo": "Assistenza a domicilio e nelle case di comunità, vicino alle persone e alle loro famiglie."
+    },
+    {
+      "nome": "Pediatria",
+      "testo": "Esiste anche una laurea specifica in Infermieristica pediatrica, per lavorare con bambini e ragazzi."
+    },
+    {
+      "nome": "Coordinamento e formazione",
+      "testo": "Con master ed esperienza si guida un reparto, si insegna o si fa ricerca."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per Infermieristica serve un diploma di scuola superiore, qualsiasi indirizzo. Conta arrivare con buone basi di biologia e chimica.",
+      "azioni": [
+        "Valuta un liceo o un istituto tecnico con scienze solide",
+        "Se ti incuriosisce il corpo umano, segui quella curiosità",
+        "Chiedi a un infermiere che conosci com'è davvero il suo lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prepara la prova di ammissione: biologia, chimica, fisica, matematica e ragionamento logico. Prova anche a capire se l'ambiente sanitario fa per te.",
+      "azioni": [
+        "Fai volontariato in ospedale, in ambulanza o con persone anziane",
+        "Segui un corso di primo soccorso",
+        "Allenati con le simulazioni della prova di ammissione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Tre anni di università con molte ore di tirocinio nei reparti. La frequenza è obbligatoria e lo studio è intenso.",
+      "azioni": [
+        "Prendi ogni tirocinio come un colloquio di lavoro",
+        "Scopri quali reparti ti fanno sentire al posto giusto",
+        "Cura l'inglese: apre anche il lavoro all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Dopo la laurea",
+      "testo": "Ti iscrivi all'albo e inizi a lavorare, spesso con concorsi pubblici o in strutture private. Con l'esperienza puoi specializzarti.",
+      "azioni": [
+        "Presenta la domanda di iscrizione all'albo subito dopo la laurea",
+        "Valuta un master in area critica, coordinamento o territorio",
+        "Tieni aggiornata la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti iniziano Infermieristica dopo un altro corso di laurea o dopo anni di lavoro, per esempio come operatori socio-sanitari. Si riparte dalla prova di ammissione: le esperienze in ambito sanitario aiutano a reggere i tirocini.",
+    "azioni": [
+      "Controlla il bando della prova di ammissione nella tua università",
+      "Valuta come conciliare frequenza obbligatoria e lavoro",
+      "Chiedi se ci sono esami già sostenuti che possono essere riconosciuti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Ultimo anno di superiori",
+      "cosa": "Iscrizione e preparazione alla prova di ammissione delle professioni sanitarie."
+    },
+    {
+      "quando": "Tirocini",
+      "cosa": "Ogni anno ruoti in reparti diversi: è il momento in cui scopri dove vuoi lavorare."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "La prova finale abilita alla professione; poi l'iscrizione all'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per entrare nei corsi delle professioni sanitarie, come Infermieristica, bisogna superare una prova di ammissione: i posti sono programmati.",
+      "fonte": 4
+    },
+    {
+      "testo": "La laurea in Infermieristica dura 3 anni e vale 180 CFU.",
+      "fonte": 3
+    },
+    {
+      "testo": "La prova finale ha valore di esame di Stato abilitante alla professione.",
+      "fonte": 1
+    },
+    {
+      "testo": "La prova finale si svolge in due sessioni fissate a livello nazionale, di norma tra ottobre e novembre e tra marzo e aprile. Se la prova pratica non va bene, non si discute la tesi.",
+      "fonte": 2
+    },
+    {
+      "testo": "Con la laurea abilitante ci si iscrive all'albo dell'Ordine delle professioni infermieristiche.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "3 anni di laurea, con tirocini in reparto. Poi master e formazione continua per chi vuole specializzarsi.",
+  "prospettive": "Gli infermieri servono in ospedale, sul territorio e a domicilio, e la professione è riconosciuta anche all'estero. Con master ed esperienza si può arrivare al coordinamento, alla formazione e alla ricerca.",
+  "carriereVicine": [
+    "ostetrico",
+    "operatore-socio-sanitario",
+    "fisioterapista",
+    "medico",
+    "tecnico-radiologia",
+    "assistente-sociale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Laurea in Infermieristica: sedute di laurea",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/laurea/Infermieristica-Rimini/sedute-di-laurea"
+    },
+    {
+      "titolo": "Laurea in Infermieristica: prova finale, modalità e scadenze",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/laurea/Infermieristica/prova-finale"
+    },
+    {
+      "titolo": "Regolamento didattico del corso di laurea in Infermieristica, a.a. 2025/2026",
+      "ente": "Università di Milano-Bicocca",
+      "url": "https://elearning.unimib.it/pluginfile.php/1965019/mod_resource/content/1/Regolamento%20Didattico%20Infermieristica%20a.a.2025_2026.pdf"
+    },
+    {
+      "titolo": "Bando di ammissione ai corsi di laurea delle professioni sanitarie, a.a. 2026/2027",
+      "ente": "Università di Parma",
+      "url": "https://www.unipr.it/sites/default/files/2026-08/BANDO%20PROF.SAN_.%202026_rev1.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "video",
+      "titolo": "L'infermiere in ambulanza",
+      "descrizione": "Un infermiere racconta dieci anni di lavoro nell'emergenza fuori dall'ospedale.",
+      "url": "https://www.youtube.com/watch?v=L7yVtEmxwJk"
+    },
+    {
+      "tipo": "video",
+      "titolo": "L'assistenza domiciliare",
+      "descrizione": "Come si lavora da infermiere nelle case delle persone.",
+      "url": "https://www.youtube.com/watch?v=Bfq3TG-KMvc"
+    },
+    {
+      "tipo": "video",
+      "titolo": "La libera professione infermieristica",
+      "descrizione": "Cosa vuol dire lavorare da infermiere in proprio.",
+      "url": "https://www.youtube.com/watch?v=wnw96Y6u3Sw"
+    }
+  ]
+}

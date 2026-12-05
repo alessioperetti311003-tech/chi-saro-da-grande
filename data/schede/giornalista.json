@@ -1,0 +1,185 @@
+{
+  "slug": "giornalista",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non serve una laurea specifica. Per l'Ordine ci sono due strade: pubblicista, dopo due anni di collaborazioni retribuite, o professionista, con praticantato ed esame.",
+  "cosaFa": "Il giornalista cerca notizie, le verifica e le racconta in modo che tutti possano capirle. Fa domande, controlla documenti e dati, intervista persone, scrive articoli, registra servizi, monta video e podcast. Oggi lavora molto anche sui social, dove deve essere veloce senza rinunciare alla verifica.",
+  "giornataTipo": "In redazione la giornata inizia con la riunione: si decidono i temi e chi segue cosa. Poi telefonate, ricerche, un'intervista, magari un'uscita sul posto. Nel pomeriggio si scrive o si monta, con una chiusura da rispettare. Chi lavora in proprio si organizza i tempi ma deve trovare da solo le testate a cui proporre i pezzi.",
+  "doveLavora": [
+    "Quotidiani e periodici, cartacei e online",
+    "Televisioni e radio",
+    "Agenzie di stampa",
+    "Testate native digitali e progetti sui social",
+    "Uffici stampa di aziende ed enti",
+    "In proprio, come collaboratore"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura chiara e veloce",
+      "Verifica delle fonti",
+      "Intervista",
+      "Video, audio e social",
+      "Analisi dei dati"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Spirito critico",
+      "Resistenza alla pressione",
+      "Rete di contatti",
+      "Etica"
+    ]
+  },
+  "valori": [
+    "Raccontare la verità",
+    "Curiosità",
+    "Varietà",
+    "Avere un impatto sul dibattito pubblico"
+  ],
+  "strade": [
+    {
+      "nome": "Cronaca",
+      "testo": "Fatti del territorio, spesso il primo banco di prova."
+    },
+    {
+      "nome": "Giornalismo digitale e dati",
+      "testo": "Notizie per i social, newsletter, inchieste costruite sui dati."
+    },
+    {
+      "nome": "Esteri",
+      "testo": "Corrispondenze e analisi dal mondo, con lingue straniere solide."
+    },
+    {
+      "nome": "Sport, scienza, cultura",
+      "testo": "Settori specializzati dove conta conoscere bene la materia."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Leggi tanto, anche notizie, e prova a raccontare quello che succede intorno a te.",
+      "azioni": [
+        "Partecipa al giornalino della scuola o crealo",
+        "Scegli una superiore dove scriverai molto",
+        "Segui testate diverse e confronta come raccontano la stessa notizia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Inizia a scrivere davvero: blog, giornale scolastico, radio o podcast. Impara a verificare una notizia prima di condividerla.",
+      "azioni": [
+        "Proponi articoli a una testata locale",
+        "Impara a montare un video e un audio",
+        "Cura le lingue: l'inglese apre molte fonti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Non c'è una laurea obbligatoria: conta cosa sai raccontare. Molti studiano lettere, scienze politiche, comunicazione, economia o materie scientifiche, e intanto collaborano con le testate.",
+      "azioni": [
+        "Scegli una laurea che ti dia contenuti da raccontare",
+        "Collabora con continuità con una testata, con compensi documentati",
+        "Valuta una scuola di giornalismo riconosciuta dall'Ordine"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Primi anni",
+      "testo": "Con due anni di collaborazioni retribuite puoi diventare pubblicista. Per lavorare come professionista serve il praticantato e un esame.",
+      "azioni": [
+        "Conserva articoli e prove dei pagamenti",
+        "Costruisci una specializzazione",
+        "Cura il tuo profilo pubblico con lavori di qualità"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti giornalisti vengono da altri lavori e portano una competenza: medicina, economia, tecnologia, sport. Puoi iniziare collaborando con una testata nel tuo campo.",
+    "azioni": [
+      "Proponi pezzi su ciò che conosci meglio",
+      "Documenta ogni collaborazione retribuita",
+      "Studia le regole dell'Ordine della tua regione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prime collaborazioni",
+      "cosa": "Iniziano a contare dal momento in cui sono continuative e pagate."
+    },
+    {
+      "quando": "Dopo due anni",
+      "cosa": "Domanda di iscrizione all'elenco dei pubblicisti."
+    },
+    {
+      "quando": "Scelta di farne il lavoro principale",
+      "cosa": "Praticantato ed esame per l'elenco dei professionisti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La legge sull'Ordine dei giornalisti distingue tra giornalisti professionisti e pubblicisti.",
+      "fonte": 3
+    },
+    {
+      "testo": "Per l'iscrizione all'elenco dei pubblicisti bisogna dimostrare collaborazioni giornalistiche non occasionali e regolarmente retribuite.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'attività da documentare è di almeno due anni, deve essere continuativa e si calcola a ritroso dalla domanda.",
+      "fonte": 2
+    },
+    {
+      "testo": "Le testate devono essere dirette da iscritti all'Ordine come professionisti o pubblicisti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Variabile: almeno due anni di collaborazioni per diventare pubblicista, spesso insieme a una laurea.",
+  "prospettive": "Il mestiere è cambiato con il digitale: crescono video, podcast, newsletter e giornalismo sui social, mentre i posti fissi in redazione sono pochi. Chi unisce competenza in un tema e capacità digitali ha più strade.",
+  "carriereVicine": [
+    "ufficio-stampa",
+    "copywriter",
+    "content-creator",
+    "podcaster",
+    "divulgatore-scientifico",
+    "social-media-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per ottenere l'iscrizione all'Albo nell'elenco pubblicisti (30 gennaio 2024)",
+      "ente": "Consiglio nazionale dell'Ordine dei giornalisti",
+      "url": "https://odg.it/wp-content/uploads/2024/07/Linee-guida-iscrizione-pubblicisti-30gen2024.pdf"
+    },
+    {
+      "titolo": "Modalità di iscrizione all'elenco dei pubblicisti",
+      "ente": "Ordine dei giornalisti del Veneto",
+      "url": "https://www.ordinegiornalisti.veneto.it/files/pubblicisti-11_4_16.pdf"
+    },
+    {
+      "titolo": "Documento sulla riforma della professione (14 giugno 2023)",
+      "ente": "Consiglio nazionale dell'Ordine dei giornalisti",
+      "url": "https://odg.it/wp-content/uploads/2023/06/DOCUMENTO-CNOG-RIFORMA-def-14giu2023.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Will Media",
+      "descrizione": "Informazione pensata per i giovani e per i social.",
+      "url": "https://www.youtube.com/@willmedia"
+    },
+    {
+      "tipo": "video",
+      "titolo": "Giornalismo e social: le nuove strade dell'informazione",
+      "descrizione": "Will Media e HugoDécrypte su come cambia il giornalismo.",
+      "url": "https://www.youtube.com/watch?v=-8Kqj2h7zIs"
+    },
+    {
+      "tipo": "sito",
+      "titolo": "Ordine dei giornalisti",
+      "descrizione": "Regole per diventare pubblicista o professionista.",
+      "url": "https://odg.it"
+    }
+  ]
+}

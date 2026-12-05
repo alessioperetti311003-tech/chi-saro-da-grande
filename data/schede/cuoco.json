@@ -1,0 +1,167 @@
+{
+  "slug": "cuoco",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non serve un titolo obbligatorio per lavorare in cucina, ma serve la formazione sull'igiene degli alimenti prevista dalla tua Regione. La scuola alberghiera è la strada più comune.",
+  "cosaFa": "Il cuoco prepara i piatti di un ristorante, di un hotel o di una mensa. Organizza gli ingredienti, segue le ricette o le inventa, controlla cotture e presentazione, rispetta le regole di igiene. In una brigata ognuno ha un ruolo; chi guida la cucina pensa anche al menu, ai costi e ai fornitori.",
+  "giornataTipo": "La mattina si prepara: si pulisce, si taglia, si cucinano le basi. Poi il servizio, con ordini che arrivano uno dopo l'altro e tempi strettissimi. Dopo si pulisce e si prepara il giorno dopo. Si lavora quando gli altri mangiano: sere, fine settimana, festivi.",
+  "doveLavora": [
+    "Ristoranti e trattorie",
+    "Hotel e villaggi turistici",
+    "Mense e ristorazione collettiva",
+    "Navi da crociera",
+    "Catering ed eventi",
+    "In proprio, con un locale tuo"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di cottura",
+      "Organizzazione della cucina",
+      "Igiene e sicurezza alimentare",
+      "Gestione di costi e scorte",
+      "Cucina per allergie e intolleranze"
+    ],
+    "trasversali": [
+      "Resistenza alla fatica",
+      "Lavoro in squadra",
+      "Creatività",
+      "Velocità",
+      "Disciplina"
+    ]
+  },
+  "valori": [
+    "Creare con le mani",
+    "Far stare bene le persone",
+    "Lavoro dinamico",
+    "Possibilità di viaggiare"
+  ],
+  "strade": [
+    {
+      "nome": "Ristorazione",
+      "testo": "Dalla trattoria al ristorante stellato, crescendo nella brigata."
+    },
+    {
+      "nome": "Pasticceria",
+      "testo": "Una specializzazione precisa, con tecniche proprie."
+    },
+    {
+      "nome": "Ristorazione collettiva",
+      "testo": "Mense di scuole, ospedali, aziende: orari più regolari."
+    },
+    {
+      "nome": "Cucina all'estero",
+      "testo": "La cucina italiana è richiesta in tutto il mondo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Le strade più dirette sono l'istituto professionale alberghiero e la formazione professionale regionale.",
+      "azioni": [
+        "Visita gli open day degli istituti alberghieri",
+        "Cucina a casa, anche cose semplici",
+        "Chiedi di vedere una cucina professionale"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impari tecniche, igiene e organizzazione. Gli stage estivi in ristoranti e hotel sono fondamentali.",
+      "azioni": [
+        "Fai stage in cucine diverse",
+        "Impara le basi di un'altra lingua",
+        "Partecipa a concorsi per giovani cuochi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Entri in una brigata e impari sul campo. Molti seguono corsi di alta formazione o ITS Academy sul turismo e l'enogastronomia.",
+      "azioni": [
+        "Scegli bene il primo ristorante: conta cosa ti insegnano",
+        "Valuta un corso di specializzazione",
+        "Lavora una stagione all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Crescere in cucina",
+      "testo": "Da commis a capopartita, poi sous chef e chef. Puoi anche aprire un locale tuo.",
+      "azioni": [
+        "Impara a gestire costi, menu e fornitori",
+        "Specializzati in un tipo di cucina",
+        "Se apri un locale, informati sui requisiti per la somministrazione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti entrano in cucina da adulti, dopo altri lavori, con corsi professionali brevi o partendo da aiuto cuoco.",
+    "azioni": [
+      "Cerca corsi riconosciuti dalla tua Regione",
+      "Fai la formazione obbligatoria sull'igiene alimentare",
+      "Inizia come aiuto cuoco per imparare"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Istituto alberghiero o formazione professionale regionale."
+    },
+    {
+      "quando": "Primi stage",
+      "cosa": "Ti fanno capire se reggi i ritmi della cucina."
+    },
+    {
+      "quando": "Primo ristorante",
+      "cosa": "Il posto dove impari conta più del titolo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Regolamento (CE) n. 852/2004 sull'igiene degli alimenti chiede che chi manipola gli alimenti sia controllato o formato in materia di igiene.",
+      "fonte": 2
+    },
+    {
+      "testo": "Ogni Regione stabilisce come si svolge la formazione degli alimentaristi: in Toscana, per esempio, la disciplina una delibera della Giunta regionale.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola o formazione professionale, poi anni di esperienza in cucina.",
+  "prospettive": "Ristoranti e hotel cercano spesso personale di cucina, anche all'estero. I ritmi sono duri, ma chi cresce bene può guidare una cucina o aprire un'attività propria.",
+  "carriereVicine": [
+    "pasticcere",
+    "pizzaiolo",
+    "sommelier",
+    "tecnologo-alimentare",
+    "hotel-manager",
+    "addetto-sala"
+  ],
+  "fonti": [
+    {
+      "titolo": "La formazione degli alimentaristi in Regione Toscana",
+      "ente": "Regione Toscana",
+      "url": "https://www.regione.toscana.it/documents/10180/70181/indirizzidelibera559-2008/6d574833-fc8b-481c-a344-0abe70eee2a2"
+    },
+    {
+      "titolo": "Linee guida per la formazione igienico-sanitaria degli addetti del settore alimentare",
+      "ente": "Regione Autonoma Valle d'Aosta",
+      "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=112927"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Chef Max Mariola",
+      "descrizione": "Ricette e tecniche da chef spiegate in modo semplice.",
+      "url": "https://www.youtube.com/channel/UCgkw_MMOy6k1wGN9VM3kKOA",
+      "nota": "Vende anche un'academy di cucina a pagamento."
+    },
+    {
+      "tipo": "video",
+      "titolo": "ALMA, vent'anni di scuola di cucina",
+      "descrizione": "La Scuola internazionale di cucina italiana racconta come forma i cuochi.",
+      "url": "https://www.youtube.com/watch?v=-YVnF4g-gcs"
+    }
+  ]
+}

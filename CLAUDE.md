@@ -15,6 +15,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori.
 - Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento è un «percorso di consapevolezza» o «profilo di orientamento».
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
+- Le proposte di modifica degli utenti arrivano come issue in un repository privato e vanno online solo dopo la revisione: procedura in `docs/PROPOSTE.md`. Mai token o chiavi nel codice.
 
 ## Stile
 

@@ -151,5 +151,20 @@
       "ente": "Regione Friuli Venezia Giulia",
       "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/istruzione-ricerca/studiare/FOGLIA18/"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Edoardo Midali",
+      "descrizione": "Corsi gratuiti di programmazione e riflessioni su come cambia il lavoro da sviluppatore.",
+      "url": "https://www.youtube.com/@EdoardoMidali",
+      "nota": "L'autore vende anche corsi a pagamento."
+    },
+    {
+      "tipo": "video",
+      "titolo": "Corso HTML completo e gratuito",
+      "descrizione": "Dalle basi dell'HTML alla prima pagina web, partendo da zero.",
+      "url": "https://www.youtube.com/watch?v=JRJNvxoh844"
+    }
   ]
 }

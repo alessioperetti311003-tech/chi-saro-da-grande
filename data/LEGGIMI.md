@@ -34,12 +34,14 @@ Una nuova voce entra nel catalogo solo se vale almeno una di queste cose: i raga
 
 ## Una scheda completa (`schede/<slug>.json`)
 
-`accesso`, `cosaFa`, `giornataTipo`, `doveLavora`, `competenze` (tecniche e trasversali), `valori`, `strade`, `percorso`, `cambioStrada`, `momentiDecisivi`, `regole`, `durataFormazione`, `prospettive`, `carriereVicine`, `fonti`, `verificatoIl`.
+`accesso`, `cosaFa`, `giornataTipo`, `doveLavora`, `competenze` (tecniche e trasversali), `valori`, `strade`, `percorso`, `cambioStrada`, `momentiDecisivi`, `regole`, `durataFormazione`, `prospettive`, `carriereVicine`, `fonti`, `approfondimenti`, `verificatoIl` e, se serve, `grazieA`.
 
 - `percorso` segue la situazione di chi legge, non l'età: una tappa per fase, in quest'ordine: `medie`, `superiori`, `formazione` (dopo il diploma: università, ITS, corsi, primi anni di apprendistato), `lavoro` (dopo gli studi). Nei testi non si scrivono età: chi è fuori corso o riparte deve potersi riconoscere.
 - `cambioStrada` è per chi riparte da un altro percorso, a qualsiasi età: `riparteDa` (la fase da cui ricominciare), `testo` e `azioni`. Tono concreto, mai «hai sbagliato».
 - Ogni voce di `regole` cita una fonte con il suo numero nell'elenco `fonti` (si parte da 1).
 - `verificatoIl` è la data in cui hai controllato le fonti, nel formato `AAAA-MM-GG`.
+- `approfondimenti` sono almeno 2 link per andare oltre la scheda: `tipo` (`canale`, `video`, `podcast`, `sito`), `titolo`, `descrizione` (al massimo 140 caratteri), `url` e, se serve, `nota`. Solo link, mai contenuti incorporati nella pagina. Contenuti gratuiti da guardare e adatti a ragazzi; se l'autore vende corsi o usa link di affiliazione, lo scriviamo nella `nota`.
+- `grazieA` è facoltativo: i nomi o nickname di chi ha proposto modifiche approvate e ha chiesto di comparire (vedi `docs/PROPOSTE.md`).
 
 ## Regole per scrivere
 

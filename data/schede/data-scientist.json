@@ -1,0 +1,165 @@
+{
+  "slug": "data-scientist",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non c'è un albo: di solito si arriva con una laurea magistrale in data science, statistica, informatica, ingegneria o fisica, e con progetti concreti.",
+  "cosaFa": "Il data scientist usa i dati per rispondere a domande concrete: quali clienti rischiano di andarsene, quanto venderemo il prossimo mese, quale farmaco funziona meglio. Raccoglie e pulisce i dati, costruisce modelli statistici e di machine learning, verifica se sono affidabili e spiega i risultati a chi deve decidere.",
+  "giornataTipo": "Molto tempo al computer a esplorare dati, scrivere codice e provare modelli. Poi riunioni con colleghi di altre aree per capire il problema e per presentare i risultati. Una parte importante è capire quando un modello non è abbastanza affidabile.",
+  "doveLavora": [
+    "Aziende tecnologiche e startup",
+    "Banche, assicurazioni e consulenza",
+    "Industria, energia, sanità",
+    "Pubblica amministrazione",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Statistica e probabilità",
+      "Python o R",
+      "Machine learning",
+      "Database e SQL",
+      "Visualizzazione dei dati"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Rigore",
+      "Spiegare i numeri in modo semplice",
+      "Senso critico",
+      "Etica nell'uso dei dati"
+    ]
+  },
+  "valori": [
+    "Risolvere problemi con i dati",
+    "Imparare sempre",
+    "Impatto sulle decisioni",
+    "Lavoro richiesto e flessibile"
+  ],
+  "strade": [
+    {
+      "nome": "Analisi e previsione",
+      "testo": "Modelli per prevedere vendite, rischi, consumi."
+    },
+    {
+      "nome": "Machine learning in produzione",
+      "testo": "Portare i modelli nei prodotti, vicino all'ingegneria."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Nuovi metodi, in università o nei laboratori delle aziende."
+    },
+    {
+      "nome": "Dati per il bene pubblico",
+      "testo": "Sanità, ambiente, pubblica amministrazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se ti piacciono matematica e problemi da risolvere, sei sulla strada giusta.",
+      "azioni": [
+        "Valuta un liceo scientifico o un istituto tecnico informatico",
+        "Prova a raccogliere dati su qualcosa che ti interessa e a farne un grafico",
+        "Partecipa a giochi matematici"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Rafforza la matematica e inizia a programmare. Statistica e probabilità saranno il tuo pane.",
+      "azioni": [
+        "Impara le basi di Python",
+        "Partecipa a olimpiadi di matematica o informatica",
+        "Prova piccoli progetti con dati pubblici"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Una triennale in statistica, matematica, informatica, ingegneria o fisica, poi spesso una magistrale in data science.",
+      "azioni": [
+        "Scegli una triennale con molta matematica",
+        "Pubblica i tuoi progetti online",
+        "Partecipa a competizioni di data science"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Primo lavoro",
+      "testo": "Si parte spesso come junior o come data analyst, poi si cresce verso ruoli più complessi.",
+      "azioni": [
+        "Scegli un settore che ti appassiona",
+        "Impara a portare i modelli in produzione",
+        "Aggiornati su AI e regole sull'uso dei dati"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si arriva alla data science anche da economia, biologia, psicologia o ingegneria, portando la conoscenza del proprio settore. Servono basi solide di statistica e programmazione.",
+    "azioni": [
+      "Rafforza statistica e Python con corsi seri",
+      "Valuta una magistrale in data science se hai i requisiti",
+      "Costruisci progetti sui dati del tuo settore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della triennale",
+      "cosa": "Matematica, statistica, informatica o ingegneria danno le basi."
+    },
+    {
+      "quando": "Magistrale",
+      "cosa": "Molti scelgono una laurea magistrale dedicata ai dati."
+    },
+    {
+      "quando": "Primo progetto vero",
+      "cosa": "Un tirocinio o un progetto su dati reali fa la differenza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dal 2021 esiste una classe di laurea magistrale dedicata, LM-Data «Data Science», istituita con il decreto ministeriale 9 febbraio 2021, n. 146.",
+      "fonte": 1
+    },
+    {
+      "testo": "Una laurea magistrale della classe LM-Data dura 2 anni e vale 120 CFU.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Di solito 5 anni di università (3 più 2).",
+  "prospettive": "Ogni settore produce dati e cerca chi sa usarli. Gli strumenti di AI cambiano il lavoro: conta sempre di più saper porre le domande giuste e verificare i risultati.",
+  "carriereVicine": [
+    "data-analyst",
+    "ingegnere-machine-learning",
+    "statistico",
+    "bioinformatico",
+    "consulente-ai",
+    "business-analyst"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto ministeriale 9 febbraio 2021, n. 146: nuove classi di laurea, tra cui LM-Data",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/sites/default/files/2021-04/Decreto%20Ministeriale%20n.146%20del%2009-02-2021.pdf"
+    },
+    {
+      "titolo": "Regolamento didattico della laurea magistrale in Data Science (LM-DATA)",
+      "ente": "Università di Messina",
+      "url": "https://www.unime.it/sites/default/files/2025-08/86%20LM-DATA-Regolamento%20-%20Versione%20dell%271%20Agosto%202025.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Datapizza",
+      "descrizione": "Una community italiana su dati, machine learning e intelligenza artificiale.",
+      "url": "https://www.youtube.com/@datapizza"
+    },
+    {
+      "tipo": "podcast",
+      "titolo": "Algoritmi, il podcast di Datapizza",
+      "descrizione": "Notizie e discussioni su tecnologia, dati e AI.",
+      "url": "https://www.youtube.com/playlist?list=PL7x1PPPyq2gnjQebV-tVhELmSQarVw6PU"
+    }
+  ]
+}

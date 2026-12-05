@@ -1,0 +1,165 @@
+{
+  "slug": "graphic-designer",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non c'è un albo: contano il portfolio e le competenze. Si arriva da istituti d'arte, accademie, ISIA, università di design o corsi professionali.",
+  "cosaFa": "Il graphic designer crea immagini che comunicano: loghi, identità di marca, manifesti, libri, siti, contenuti per i social, packaging. Parte da un problema del cliente, fa ricerche, propone idee, le sviluppa al computer e le prepara per la stampa o per lo schermo.",
+  "giornataTipo": "Una riunione con il cliente per capire cosa vuole, poi ore di lavoro su schizzi e prove al computer. Si presentano le proposte, si ricevono commenti, si corregge. Spesso si lavora su più progetti insieme, con scadenze strette.",
+  "doveLavora": [
+    "Studi di design e agenzie di comunicazione",
+    "In proprio, come freelance",
+    "Uffici marketing di aziende",
+    "Case editrici e redazioni",
+    "Aziende digitali e startup"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tipografia e impaginazione",
+      "Teoria del colore",
+      "Software di grafica vettoriale e raster",
+      "Preparazione per la stampa",
+      "Basi di design per il web"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Ascolto del cliente",
+      "Accettare le critiche",
+      "Organizzazione",
+      "Cura dei dettagli"
+    ]
+  },
+  "valori": [
+    "Creare",
+    "Vedere il proprio lavoro nel mondo",
+    "Libertà",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Identità visiva",
+      "testo": "Loghi e sistemi di marca per aziende ed enti."
+    },
+    {
+      "nome": "Editoria",
+      "testo": "Libri, riviste, impaginazione."
+    },
+    {
+      "nome": "Digitale e social",
+      "testo": "Grafica per siti, app e contenuti social."
+    },
+    {
+      "nome": "Packaging e allestimenti",
+      "testo": "Confezioni, negozi, mostre ed eventi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se disegni, osservi manifesti e copertine e ti chiedi perché funzionano, sei sulla strada giusta.",
+      "azioni": [
+        "Valuta un liceo artistico o un istituto con indirizzo grafico",
+        "Riempi un quaderno di schizzi",
+        "Prova i primi programmi di grafica gratuiti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impara i fondamenti: composizione, colore, tipografia. Inizia a costruire un portfolio.",
+      "azioni": [
+        "Realizza grafiche per eventi della scuola o associazioni",
+        "Impara un software professionale",
+        "Studia il lavoro dei grandi designer"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Accademie, ISIA, corsi di laurea in design o corsi professionali: scegli in base ai lavori degli ex studenti.",
+      "azioni": [
+        "Guarda i portfolio di chi si è diplomato in quella scuola",
+        "Fai stage in studi o agenzie",
+        "Cura un portfolio online"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Primi lavori",
+      "testo": "Si inizia spesso come junior in agenzia o con piccoli clienti da freelance. Poi ci si specializza.",
+      "azioni": [
+        "Scegli un ambito in cui diventare riconoscibile",
+        "Impara a fare preventivi e contratti",
+        "Usa l'AI come strumento, senza perdere la tua idea"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano alla grafica da altri studi o lavori. Un corso serio e un portfolio curato valgono più del titolo.",
+    "azioni": [
+      "Scegli un corso con docenti che lavorano nel settore",
+      "Costruisci un portfolio con progetti reali",
+      "Inizia con piccoli clienti o progetti volontari"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Liceo artistico o istituto con indirizzo grafico danno basi pratiche."
+    },
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "Scelta tra accademia, ISIA, università o corso professionale."
+    },
+    {
+      "quando": "Portfolio",
+      "cosa": "È il tuo biglietto da visita per ogni lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Gli ISIA sono istituti statali dell'alta formazione artistica, dedicati al design.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il diploma accademico di primo livello di un ISIA è equipollente alla laurea triennale in Disegno industriale (L-4); quello di secondo livello alla laurea magistrale in Design (LM-12).",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da 2 a 5 anni, tra scuola superiore, accademia o università e corsi.",
+  "prospettive": "La comunicazione visiva serve a tutti, ma gli strumenti di AI stanno cambiando il lavoro più ripetitivo. Contano idee, strategia e capacità di capire il cliente.",
+  "carriereVicine": [
+    "ux-ui-designer",
+    "illustratore",
+    "motion-designer",
+    "designer",
+    "fotografo",
+    "copywriter"
+  ],
+  "fonti": [
+    {
+      "titolo": "Istituti Superiori per le Industrie Artistiche (ISIA)",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/gli-istituti/istituti-superiori-le-industrie-artistiche-isia"
+    },
+    {
+      "titolo": "Manifesto degli studi 2025/2026",
+      "ente": "ISIA Faenza",
+      "url": "https://www.isiafaenza.it/wp-content/uploads/2026/06/ISIA_Faenza_Manifesto_degli_studi_25_26-NUOVO-1.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Grafigata",
+      "descrizione": "Guide e tutorial per imparare la grafica in modo professionale.",
+      "url": "https://www.youtube.com/channel/UC3OlvNNokmMP0Uv551w_NLA"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Keylight Grafica",
+      "descrizione": "Tutorial di Illustrator, Photoshop e InDesign da un insegnante di laboratorio grafico.",
+      "url": "https://www.youtube.com/c/keylightgrafica"
+    }
+  ]
+}

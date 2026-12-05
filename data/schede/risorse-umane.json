@@ -1,0 +1,167 @@
+{
+  "slug": "risorse-umane",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non c'è un albo per lavorare nelle risorse umane di un'azienda. Di solito si arriva con una laurea in economia, psicologia, giurisprudenza, scienze politiche o materie umanistiche, e con stage nel settore.",
+  "cosaFa": "Chi lavora nelle risorse umane si occupa delle persone in un'organizzazione: le trova e le seleziona, le accoglie, le forma, le aiuta a crescere. Gestisce contratti e buste paga, progetta il welfare aziendale, ascolta il clima interno, lavora con i sindacati. Oggi usa anche dati e strumenti digitali per prendere decisioni.",
+  "giornataTipo": "Un colloquio di selezione la mattina, una riunione con un responsabile che cerca una nuova persona per il suo team, la preparazione di un corso di formazione. Nel pomeriggio può servire risolvere un problema tra colleghi o rivedere i dati sulle uscite dall'azienda.",
+  "doveLavora": [
+    "Uffici del personale di aziende di ogni settore",
+    "Agenzie per il lavoro",
+    "Società di ricerca e selezione",
+    "Società di consulenza e formazione",
+    "Pubblica amministrazione e terzo settore"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di selezione e colloquio",
+      "Diritto del lavoro di base",
+      "Progettazione della formazione",
+      "Strumenti digitali e dati sul personale",
+      "Comunicazione interna"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Riservatezza",
+      "Equilibrio",
+      "Capacità di mediare",
+      "Visione organizzativa"
+    ]
+  },
+  "valori": [
+    "Lavorare con le persone",
+    "Far crescere gli altri",
+    "Equità",
+    "Capire come funzionano le organizzazioni"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca e selezione",
+      "testo": "Trovare le persone giuste, anche come recruiter in agenzia."
+    },
+    {
+      "nome": "Formazione e sviluppo",
+      "testo": "Progettare corsi e percorsi di crescita."
+    },
+    {
+      "nome": "Amministrazione e paghe",
+      "testo": "Contratti, presenze, buste paga, con molta precisione."
+    },
+    {
+      "nome": "HR business partner",
+      "testo": "Affiancare i manager nelle scelte sulle persone, con una visione d'insieme."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se ti piace capire le persone e organizzare, questo campo può fare per te. Non serve una scuola precisa.",
+      "azioni": [
+        "Valuta un liceo delle scienze umane, un liceo o un istituto tecnico economico",
+        "Fai esperienze di gruppo: sport, scout, rappresentanza",
+        "Osserva come si organizza un gruppo che funziona"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Allena comunicazione, scrittura e capacità di lavorare con gli altri. Inizia a capire come funziona il mondo del lavoro.",
+      "azioni": [
+        "Fai il rappresentante di classe o organizza un evento",
+        "Partecipa a progetti di alternanza in azienda",
+        "Leggi come sono fatti gli annunci di lavoro"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Molte lauree portano alle risorse umane. Conta specializzarsi con esami, master o stage dedicati.",
+      "azioni": [
+        "Scegli esami di organizzazione, diritto del lavoro o psicologia del lavoro",
+        "Fai uno stage in un ufficio del personale o in un'agenzia per il lavoro",
+        "Valuta un master in gestione delle risorse umane"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Primo lavoro",
+      "testo": "Si parte spesso come junior in selezione, formazione o amministrazione del personale, poi si sceglie una specializzazione.",
+      "azioni": [
+        "Impara bene una specializzazione prima di cambiarla",
+        "Studia i dati sulle persone, come turnover e clima",
+        "Costruisci una rete con altri professionisti HR"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Le risorse umane accolgono molte persone che arrivano da altri ruoli: vendite, formazione, scuola, psicologia. L'esperienza con le persone è un punto di forza.",
+    "azioni": [
+      "Valuta un master o un corso specialistico",
+      "Proponiti per progetti HR nella tua azienda",
+      "Considera le agenzie per il lavoro come porta d'ingresso"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta dell'università",
+      "cosa": "Economia, psicologia, giurisprudenza o scienze politiche sono le strade più comuni."
+    },
+    {
+      "quando": "Primo stage",
+      "cosa": "Il primo ufficio del personale o la prima agenzia per il lavoro."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Selezione, formazione, amministrazione o HR business partner."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per operare nei servizi per il lavoro, le agenzie devono essere iscritte all'Albo nazionale delle Agenzie per il lavoro presso il Ministero del Lavoro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le agenzie devono possedere i requisiti giuridici e finanziari previsti dall'articolo 5 del decreto legislativo 10 settembre 2003, n. 276.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Di solito 3 o 5 anni di università, spesso con un master.",
+  "prospettive": "Le aziende investono sempre di più su selezione, formazione e benessere delle persone. Le competenze digitali e l'uso dei dati sul personale fanno crescere nuove specializzazioni.",
+  "carriereVicine": [
+    "recruiter",
+    "formatore-aziendale",
+    "consulente-lavoro",
+    "psicologo",
+    "orientatore",
+    "project-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Albo nazionale delle Agenzie per il lavoro",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Fabio Bencivenni HR",
+      "descrizione": "Selezione, colloqui e mercato del lavoro visti da chi lavora nelle risorse umane.",
+      "url": "https://www.youtube.com/c/FabioBencivenni"
+    },
+    {
+      "tipo": "video",
+      "titolo": "Che lavoro fai? La recruiter",
+      "descrizione": "Come si diventa recruiter e come è organizzato il mondo HR.",
+      "url": "https://www.youtube.com/watch?v=oa5jEapDVHE"
+    },
+    {
+      "tipo": "video",
+      "titolo": "Come lavorare nelle risorse umane",
+      "descrizione": "Le diverse specializzazioni HR e cosa studiare per arrivarci.",
+      "url": "https://www.youtube.com/watch?v=M5armlX-OzM",
+      "nota": "L'autore propone anche un corso a pagamento."
+    }
+  ]
+}

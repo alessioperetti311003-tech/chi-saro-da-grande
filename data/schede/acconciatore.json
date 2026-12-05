@@ -1,0 +1,183 @@
+{
+  "slug": "acconciatore",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Per lavorare da solo o aprire un salone serve l'abilitazione professionale, che si ottiene con un esame dopo i percorsi previsti dalla tua Regione.",
+  "cosaFa": "L'acconciatore taglia, colora, tratta e acconcia i capelli. Ascolta cosa vuole il cliente, osserva viso e capelli, propone uno stile e lo realizza. Sceglie prodotti e tecniche, cura l'igiene degli strumenti e spesso gestisce anche appuntamenti, cassa e vendita dei prodotti.",
+  "giornataTipo": "Il salone apre e gli appuntamenti si susseguono: un taglio, un colore che richiede tempi di posa, una piega per un evento. Si sta in piedi tutto il giorno e si parla molto con i clienti. Il sabato è spesso il giorno più pieno.",
+  "doveLavora": [
+    "Saloni di acconciatura e barberie",
+    "In proprio, con un salone tuo",
+    "Teatro, cinema, televisione e moda",
+    "Aziende di prodotti per capelli, come formatore",
+    "Navi da crociera e hotel"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di taglio",
+      "Colorazione e chimica dei prodotti",
+      "Piega e acconciatura",
+      "Igiene e sicurezza",
+      "Gestione del salone"
+    ],
+    "trasversali": [
+      "Senso estetico",
+      "Ascolto del cliente",
+      "Manualità",
+      "Resistenza fisica",
+      "Aggiornamento sulle tendenze"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Far stare bene le persone",
+    "Lavorare con le mani",
+    "Aprire un'attività tua"
+  ],
+  "strade": [
+    {
+      "nome": "Salone",
+      "testo": "Il lavoro più diffuso, da dipendente o da titolare."
+    },
+    {
+      "nome": "Barbiere",
+      "testo": "Taglio maschile e cura della barba, un settore molto vivace."
+    },
+    {
+      "nome": "Moda e spettacolo",
+      "testo": "Backstage di sfilate, set fotografici, teatro e televisione."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Insegnare tecniche per accademie e aziende del settore."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il percorso più diretto è la formazione professionale regionale, con molte ore di laboratorio.",
+      "azioni": [
+        "Visita i centri di formazione professionale con corsi di acconciatura",
+        "Chiedi come funziona l'abilitazione nella tua Regione",
+        "Osserva il lavoro in un salone che conosci"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Durante la formazione",
+      "testo": "Impari taglio, colore e piega in laboratorio e in salone. Le ore di pratica sono quelle che contano di più.",
+      "azioni": [
+        "Fai stage in saloni con stili diversi",
+        "Costruisci un portfolio di foto dei tuoi lavori",
+        "Segui gli aggiornamenti su tecniche e prodotti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo la qualifica",
+      "testo": "Lavori in un salone come dipendente e completi il percorso previsto dalla tua Regione per l'abilitazione.",
+      "azioni": [
+        "Controlla quale percorso ti manca per l'abilitazione",
+        "Specializzati: colore, taglio maschile, acconciature da sposa",
+        "Impara anche la parte di gestione del salone"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Abilitazione e salone",
+      "testo": "Con l'abilitazione puoi lavorare in autonomia e aprire un salone tuo, nel rispetto delle regole del Comune e della Regione.",
+      "azioni": [
+        "Informati sui requisiti dei locali e sulla segnalazione al Comune",
+        "Costruisci una clientela fedele",
+        "Valuta corsi di aggiornamento ogni anno"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può diventare acconciatore anche da adulti, con i corsi di qualificazione regionali per chi non è più nel percorso scolastico, spesso compatibili con il lavoro.",
+    "azioni": [
+      "Cerca i corsi riconosciuti dalla tua Regione",
+      "Chiedi se le esperienze in salone possono contare",
+      "Inizia come assistente per imparare sul campo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Scelta della formazione professionale regionale."
+    },
+    {
+      "quando": "Dopo la qualifica",
+      "cosa": "Esperienza in salone e completamento del percorso di abilitazione."
+    },
+    {
+      "quando": "Esame di abilitazione",
+      "cosa": "Apre al lavoro in autonomia e all'apertura di un salone."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per esercitare l'attività di acconciatore serve un'abilitazione professionale, che si ottiene superando un esame tecnico-pratico dopo uno dei percorsi previsti.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'attività è regolata dalla legge 17 agosto 2005, n. 174, e dalle leggi delle singole Regioni.",
+      "fonte": 2
+    },
+    {
+      "testo": "In Piemonte, per chi non è nel percorso scolastico, uno dei percorsi prevede un corso di qualificazione di 2 anni (1800 ore) e poi un corso di specializzazione pratico.",
+      "fonte": 3
+    },
+    {
+      "testo": "I percorsi e le modalità di accesso all'esame sono definiti da ogni Regione: per esempio la Toscana li disciplina con una propria legge regionale.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Da 2 a 4 anni di formazione, più l'esperienza in salone prevista dal percorso regionale.",
+  "prospettive": "I saloni cercano spesso personale preparato. Chi si specializza, per esempio in colore o barberia, e sa gestire clienti e social può aprire un'attività propria.",
+  "carriereVicine": [
+    "estetista",
+    "make-up-artist",
+    "tatuatore",
+    "fashion-designer",
+    "formatore-aziendale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Acconciatore: domande frequenti",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/sviluppo/artigianato/acconciatore-domande-frequenti"
+    },
+    {
+      "titolo": "La professione di acconciatore",
+      "ente": "Regione del Veneto",
+      "url": "https://www.regione.veneto.it/web/attivita-produttive/professione-acconciatore"
+    },
+    {
+      "titolo": "Percorsi abilitativi per acconciatori in base alla legge 174/2005",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/media/5385/download"
+    },
+    {
+      "titolo": "Acconciatore: requisiti di accesso",
+      "ente": "Regione Toscana",
+      "url": "https://www.regione.toscana.it/-/acconciatore"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Taglio Capelli Facile",
+      "descrizione": "Tutorial professionali per parrucchieri e consigli per chi vuole intraprendere questa strada.",
+      "url": "https://www.youtube.com/c/FiorenzoDeNola",
+      "nota": "Alcuni video sono estratti di corsi a pagamento."
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Barber First",
+      "descrizione": "Tecniche di taglio e strumenti per la barberia.",
+      "url": "https://www.youtube.com/channel/UCgffJhi1AcSqz8EDeJlJoEw"
+    }
+  ]
+}

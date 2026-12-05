@@ -153,5 +153,19 @@
       "ente": "Camera di Commercio di Genova",
       "url": "https://www.ge.camcom.gov.it/it/elementi-homepage/notizie/guida-autoriparatori.pdf/view"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "The MechaniC",
+      "descrizione": "Riparazioni vere in officina, dal problema alla soluzione.",
+      "url": "https://www.youtube.com/channel/UCsmj6BWvORnuH6jd2np27uw"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Officina del Ciao",
+      "descrizione": "Un'officina di Fano racconta meccanica, elettronica e lavorazioni su auto e moto.",
+      "url": "https://www.youtube.com/@OfficinadelCiao"
+    }
   ]
 }

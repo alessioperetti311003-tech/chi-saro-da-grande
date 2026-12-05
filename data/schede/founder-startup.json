@@ -151,5 +151,19 @@
       "ente": "Ministero delle Imprese e del Made in Italy",
       "url": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/start-up-innovative/incubatori-certificati"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Marcello Ascani",
+      "descrizione": "Interviste a imprenditori e il racconto di come si costruisce un'azienda.",
+      "url": "https://www.youtube.com/@marcelloascani"
+    },
+    {
+      "tipo": "podcast",
+      "titolo": "StartupItalia Podcast",
+      "descrizione": "Storie di innovazione e di chi fa impresa in Italia.",
+      "url": "https://startupitalia.eu/podcast/"
+    }
   ]
 }

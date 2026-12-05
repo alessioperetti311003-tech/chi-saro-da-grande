@@ -1,0 +1,173 @@
+{
+  "slug": "ingegnere-meccanico",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve la laurea in ingegneria. Per firmare come ingegnere libero professionista servono l'esame di Stato e l'iscrizione all'Albo; in azienda spesso basta la laurea.",
+  "cosaFa": "L'ingegnere meccanico progetta macchine, motori, impianti e componenti: dal braccio di un robot a un impianto di climatizzazione, da un'auto a una turbina. Fa calcoli e simulazioni al computer, sceglie materiali, segue prototipi e prove, migliora la produzione in fabbrica.",
+  "giornataTipo": "Una parte al computer, tra disegno 3D e simulazioni. Una parte in officina o in reparto, per vedere un prototipo o risolvere un problema di produzione. Molte riunioni con tecnici, fornitori e clienti.",
+  "doveLavora": [
+    "Industria meccanica e automotive",
+    "Energia e impianti",
+    "Aerospazio e trasporti",
+    "Studi di progettazione",
+    "Aziende di automazione e robotica"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Meccanica e termodinamica",
+      "Disegno e modellazione 3D",
+      "Simulazioni al computer",
+      "Scienza dei materiali",
+      "Tecnologie di produzione"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Lavoro in squadra",
+      "Gestione dei progetti",
+      "Inglese tecnico"
+    ]
+  },
+  "valori": [
+    "Costruire cose che funzionano",
+    "Sfide tecniche",
+    "Innovazione",
+    "Stabilità e buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "Progettazione",
+      "testo": "Disegnare e calcolare componenti e macchine."
+    },
+    {
+      "nome": "Produzione",
+      "testo": "Organizzare e migliorare i processi in fabbrica."
+    },
+    {
+      "nome": "Energia",
+      "testo": "Impianti, efficienza energetica, rinnovabili."
+    },
+    {
+      "nome": "Ricerca e sviluppo",
+      "testo": "Nuovi materiali, motori elettrici, robotica."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Se ti piace capire come funzionano le macchine e la matematica non ti spaventa, sei sulla strada giusta.",
+      "azioni": [
+        "Valuta un liceo scientifico o un istituto tecnico meccanico",
+        "Smonta e rimonta oggetti, con prudenza",
+        "Partecipa a laboratori di robotica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Rafforza matematica e fisica: saranno la base del primo anno di ingegneria.",
+      "azioni": [
+        "Partecipa a gare di robotica o progetti tecnici",
+        "Impara un programma di disegno 3D",
+        "Prepara il test di ingresso a ingegneria"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Laurea triennale in ingegneria meccanica e poi, spesso, la magistrale. Tirocini e progetti con le aziende fanno la differenza.",
+      "azioni": [
+        "Entra in un team studentesco, per esempio di auto da corsa o droni",
+        "Fai un tirocinio in azienda",
+        "Scegli una specializzazione nella magistrale"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Primo lavoro",
+      "testo": "Si inizia spesso come progettista junior o in produzione. Chi vuole firmare progetti come libero professionista fa l'esame di Stato.",
+      "azioni": [
+        "Valuta l'esame di Stato se ti serve l'iscrizione all'Albo",
+        "Specializzati in un settore",
+        "Impara a gestire progetti e budget"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare a ingegneria anche dopo un diploma tecnico e anni in fabbrica: l'esperienza pratica è un vantaggio. In alternativa, un ITS Academy porta a ruoli tecnici specializzati in due anni.",
+    "azioni": [
+      "Valuta corsi di laurea con orari compatibili con il lavoro",
+      "Considera un ITS Academy in meccatronica",
+      "Chiedi se le esperienze possono essere riconosciute come crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Ultimo anno di superiori",
+      "cosa": "Il test di ingresso a ingegneria."
+    },
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Progettazione, energia, produzione, veicoli, robotica."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Serve per iscriversi all'Albo e firmare come libero professionista."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per esercitare la professione di ingegnere serve l'esame di Stato di abilitazione, regolato dal DPR 5 giugno 2001, n. 328.",
+      "fonte": 2
+    },
+    {
+      "testo": "Gli esami sono due, a cui corrispondono le sezioni A e B dell'Albo; chi ha titolo per l'esame della sezione A può sostenere anche quello della sezione B.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'esame per la sezione A è diviso in tre settori: civile e ambientale, industriale, dell'informazione. Prevede anche una prova pratica di progettazione nelle materie del settore.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 le due sessioni per la sezione A sono iniziate il 27 luglio e il 16 novembre.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "3 anni di laurea triennale, spesso più 2 di magistrale.",
+  "prospettive": "L'industria italiana cerca ingegneri meccanici, in particolare per energia, automazione e veicoli elettrici. È una laurea che apre molte porte, anche verso management e consulenza.",
+  "carriereVicine": [
+    "ingegnere-gestionale",
+    "ingegnere-aerospaziale",
+    "ingegnere-robotico",
+    "energy-manager",
+    "tecnico-automazione",
+    "disegnatore-cad"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di Stato 2026 per ingegnere e ingegnere iunior: nota informativa",
+      "ente": "Università di Brescia",
+      "url": "https://www.unibs.it/sites/default/files/2026-06/Nota%20Informativa%20ING%20e%20ING%20jr%202026.pdf"
+    },
+    {
+      "titolo": "Ingegnere e ingegnere junior: esame di abilitazione",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "video",
+      "titolo": "Ingegneria meccanica: gli studenti raccontano",
+      "descrizione": "Studenti del Politecnico di Milano presentano la laurea triennale.",
+      "url": "https://www.youtube.com/watch?v=LAbg6tM-y5Q"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Roberto il pistone",
+      "descrizione": "Un ingegnere meccanico con quarant'anni di esperienza analizza motori e carburanti.",
+      "url": "https://www.youtube.com/@robertoilpistone"
+    }
+  ]
+}

@@ -148,5 +148,19 @@
       "ente": "Normattiva",
       "url": "https://www.normattiva.it/eli/id/2021/11/19/21G00176/CONSOLIDATED/20240508"
     }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Dott. Leonardo Amato",
+      "descrizione": "Casi reali di medicina e chirurgia veterinaria raccontati da un veterinario.",
+      "url": "https://www.youtube.com/channel/UC03E1agACu9bibhNLjaKBsA"
+    },
+    {
+      "tipo": "video",
+      "titolo": "Come diventare medico veterinario",
+      "descrizione": "Un veterinario che dirige un ambulatorio racconta il suo percorso.",
+      "url": "https://www.youtube.com/watch?v=N1MXdHSMymU"
+    }
   ]
 }

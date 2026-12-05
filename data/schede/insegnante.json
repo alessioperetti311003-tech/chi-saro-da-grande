@@ -1,0 +1,180 @@
+{
+  "slug": "insegnante",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Serve una laurea magistrale coerente con la materia, poi un percorso abilitante universitario e un concorso per il posto stabile.",
+  "cosaFa": "L'insegnante della scuola secondaria insegna una o più materie a ragazzi delle medie o delle superiori. Prepara le lezioni, sceglie come spiegare e come far lavorare la classe, corregge, valuta, parla con le famiglie e con i colleghi. Una parte importante del lavoro è aiutare ogni studente a capire dove è forte e dove deve crescere.",
+  "giornataTipo": "Più classi nella stessa mattina, ognuna con il suo clima: una spiegazione, un'interrogazione, un lavoro di gruppo. Il pomeriggio è fatto di correzioni, preparazione delle lezioni, consigli di classe e colloqui. Nei periodi di scrutini e esami il carico aumenta.",
+  "doveLavora": [
+    "Scuole secondarie di primo grado (medie)",
+    "Licei, istituti tecnici e professionali",
+    "Scuole paritarie",
+    "Centri di formazione professionale",
+    "Scuole italiane all'estero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Conoscenza profonda della materia",
+      "Didattica e progettazione delle lezioni",
+      "Valutazione",
+      "Inclusione",
+      "Strumenti digitali"
+    ],
+    "trasversali": [
+      "Comunicazione davanti a un gruppo",
+      "Gestione della classe",
+      "Pazienza",
+      "Curiosità",
+      "Lavoro con i colleghi"
+    ]
+  },
+  "valori": [
+    "Trasmettere ciò che ami",
+    "Accompagnare i ragazzi",
+    "Studiare sempre",
+    "Stabilità e tempo per la vita personale"
+  ],
+  "strade": [
+    {
+      "nome": "Materie letterarie e umanistiche",
+      "testo": "Italiano, storia, filosofia, lingue antiche."
+    },
+    {
+      "nome": "Matematica e scienze",
+      "testo": "Tra le materie dove spesso mancano docenti."
+    },
+    {
+      "nome": "Lingue straniere",
+      "testo": "Insegnamento di inglese e altre lingue, con frequenti scambi e progetti internazionali."
+    },
+    {
+      "nome": "Materie tecniche e laboratori",
+      "testo": "Negli istituti tecnici e professionali, spesso con esperienza in azienda."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Pensa a quale materia ti appassiona di più: per insegnarla dovrai studiarla a fondo all'università.",
+      "azioni": [
+        "Scegli una superiore che rafforzi la materia che ami",
+        "Prova a spiegare qualcosa ai compagni: ti piace?",
+        "Osserva gli insegnanti che ti colpiscono e chiediti perché"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scegli il corso di laurea in base alla materia che vorresti insegnare: ogni classe di concorso chiede titoli precisi.",
+      "azioni": [
+        "Fai ripetizioni o tutoraggio a ragazzi più giovani",
+        "Controlla quali lauree danno accesso alla classe di concorso che ti interessa",
+        "Partecipa a progetti di peer education"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Fai la laurea magistrale nella tua materia, con gli esami richiesti dalla classe di concorso. Poi frequenti il percorso abilitante da 60 CFU.",
+      "azioni": [
+        "Verifica gli esami richiesti per la tua classe di concorso prima di compilare il piano di studi",
+        "Cerca esperienze con i ragazzi: tutoraggio, centri estivi, doposcuola",
+        "Informati sui bandi delle università per i percorsi abilitanti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Dopo l'abilitazione",
+      "testo": "Puoi fare supplenze e partecipare ai concorsi per un posto di ruolo. I primi anni spesso cambi scuola.",
+      "azioni": [
+        "Iscriviti alle graduatorie per le supplenze",
+        "Segui i bandi di concorso",
+        "Continua a formarti su didattica e inclusione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano all'insegnamento dopo anni in un altro lavoro, portando in classe esperienze vere. Se hai già una laurea magistrale coerente con una classe di concorso, puoi partire dal percorso abilitante.",
+    "azioni": [
+      "Controlla a quali classi di concorso dà accesso la tua laurea",
+      "Valuta se servono esami integrativi",
+      "Segui i bandi dei percorsi abilitanti delle università"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta dell'università",
+      "cosa": "La laurea decide quali materie potrai insegnare."
+    },
+    {
+      "quando": "Piano di studi",
+      "cosa": "Gli esami richiesti dalla classe di concorso vanno inseriti per tempo."
+    },
+    {
+      "quando": "Dopo la laurea",
+      "cosa": "Percorso abilitante, supplenze e concorsi."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per la scuola secondaria di primo e secondo grado l'abilitazione si ottiene con un percorso universitario o accademico di formazione iniziale definito dal DPCM 4 agosto 2023.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al percorso da 60 CFU accedono i laureati magistrali, o a ciclo unico, con una laurea coerente con la classe di concorso.",
+      "fonte": 2
+    },
+    {
+      "testo": "Il percorso da 60 CFU comprende attività comuni a tutte le classi di concorso, tra cui le discipline dell'area pedagogica e la formazione inclusiva.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "5 anni di università (3 più 2, o ciclo unico) e il percorso abilitante da 60 CFU.",
+  "prospettive": "Il bisogno di docenti cambia molto tra materie e regioni. Per un posto stabile si passa dai concorsi; nel frattempo si lavora con le supplenze.",
+  "carriereVicine": [
+    "docente-sostegno",
+    "maestro-primaria",
+    "formatore-aziendale",
+    "tutor-apprendimento",
+    "orientatore",
+    "instructional-designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Nuovo percorso abilitante di formazione iniziale di 60 CFU",
+      "ente": "Università di Trieste",
+      "url": "https://www.units.it/print/23151"
+    },
+    {
+      "titolo": "Percorsi abilitanti 60 e 30 CFU: indicazioni",
+      "ente": "Università della Tuscia",
+      "url": "https://unitus.it/wp-content/uploads/2024/07/Percorsi-60-e-30-CFU-indicazioni-1-10-1.pdf"
+    },
+    {
+      "titolo": "Piani di studio dei percorsi abilitanti (DPCM 4 agosto 2023)",
+      "ente": "Università della Tuscia",
+      "url": "https://www.unitus.it/wp-content/uploads/2026/02/Piani-di-studi-Percorsi-abilitanti_rev.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "Matteo Saudino - BarbaSophia",
+      "descrizione": "Un professore di liceo che porta le sue lezioni anche online.",
+      "url": "https://www.youtube.com/@MatteoSaudino"
+    },
+    {
+      "tipo": "video",
+      "titolo": "Il valore di insegnare filosofia oggi",
+      "descrizione": "Matteo Saudino racconta che cosa significa insegnare.",
+      "url": "https://www.youtube.com/watch?v=QGKiTcZtFQo"
+    },
+    {
+      "tipo": "sito",
+      "titolo": "Orizzonte Scuola",
+      "descrizione": "Notizie su percorsi abilitanti, concorsi e graduatorie.",
+      "url": "https://www.orizzontescuola.it"
+    }
+  ]
+}

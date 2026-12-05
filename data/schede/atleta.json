@@ -1,0 +1,177 @@
+{
+  "slug": "atleta",
+  "verificatoIl": "2026-12-05",
+  "accesso": "Non c'è un titolo da conseguire: si arriva con anni di allenamento e risultati. In Italia molti atleti di alto livello entrano nei gruppi sportivi dei corpi dello Stato.",
+  "cosaFa": "L'atleta si allena ogni giorno per competere al massimo livello nella sua disciplina. Segue programmi di allenamento, recupero e alimentazione, studia gli avversari, gareggia, viaggia. Lavora con allenatori, preparatori, medici e fisioterapisti, e spesso deve occuparsi anche di sponsor e comunicazione.",
+  "giornataTipo": "Due sessioni di allenamento, una la mattina e una il pomeriggio, con in mezzo recupero, pasti studiati e magari lo studio o un altro lavoro. Nei periodi di gara si viaggia molto. Il riposo fa parte del lavoro.",
+  "doveLavora": [
+    "Società e club sportivi",
+    "Gruppi sportivi di forze armate e corpi dello Stato",
+    "Nazionali e federazioni",
+    "In proprio, con sponsor e contratti personali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnica della disciplina",
+      "Preparazione fisica",
+      "Alimentazione e recupero",
+      "Analisi della prestazione",
+      "Regole antidoping"
+    ],
+    "trasversali": [
+      "Disciplina",
+      "Gestione della pressione",
+      "Resilienza dopo le sconfitte",
+      "Lavoro in squadra",
+      "Pianificazione"
+    ]
+  },
+  "valori": [
+    "Superare i propri limiti",
+    "Competizione",
+    "Passione per lo sport",
+    "Rappresentare una squadra o un Paese"
+  ],
+  "strade": [
+    {
+      "nome": "Sport di squadra",
+      "testo": "Calcio, pallavolo, basket, rugby: si cresce nei settori giovanili dei club."
+    },
+    {
+      "nome": "Sport individuali",
+      "testo": "Atletica, nuoto, tennis, scherma: conta il percorso con allenatore e federazione."
+    },
+    {
+      "nome": "Gruppi sportivi dello Stato",
+      "testo": "Molti atleti olimpici si allenano come agenti o militari dei gruppi sportivi."
+    },
+    {
+      "nome": "Paralimpico",
+      "testo": "Un movimento in crescita, con percorsi e gruppi sportivi dedicati."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Allenati con continuità e divertiti. Scegli una scuola che ti permetta di conciliare studio e sport.",
+      "azioni": [
+        "Chiedi se nella tua zona ci sono licei o percorsi per studenti-atleti",
+        "Fai controlli medici regolari",
+        "Ascolta il tuo allenatore e anche il tuo corpo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "I risultati iniziano a contare per le selezioni. Studiare resta importante: la carriera sportiva può essere breve.",
+      "azioni": [
+        "Organizza bene tempi di studio e allenamento",
+        "Partecipa ai campionati federali",
+        "Impara a gestire social e immagine con attenzione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Molti atleti studiano all'università, anche online o con piani di studio flessibili per sportivi, e intanto gareggiano.",
+      "azioni": [
+        "Chiedi alla tua università se ci sono programmi per studenti-atleti",
+        "Valuta i concorsi per i gruppi sportivi dei corpi dello Stato",
+        "Affidati a professionisti per contratti e procuratori"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Carriera e dopo",
+      "testo": "La carriera agonistica dura di solito pochi anni. Prepara per tempo il dopo: allenatore, preparatore, manager, commentatore.",
+      "azioni": [
+        "Costruisci competenze per il dopo-carriera",
+        "Prendi i patentini da allenatore della tua federazione",
+        "Cura la tua rete nel mondo dello sport"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Se lo sport di alto livello non è più la tua strada, la tua esperienza vale molto: puoi diventare allenatore, preparatore, manager sportivo o lavorare nella comunicazione dello sport.",
+    "azioni": [
+      "Valuta i corsi da allenatore della tua federazione",
+      "Considera Scienze motorie o Management dello sport",
+      "Racconta la tua esperienza: è una competenza"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Settore giovanile",
+      "cosa": "Le prime selezioni e i campionati federali."
+    },
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "Scelta tra sport a tempo pieno, studio o entrambi."
+    },
+    {
+      "quando": "Fine carriera",
+      "cosa": "Il passaggio a un nuovo lavoro, meglio se preparato per tempo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il decreto legislativo 28 febbraio 2021, n. 36, ha riordinato il lavoro sportivo e ha introdotto la figura del lavoratore sportivo.",
+      "fonte": 2
+    },
+    {
+      "testo": "Lo stesso decreto, all'articolo 31, riguarda l'abolizione del vincolo sportivo e il premio di formazione tecnica per le società che hanno formato l'atleta.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il decreto prevede controlli sanitari per i lavoratori sportivi e norme sulla sicurezza, anche per i minori.",
+      "fonte": 1
+    },
+    {
+      "testo": "Alcuni concorsi della Polizia di Stato per agenti tecnici danno punteggio ai risultati sportivi, come i piazzamenti ai campionati italiani.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Anni di allenamento, spesso dall'infanzia. Lo studio resta importante per il dopo-carriera.",
+  "prospettive": "Pochi riescono a vivere solo di sport, e la carriera è breve. Chi si prepara per tempo trova molte strade nel mondo sportivo: allenamento, preparazione, management, comunicazione.",
+  "carriereVicine": [
+    "allenatore",
+    "preparatore-atletico",
+    "personal-trainer",
+    "manager-sportivo",
+    "chinesiologo",
+    "match-analyst"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto legislativo 28 febbraio 2021, n. 36",
+      "ente": "Polizia di Stato (testo del decreto)",
+      "url": "https://WWW.POLIZIADISTATO.IT/statics/25/d.lgs.-28-febbraio-2021--n.-36.pdf"
+    },
+    {
+      "titolo": "La riforma dello sport",
+      "ente": "CONI Friuli Venezia Giulia",
+      "url": "https://friuliveneziagiulia.coni.it/images/friuliveneziagiulia/Riforma_dello_sport_2023.pdf"
+    },
+    {
+      "titolo": "Concorso per atleti, agenti tecnici della Polizia di Stato: requisiti",
+      "ente": "Polizia di Stato",
+      "url": "https://poliziadistato.it/articolo/pdf/13763282be574a02392720781"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "canale",
+      "titolo": "CONI",
+      "descrizione": "Il canale ufficiale del Comitato Olimpico Nazionale Italiano.",
+      "url": "https://www.youtube.com/@ConiIt"
+    },
+    {
+      "tipo": "canale",
+      "titolo": "Italia Team",
+      "descrizione": "Gli atleti della squadra olimpica italiana, tra gare e allenamenti.",
+      "url": "https://www.youtube.com/@italiateam_it"
+    }
+  ]
+}

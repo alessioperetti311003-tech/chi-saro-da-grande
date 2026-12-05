@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Pulsante } from "@/components/ui";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { PercorsoARitroso } from "@/components/percorso-a-ritroso";
+import { BannerProponi, ElencoApprofondimenti } from "@/components/proponi";
 import {
   CARRIERE,
   ETICHETTE_PUBBLICHE,
@@ -192,6 +193,10 @@ export default async function PaginaCarriera({ params }: Props) {
                 <p className="mt-1 text-[17px] leading-[26px]">{s.prospettive}</p>
               </Blocco>
 
+              <Blocco titolo="Per approfondire" id="approfondire">
+                <ElencoApprofondimenti voci={s.approfondimenti} slug={c.slug} />
+              </Blocco>
+
               {vicine.length > 0 && (
                 <Blocco titolo="Carriere vicine">
                   <ul className="flex flex-wrap gap-2">
@@ -217,7 +222,12 @@ export default async function PaginaCarriera({ params }: Props) {
                   ))}
                 </ol>
                 <p className="mt-4 text-[14px] font-semibold text-ink-muted">Informazioni verificate il {dataEstesa(s.verificatoIl)}. I testi della scheda sono nostri.</p>
+                {s.grazieA && s.grazieA.length > 0 && (
+                  <p className="mt-2 text-[14px] text-ink-muted">Hanno contribuito a questa scheda: {s.grazieA.join(", ")}. Grazie.</p>
+                )}
               </Blocco>
+
+              <BannerProponi slug={c.slug} completa />
             </>
           ) : (
             <>
@@ -243,6 +253,8 @@ export default async function PaginaCarriera({ params }: Props) {
                   </ul>
                 </Blocco>
               )}
+
+              <BannerProponi slug={c.slug} completa={false} />
             </>
           )}
 
