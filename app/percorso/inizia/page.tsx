@@ -12,7 +12,10 @@ export const metadata: Metadata = {
 };
 
 export default function PaginaInizia() {
-  const abbinamenti = abbinamentiJson.carriere as Record<string, { valori: string[]; materie: string[] }>;
+  const abbinamenti = abbinamentiJson.carriere as Record<
+    string,
+    { valori: string[]; materie: string[]; interessi: string[]; competenze: string[] }
+  >;
   const carriere: CarrieraPerIlPercorso[] = CARRIERE.map((c) => ({
     slug: c.slug,
     nome: c.nome,
@@ -20,8 +23,12 @@ export default function PaginaInizia() {
     codice: c.codice,
     inBreve: c.inBreve,
     scheda: c.scheda,
+    formazione: c.formazione,
+    etichette: c.etichette,
+    interessi: abbinamenti[c.slug]?.interessi ?? [],
     valori: abbinamenti[c.slug]?.valori ?? [],
     materie: abbinamenti[c.slug]?.materie ?? [],
+    competenze: abbinamenti[c.slug]?.competenze ?? [],
   }));
 
   // Per le carriere con scheda completa: il primo passo per ogni situazione, preso dal percorso a ritroso.

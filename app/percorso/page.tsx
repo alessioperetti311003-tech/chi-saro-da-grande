@@ -5,24 +5,29 @@ import { ANTEPRIMA } from "@/lib/percorso-config";
 
 export const metadata: Metadata = {
   title: "Il percorso di orientamento — Chi Sarò Da Grande",
-  description: "Venti minuti per capire cosa ti piace, cosa conta per te e quali carriere ti somigliano.",
+  description: "Cento domande, circa mezz'ora, per capire cosa ti piace, cosa conta per te e quali carriere ti somigliano.",
 };
 
 const PARTI = [
   {
+    titolo: "Da dove parti",
+    testo: "Medie, superiori, università o lavoro: in base a dove sei cambiano le domande, non la forma del risultato.",
+    minuti: "un minuto",
+  },
+  {
     titolo: "Cosa ti piace fare",
-    testo: "48 attività. Per ognuna dici quanto ti piacerebbe farla. Non conta se la sai già fare.",
-    minuti: "circa 10 minuti",
+    testo: "69 attività concrete. Per ognuna dici quanto ti piacerebbe farla, anche se non l'hai mai provata.",
+    minuti: "circa 15 minuti",
   },
   {
     titolo: "Cosa conta per te",
-    testo: "16 scelte tra due cose che contano nel lavoro, come stabilità o autonomia. Scegli d'istinto.",
-    minuti: "circa 5 minuti",
+    testo: "12 scelte tra due cose che contano nel lavoro, come stabilità o autonomia. Scegli d'istinto.",
+    minuti: "circa 4 minuti",
   },
   {
-    titolo: "Le materie",
-    testo: "14 materie: ti piacciono? Ti riescono? Se una non l'hai ancora studiata, lo dici e basta.",
-    minuti: "circa 4 minuti",
+    titolo: "Il tuo momento",
+    testo: "19 domande su dove sei: le materie se vai a scuola, quello che sai fare se studi all'università o lavori, i tempi che hai.",
+    minuti: "circa 8 minuti",
   },
 ];
 
@@ -34,7 +39,7 @@ export default function PaginaPercorso() {
         <div className="mx-auto max-w-3xl">
           <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il percorso</p>
           <h1 className="text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">
-            Venti minuti per <span className="evidenzia">conoscerti</span> meglio
+            Cento domande per <span className="evidenzia">conoscerti</span> meglio
           </h1>
           <p className="mt-4 text-[18px] leading-[28px] text-ink-muted">
             È un percorso di consapevolezza: ti aiuta a vedere cosa ti piace, cosa conta per te e quali carriere ti
@@ -60,9 +65,9 @@ export default function PaginaPercorso() {
           <div className="mt-8 rounded-md border-2 border-line bg-surface-raised p-5">
             <h2 className="text-[20px] font-extrabold">Cosa ricevi</h2>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px] text-ink-muted">
-              <li>Il tuo profilo sulle sei aree di interesse.</li>
-              <li>I valori che contano di più per te nel lavoro.</li>
-              <li>Le carriere più vicine, con il perché e il primo passo da dove sei.</li>
+              <li>Le tre carriere più vicine, in ordine, con il perché e il primo passo da dove sei.</li>
+              <li>Altre strade vicine, raggruppate per quello che le accomuna.</li>
+              <li>I tuoi interessi più forti e le cose che contano per te nel lavoro.</li>
             </ul>
           </div>
 

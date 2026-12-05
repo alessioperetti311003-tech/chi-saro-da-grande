@@ -100,36 +100,50 @@ for (const slug of fileSchede) {
   controllaTesto(dove, s);
 }
 
-// Percorso di orientamento: domande e abbinamenti con le carriere.
+// Percorso di orientamento: domande (quattro questionari da 100) e abbinamenti con le carriere.
 {
   const dove = "percorso/domande.json";
   const d = JSON.parse(readFileSync(join(DATI, "percorso", "domande.json"), "utf8"));
   const AREE_OK = ["realistica", "investigativa", "artistica", "sociale", "intraprendente", "convenzionale"];
+  const scale = new Set(d.scale.map((s) => s.slug));
+  for (const s of d.scale) if (!AREE_OK.includes(s.area)) errore(dove, `interesse ${s.slug}: area sconosciuta ${s.area}`);
+  for (const a of AREE_OK) if (!d.scale.some((s) => s.area === a)) errore(dove, `nessun interesse per l'area ${a}`);
   const ids = new Set();
   for (const q of d.interessi) {
     if (ids.has(q.id)) errore(dove, `domanda ${q.id} ripetuta`);
     ids.add(q.id);
-    if (!AREE_OK.includes(q.area)) errore(dove, `domanda ${q.id}: area sconosciuta ${q.area}`);
+    if (!scale.has(q.scala)) errore(dove, `domanda ${q.id}: interesse sconosciuto ${q.scala}`);
   }
-  for (const a of AREE_OK) {
-    const n = d.interessi.filter((q) => q.area === a).length;
-    if (n !== 8) errore(dove, `l'area ${a} ha ${n} domande invece di 8`);
+  for (const s of scale) {
+    const n = d.interessi.filter((q) => q.scala === s).length;
+    if (n !== 3) errore(dove, `l'interesse ${s} ha ${n} domande invece di 3`);
   }
-  if (d.scalaInteressi.length !== 5) errore(dove, "la scala degli interessi deve avere 5 risposte");
   const valori = new Set(d.valori.map((v) => v.slug));
   const volte = {};
   const viste = new Set();
-  for (const [x, y] of d.coppie) {
-    if (!valori.has(x) || !valori.has(y) || x === y) errore(dove, `coppia non valida: ${x} / ${y}`);
-    const chiave = [x, y].sort().join("|");
-    if (viste.has(chiave)) errore(dove, `coppia ripetuta: ${x} / ${y}`);
+  for (const c of d.coppie) {
+    if (!valori.has(c.a) || !valori.has(c.b) || c.a === c.b) errore(dove, `coppia non valida: ${c.a} / ${c.b}`);
+    const chiave = [c.a, c.b].sort().join("|");
+    if (viste.has(chiave)) errore(dove, `coppia ripetuta: ${c.a} / ${c.b}`);
     viste.add(chiave);
-    volte[x] = (volte[x] ?? 0) + 1;
-    volte[y] = (volte[y] ?? 0) + 1;
+    volte[c.a] = (volte[c.a] ?? 0) + 1;
+    volte[c.b] = (volte[c.b] ?? 0) + 1;
   }
-  for (const v of valori) if (volte[v] !== 4) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 4`);
+  for (const v of valori) if (volte[v] !== 3) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 3`);
   const materie = new Set(d.materie.map((m) => m.slug));
-  if (d.situazioni.map((s) => s.fase).join(",") !== FASI.join(",")) errore(dove, `le situazioni devono essere ${FASI.join(", ")}`);
+  const competenze = new Set(d.competenze.map((c) => c.slug));
+  for (const [nome, f] of Object.entries(d.fasce)) {
+    if (!FASI.includes(f.fase)) errore(dove, `fascia ${nome}: fase sconosciuta ${f.fase}`);
+    const domande = f.gruppi.flatMap((g) => g.domande);
+    const totale = d.interessi.length + d.coppie.length + domande.length;
+    if (totale !== 100) errore(dove, `fascia ${nome}: ${totale} domande invece di 100`);
+    for (const q of domande) {
+      if (q.tipo === "materia" && q.mappa.some((m) => !materie.has(m))) errore(dove, `${q.id}: materia sconosciuta`);
+      if (q.tipo === "likert" && !d.scaleLikert[q.scala]) errore(dove, `${q.id}: scala sconosciuta ${q.scala}`);
+      if (q.tipo === "likert" && q.id.startsWith("comp-") && !competenze.has(q.id.slice(5))) errore(dove, `${q.id}: competenza sconosciuta`);
+      if (q.tipo === "scelta" && (!q.opzioni || q.opzioni.length < 2)) errore(dove, `${q.id}: servono almeno due opzioni`);
+    }
+  }
   controllaTesto(dove, d);
 
   const doveA = "percorso/abbinamenti.json";
@@ -137,8 +151,10 @@ for (const slug of fileSchede) {
   for (const c of carriere) {
     const x = ab[c.slug];
     if (!x) { errore(doveA, `manca la carriera ${c.slug}`); continue; }
+    if (!x.interessi?.length || x.interessi.length > 3 || x.interessi.some((s) => !scale.has(s))) errore(doveA, `${c.slug}: da 1 a 3 interessi tra quelli delle domande`);
     if (!x.valori?.length || x.valori.length > 3 || x.valori.some((v) => !valori.has(v))) errore(doveA, `${c.slug}: da 1 a 3 valori tra quelli delle domande`);
     if (!x.materie?.length || x.materie.length > 4 || x.materie.some((m) => !materie.has(m))) errore(doveA, `${c.slug}: da 1 a 4 materie tra quelle delle domande`);
+    if (!Array.isArray(x.competenze) || x.competenze.some((k) => !competenze.has(k))) errore(doveA, `${c.slug}: competenze non valide`);
   }
   for (const slug of Object.keys(ab)) if (!carriere.some((c) => c.slug === slug)) errore(doveA, `${slug} non è nel catalogo`);
 }
