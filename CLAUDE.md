@@ -23,7 +23,13 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori.
 - `highlight` è l'unico colore del brand: evidenziatore (`.evidenzia`) su 1–3 parole per schermata, pulsante principale, la meta. Testo sopra sempre `ink`.
 - I colori delle aree compaiono solo quando si parla di quell'area. Testo sopra: `on-dark` per realistica, investigativa, artistica, intraprendente; `ink` per sociale e convenzionale.
 - Card `rounded-md`, pulsanti e badge `rounded-pill`, niente ombre forti né gradienti.
-- Omini: tavola 120 × 160, tratto `ink` spesso 6, testa senza volto, sentiero tratteggiato sotto i piedi, un solo colore di area, niente armi né stereotipi di genere. I file sono in `public/brand/omini/`.
+- Omini: tavola 120 × 160, tratto `ink` spesso 6, testa senza volto, maglia dritta (mai sagome a vestito), scarpe, sentiero tratteggiato sotto i piedi, un solo colore di area (il giallo solo per la meta), niente armi né stereotipi di genere. Generatore `gen_omini.py`, file in `public/brand/omini/`.
+
+## Percorso, servizi e pagine legali
+
+- Il percorso è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere.
+- Account, pagamenti ed email si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il pagamento obbligatorio parte solo con `PAGAMENTO_ATTIVO=1`.
+- Pagine legali: /privacy, /cookie, /termini, /recesso, /trasparenza. Se cambia il trattamento dei dati, si aggiornano insieme al codice.
 
 ## Privacy
 

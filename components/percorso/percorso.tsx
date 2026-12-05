@@ -5,183 +5,128 @@ import type { Fase } from "@/lib/carriere";
 import {
   FASCE,
   avanzamento,
+  coppieDuelli,
+  domandaVisibile,
   pagine as costruisciPagine,
   rispostaValida,
   risposteVuote,
-  serveSpareggio,
   type CarrieraPerIlPercorso,
-  type DomandaFascia,
   type Domande,
   type Fascia,
   type PrimoPasso,
   type Risposte,
-  type RispostaMateria,
-  type SlugArea,
+  type Tappa,
+  type ValoreRisposta,
 } from "@/lib/percorso";
-import { ANTEPRIMA } from "@/lib/percorso-config";
+import { DomandaVista, stileScelta } from "@/components/percorso/domande";
 import { Risultato, type AreaVista } from "@/components/percorso/risultato";
 
-// Anteprima: le risposte restano nella scheda del browser (sessionStorage) e spariscono quando la chiudi.
-const CHIAVE = "csdg-percorso-anteprima-v2";
+// Le risposte restano su questo dispositivo (localStorage) finché non le salvi con la tua email.
+export const CHIAVE_PERCORSO = "csdg-percorso-v3";
+type Stato = { risposte: Risposte; pagina: number; tappe: number[] };
 
-function leggi(versione: string): { risposte: Risposte; pagina: number } | null {
+function leggi(versione: string): Stato | null {
   try {
-    const x = JSON.parse(sessionStorage.getItem(CHIAVE) ?? "null");
-    if (x && x.risposte?.versione === versione) return x;
+    const x = JSON.parse(localStorage.getItem(CHIAVE_PERCORSO) ?? "null");
+    if (x && x.risposte?.versione === versione) return { tappe: [], ...x };
   } catch {}
   return null;
 }
-function salva(stato: { risposte: Risposte; pagina: number }) {
+function salva(stato: Stato) {
   try {
-    sessionStorage.setItem(CHIAVE, JSON.stringify(stato));
+    localStorage.setItem(CHIAVE_PERCORSO, JSON.stringify(stato));
   } catch {}
 }
 
-const stileScelta = (scelta: boolean) =>
-  scelta ? "border-ink bg-ink text-on-dark" : "border-line bg-surface-raised text-ink hover:border-ink";
-
-// Scala a cinque punti: cerchi con le parole agli estremi, così sta su qualsiasi schermo.
-function Scala({
-  etichetta,
-  opzioni,
-  valore,
-  onScegli,
-}: {
-  etichetta: string;
-  opzioni: string[];
-  valore: number | undefined;
-  onScegli: (v: number) => void;
-}) {
-  return (
-    <div>
-      <div role="radiogroup" aria-label={etichetta} className="flex items-center justify-between gap-2 px-1">
-        {opzioni.map((o, i) => {
-          const scelta = valore === i;
-          return (
-            <button
-              key={o}
-              type="button"
-              role="radio"
-              aria-checked={scelta}
-              aria-label={o}
-              title={o}
-              onClick={() => onScegli(i)}
-              className={`h-11 w-11 shrink-0 rounded-pill border-2 ${scelta ? "border-ink bg-ink" : "border-line bg-surface hover:border-ink"}`}
-            />
-          );
-        })}
-      </div>
-      <div className="mt-1.5 grid grid-cols-3 text-[13px] leading-[18px] text-ink-muted" aria-hidden>
-        <span>{opzioni[0]}</span>
-        <span className="text-center font-bold text-ink">{valore != null ? opzioni[valore] : ""}</span>
-        <span className="text-right">{opzioni[opzioni.length - 1]}</span>
-      </div>
-    </div>
-  );
-}
-
-function Tre({
-  etichetta,
-  opzioni,
-  valore,
-  onScegli,
-}: {
-  etichetta: string;
-  opzioni: string[];
-  valore: number | undefined;
-  onScegli: (v: number) => void;
-}) {
-  return (
-    <div role="radiogroup" aria-label={etichetta} className="grid grid-cols-3 gap-1.5">
-      {opzioni.map((o, i) => (
-        <button
-          key={o}
-          type="button"
-          role="radio"
-          aria-checked={valore === i}
-          onClick={() => onScegli(i)}
-          className={`min-h-12 rounded-sm border-2 px-1 py-1.5 text-[14px] font-bold leading-[16px] ${stileScelta(valore === i)}`}
-        >
-          {o}
-        </button>
-      ))}
-    </div>
-  );
-}
+export type Servizi = { account: boolean; pagamento: boolean; codice?: string | null; fasciaCodice?: Fascia | null };
 
 export function Percorso({
   domande,
   carriere,
   primiPassi,
-  nomiAree,
   aree,
+  servizi,
 }: {
   domande: Domande;
   carriere: CarrieraPerIlPercorso[];
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
-  nomiAree: Record<SlugArea, string>;
   aree: AreaVista[];
+  servizi: Servizi;
 }) {
   const [risposte, setRisposte] = useState<Risposte>(() => risposteVuote(domande.versione));
   const [pagina, setPagina] = useState(0);
+  const [tappe, setTappe] = useState<number[]>([]);
+  const [tappa, setTappa] = useState<Tappa | null>(null);
   const [pronto, setPronto] = useState(false);
   const cima = useRef<HTMLDivElement>(null);
-  const conSpareggio = serveSpareggio(domande, risposte);
-  const pagine = useMemo(
-    () => costruisciPagine(domande, risposte.fascia, conSpareggio),
-    [domande, risposte.fascia, conSpareggio],
-  );
+  const pagine = useMemo(() => costruisciPagine(domande, risposte.fascia), [domande, risposte.fascia]);
 
   useEffect(() => {
     const s = leggi(domande.versione);
     if (s) {
-      setRisposte(s.risposte);
-      setPagina(s.pagina);
+      // Con un link personale la fascia è quella dell'acquisto.
+      if (servizi.fasciaCodice && s.risposte.fascia && s.risposte.fascia !== servizi.fasciaCodice) {
+        setRisposte({ ...risposteVuote(domande.versione), fascia: servizi.fasciaCodice });
+      } else {
+        setRisposte(s.risposte);
+        setPagina(s.pagina);
+        setTappe(s.tappe);
+      }
+    } else if (servizi.fasciaCodice) {
+      setRisposte((r) => ({ ...r, fascia: servizi.fasciaCodice! }));
     }
     setPronto(true);
-  }, [domande.versione]);
+  }, [domande.versione, servizi.fasciaCodice]);
 
   useEffect(() => {
-    if (pronto) salva({ risposte, pagina });
-  }, [risposte, pagina, pronto]);
+    if (pronto) salva({ risposte, pagina, tappe });
+  }, [risposte, pagina, tappe, pronto]);
+
+  const p = pagine[Math.min(pagina, pagine.length - 1)];
+
+  // Le coppie dei duelli si fissano quando si arriva alla loro pagina, così non cambiano tornando indietro.
+  useEffect(() => {
+    if (p.tipo === "domande" && p.domande.some((id) => id.startsWith("duello-")) && !risposte.duelli)
+      setRisposte((r) => ({ ...r, duelli: coppieDuelli(domande, r) }));
+  }, [p, risposte.duelli, domande]);
 
   const vai = (n: number) => {
     setPagina(n);
+    setTappa(null);
     cima.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
-  const aggiornaMateria = (id: string, campo: "piace" | "riesce", v: number) =>
+  const imposta = (id: string, v: ValoreRisposta | undefined) =>
     setRisposte((r) => {
-      const attuale = (r.extra[id] as RispostaMateria | undefined) ?? { piace: -1, riesce: -1 };
-      return { ...r, extra: { ...r.extra, [id]: { ...attuale, [campo]: v } } };
+      const nuove = { ...r.v };
+      if (v === undefined) delete nuove[id];
+      else nuove[id] = v;
+      return { ...r, v: nuove };
     });
-  const imposta = (id: string, v: Risposte["extra"][string] | undefined) =>
-    setRisposte((r) => {
-      const extra = { ...r.extra };
-      if (v === undefined) delete extra[id];
-      else extra[id] = v;
-      return { ...r, extra };
-    });
+  const ricomincia = () => {
+    setRisposte({ ...risposteVuote(domande.versione), fascia: servizi.fasciaCodice ?? null });
+    setTappe([]);
+    vai(0);
+  };
 
   if (!pronto) return <main className="min-h-[60vh]" />;
 
-  const p = pagine[Math.min(pagina, pagine.length - 1)];
   const { fatte, totale } = avanzamento(domande, risposte);
-  const tutteFascia: DomandaFascia[] = risposte.fascia ? domande.fasce[risposte.fascia].gruppi.flatMap((g) => g.domande) : [];
-  const domandaFascia = Object.fromEntries(tutteFascia.map((q) => [q.id, q]));
-  const testoInteresse = Object.fromEntries(domande.interessi.map((q) => [q.id, q.testo]));
+  const percento = Math.round((fatte / totale) * 100);
 
-  const completa =
-    p.tipo === "fascia"
-      ? risposte.fascia != null
-      : p.tipo === "interessi"
-        ? p.ids.every((id) => risposte.interessi[id] != null)
-        : p.tipo === "spareggio"
-          ? (risposte.spareggio?.length ?? 0) >= domande.spareggio.min
-        : p.tipo === "coppie"
-          ? p.indici.every((i) => risposte.coppie[i] != null)
-          : p.tipo === "gruppo"
-            ? p.domande.every((id) => rispostaValida(risposte, domandaFascia[id]))
-            : true;
+  const avanti = () => {
+    const prossima = pagine[pagina + 1];
+    if (prossima?.tipo === "domande" && prossima.domande.some((id) => id.startsWith("duello-")) && !risposte.duelli)
+      setRisposte((r) => ({ ...r, duelli: coppieDuelli(domande, r) }));
+    // Lo stickman compare a ogni quarto di strada, una volta sola.
+    const nuova = domande.tappe.filter((t) => percento >= t.soglia && !tappe.includes(t.soglia)).pop();
+    if (nuova && p.tipo === "domande") {
+      setTappe((x) => [...x, ...domande.tappe.filter((t) => t.soglia <= nuova.soglia && !x.includes(t.soglia)).map((t) => t.soglia)]);
+      setTappa(nuova);
+      cima.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    vai(pagina + 1);
+  };
 
   if (p.tipo === "risultato") {
     return (
@@ -191,40 +136,48 @@ export function Percorso({
           risposte={risposte}
           carriere={carriere}
           primiPassi={primiPassi}
-          nomiAree={nomiAree}
           aree={aree}
-          onRicomincia={() => {
-            setRisposte(risposteVuote(domande.versione));
-            vai(0);
-          }}
+          servizi={servizi}
+          onRicomincia={ricomincia}
         />
       </main>
     );
   }
 
-  const gruppo = p.tipo === "gruppo" && risposte.fascia ? domande.fasce[risposte.fascia].gruppi[p.gruppo] : null;
-  const sezione =
-    p.tipo === "fascia"
-      ? "Da dove parti"
-      : p.tipo === "interessi" || p.tipo === "spareggio"
-        ? "Cosa ti piace fare"
-        : p.tipo === "coppie"
-          ? "Cosa conta per te"
-          : (gruppo?.titolo ?? "");
+  if (tappa) {
+    return (
+      <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-8">
+        <SchermataTappa tappa={tappa} tappe={domande.tappe} percento={percento} onContinua={() => vai(pagina + 1)} />
+      </main>
+    );
+  }
+
+  const visibili = p.tipo === "domande" ? p.domande.map((id) => domande.domande[id]).filter((q) => domandaVisibile(risposte, q)) : [];
+  const completa = p.tipo === "fascia" ? risposte.fascia != null : visibili.every((q) => rispostaValida(domande, risposte, q));
+  const parte = p.tipo === "domande" ? domande.parti.find((x) => x.numero === p.parte) : null;
 
   return (
     <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-6">
       <div className="mx-auto max-w-2xl">
-        {risposte.fascia && p.tipo !== "fascia" && (
+        {risposte.fascia && p.tipo === "domande" && (
           <div className="mb-6">
-            <div className="flex items-baseline justify-between text-[14px] font-bold text-ink-muted">
-              <span>{sezione}</span>
+            <div className="flex items-baseline justify-between gap-3 text-[14px] font-bold text-ink-muted">
               <span>
+                Parte {p.parte} di 4 · {parte?.nome}
+              </span>
+              <span className="shrink-0">
                 {fatte} di {totale}
               </span>
             </div>
-            <div className="mt-2 h-2 overflow-hidden rounded-pill bg-line" aria-hidden>
-              <div className="h-full rounded-pill bg-ink transition-all" style={{ width: `${(fatte / totale) * 100}%` }} />
+            <div className="relative mt-2 h-2 rounded-pill bg-line" aria-hidden>
+              <div className="h-full rounded-pill bg-ink transition-all" style={{ width: `${percento}%` }} />
+              {[25, 50, 75].map((s) => (
+                <span
+                  key={s}
+                  className={`absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-pill border-2 border-ink ${percento >= s ? "bg-highlight" : "bg-surface"}`}
+                  style={{ left: `${s}%` }}
+                />
+              ))}
             </div>
           </div>
         )}
@@ -239,14 +192,16 @@ export function Percorso({
               {FASCE.map((f) => {
                 const def = domande.fasce[f];
                 const scelta = risposte.fascia === f;
+                const bloccata = !!servizi.fasciaCodice && servizi.fasciaCodice !== f;
                 return (
                   <button
                     key={f}
                     type="button"
                     role="radio"
                     aria-checked={scelta}
-                    onClick={() => setRisposte((r) => (r.fascia === f ? r : { ...r, fascia: f as Fascia, extra: {} }))}
-                    className={`rounded-md border-2 p-5 text-left ${stileScelta(scelta)}`}
+                    disabled={bloccata}
+                    onClick={() => setRisposte((r) => (r.fascia === f ? r : { ...risposteVuote(domande.versione), fascia: f as Fascia }))}
+                    className={`rounded-md border-2 p-5 text-left disabled:opacity-40 ${stileScelta(scelta)}`}
                   >
                     <span className="block text-[20px] font-extrabold leading-[26px]">{def.nome}</span>
                     <span className={`mt-1 block text-[16px] leading-[22px] ${scelta ? "" : "text-ink-muted"}`}>{def.descrizione}</span>
@@ -254,184 +209,41 @@ export function Percorso({
                 );
               })}
             </div>
-            {risposte.fascia && (
+            {risposte.fascia && servizi.codice && (
               <p className="mt-5 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
-                {domande.fasce[risposte.fascia].pagaGenitore
-                  ? "L'acquisto è riservato ai maggiorenni: chiama un genitore o un tutore, che ti accompagna nel pagamento. Se hai già 18 anni, puoi farlo tu."
-                  : "L'acquisto lo fai tu, con la conferma di avere almeno 18 anni."}
-                {ANTEPRIMA && " In questa anteprima non si paga."}
+                Stai usando un link personale. Il risultato lo potrete vedere tu e chi ha acquistato il percorso.
+              </p>
+            )}
+            {risposte.fascia && !servizi.codice && !servizi.pagamento && (
+              <p className="mt-5 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
+                Il percorso è in fase di prova: per ora non si paga. Le risposte restano su questo dispositivo finché non decidi di
+                salvarle.
               </p>
             )}
           </section>
         )}
 
-        {p.tipo === "interessi" && (
+        {p.tipo === "domande" && (
           <section>
-            <h1 className="text-[28px] font-extrabold leading-[34px]">Quanto ti piacerebbe…</h1>
-            <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">Non conta se lo sai già fare: conta quanto ti piacerebbe.</p>
+            <h1 className="text-[28px] font-extrabold leading-[34px]">{p.titolo}</h1>
+            {p.sotto && p.domande.length > 1 && <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{p.sotto}</p>}
+            {p.sotto && p.domande.length === 1 && domande.domande[p.domande[0]].tipo !== "classifica" && (
+              <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{p.sotto}</p>
+            )}
             <ol className="mt-5 space-y-4">
-              {p.ids.map((id) => (
-                <li key={id} className="rounded-md border-2 border-line bg-surface-raised p-4">
-                  <p className="mb-3 text-[17px] font-bold leading-[24px]">{testoInteresse[id]}</p>
-                  <Scala
-                    etichetta={testoInteresse[id]}
-                    opzioni={domande.scalaInteressi}
-                    valore={risposte.interessi[id] != null ? risposte.interessi[id] - 1 : undefined}
-                    onScegli={(v) => setRisposte((r) => ({ ...r, interessi: { ...r.interessi, [id]: v + 1 } }))}
-                  />
-                </li>
+              {visibili.map((q) => (
+                <DomandaVista
+                  key={q.id}
+                  d={domande}
+                  q={q}
+                  valore={risposte.v[q.id]}
+                  imposta={(v) => imposta(q.id, v)}
+                  fascia={risposte.fascia}
+                  duelli={risposte.duelli ?? []}
+                  carriere={carriere}
+                  offertaMeglio={risposte.v["offerta-meglio"] as string | undefined}
+                />
               ))}
-            </ol>
-          </section>
-        )}
-
-        {p.tipo === "spareggio" && (
-          <section>
-            <h1 className="text-[28px] font-extrabold leading-[34px]">{domande.spareggio.titolo}</h1>
-            <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{domande.spareggio.testo}</p>
-            <p className="mt-4 text-[15px] font-bold" aria-live="polite">
-              {risposte.spareggio?.length ?? 0} di {domande.spareggio.max} scelte
-              {(risposte.spareggio?.length ?? 0) < domande.spareggio.min ? ` (almeno ${domande.spareggio.min})` : ""}
-            </p>
-            <ul className="mt-4 space-y-2">
-              {domande.scale.map((s) => {
-                const attivita = domande.interessi.find((q) => q.scala === s.slug)!;
-                const scelta = risposte.spareggio?.includes(s.slug) ?? false;
-                const piene = (risposte.spareggio?.length ?? 0) >= domande.spareggio.max;
-                return (
-                  <li key={s.slug}>
-                    <button
-                      type="button"
-                      aria-pressed={scelta}
-                      disabled={!scelta && piene}
-                      onClick={() =>
-                        setRisposte((r) => {
-                          const attuali = r.spareggio ?? [];
-                          const nuove = attuali.includes(s.slug)
-                            ? attuali.filter((x) => x !== s.slug)
-                            : attuali.length < domande.spareggio.max
-                              ? [...attuali, s.slug]
-                              : attuali;
-                          return { ...r, spareggio: nuove };
-                        })
-                      }
-                      className={`block w-full rounded-md border-2 px-4 py-3 text-left text-[16px] font-bold leading-[22px] disabled:opacity-50 ${stileScelta(scelta)}`}
-                    >
-                      {attivita.testo}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        )}
-
-        {p.tipo === "coppie" && (
-          <section>
-            <h1 className="text-[28px] font-extrabold leading-[34px]">Nel lavoro, per te conta di più…</h1>
-            <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-              Contano tutte e due, lo sappiamo. Scegli quella a cui rinunceresti meno.
-            </p>
-            <ol className="mt-5 space-y-4">
-              {p.indici.map((i) => {
-                const c = domande.coppie[i];
-                const lati = [
-                  { slug: c.a, testo: c.testoA },
-                  { slug: c.b, testo: c.testoB },
-                ];
-                if (i % 2 === 1) lati.reverse();
-                return (
-                  <li key={i} className="rounded-md border-2 border-line bg-surface-raised p-4">
-                    <div role="radiogroup" aria-label={`Scelta ${i + 1}`} className="grid items-center gap-2 sm:grid-cols-[1fr_auto_1fr]">
-                      {lati.flatMap((l, k) => {
-                        const scelta = risposte.coppie[i] === l.slug;
-                        const bottone = (
-                          <button
-                            key={l.slug}
-                            type="button"
-                            role="radio"
-                            aria-checked={scelta}
-                            onClick={() => setRisposte((r) => ({ ...r, coppie: { ...r.coppie, [i]: l.slug } }))}
-                            className={`min-h-16 rounded-md border-2 p-3 text-left text-[16px] font-bold leading-[22px] ${
-                              scelta ? "border-ink bg-ink text-on-dark" : "border-line bg-surface hover:border-ink"
-                            }`}
-                          >
-                            {l.testo}
-                          </button>
-                        );
-                        return k === 0
-                          ? [
-                              bottone,
-                              <span key="oppure" aria-hidden className="text-center text-[14px] font-bold text-ink-muted">
-                                oppure
-                              </span>,
-                            ]
-                          : [bottone];
-                      })}
-                    </div>
-                  </li>
-                );
-              })}
-            </ol>
-          </section>
-        )}
-
-        {p.tipo === "gruppo" && gruppo && (
-          <section>
-            <h1 className="text-[28px] font-extrabold leading-[34px]">{gruppo.titolo}</h1>
-            {gruppo.sottotitolo && <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{gruppo.sottotitolo}</p>}
-            <ol className="mt-5 space-y-4">
-              {p.domande.map((id) => {
-                const q = domandaFascia[id];
-                if (q.tipo === "carriera" && (risposte.extra[id.replace("-quale", "")] ?? "no") === "no") return null;
-                return (
-                  <li key={id} className="rounded-md border-2 border-line bg-surface-raised p-4">
-                    <p className="mb-3 text-[17px] font-bold leading-[24px]">{q.testo}</p>
-                    {q.tipo === "likert" && (
-                      <Scala
-                        etichetta={q.testo}
-                        opzioni={domande.scaleLikert[q.scala]}
-                        valore={typeof risposte.extra[id] === "number" ? (risposte.extra[id] as number) - 1 : undefined}
-                        onScegli={(v) => imposta(id, v + 1)}
-                      />
-                    )}
-                    {q.tipo === "scelta" && (
-                      <div role="radiogroup" aria-label={q.testo} className="space-y-2">
-                        {q.opzioni.map((o) => (
-                          <button
-                            key={o.id}
-                            type="button"
-                            role="radio"
-                            aria-checked={risposte.extra[id] === o.id}
-                            onClick={() => imposta(id, o.id)}
-                            className={`block w-full rounded-md border-2 px-4 py-3 text-left text-[16px] font-bold leading-[22px] ${stileScelta(risposte.extra[id] === o.id)}`}
-                          >
-                            {o.testo}
-                          </button>
-                        ))}
-                      </div>
-                    )}
-                    {q.tipo === "materia" && (
-                      <Materia
-                        domande={domande}
-                        id={id}
-                        nome={q.testo}
-                        valore={risposte.extra[id] as RispostaMateria | undefined}
-                        presente={id in risposte.extra}
-                        imposta={imposta}
-                        aggiorna={aggiornaMateria}
-                      />
-                    )}
-                    {q.tipo === "carriera" && (
-                      <SceltaCarriera
-                        carriere={carriere}
-                        valore={typeof risposte.extra[id] === "string" ? (risposte.extra[id] as string) : undefined}
-                        onScegli={(slug) => imposta(id, slug)}
-                      />
-                    )}
-                  </li>
-                );
-              })}
             </ol>
           </section>
         )}
@@ -451,112 +263,48 @@ export function Percorso({
           <button
             type="button"
             disabled={!completa}
-            onClick={() => vai(pagina + 1)}
+            onClick={avanti}
             className="rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink disabled:cursor-not-allowed disabled:border-line disabled:bg-line disabled:text-ink-muted"
           >
             {p.tipo === "fascia" ? "Inizia" : pagine[pagina + 1]?.tipo === "risultato" ? "Vedi il tuo profilo" : "Avanti"}
           </button>
         </div>
-        {!completa && p.tipo !== "fascia" && (
-          <p className="mt-3 text-right text-[14px] text-ink-muted">Rispondi a tutto per andare avanti.</p>
-        )}
+        {!completa && p.tipo !== "fascia" && <p className="mt-3 text-right text-[14px] text-ink-muted">Rispondi a tutto per andare avanti.</p>}
       </div>
     </main>
   );
 }
 
-function Materia({
-  domande,
-  id,
-  nome,
-  valore,
-  presente,
-  imposta,
-  aggiorna,
-}: {
-  domande: Domande;
-  id: string;
-  nome: string;
-  valore: RispostaMateria | undefined;
-  presente: boolean;
-  imposta: (id: string, v: Risposte["extra"][string] | undefined) => void;
-  aggiorna: (id: string, campo: "piace" | "riesce", v: number) => void;
-}) {
-  const nonStudiata = presente && valore === null;
-  const attuale = valore ?? { piace: -1, riesce: -1 };
+// L'omino guida spunta a ogni quarto di strada, sul sentiero con le sue bandierine.
+function SchermataTappa({ tappa, tappe, percento, onContinua }: { tappa: Tappa; tappe: Tappa[]; percento: number; onContinua: () => void }) {
   return (
-    <>
-      {!nonStudiata && (
-        <div className="space-y-3">
-          <div>
-            <p className="mb-1.5 text-[14px] font-bold text-ink-muted">Ti piace?</p>
-            <Tre
-              etichetta={`${nome}: ti piace?`}
-              opzioni={domande.scalaPiace}
-              valore={attuale.piace >= 0 ? attuale.piace : undefined}
-              onScegli={(v) => aggiorna(id, "piace", v)}
-            />
-          </div>
-          <div>
-            <p className="mb-1.5 text-[14px] font-bold text-ink-muted">Ti riesce?</p>
-            <Tre
-              etichetta={`${nome}: ti riesce?`}
-              opzioni={domande.scalaRiesce}
-              valore={attuale.riesce >= 0 ? attuale.riesce : undefined}
-              onScegli={(v) => aggiorna(id, "riesce", v)}
-            />
-          </div>
-        </div>
-      )}
-      <label className="mt-3 flex items-center gap-2 text-[15px] text-ink-muted">
-        <input
-          type="checkbox"
-          checked={nonStudiata}
-          onChange={(e) => imposta(id, e.target.checked ? null : undefined)}
-          className="h-5 w-5 accent-[var(--color-ink)]"
+    <div className="mx-auto max-w-2xl text-center" role="status" aria-live="polite">
+      <div className="relative mx-auto mt-4 max-w-md rounded-md border-2 border-ink bg-surface-raised px-6 py-5">
+        <p className="text-[26px] font-extrabold leading-[32px]">{tappa.titolo}</p>
+        <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{tappa.testo}</p>
+        <span
+          aria-hidden
+          className="absolute -bottom-[11px] left-1/2 h-5 w-5 -translate-x-1/2 rotate-45 border-b-2 border-r-2 border-ink bg-surface-raised"
         />
-        Non c&apos;è nella mia scuola, o non l&apos;ho ancora studiata
-      </label>
-    </>
-  );
-}
-
-// Ricerca nel catalogo: il nome scelto diventa lo slug della carriera.
-function SceltaCarriera({
-  carriere,
-  valore,
-  onScegli,
-}: {
-  carriere: CarrieraPerIlPercorso[];
-  valore: string | undefined;
-  onScegli: (slug: string | undefined) => void;
-}) {
-  const nomi = useMemo(() => [...carriere].sort((a, b) => a.nome.localeCompare(b.nome, "it")), [carriere]);
-  const scelta = carriere.find((c) => c.slug === valore);
-  const [testo, setTesto] = useState(scelta?.nome ?? "");
-  return (
-    <div>
-      <input
-        type="text"
-        list="elenco-carriere"
-        value={testo}
-        placeholder="Per esempio: veterinario"
-        aria-label="Cerca una carriera"
-        onChange={(e) => {
-          setTesto(e.target.value);
-          const trovata = carriere.find((c) => c.nome.toLowerCase() === e.target.value.trim().toLowerCase());
-          onScegli(trovata?.slug);
-        }}
-        className="w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none"
-      />
-      <datalist id="elenco-carriere">
-        {nomi.map((c) => (
-          <option key={c.slug} value={c.nome} />
-        ))}
-      </datalist>
-      <p className="mt-2 text-[14px] text-ink-muted">
-        {scelta ? `Trovata: ${scelta.nome}. Nel risultato ti diciamo quanto è vicina.` : "Facoltativa: se non la trovi, vai pure avanti."}
-      </p>
+      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/brand/omini/omino-guida.svg" alt="L'omino guida ti saluta dal sentiero" width={120} height={160} className="tappa-omino mx-auto mt-4 h-40 w-auto" />
+      <div className="relative mx-auto mt-2 max-w-md px-4" aria-hidden>
+        <div className="sentiero" />
+        <div className="absolute inset-x-4 top-1/2 flex -translate-y-1/2 justify-between">
+          {[0, ...tappe.map((t) => t.soglia)].map((s) => (
+            <span key={s} className={`h-4 w-4 rounded-pill border-2 border-ink ${percento >= s ? "bg-highlight" : "bg-surface"}`} />
+          ))}
+        </div>
+      </div>
+      <p className="mt-4 text-[15px] font-bold text-ink-muted">{Math.min(100, percento)}% del percorso</p>
+      <button
+        type="button"
+        onClick={onContinua}
+        className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink"
+      >
+        {tappa.soglia >= 100 ? "Vedi il tuo profilo" : "Continua"}
+      </button>
     </div>
   );
 }

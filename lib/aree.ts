@@ -79,11 +79,11 @@ export const areaDaSlug = (slug: string) => AREE.find((a) => a.slug === slug)!;
 
 // Carriere in vetrina: un omino per carriera, con la sua area.
 export const CARRIERE_VETRINA = [
-  { nome: "Medico", slug: "medico", omino: "omino-medico", area: "investigativa", oggetti: "camice e stetoscopio" },
-  { nome: "Poliziotto", slug: "poliziotto", omino: "omino-poliziotto", area: "realistica", oggetti: "berretto e distintivo" },
-  { nome: "Designer", slug: "designer", omino: "omino-designer", area: "artistica", oggetti: "basco e matita" },
-  { nome: "Insegnante", slug: "insegnante", omino: "omino-insegnante", area: "sociale", oggetti: "libro e bacchetta" },
-  { nome: "Manager", slug: "manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta e valigetta" },
-  { nome: "Founder di startup", slug: "founder-startup", omino: "omino-startupper", area: "intraprendente", oggetti: "felpa, occhiali da sole e laptop" },
-  { nome: "Commercialista", slug: "commercialista", omino: "omino-commercialista", area: "convenzionale", oggetti: "occhiali e calcolatrice" },
+  { nome: "Medico", slug: "medico", omino: "omino-medico", area: "investigativa", oggetti: "camice, stetoscopio e cartella clinica" },
+  { nome: "Poliziotto", slug: "poliziotto", omino: "omino-poliziotto", area: "realistica", oggetti: "berretto, divisa e distintivo" },
+  { nome: "Designer", slug: "designer", omino: "omino-designer", area: "artistica", oggetti: "basco, matita e tavolozza" },
+  { nome: "Insegnante", slug: "insegnante", omino: "omino-insegnante", area: "sociale", oggetti: "lavagna, libro aperto e bacchetta" },
+  { nome: "Manager", slug: "manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta, valigetta e un grafico che sale" },
+  { nome: "Founder di startup", slug: "founder-startup", omino: "omino-startupper", area: "intraprendente", oggetti: "felpa, laptop e una lampadina accesa" },
+  { nome: "Commercialista", slug: "commercialista", omino: "omino-commercialista", area: "convenzionale", oggetti: "occhiali, calcolatrice e faldone" },
 ];

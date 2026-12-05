@@ -3,6 +3,10 @@
 import { useMemo } from "react";
 import type { Fase } from "@/lib/carriere";
 import {
+  DIMENSIONI,
+  EVITA_BREVE,
+  LUOGO_BREVE,
+  MODO_BREVE,
   calcola,
   minuscola,
   type Abbinamento,
@@ -11,8 +15,9 @@ import {
   type Fascia,
   type PrimoPasso,
   type Risposte,
-  type SlugArea,
 } from "@/lib/percorso";
+import { AzioniRisultato } from "@/components/percorso/azioni";
+import type { Servizi } from "@/components/percorso/percorso";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string };
 
@@ -23,7 +28,7 @@ const PASSO: Record<Fase, string> = {
   lavoro: "Il primo passo, se lavori o cambi strada",
 };
 
-const ADESSO: Record<Fascia, string[]> = {
+export const ADESSO: Record<Fascia, string[]> = {
   medie: [
     "Apri le schede delle prime tre: la tappa delle superiori ti dice quali scuole portano lì.",
     "Vai agli open day delle scuole che ti incuriosiscono, con queste carriere in mente.",
@@ -46,6 +51,15 @@ const ADESSO: Record<Fascia, string[]> = {
   ],
 };
 
+export const NOMI_PARTI = (adulto: boolean) =>
+  [
+    ["interessi", "Interessi"],
+    ["valori", "Valori"],
+    ["ambiente", "Modo di lavorare"],
+    ["studi", adulto ? "Competenze" : "Materie"],
+    ["percorso", "Percorso"],
+  ] as const;
+
 function Pallini({ n }: { n: number }) {
   return (
     <span className="inline-flex items-center gap-1" aria-label={`Quanto ti somiglia: ${n} su 5`} role="img">
@@ -53,6 +67,25 @@ function Pallini({ n }: { n: number }) {
         <span key={i} className={`h-2.5 w-2.5 rounded-pill border-2 border-ink ${i <= n ? "bg-ink" : "bg-transparent"}`} />
       ))}
     </span>
+  );
+}
+
+function PartiCarriera({ a, adulto }: { a: Abbinamento; adulto: boolean }) {
+  return (
+    <div className="mt-4">
+      <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Quanto ti somiglia, parte per parte</p>
+      <dl className="mt-2 grid gap-x-5 gap-y-1.5 sm:grid-cols-2">
+        {NOMI_PARTI(adulto).map(([k, nome]) => (
+          <div key={k} className="grid grid-cols-[8.5rem_1fr_2.2rem] items-center gap-2 text-[14px]">
+            <dt className="font-bold">{nome}</dt>
+            <dd className="h-2 overflow-hidden rounded-pill bg-line" aria-hidden>
+              <div className="h-full rounded-pill bg-ink" style={{ width: `${Math.max(4, a.parti[k])}%` }} />
+            </dd>
+            <dd className="text-right text-ink-muted">{a.parti[k]}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
   );
 }
 
@@ -71,7 +104,11 @@ function Perche({ a }: { a: Abbinamento }) {
           ))}
         </ul>
       )}
-      {a.avviso && <p className="mt-3 text-[15px] leading-[22px] text-ink-muted">{a.avviso}</p>}
+      {a.avvisi.map((x) => (
+        <p key={x} className="mt-2 text-[15px] leading-[22px] text-ink-muted">
+          {x}
+        </p>
+      ))}
     </>
   );
 }
@@ -82,15 +119,18 @@ export function Risultato({
   carriere,
   primiPassi,
   aree,
+  servizi,
   onRicomincia,
+  salvato,
 }: {
   domande: Domande;
   risposte: Risposte;
   carriere: CarrieraPerIlPercorso[];
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
-  nomiAree: Record<SlugArea, string>;
   aree: AreaVista[];
-  onRicomincia: () => void;
+  servizi: Servizi;
+  onRicomincia?: () => void;
+  salvato?: boolean;
 }) {
   const ris = useMemo(() => calcola(domande, risposte, carriere), [domande, risposte, carriere]);
   const fascia = risposte.fascia ?? "superiori";
@@ -102,39 +142,29 @@ export function Risultato({
   const nomeCompetenza = Object.fromEntries(domande.competenze.map((c) => [c.slug, c.nome]));
   const p = ris.profilo;
   const [uno, due, tre] = ris.prime;
-  // A pari punteggio, il titolo nomina l'interesse che guida la prima carriera, così titolo ed elenco vanno d'accordo.
   const pariMerito = p.scale.filter((s) => s.punteggio >= p.scale[0].punteggio - 4).map((s) => s.slug);
   const primoInteresse = scala[uno.carriera.interessi.find((s) => pariMerito.includes(s)) ?? p.scale[0].slug];
-  const valoriForti = p.valori.filter((v) => v.scelte >= 2).slice(0, 3);
-  const ultimo = p.valori[p.valori.length - 1];
   const adulto = fascia === "universita" || fascia === "lavoro";
+  const modo = DIMENSIONI.filter((k) => p.modo[k] != null && p.modo[k] !== 0);
 
   return (
     <div className="mx-auto max-w-3xl">
       <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il tuo profilo di orientamento</p>
-      {p.aperto ? (
-        <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[44px] md:leading-[50px]">
-          Il tuo profilo è <span className="evidenzia">aperto</span>
-        </h1>
-      ) : (
-        <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[44px] md:leading-[50px]">
-          Ti piace soprattutto <span className="evidenzia">{minuscola(primoInteresse.nome)}</span>
-        </h1>
-      )}
+      <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[44px] md:leading-[50px]">
+        Ti piace soprattutto <span className="evidenzia">{minuscola(primoInteresse.nome)}</span>
+      </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-        {p.aperto
-          ? "Gli interessi sono simili tra loro: hai tante strade possibili, e il risultato si appoggia di più su valori e "
-          : `Le carriere più vicine a te: ${uno.carriera.nome}, ${due.carriera.nome} e ${tre.carriera.nome}. `}
-        {p.aperto ? (adulto ? "competenze." : "materie.") : "È una fotografia di oggi: con il tempo può cambiare, ed è normale."}
+        Le carriere più vicine a te: {uno.carriera.nome}, {due.carriera.nome} e {tre.carriera.nome}. È una fotografia di oggi: con il
+        tempo può cambiare, ed è normale.
       </p>
-
-      {p.spareggio && (
+      {p.simili && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
-          Avevi dato punteggi molto simili a quasi tutte le attività. Per distinguere abbiamo usato quelle che hai scelto
-          nell&apos;ultima domanda sugli interessi: se vuoi un risultato più preciso, rifai il percorso pensando a quanto ti
-          piacerebbe davvero ogni attività.
+          Alle attività hai dato punteggi molto simili tra loro. Per distinguere abbiamo usato soprattutto le scelte che hai fatto: le
+          domande a scelta multipla e i duelli. Se vuoi un risultato più preciso, rifai il percorso con calma.
         </p>
       )}
+
+      <AzioniRisultato domande={domande} risposte={risposte} ris={ris} aree={aree} servizi={servizi} salvato={salvato} />
 
       <section className="mt-8" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">
@@ -156,6 +186,7 @@ export function Risultato({
                     </div>
                     <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">{a.carriera.inBreve}</p>
                     <Perche a={a} />
+                    <PartiCarriera a={a} adulto={adulto} />
                     {passo && (
                       <div className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4">
                         <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{PASSO[fase]}</p>
@@ -185,9 +216,7 @@ export function Risultato({
           <div className="mt-4 rounded-md border-2 border-line bg-surface-raised p-5">
             <h3 className="text-[20px] font-extrabold">{ris.idea.carriera.nome}</h3>
             <p className="mt-1 text-[16px] leading-[24px]">
-              {ris.idea.posizione <= 3
-                ? "È tra le tre più vicine a te."
-                : `È al ${ris.idea.posizione}° posto su ${ris.tutte.length}.`}{" "}
+              {ris.idea.posizione <= 3 ? "È tra le tre più vicine a te." : `È al ${ris.idea.posizione}° posto su ${ris.tutte.length}.`}{" "}
               <span className="text-ink-muted">
                 {ris.idea.posizione <= 20
                   ? "Le tue risposte vanno nella stessa direzione."
@@ -195,6 +224,7 @@ export function Risultato({
               </span>
             </p>
             <Perche a={ris.idea} />
+            <PartiCarriera a={ris.idea} adulto={adulto} />
             <a href={`/carriere/${ris.idea.carriera.slug}`} className="mt-4 inline-block text-[16px] font-extrabold underline">
               Apri la carriera
             </a>
@@ -226,7 +256,11 @@ export function Risultato({
                         {a.carriera.nome}
                       </a>
                       <p className="mt-0.5 text-[15px] leading-[22px] text-ink-muted">{a.carriera.inBreve}</p>
-                      {a.avviso && <p className="mt-1 text-[14px] leading-[20px] text-ink-muted">{a.avviso}</p>}
+                      {a.avvisi.map((x) => (
+                        <p key={x} className="mt-1 text-[14px] leading-[20px] text-ink-muted">
+                          {x}
+                        </p>
+                      ))}
                     </div>
                     <Pallini n={a.pallini} />
                   </li>
@@ -277,27 +311,51 @@ export function Risultato({
         <h2 id="titolo-valori" className="text-[24px] font-extrabold">
           Cosa conta per te nel lavoro
         </h2>
-        <ul className="mt-3 flex flex-wrap gap-2">
-          {(valoriForti.length ? valoriForti : p.valori.slice(0, 2)).map((v) => (
+        <ol className="mt-3 flex flex-wrap gap-2">
+          {p.valori.slice(0, 3).map((v, i) => (
             <li key={v.slug} className="rounded-pill border-2 border-ink bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
-              {valore[v.slug].nome}
+              {i + 1}. {valore[v.slug].nome}
             </li>
           ))}
-        </ul>
-        {ultimo && ultimo.scelte === 0 && (
-          <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">Per ora conta meno: {minuscola(valore[ultimo.slug].nome)}.</p>
+        </ol>
+        <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">
+          Per ora conta meno: {minuscola(valore[p.valori[p.valori.length - 1].slug].nome)}.
+        </p>
+      </section>
+
+      <section className="mt-10" aria-labelledby="titolo-modo">
+        <h2 id="titolo-modo" className="text-[24px] font-extrabold">
+          Come vuoi lavorare
+        </h2>
+        {p.luoghi.length > 0 && (
+          <p className="mt-3 text-[16px] leading-[24px]">
+            <span className="font-bold">Dove: </span>
+            {p.luoghi.map((l) => LUOGO_BREVE[l]).join(", ")}.
+          </p>
+        )}
+        {modo.length > 0 && (
+          <p className="mt-2 text-[16px] leading-[24px]">
+            <span className="font-bold">Come: </span>
+            {modo.map((k) => `${Math.abs(p.modo[k]!) === 2 ? "" : "un po' "}${MODO_BREVE[k][p.modo[k]! > 0 ? 1 : 0]}`).join(", ")}.
+          </p>
+        )}
+        {p.evita.length > 0 && (
+          <p className="mt-2 text-[16px] leading-[24px]">
+            <span className="font-bold">Meglio evitare: </span>
+            {p.evita.map((e) => EVITA_BREVE[e]).join(", ")}.
+          </p>
         )}
       </section>
 
       {adulto
-        ? p.competenze.filter((c) => c.voto >= 4).length > 0 && (
+        ? p.competenze.filter((c) => c.punteggio >= 0.75).length > 0 && (
             <section className="mt-10" aria-labelledby="titolo-competenze">
               <h2 id="titolo-competenze" className="text-[24px] font-extrabold">
                 Quello che sai fare meglio
               </h2>
               <ul className="mt-3 flex flex-wrap gap-2">
                 {p.competenze
-                  .filter((c) => c.voto >= 4)
+                  .filter((c) => c.punteggio >= 0.75)
                   .slice(0, 4)
                   .map((c) => (
                     <li key={c.slug} className="rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
@@ -337,15 +395,28 @@ export function Risultato({
         </ul>
       </section>
 
-      <div className="mt-8">
-        <button
-          type="button"
-          onClick={onRicomincia}
-          className="rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink"
-        >
-          Ricomincia da capo
-        </button>
-      </div>
+      <section className="mt-10 text-[15px] leading-[22px] text-ink-muted">
+        <p>
+          Come leggiamo le tue risposte: ogni parte del percorso pesa su ogni carriera. Gli interessi contano di più, poi valori, modo
+          di lavorare, {adulto ? "competenze" : "materie"} e quanto la strada è realistica da dove sei.{" "}
+          <a href="/percorso#come-calcoliamo" className="font-bold text-ink underline">
+            Il calcolo spiegato
+          </a>
+          .
+        </p>
+      </section>
+
+      {onRicomincia && (
+        <div className="mt-8">
+          <button
+            type="button"
+            onClick={onRicomincia}
+            className="rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink"
+          >
+            Ricomincia da capo
+          </button>
+        </div>
+      )}
     </div>
   );
 }

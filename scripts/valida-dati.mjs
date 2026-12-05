@@ -100,49 +100,69 @@ for (const slug of fileSchede) {
   controllaTesto(dove, s);
 }
 
-// Percorso di orientamento: domande (quattro questionari da 100) e abbinamenti con le carriere.
+// Percorso di orientamento: quattro questionari da 100 domande, otto modi di rispondere, abbinamenti con le carriere.
 {
   const dove = "percorso/domande.json";
   const d = JSON.parse(readFileSync(join(DATI, "percorso", "domande.json"), "utf8"));
   const AREE_OK = ["realistica", "investigativa", "artistica", "sociale", "intraprendente", "convenzionale"];
+  const TIPI = ["likert", "multipla", "duello", "cursore", "scelta", "coppia", "classifica", "offerta", "materia", "carriera"];
+  const DIMENSIONI = ["squadra", "mani", "movimento", "regole"];
   const scale = new Set(d.scale.map((s) => s.slug));
-  for (const s of d.scale) if (!AREE_OK.includes(s.area)) errore(dove, `interesse ${s.slug}: area sconosciuta ${s.area}`);
-  for (const a of AREE_OK) if (!d.scale.some((s) => s.area === a)) errore(dove, `nessun interesse per l'area ${a}`);
-  const ids = new Set();
-  for (const q of d.interessi) {
-    if (ids.has(q.id)) errore(dove, `domanda ${q.id} ripetuta`);
-    ids.add(q.id);
-    if (!scale.has(q.scala)) errore(dove, `domanda ${q.id}: interesse sconosciuto ${q.scala}`);
-  }
-  for (const s of scale) {
-    const n = d.interessi.filter((q) => q.scala === s).length;
-    if (n !== 3) errore(dove, `l'interesse ${s} ha ${n} domande invece di 3`);
-  }
   const valori = new Set(d.valori.map((v) => v.slug));
-  const volte = {};
-  const viste = new Set();
-  for (const c of d.coppie) {
-    if (!valori.has(c.a) || !valori.has(c.b) || c.a === c.b) errore(dove, `coppia non valida: ${c.a} / ${c.b}`);
-    const chiave = [c.a, c.b].sort().join("|");
-    if (viste.has(chiave)) errore(dove, `coppia ripetuta: ${c.a} / ${c.b}`);
-    viste.add(chiave);
-    volte[c.a] = (volte[c.a] ?? 0) + 1;
-    volte[c.b] = (volte[c.b] ?? 0) + 1;
-  }
-  for (const v of valori) if (volte[v] !== 3) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 3`);
   const materie = new Set(d.materie.map((m) => m.slug));
   const competenze = new Set(d.competenze.map((c) => c.slug));
+  const luoghi = new Set(d.luoghi.map((l) => l.id));
+  const evitare = new Set(d.evitare.map((e) => e.id));
+  for (const s of d.scale) {
+    if (!AREE_OK.includes(s.area)) errore(dove, `interesse ${s.slug}: area sconosciuta ${s.area}`);
+    if (s.duelli?.length !== 3) errore(dove, `interesse ${s.slug}: servono 3 attività per i duelli`);
+  }
+  for (const a of AREE_OK) if (!d.scale.some((s) => s.area === a)) errore(dove, `nessun interesse per l'area ${a}`);
+  const controllaEffetto = (id, e) => {
+    if (!e) return;
+    for (const s of Object.keys(e.scale ?? {})) if (!scale.has(s)) errore(dove, `${id}: interesse sconosciuto ${s}`);
+    for (const a of Object.keys(e.aree ?? {})) if (!AREE_OK.includes(a)) errore(dove, `${id}: area sconosciuta ${a}`);
+    for (const k of Object.keys(e.dimensioni ?? {})) if (!DIMENSIONI.includes(k)) errore(dove, `${id}: dimensione sconosciuta ${k}`);
+    for (const x of e.evita ?? []) if (!evitare.has(x)) errore(dove, `${id}: cosa da evitare sconosciuta ${x}`);
+    for (const x of e.settori ?? []) if (!settori.some((s) => s.slug === x)) errore(dove, `${id}: settore sconosciuto ${x}`);
+    if (e.competenza && !competenze.has(e.competenza)) errore(dove, `${id}: competenza sconosciuta ${e.competenza}`);
+  };
+  for (const [id, q] of Object.entries(d.domande)) {
+    if (q.id !== id) errore(dove, `domanda ${id}: id diverso dalla chiave`);
+    if (!TIPI.includes(q.tipo)) errore(dove, `${id}: tipo sconosciuto ${q.tipo}`);
+    if (q.tipo === "likert" && !d.likert[q.likert]) errore(dove, `${id}: scala sconosciuta ${q.likert}`);
+    if (q.tipo === "likert" && q.interesse && !scale.has(q.interesse)) errore(dove, `${id}: interesse sconosciuto`);
+    if (q.tipo === "multipla" && (q.min < 1 || q.max < q.min || q.opzioni.length < q.max + 2)) errore(dove, `${id}: minimo, massimo o opzioni non validi`);
+    if (q.tipo === "scelta" && q.opzioni.length < 2) errore(dove, `${id}: servono almeno due opzioni`);
+    if (q.tipo === "coppia" && (!valori.has(q.a) || !valori.has(q.b) || q.a === q.b)) errore(dove, `${id}: coppia non valida`);
+    if (q.tipo === "cursore" && q.dimensione && !DIMENSIONI.includes(q.dimensione)) errore(dove, `${id}: dimensione sconosciuta`);
+    if (q.tipo === "materia" && q.mappa.some((m) => !materie.has(m))) errore(dove, `${id}: materia sconosciuta`);
+    if (q.tipo === "multipla" && id === "luoghi" && q.opzioni.some((o) => !luoghi.has(o.id))) errore(dove, `luoghi: opzione sconosciuta`);
+    controllaEffetto(id, q.effetto);
+    controllaEffetto(id, q.effettoSinistra);
+    controllaEffetto(id, q.effettoDestra);
+    for (const o of q.opzioni ?? []) controllaEffetto(`${id}/${o.id}`, o.effetto);
+  }
+  // Ogni interesse: due domande a cerchi e due presenze nelle sei scelte multiple comuni.
+  for (const s of scale) {
+    const cerchi = Object.values(d.domande).filter((q) => q.tipo === "likert" && q.interesse === s).length;
+    if (cerchi !== 2) errore(dove, `l'interesse ${s} ha ${cerchi} domande a cerchi invece di 2`);
+    const scelte = Object.values(d.domande).filter((q) => q.id.startsWith("mi-")).flatMap((q) => q.opzioni).filter((o) => o.effetto?.scale?.[s]).length;
+    if (scelte !== 2) errore(dove, `l'interesse ${s} compare ${scelte} volte nelle scelte multiple invece di 2`);
+  }
+  const volte = {};
+  for (const q of Object.values(d.domande).filter((q) => q.tipo === "coppia")) for (const v of [q.a, q.b]) volte[v] = (volte[v] ?? 0) + 1;
+  for (const v of valori) if (volte[v] !== 2) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 2`);
+  for (const o of d.offerte) for (const v of [...o.pro, ...o.contro]) if (!valori.has(v)) errore(dove, `offerta ${o.id}: valore sconosciuto ${v}`);
+  if (d.schemaDuelli.length !== Object.values(d.domande).filter((q) => q.tipo === "duello").length) errore(dove, "duelli e schema non corrispondono");
   for (const [nome, f] of Object.entries(d.fasce)) {
     if (!FASI.includes(f.fase)) errore(dove, `fascia ${nome}: fase sconosciuta ${f.fase}`);
-    const domande = f.gruppi.flatMap((g) => g.domande);
-    const totale = d.interessi.length + d.coppie.length + domande.length;
-    if (totale !== 100) errore(dove, `fascia ${nome}: ${totale} domande invece di 100`);
-    for (const q of domande) {
-      if (q.tipo === "materia" && q.mappa.some((m) => !materie.has(m))) errore(dove, `${q.id}: materia sconosciuta`);
-      if (q.tipo === "likert" && !d.scaleLikert[q.scala]) errore(dove, `${q.id}: scala sconosciuta ${q.scala}`);
-      if (q.tipo === "likert" && q.id.startsWith("comp-") && !competenze.has(q.id.slice(5))) errore(dove, `${q.id}: competenza sconosciuta`);
-      if (q.tipo === "scelta" && (!q.opzioni || q.opzioni.length < 2)) errore(dove, `${q.id}: servono almeno due opzioni`);
-    }
+    const ids = [...d.comuni, ...f.pagine].flatMap((p) => p.domande);
+    if (ids.length !== 100) errore(dove, `fascia ${nome}: ${ids.length} domande invece di 100`);
+    if (new Set(ids).size !== ids.length) errore(dove, `fascia ${nome}: domande ripetute`);
+    for (const id of ids) if (!d.domande[id]) errore(dove, `fascia ${nome}: domanda ${id} non esiste`);
+    const multiple = ids.filter((id) => ["multipla", "classifica"].includes(d.domande[id]?.tipo)).length;
+    if (multiple < 10) errore(dove, `fascia ${nome}: ${multiple} domande a scelta multipla o classifica, ne servono almeno 10`);
   }
   controllaTesto(dove, d);
 
@@ -155,6 +175,9 @@ for (const slug of fileSchede) {
     if (!x.valori?.length || x.valori.length > 3 || x.valori.some((v) => !valori.has(v))) errore(doveA, `${c.slug}: da 1 a 3 valori tra quelli delle domande`);
     if (!x.materie?.length || x.materie.length > 4 || x.materie.some((m) => !materie.has(m))) errore(doveA, `${c.slug}: da 1 a 4 materie tra quelle delle domande`);
     if (!Array.isArray(x.competenze) || x.competenze.some((k) => !competenze.has(k))) errore(doveA, `${c.slug}: competenze non valide`);
+    if (!x.luoghi?.length || x.luoghi.length > 3 || x.luoghi.some((l) => !luoghi.has(l))) errore(doveA, `${c.slug}: da 1 a 3 luoghi tra quelli delle domande`);
+    if (!x.modo || DIMENSIONI.some((k) => ![-1, 0, 1].includes(x.modo[k]))) errore(doveA, `${c.slug}: modo di lavorare non valido`);
+    if (!Array.isArray(x.evitare) || x.evitare.some((e) => !evitare.has(e))) errore(doveA, `${c.slug}: cose da evitare non valide`);
   }
   for (const slug of Object.keys(ab)) if (!carriere.some((c) => c.slug === slug)) errore(doveA, `${slug} non è nel catalogo`);
 }

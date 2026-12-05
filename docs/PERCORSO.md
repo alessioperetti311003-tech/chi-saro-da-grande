@@ -1,49 +1,55 @@
 # Il percorso di orientamento
 
-Stato: **anteprima** (`ANTEPRIMA = true` in `lib/percorso-config.ts`): niente pagamento e niente account, le risposte restano nella scheda del browser.
+Stato: **fase di prova, gratuita**. Il percorso è sul sito principale (/percorso). Pagamento e account sono pronti nel codice e si
+accendono con i servizi esterni: vedi `docs/SERVIZI.md`. Finché non ci sono, le risposte restano sul dispositivo (localStorage).
 
-## Come è fatto: quattro questionari da 100 domande
+## Come è fatto: quattro questionari da 100 domande, otto modi di rispondere
 
-Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le domande cambiano, il risultato ha la stessa forma per tutti.
+Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le domande della quarta parte cambiano, il risultato ha la
+stessa forma per tutti. Generatore: `gen_percorso_v3.py` (fuori dal repository) → `data/percorso/domande.json`.
 
-| Parte | Per chi | Domande | Cosa misura |
-|---|---|---|---|
-| Interessi | tutti | 69 | 23 interessi specifici (3 attività ciascuno), raggruppati nelle sei aree |
-| Valori | tutti | 12 | scelte tra due valori; 8 valori, ognuno 3 volte, con frasi sempre diverse |
-| Fascia | medie | 19 | 11 materie, come impari, fin dove vuoi studiare, la tua idea |
-| Fascia | superiori | 19 | tipo di scuola, 13 materie, anni di studio dopo il diploma, la tua idea |
-| Fascia | università | 19 | ambito di studio, 11 competenze, cosa ti piace del percorso, il dopo, la tua idea |
-| Fascia | lavoro | 19 | situazione e titolo, 11 competenze, tempo per formarti e vincoli, la tua idea |
+| Parte | Domande | Modi di rispondere |
+|---|---|---|
+| 1. Cosa ti piace fare | 60 | 46 attività a cerchi (23 interessi × 2), 6 scelte multiple (ogni interesse compare 2 volte), 8 duelli |
+| 2. Come vuoi lavorare | 7 | luoghi (scelta multipla), 4 cursori, ruolo nel gruppo (carte), cose da evitare (scelta multipla) |
+| 3. Cosa conta per te | 11 | 8 scelte tra due valori (ogni valore 2 volte), classifica dei primi tre, offerta accettata e rifiutata |
+| 4. Il tuo momento | 22 | materie e classifica (scuola) o competenze e classifica (adulti), esperienze, tempi, la tua idea |
 
-Tutto è in `data/percorso/domande.json`. Le domande sono scritte per il progetto, non tratte da questionari esistenti.
+I duelli sono adattivi: quando si arriva alla loro pagina si prendono i sei interessi più forti (cerchi 65%, scelte 35%, più le
+esperienze) e si confrontano a coppie secondo `schemaDuelli`. Le coppie si fissano nelle risposte, così non cambiano tornando indietro.
+
+Lo stickman (omino guida) compare al 25, 50, 75 e 100% (`tappe` nel JSON).
 
 ## Come si calcola (`lib/percorso.ts`)
 
-Per ogni carriera, in `data/percorso/abbinamenti.json`: da 1 a 3 interessi specifici in ordine di importanza, valori, materie, competenze.
+Ogni carriera, in `data/percorso/abbinamenti.json`, ha: interessi (1-3, in ordine), valori, materie, competenze, luoghi (1-3),
+modo di lavorare (squadra, mani, movimento, regole: -1, 0, 1) e cose che capitano spesso (`evitare`).
+Generatori: `gen_abbinamenti.py` e poi `gen_ambiente.py`.
 
-| Componente | Peso a scuola | Peso per adulti |
-|---|---|---|
-| Interessi specifici (forma del profilo, pesi 1 / 0,6 / 0,35) | 45% | 45% |
-| Aree (codice a tre lettere) | 15% | 15% |
-| Valori | 15% | 15% |
-| Materie | 15% | — |
-| Competenze | — | 15% |
-| Contesto (anni di studio voluti o possibili, ambito, in proprio, da remoto) | 10% | 10% |
+| Parte | Peso |
+|---|---|
+| Interessi specifici (forma del profilo, pesi 1 / 0,6 / 0,35) | 38% |
+| Aree (codice a tre lettere, pesi 3/2/1) | 8% |
+| Valori (coppie, classifica, offerte; relativi alla persona) | 16% |
+| Modo di lavorare (luoghi 50%, cursori 50%) | 14% |
+| Materie (scuola) o competenze (adulti), con la classifica | 12% |
+| Percorso: anni di studio, tipo di scuola, settori, etichette, settore in cui si lavora | 12% |
 
-**Risposte tutte uguali** (per esempio «Molto» a tutto): se tra l'interesse più alto e il più basso ci sono meno di 25 punti, dopo le attività compare «Un'ultima scelta»: si scelgono da 3 a 5 attività, e gli interessi non scelti scendono di 30 punti. Il risultato lo dice in chiaro. Nel perché si citano solo risposte su interessi che spiccano davvero.
+Penalità: anni di studio oltre quelli indicati (fino a 0,12 a scuola, 0,20 per chi lavora); ogni cosa da evitare che nella carriera
+capita spesso −0,05, fino a −0,15. Le carriere con scheda completa hanno +0,01.
 
-Una carriera che chiede molti più anni di formazione di quelli indicati scende in classifica (fino a −0,12 a scuola, −0,20 per chi lavora) e mostra un avviso; non sparisce.
+Ogni carriera mostra quanto somiglia parte per parte (0-100) e un perché con le risposte vere: un duello vinto o un'attività amata,
+un valore, un luogo o un modo di lavorare, una materia o competenza, il tipo di studi.
 
-Il risultato mostra, in quest'ordine: le tre carriere più vicine con il perché tratto dalle risposte, la carriera a cui si pensava (se indicata) con la sua posizione, le altre strade dalla quarta alla ventesima raggruppate per interesse principale, gli interessi più forti, le sei aree, i valori, materie o competenze, i passi successivi per la fascia.
+Pallini: 5 da 0,78, 4 da 0,71, 3 da 0,64, 2 da 0,57. Provvisori: da tarare con le prime risposte vere.
 
-Pesi, soglie e abbinamenti sono **provvisori**: vanno tarati con le prime risposte vere (20-30 persone per fascia).
+## Risultato e PDF
 
-## Regole
+`components/percorso/risultato.tsx` mostra il profilo; `components/percorso/pdf.tsx` crea il report nel browser con
+`@react-pdf/renderer` e i font in `public/fonts/`. Nota: nel PDF, ogni stile con `lineHeight` deve avere anche `fontSize`.
 
-- Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: è un percorso di consapevolezza.
-- Le domande non usano nomi di mestieri, per non suggerire la risposta, e non hanno stereotipi di genere.
-- `npm run valida` controlla: 3 domande per interesse, ogni valore 3 volte nelle coppie, 100 domande per fascia, abbinamenti validi per tutte le carriere.
+## Acquisto e link personale
 
-## Da fare prima dell'apertura
-
-Vedi il piano di lancio: account (Supabase, Frankfurt), pagamento (Stripe), acquisto riservato ai maggiorenni con link per il ragazzo, privacy e condizioni di vendita, taratura.
+`/acquista` → Stripe Checkout (`/api/checkout`) → `/acquista/fatto` registra l'acquisto (anche il webhook lo fa) e crea il codice.
+Il link `/percorso/inizia?codice=…` vale per la fascia acquistata; alla fine il risultato si salva nel link (`/api/risultati/codice`).
+Con un account, il risultato si salva con `/api/risultati` e si riapre da `/risultati/[id]`.

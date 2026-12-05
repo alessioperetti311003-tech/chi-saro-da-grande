@@ -1,6 +1,6 @@
-// Il percorso di orientamento, versione 2: quattro questionari da 100 domande (uno per fascia),
-// un solo calcolo e un solo tipo di risultato.
-// Funzioni pure, senza accesso a file: le usa il browser mentre si risponde e, in seguito, il server.
+// Il percorso di orientamento, versione 3: cento domande per fascia, otto modi di rispondere,
+// un solo calcolo e un solo tipo di risultato. Ogni risposta è collegata alle carriere.
+// Funzioni pure, senza accesso a file: le usa il browser mentre si risponde e il server quando salva.
 // Pesi e soglie sono provvisori fino alla taratura con le prime risposte.
 
 import type { Fase } from "@/lib/carriere";
@@ -18,56 +18,83 @@ export const ORDINE_AREE: SlugArea[] = ["realistica", "investigativa", "artistic
 
 export type Fascia = "medie" | "superiori" | "universita" | "lavoro";
 export const FASCE: Fascia[] = ["medie", "superiori", "universita", "lavoro"];
+export type Dimensione = "squadra" | "mani" | "movimento" | "regole";
+export const DIMENSIONI: Dimensione[] = ["squadra", "mani", "movimento", "regole"];
 
-export type Scala = { slug: string; area: SlugArea; nome: string };
-export type Domanda = { id: string; scala: string; testo: string };
-export type Valore = { slug: string; nome: string; breve: string };
-export type Coppia = { a: string; b: string; testoA: string; testoB: string };
-export type Opzione = {
-  id: string;
-  testo: string;
+// Quello che una risposta sposta nel calcolo.
+export type Effetto = {
+  scale?: Record<string, number>; // interessi specifici rafforzati da un comportamento reale
+  aree?: Partial<Record<SlugArea, number>>;
+  settori?: string[];
+  etichette?: string[];
+  malusEtichette?: string[];
+  formazioni?: string[];
+  dimensioni?: Partial<Record<Dimensione, number>>;
+  evita?: string[];
+  competenza?: string;
   maxAnni?: number; // fin dove si vuole arrivare a studiare, in anni dopo la licenza media
   anni?: number; // titolo che si ha già, in anni dopo la licenza media
   anniLiberi?: number; // quanti anni si possono dedicare a formarsi
-  settori?: string[];
-  bonusEtichetta?: string;
-  malusEtichetta?: string;
-  bonusScala?: string;
-  bonusFormazione?: string;
+  stessoSettore?: number;
+  settoreAttuale?: string;
 };
-export type DomandaFascia =
+export type Opzione = { id: string; testo: string; effetto?: Effetto };
+
+export type Domanda =
+  | { id: string; tipo: "likert"; likert: string; testo: string; interesse?: string; effetto?: Effetto }
+  | { id: string; tipo: "multipla"; testo: string; sotto: string; min: number; max: number; opzioni: Opzione[]; nessuna?: string }
+  | { id: string; tipo: "duello"; indice: number }
+  | {
+      id: string;
+      tipo: "cursore";
+      testo: string;
+      sinistra: string;
+      destra: string;
+      dimensione?: Dimensione;
+      effettoSinistra?: Effetto;
+      effettoDestra?: Effetto;
+    }
+  | { id: string; tipo: "scelta"; stile: "elenco" | "carte" | "tendina"; testo: string; opzioni: Opzione[] }
+  | { id: string; tipo: "coppia"; a: string; b: string; testoA: string; testoB: string }
+  | { id: string; tipo: "classifica"; fonte: "valori" | "materie" | "competenze"; quanti: number; testo: string; sotto: string }
+  | { id: string; tipo: "offerta"; verso: "meglio" | "peggio"; testo: string }
   | { id: string; tipo: "materia"; testo: string; mappa: string[] }
-  | { id: string; tipo: "likert"; scala: string; testo: string }
-  | { id: string; tipo: "scelta"; testo: string; opzioni: Opzione[] }
   | { id: string; tipo: "carriera"; testo: string; facoltativa?: boolean };
-export type Gruppo = { titolo: string; sottotitolo: string; domande: DomandaFascia[] };
-export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagaGenitore: boolean; gruppi: Gruppo[] };
+
+export type PaginaDomande = { parte: number; titolo: string; sotto: string; domande: string[] };
+export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagaGenitore: boolean; pagine: PaginaDomande[] };
+export type Scala = { slug: string; area: SlugArea; nome: string; duelli: string[] };
+export type Valore = { slug: string; nome: string; frase: string; conta: string };
+export type Offerta = { id: string; titolo: string; testo: string; pro: string[]; contro: string[] };
+export type Tappa = { soglia: number; titolo: string; testo: string };
 
 export type Domande = {
   versione: string;
   scale: Scala[];
-  interessi: Domanda[];
-  scalaInteressi: string[];
-  scaleLikert: Record<string, string[]>;
+  schemaDuelli: [number, number][];
+  likert: Record<string, string[]>;
   scalaPiace: string[];
   scalaRiesce: string[];
   valori: Valore[];
-  coppie: Coppia[];
+  offerte: Offerta[];
+  luoghi: { id: string; testo: string }[];
+  evitare: { id: string; testo: string }[];
   competenze: { slug: string; nome: string }[];
   materie: { slug: string; nome: string }[];
+  parti: { numero: number; nome: string }[];
+  tappe: Tappa[];
+  domande: Record<string, Domanda>;
+  comuni: PaginaDomande[];
   fasce: Record<Fascia, DefinizioneFascia>;
-  spareggio: { titolo: string; testo: string; min: number; max: number };
 };
 
 export type RispostaMateria = { piace: number; riesce: number } | null;
-export type RispostaFascia = number | string | RispostaMateria;
+export type ValoreRisposta = number | string | string[] | RispostaMateria;
 export type Risposte = {
   versione: string;
   fascia: Fascia | null;
-  interessi: Record<string, number>; // 1-5
-  coppie: Record<number, string>; // slug del valore scelto
-  extra: Record<string, RispostaFascia>; // risposte della fascia, per id di domanda
-  spareggio?: string[]; // interessi scelti nello spareggio, se le risposte erano tutte simili
+  v: Record<string, ValoreRisposta>; // per id di domanda
+  duelli?: [string, string][]; // coppie di interessi fissate quando si arriva ai duelli
 };
 
 export type PrimoPasso = { titolo: string; testo: string };
@@ -85,25 +112,33 @@ export type CarrieraPerIlPercorso = {
   valori: string[];
   materie: string[];
   competenze: string[];
+  luoghi: string[];
+  modo: Record<Dimensione, number>;
+  evitare: string[];
 };
 
 export type Profilo = {
   scale: { slug: string; punteggio: number }[]; // 0-100, in ordine decrescente
   aree: { area: SlugArea; punteggio: number }[]; // 0-100, in ordine decrescente
-  aperto: boolean; // interessi tutti simili tra loro
-  spareggio: boolean; // lo spareggio è servito ed è stato usato
-  valori: { slug: string; scelte: number }[]; // 0-3, in ordine decrescente
-  materie: { slug: string; piace: number; riesce: number }[]; // le più forti prima
-  competenze: { slug: string; voto: number }[]; // 1-5, le più forti prima
+  simili: boolean; // risposte alle attività tutte simili: contano soprattutto scelte e duelli
+  valori: { slug: string; punteggio: number }[]; // 0-100, relativo alla persona, in ordine decrescente
+  classificaValori: string[];
+  luoghi: string[];
+  modo: Partial<Record<Dimensione, number>>; // da -2 a 2
+  evita: string[];
+  materie: { slug: string; punteggio: number; piace: number; riesce: number }[]; // le più forti prima
+  competenze: { slug: string; punteggio: number }[]; // 0-1, le più forti prima
 };
 
+export type Parti = { interessi: number; valori: number; ambiente: number; studi: number; percorso: number };
 export type Abbinamento = {
   carriera: CarrieraPerIlPercorso;
   posizione: number; // 1 = la più vicina
-  totale: number; // 0-1
+  totale: number;
   pallini: 1 | 2 | 3 | 4 | 5;
+  parti: Parti; // 0-100 per ogni parte del questionario
   perche: string[];
-  avviso?: string;
+  avvisi: string[];
 };
 
 export type Risultato = {
@@ -114,8 +149,7 @@ export type Risultato = {
   idea?: Abbinamento;
 };
 
-const PESI_SCUOLA = { specifici: 0.45, aree: 0.15, valori: 0.15, materie: 0.15, contesto: 0.1 };
-const PESI_ADULTI = { specifici: 0.45, aree: 0.15, valori: 0.15, competenze: 0.15, contesto: 0.1 };
+const PESI = { interessi: 0.38, aree: 0.08, valori: 0.16, ambiente: 0.14, studi: 0.12, percorso: 0.12 };
 export const BONUS_SCHEDA = 0.01;
 const PESI_POSIZIONE = [1, 0.6, 0.35];
 
@@ -139,194 +173,480 @@ const NOME_FORMAZIONE: Record<string, string> = {
   "laurea-magistrale": "una laurea magistrale",
   dottorato: "un dottorato",
 };
+export const LUOGO_BREVE: Record<string, string> = {
+  ufficio: "in ufficio",
+  aperto: "all'aperto",
+  laboratorio: "in laboratorio",
+  ospedale: "in ospedale o in ambulatorio",
+  scuola: "a scuola",
+  officina: "in bottega, in officina o in cantiere",
+  studio: "in uno studio creativo o su un palco",
+  pubblico: "tra la gente, in negozi e locali",
+  viaggio: "in viaggio",
+  casa: "da casa",
+  sport: "in palestra o su un campo sportivo",
+};
+export const MODO_BREVE: Record<Dimensione, [string, string]> = {
+  squadra: ["da solo", "in squadra"],
+  mani: ["con le mani", "con la testa"],
+  movimento: ["sempre nello stesso posto", "sempre in movimento"],
+  regole: ["con regole chiare", "con libertà di inventare"],
+};
+export const EVITA_BREVE: Record<string, string> = {
+  routine: "fare sempre le stesse cose",
+  scrivania: "stare seduto alla scrivania tutto il giorno",
+  turni: "lavorare di notte o nei fine settimana",
+  pubblico: "parlare davanti a tante persone",
+  studio: "studiare molti anni prima di iniziare",
+  incerto: "non sapere quanto guadagnerai",
+  fatica: "sporcarti le mani o fare fatica fisica",
+  lontano: "stare spesso lontano da casa",
+  sangue: "vedere sangue, ferite o malattie",
+  vendere: "dover vendere o cercarti i clienti",
+};
 
 export function risposteVuote(versione: string): Risposte {
-  return { versione, fascia: null, interessi: {}, coppie: {}, extra: {} };
+  return { versione, fascia: null, v: {} };
 }
 
 const media = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : NaN);
+const limita = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const minuscola = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 
-export function domandeFascia(d: Domande, fascia: Fascia | null): DomandaFascia[] {
-  return fascia ? d.fasce[fascia].gruppi.flatMap((g) => g.domande) : [];
+// --- Pagine e domande di una fascia ----------------------------------------------------------
+
+export type Pagina = { tipo: "fascia" } | ({ tipo: "domande" } & PaginaDomande) | { tipo: "risultato" };
+
+export function pagine(d: Domande, fascia: Fascia | null): Pagina[] {
+  if (!fascia) return [{ tipo: "fascia" }];
+  return [
+    { tipo: "fascia" },
+    ...[...d.comuni, ...d.fasce[fascia].pagine].map((p) => ({ tipo: "domande" as const, ...p })),
+    { tipo: "risultato" },
+  ];
 }
 
-function opzioneScelta(d: Domande, r: Risposte, id: string): Opzione | undefined {
-  const q = domandeFascia(d, r.fascia).find((x) => x.id === id);
-  if (!q || q.tipo !== "scelta") return undefined;
-  return q.opzioni.find((o) => o.id === r.extra[id]);
+export function idDomande(d: Domande, fascia: Fascia | null): string[] {
+  if (!fascia) return [];
+  return [...d.comuni, ...d.fasce[fascia].pagine].flatMap((p) => p.domande);
 }
+
+// Le opzioni di una classifica: valori, materie della fascia o competenze.
+export function opzioniClassifica(d: Domande, fascia: Fascia | null, q: Extract<Domanda, { tipo: "classifica" }>): Opzione[] {
+  if (q.fonte === "valori") return d.valori.map((v) => ({ id: v.slug, testo: v.frase }));
+  if (q.fonte === "competenze") return d.competenze.map((c) => ({ id: c.slug, testo: c.nome }));
+  return idDomande(d, fascia)
+    .map((id) => d.domande[id])
+    .filter((x): x is Extract<Domanda, { tipo: "materia" }> => x.tipo === "materia")
+    .map((m) => ({ id: m.id, testo: m.testo }));
+}
+
+// La domanda «Quale lavoro?» compare solo se la persona ne ha in mente almeno uno.
+export const domandaVisibile = (r: Risposte, q: Domanda) =>
+  q.tipo !== "carriera" || (r.v[q.id.replace("-quale", "")] ?? "no") !== "no";
+
+export function rispostaValida(d: Domande, r: Risposte, q: Domanda): boolean {
+  const v = r.v[q.id];
+  switch (q.tipo) {
+    case "carriera":
+      return true;
+    case "materia":
+      return q.id in r.v && (v === null || ((v as { piace: number }).piace >= 0 && (v as { riesce: number }).riesce >= 0));
+    case "multipla": {
+      if (!Array.isArray(v)) return false;
+      if (v.length === 1 && v[0] === "nessuna") return true;
+      return v.length >= q.min && v.length <= q.max;
+    }
+    case "classifica":
+      return Array.isArray(v) && v.length === q.quanti;
+    case "offerta":
+      return typeof v === "string" && (q.verso === "meglio" || v !== r.v["offerta-meglio"]);
+    case "likert":
+    case "cursore":
+      return typeof v === "number";
+    default:
+      return typeof v === "string";
+  }
+}
+
+export function avanzamento(d: Domande, r: Risposte) {
+  const ids = idDomande(d, r.fascia);
+  const fatte = ids.filter((id) => {
+    const q = d.domande[id];
+    if (q.tipo === "carriera") return r.v[id.replace("-quale", "")] != null;
+    return rispostaValida(d, r, q);
+  }).length;
+  return { fatte, totale: ids.length || 100 };
+}
+
+// --- Interessi ----------------------------------------------------------------------------------
+
+// Le risposte effettive di una persona, con l'effetto di ciascuna.
+function effettiScelti(d: Domande, r: Risposte): { id: string; effetto: Effetto; testo: string }[] {
+  const out: { id: string; effetto: Effetto; testo: string }[] = [];
+  for (const id of idDomande(d, r.fascia)) {
+    const q = d.domande[id];
+    const v = r.v[id];
+    if (q.tipo === "scelta") {
+      const o = q.opzioni.find((x) => x.id === v);
+      if (o?.effetto) out.push({ id, effetto: o.effetto, testo: o.testo });
+    } else if (q.tipo === "multipla" && Array.isArray(v)) {
+      for (const o of q.opzioni) if (v.includes(o.id) && o.effetto) out.push({ id, effetto: o.effetto, testo: o.testo });
+    } else if (q.tipo === "likert" && q.effetto && typeof v === "number" && v >= 4) {
+      out.push({ id, effetto: q.effetto, testo: q.testo });
+    } else if (q.tipo === "cursore" && typeof v === "number") {
+      if (v <= -1 && q.effettoSinistra) out.push({ id, effetto: q.effettoSinistra, testo: q.sinistra });
+      if (v >= 1 && q.effettoDestra) out.push({ id, effetto: q.effettoDestra, testo: q.destra });
+    }
+  }
+  return out;
+}
+
+type Grezzi = { slug: string; cerchi: number; scelte: number; extra: number; base: number }[];
+
+// Punteggi degli interessi prima dei duelli: cerchi (65%), scelte multiple (35%), esperienze reali (+8 l'una).
+function interessiGrezzi(d: Domande, r: Risposte): Grezzi {
+  const ids = idDomande(d, r.fascia);
+  const voti: Record<string, number[]> = {};
+  const scelte: Record<string, number> = {};
+  const extra: Record<string, number> = {};
+  for (const id of ids) {
+    const q = d.domande[id];
+    const v = r.v[id];
+    if (q.tipo === "likert" && q.interesse && typeof v === "number") (voti[q.interesse] ??= []).push(v);
+    if (q.tipo === "multipla" && id.startsWith("mi-") && Array.isArray(v))
+      for (const o of q.opzioni) if (v.includes(o.id)) for (const s of Object.keys(o.effetto?.scale ?? {})) scelte[s] = (scelte[s] ?? 0) + 1;
+  }
+  for (const e of effettiScelti(d, r)) {
+    if (e.id.startsWith("mi-")) continue;
+    for (const [s, k] of Object.entries(e.effetto.scale ?? {})) extra[s] = Math.min(16, (extra[s] ?? 0) + 8 * k);
+  }
+  return d.scale.map((s) => {
+    const m = media(voti[s.slug] ?? []);
+    const cerchi = Number.isNaN(m) ? 50 : ((m - 1) / 4) * 100;
+    const sc = ((scelte[s.slug] ?? 0) / 2) * 100;
+    return { slug: s.slug, cerchi, scelte: scelte[s.slug] ?? 0, extra: extra[s.slug] ?? 0, base: 0.65 * cerchi + 0.35 * sc + (extra[s.slug] ?? 0) };
+  });
+}
+
+// I sei interessi più forti prima dei duelli, e le otto coppie da mettere a confronto.
+export function coppieDuelli(d: Domande, r: Risposte): [string, string][] {
+  if (r.duelli?.length === d.schemaDuelli.length) return r.duelli;
+  const ordine = Object.fromEntries(d.scale.map((s, i) => [s.slug, i]));
+  const primi = interessiGrezzi(d, r)
+    .sort((a, b) => b.base - a.base || b.scelte - a.scelte || ordine[a.slug] - ordine[b.slug])
+    .slice(0, 6)
+    .map((x) => x.slug);
+  return d.schemaDuelli.map(([a, b]) => [primi[a], primi[b]]);
+}
+
+// Il testo da mostrare in un duello: ogni interesse usa un'attività diversa ogni volta che compare.
+export function testiDuello(d: Domande, coppie: [string, string][], indice: number): [string, string] {
+  const scala = Object.fromEntries(d.scale.map((s) => [s.slug, s]));
+  const volta = (slug: string) => coppie.slice(0, indice).filter((c) => c.includes(slug)).length;
+  const [a, b] = coppie[indice];
+  return [scala[a].duelli[volta(a) % 3], scala[b].duelli[volta(b) % 3]];
+}
+
+// --- Profilo -------------------------------------------------------------------------------------
 
 export function profilo(d: Domande, r: Risposte): Profilo {
+  const ids = idDomande(d, r.fascia);
   const areaDi = Object.fromEntries(d.scale.map((s) => [s.slug, s.area]));
-  const punteggio = (voti: number[]) => {
-    const m = media(voti);
-    return Number.isNaN(m) ? 50 : Math.round(((m - 1) / 4) * 100);
-  };
-  const voti = (filtro: (q: Domanda) => boolean) =>
-    d.interessi.filter(filtro).map((q) => r.interessi[q.id]).filter((v) => v != null);
-
-  const grezze = d.scale.map((s) => ({ slug: s.slug, punteggio: punteggio(voti((q) => q.scala === s.slug)) }));
-  const ampiezza = (xs: { punteggio: number }[]) => Math.max(...xs.map((x) => x.punteggio)) - Math.min(...xs.map((x) => x.punteggio));
-  // Risposte tutte simili (per esempio «Molto» a tutto): senza spareggio non si può distinguere.
-  // Con lo spareggio, gli interessi non scelti scendono di 30 punti, così quelli scelti emergono.
-  const usaSpareggio = ampiezza(grezze) < 25 && (r.spareggio?.length ?? 0) > 0;
-  const scale = grezze
-    .map((s) => (usaSpareggio && !r.spareggio!.includes(s.slug) ? { ...s, punteggio: Math.max(0, s.punteggio - 30) } : s))
+  const grezzi = interessiGrezzi(d, r);
+  const coppie = r.duelli ?? [];
+  const vinti: Record<string, number> = {};
+  const giocati: Record<string, number> = {};
+  coppie.forEach(([a, b], i) => {
+    const v = r.v[`duello-${i}`];
+    if (typeof v !== "string") return;
+    giocati[a] = (giocati[a] ?? 0) + 1;
+    giocati[b] = (giocati[b] ?? 0) + 1;
+    vinti[v] = (vinti[v] ?? 0) + 1;
+  });
+  const scale = grezzi
+    .map((g) => ({
+      slug: g.slug,
+      punteggio: Math.round(limita(g.base + 12 * ((vinti[g.slug] ?? 0) - (giocati[g.slug] ?? 0) / 2), 0, 100)),
+    }))
     .sort((a, b) => b.punteggio - a.punteggio);
+  const cerchi = grezzi.map((g) => g.cerchi);
+  const simili = Math.max(...cerchi) - Math.min(...cerchi) < 25;
+
+  const effetti = effettiScelti(d, r);
+  const bonusAree: Partial<Record<SlugArea, number>> = {};
+  for (const e of effetti) for (const [a, k] of Object.entries(e.effetto.aree ?? {})) bonusAree[a as SlugArea] = (bonusAree[a as SlugArea] ?? 0) + 10 * (k ?? 0);
   const aree = ORDINE_AREE.map((area) => {
     const m = media(scale.filter((s) => areaDi[s.slug] === area).map((s) => s.punteggio));
-    return { area, punteggio: Number.isNaN(m) ? 50 : Math.round(m) };
+    return { area, punteggio: Math.round(limita((Number.isNaN(m) ? 50 : m) + (bonusAree[area] ?? 0), 0, 100)) };
   }).sort((a, b) => b.punteggio - a.punteggio);
-  const aperto = ampiezza(scale) < 25;
 
-  const conta: Record<string, number> = Object.fromEntries(d.valori.map((v) => [v.slug, 0]));
-  for (const scelto of Object.values(r.coppie)) if (scelto in conta) conta[scelto] += 1;
-  const valori = Object.entries(conta)
-    .map(([slug, scelte]) => ({ slug, scelte }))
-    .sort((a, b) => b.scelte - a.scelte);
+  // Valori: scelte tra due (+1), classifica (3, 2, 1), offerte (accettata +1,5 ai suoi pro; rifiutata -1 ai pro, +1 ai contro).
+  const grezziValori: Record<string, number> = Object.fromEntries(d.valori.map((v) => [v.slug, 0]));
+  for (const id of ids) {
+    const q = d.domande[id];
+    const v = r.v[id];
+    if (q.tipo === "coppia" && typeof v === "string" && v in grezziValori) grezziValori[v] += 1;
+  }
+  const classificaValori = (Array.isArray(r.v["valori-ordine"]) ? r.v["valori-ordine"] : []) as string[];
+  classificaValori.forEach((s, i) => s in grezziValori && (grezziValori[s] += 3 - i));
+  const offerta = (id: unknown) => d.offerte.find((o) => o.id === id);
+  const meglio = offerta(r.v["offerta-meglio"]);
+  const peggio = offerta(r.v["offerta-peggio"]);
+  for (const s of meglio?.pro ?? []) grezziValori[s] += 1.5;
+  for (const s of peggio?.pro ?? []) grezziValori[s] -= 1;
+  for (const s of peggio?.contro ?? []) grezziValori[s] += 1;
+  const vv = Object.values(grezziValori);
+  const [minV, maxV] = [Math.min(...vv), Math.max(...vv)];
+  const valori = Object.entries(grezziValori)
+    .map(([slug, x]) => ({ slug, punteggio: Math.round(maxV > minV ? ((x - minV) / (maxV - minV)) * 100 : 50) }))
+    .sort((a, b) => b.punteggio - a.punteggio);
 
-  // Le materie della fascia (per esempio «Scienze» alle medie) si traducono nelle materie del catalogo.
-  const raccolta: Record<string, { piace: number[]; riesce: number[] }> = {};
-  for (const q of domandeFascia(d, r.fascia)) {
+  // Ambiente: luoghi, modo di lavorare (cursori e risposte collegate), cose da evitare.
+  const luoghi = (Array.isArray(r.v["luoghi"]) ? r.v["luoghi"] : []) as string[];
+  const modo: Partial<Record<Dimensione, number>> = {};
+  for (const id of ids) {
+    const q = d.domande[id];
+    if (q.tipo === "cursore" && q.dimensione && typeof r.v[id] === "number") modo[q.dimensione] = r.v[id] as number;
+  }
+  const evita = new Set<string>();
+  for (const e of effetti) {
+    for (const [k, x] of Object.entries(e.effetto.dimensioni ?? {})) {
+      const dim = k as Dimensione;
+      modo[dim] = limita((modo[dim] ?? 0) + (x ?? 0), -2, 2);
+    }
+    for (const x of e.effetto.evita ?? []) evita.add(x);
+  }
+
+  // Materie: piace pesa il doppio di riesce; la classifica aggiunge un po' alle prime tre.
+  const raccolta: Record<string, { piace: number[]; riesce: number[]; bonus: number }> = {};
+  const classifica = (fonte: string) => {
+    const id = ids.find((x) => {
+      const q = d.domande[x];
+      return q.tipo === "classifica" && q.fonte === fonte;
+    });
+    const v = id ? r.v[id] : undefined;
+    return (Array.isArray(v) ? v : []) as string[];
+  };
+  const ordineMaterie = classifica("materie");
+  for (const id of ids) {
+    const q = d.domande[id];
     if (q.tipo !== "materia") continue;
-    const x = r.extra[q.id] as RispostaMateria | undefined;
-    if (!x || x.piace < 0 || x.riesce < 0) continue;
+    const x = r.v[id] as RispostaMateria | undefined;
+    const pos = ordineMaterie.indexOf(id);
     for (const m of q.mappa) {
-      raccolta[m] ??= { piace: [], riesce: [] };
-      raccolta[m].piace.push(x.piace);
-      raccolta[m].riesce.push(x.riesce);
+      raccolta[m] ??= { piace: [], riesce: [], bonus: 0 };
+      if (x && x.piace >= 0 && x.riesce >= 0) {
+        raccolta[m].piace.push(x.piace);
+        raccolta[m].riesce.push(x.riesce);
+      }
+      if (pos >= 0) raccolta[m].bonus = Math.max(raccolta[m].bonus, [0.3, 0.2, 0.1][pos]);
     }
   }
   const materie = Object.entries(raccolta)
-    .map(([slug, x]) => ({ slug, piace: media(x.piace), riesce: media(x.riesce) }))
-    .sort((a, b) => b.piace * 2 + b.riesce - (a.piace * 2 + a.riesce));
+    .filter(([, x]) => x.piace.length > 0)
+    .map(([slug, x]) => {
+      const piace = media(x.piace);
+      const riesce = media(x.riesce);
+      return { slug, piace, riesce, punteggio: limita((piace * 2 + riesce) / 6 + x.bonus) };
+    })
+    .sort((a, b) => b.punteggio - a.punteggio);
 
+  const ordineComp = classifica("competenze");
   const competenze = d.competenze
-    .map((c) => ({ slug: c.slug, voto: r.extra[`comp-${c.slug}`] }))
-    .filter((c): c is { slug: string; voto: number } => typeof c.voto === "number")
-    .sort((a, b) => b.voto - a.voto);
+    .map((c) => {
+      const id = ids.find((x) => {
+        const q = d.domande[x];
+        return q.tipo === "likert" && q.effetto?.competenza === c.slug;
+      });
+      const voto = id ? r.v[id] : undefined;
+      if (typeof voto !== "number") return null;
+      const pos = ordineComp.indexOf(c.slug);
+      return { slug: c.slug, punteggio: limita((voto - 1) / 4 + (pos >= 0 ? [0.3, 0.2, 0.1][pos] : 0)) };
+    })
+    .filter((x): x is { slug: string; punteggio: number } => x != null)
+    .sort((a, b) => b.punteggio - a.punteggio);
 
-  return { scale, aree, aperto, spareggio: usaSpareggio, valori, materie, competenze };
+  return { scale, aree, simili, valori, classificaValori, luoghi, modo, evita: [...evita], materie, competenze };
 }
 
-// Si guarda la forma del profilo (cosa spicca rispetto al resto), non il livello assoluto:
-// chi risponde «poco» a tutto ha comunque interessi più forti di altri.
+// Si guarda la forma del profilo (cosa spicca rispetto al resto), non il livello assoluto.
 function punteggiZ(valori: { chiave: string; punteggio: number }[]): Record<string, number> {
   const m = media(valori.map((v) => v.punteggio));
   const scarto = Math.sqrt(media(valori.map((v) => (v.punteggio - m) ** 2)));
   return Object.fromEntries(valori.map((v) => [v.chiave, scarto < 1 ? 0 : (v.punteggio - m) / scarto]));
 }
 
+// --- Calcolo delle carriere ----------------------------------------------------------------------
+
 export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso[]): Risultato {
   const p = profilo(d, r);
   const adulto = r.fascia === "universita" || r.fascia === "lavoro";
+  const ids = idDomande(d, r.fascia);
   const zScale = punteggiZ(p.scale.map((s) => ({ chiave: s.slug, punteggio: s.punteggio })));
   const zAree = punteggiZ(p.aree.map((a) => ({ chiave: a.area, punteggio: a.punteggio })));
-  const scelte = Object.fromEntries(p.valori.map((v) => [v.slug, v.scelte]));
+  const valore = Object.fromEntries(p.valori.map((v) => [v.slug, v.punteggio / 100]));
   const materia = Object.fromEntries(p.materie.map((m) => [m.slug, m]));
-  const competenza = Object.fromEntries(p.competenze.map((c) => [c.slug, c.voto]));
-  const nomeValore = Object.fromEntries(d.valori.map((v) => [v.slug, v.nome]));
+  const competenza = Object.fromEntries(p.competenze.map((c) => [c.slug, c.punteggio]));
+  const contaValore = Object.fromEntries(d.valori.map((v) => [v.slug, v.conta]));
   const nomeMateria = Object.fromEntries(d.materie.map((m) => [m.slug, m.nome]));
   const nomeCompetenza = Object.fromEntries(d.competenze.map((c) => [c.slug, c.nome]));
-  const opzioni = domandeFascia(d, r.fascia)
-    .filter((q) => q.tipo === "scelta")
-    .map((q) => opzioneScelta(d, r, q.id))
-    .filter((o): o is Opzione => o != null);
-  const maxAnni = opzioni.find((o) => o.maxAnni != null)?.maxAnni;
-  const anniTitolo = opzioni.find((o) => o.anni != null)?.anni;
-  const anniLiberi = opzioni.find((o) => o.anniLiberi != null)?.anniLiberi;
+  const effetti = effettiScelti(d, r).map((e) => e.effetto);
+  const primo = <K extends keyof Effetto>(k: K) => effetti.find((e) => e[k] != null)?.[k];
+  const maxAnni = primo("maxAnni") as number | undefined;
+  const anniTitolo = primo("anni") as number | undefined;
+  const anniLiberi = primo("anniLiberi") as number | undefined;
+  const settoreAttuale = primo("settoreAttuale") as string | undefined;
+  const stessoSettore = primo("stessoSettore") as number | undefined;
   const sommaPesi = PESI_POSIZIONE.reduce((a, b) => a + b, 0);
+  const duelli = r.duelli ?? [];
+  const vintiDuelli = duelli
+    .map((c, i) => ({ vinto: r.v[`duello-${i}`] as string | undefined, i }))
+    .filter((x): x is { vinto: string; i: number } => typeof x.vinto === "string");
+  const testoDuello = (i: number) => {
+    const [a, b] = testiDuello(d, duelli, i);
+    return r.v[`duello-${i}`] === duelli[i][0] ? a : b;
+  };
+  const sceltiMulti: { scala: string; testo: string }[] = [];
+  for (const id of ids)
+    if (id.startsWith("mi-")) {
+      const q = d.domande[id];
+      const v = r.v[id];
+      if (q.tipo === "multipla" && Array.isArray(v))
+        for (const o of q.opzioni) if (v.includes(o.id)) for (const s of Object.keys(o.effetto?.scale ?? {})) sceltiMulti.push({ scala: s, testo: o.testo });
+    }
+  const cerchi = ids.map((id) => d.domande[id]).filter((q): q is Extract<Domanda, { tipo: "likert" }> => q.tipo === "likert" && !!q.interesse);
 
   const calcolate = carriere.map((c) => {
-    // Interessi specifici: il cuore del calcolo. Un codice con meno voci non parte avvantaggiato.
+    // 1. Interessi specifici: il cuore del calcolo. Un codice con meno voci non parte avvantaggiato.
     let somma = 0;
     c.interessi.slice(0, 3).forEach((s, i) => (somma += PESI_POSIZIONE[i] * (zScale[s] ?? 0)));
-    const specifici = Math.min(1, Math.max(0, (somma / sommaPesi + 1.5) / 3.5));
-
+    const interessi = limita((somma / sommaPesi + 1.5) / 3.5);
     let sommaAree = 0;
     [...c.codice].slice(0, 3).forEach((l, i) => (sommaAree += [3, 2, 1][i] * (zAree[LETTERE[l]] ?? 0)));
-    const aree = Math.min(1, Math.max(0, (sommaAree / 6 + 2) / 4));
+    const aree = limita((sommaAree / 6 + 2) / 4);
 
-    const valori = c.valori.length ? media(c.valori.map((v) => (scelte[v] ?? 0) / 3)) : 0.5;
-    const materie = c.materie.length
-      ? media(c.materie.map((m) => (materia[m] ? (materia[m].piace * 2 + materia[m].riesce) / 6 : 0.5)))
-      : 0.5;
-    const comp = c.competenze.length
-      ? media(c.competenze.map((k) => (competenza[k] != null ? (competenza[k] - 1) / 4 : 0.5)))
-      : 0.5;
+    // 2. Valori: quanto contano, per la persona, i valori tipici di questo lavoro.
+    const valori = c.valori.length ? media(c.valori.map((v) => valore[v] ?? 0.5)) : 0.5;
 
-    // Contesto: quanto la strada è realistica rispetto a quello che la persona ha detto.
-    // Una strada che chiede molti più anni di quelli indicati scende in classifica, senza sparire:
-    // chi va a scuola può cambiare idea (penalità leggera), chi lavora ha vincoli più concreti.
-    let contesto = 0.5;
+    // 3. Ambiente: luoghi di lavoro e modo di lavorare.
+    const luoghi = p.luoghi.length ? (c.luoghi.some((l) => p.luoghi.includes(l)) ? 1 : 0.15) : 0.5;
+    const dims = DIMENSIONI.filter((k) => p.modo[k] != null);
+    const modo = dims.length ? media(dims.map((k) => 1 - Math.abs((p.modo[k] as number) / 2 - (c.modo[k] ?? 0)) / 2)) : 0.5;
+    const ambiente = 0.5 * luoghi + 0.5 * modo;
+
+    // 4. Studi: materie a scuola, competenze per chi studia all'università o lavora.
+    const studi = adulto
+      ? c.competenze.length
+        ? media(c.competenze.map((k) => competenza[k] ?? 0.5))
+        : 0.5
+      : c.materie.length
+        ? media(c.materie.map((m) => materia[m]?.punteggio ?? 0.5))
+        : 0.5;
+
+    // 5. Percorso: quanto la strada è realistica rispetto a quello che la persona ha detto.
+    let percorso = 0.5;
     let penalita = 0;
-    let avviso: string | undefined;
+    const avvisi: string[] = [];
+    const perche: string[] = [];
     const richiesti = ANNI_FORMAZIONE[c.formazione] ?? null;
     if (richiesti != null && maxAnni != null) {
-      if (richiesti <= maxAnni) contesto += 0.15;
+      if (richiesti <= maxAnni) percorso += 0.15;
       else {
-        penalita = Math.min(0.12, 0.04 * (richiesti - maxAnni));
-        avviso = `Di solito richiede ${NOME_FORMAZIONE[c.formazione]}: più anni di studio di quelli che hai indicato.`;
+        penalita += Math.min(0.12, 0.04 * (richiesti - maxAnni));
+        avvisi.push(`Di solito richiede ${NOME_FORMAZIONE[c.formazione]}: più anni di studio di quelli che hai indicato.`);
       }
     }
     if (richiesti != null && anniTitolo != null && anniLiberi != null) {
       const mancano = Math.max(0, richiesti - anniTitolo);
-      if (mancano <= anniLiberi) contesto += mancano === 0 ? 0.2 : 0.12;
+      if (mancano <= anniLiberi) percorso += mancano === 0 ? 0.2 : 0.12;
       else {
-        penalita = Math.min(0.2, 0.06 * (mancano - anniLiberi));
-        avviso = `Di solito richiede ${NOME_FORMAZIONE[c.formazione]}: più tempo di formazione di quello che hai indicato.`;
+        penalita += Math.min(0.2, 0.06 * (mancano - anniLiberi));
+        avvisi.push(`Di solito richiede ${NOME_FORMAZIONE[c.formazione]}: più tempo di formazione di quello che hai indicato.`);
       }
     }
-    for (const o of opzioni) {
-      if (o.settori?.includes(c.settore)) contesto += 0.15;
-      if (o.bonusEtichetta && c.etichette.includes(o.bonusEtichetta)) contesto += 0.15;
-      if (o.malusEtichetta && c.etichette.includes(o.malusEtichetta)) contesto -= 0.1;
-      if (o.bonusScala && c.interessi.includes(o.bonusScala)) contesto += 0.1;
-      if (o.bonusFormazione && c.formazione === o.bonusFormazione) contesto += 0.15;
+    let formazioneOk = false;
+    for (const e of effetti) {
+      if (e.settori?.includes(c.settore)) percorso += 0.15;
+      if (e.etichette?.some((x) => c.etichette.includes(x))) percorso += 0.12;
+      if (e.malusEtichette?.some((x) => c.etichette.includes(x))) percorso -= 0.1;
+      if (e.formazioni?.includes(c.formazione)) {
+        percorso += 0.12;
+        formazioneOk = true;
+      }
     }
-    contesto = Math.min(1, Math.max(0, contesto));
+    if (settoreAttuale && stessoSettore != null && c.settore === settoreAttuale) percorso += stessoSettore;
+    percorso = limita(percorso);
 
-    const totale = adulto
-      ? PESI_ADULTI.specifici * specifici +
-        PESI_ADULTI.aree * aree +
-        PESI_ADULTI.valori * valori +
-        PESI_ADULTI.competenze * comp +
-        PESI_ADULTI.contesto * contesto
-      : PESI_SCUOLA.specifici * specifici +
-        PESI_SCUOLA.aree * aree +
-        PESI_SCUOLA.valori * valori +
-        PESI_SCUOLA.materie * materie +
-        PESI_SCUOLA.contesto * contesto;
+    // Cose da evitare: ogni cosa che la persona non vuole e che qui capita spesso fa scendere la carriera.
+    const evitareQui = [...c.evitare, ...(richiesti != null && richiesti >= 10 ? ["studio"] : [])];
+    const pesano = p.evita.filter((x) => evitareQui.includes(x));
+    if (pesano.length) {
+      penalita += Math.min(0.15, 0.05 * pesano.length);
+      avvisi.push(`Hai detto che non vorresti ${pesano.map((x) => EVITA_BREVE[x]).join(" né ")}: qui capita spesso.`);
+    }
 
-    // Il perché parte dalle risposte vere della persona.
-    // Le attività che la persona ha amato di più tra quelle legate alla carriera: la prima libera va nel perché.
-    const candidati = d.interessi
-      .filter((q) => c.interessi.includes(q.scala) && (r.interessi[q.id] ?? 0) >= 4 && (zScale[q.scala] ?? 0) >= 0.5)
-      .sort((x, y) => (r.interessi[y.id] ?? 0) - (r.interessi[x.id] ?? 0) || (zScale[y.scala] ?? 0) - (zScale[x.scala] ?? 0));
-    const perche: string[] = [];
-    const valore = c.valori.filter((v) => (scelte[v] ?? 0) >= 2).sort((a, b) => scelte[b] - scelte[a])[0];
-    if (valore) perche.push(`Per te conta: ${minuscola(nomeValore[valore])}`);
+    const totale =
+      PESI.interessi * interessi +
+      PESI.aree * aree +
+      PESI.valori * valori +
+      PESI.ambiente * ambiente +
+      PESI.studi * studi +
+      PESI.percorso * percorso;
+
+    // Il perché: una riga per ogni parte che va nella direzione di questa carriera, con le risposte vere.
+    const v = c.valori.filter((x) => (valore[x] ?? 0) >= 0.6).sort((a, b) => valore[b] - valore[a])[0];
+    if (v)
+      perche.push(
+        p.classificaValori[0] === v
+          ? `Per te conta ${contaValore[v]}: è al primo posto nella tua classifica`
+          : `Per te conta ${contaValore[v]}, e questo lavoro va in quella direzione`,
+      );
+    const luogo = c.luoghi.find((l) => p.luoghi.includes(l));
+    const dimForte = DIMENSIONI.find((k) => Math.abs(p.modo[k] ?? 0) === 2 && Math.sign(p.modo[k] ?? 0) === c.modo[k]);
+    if (luogo) perche.push(`Ti vedi a lavorare ${LUOGO_BREVE[luogo]}`);
+    else if (dimForte) perche.push(`Ti piace lavorare ${MODO_BREVE[dimForte][(p.modo[dimForte] ?? 0) > 0 ? 1 : 0]}`);
     if (adulto) {
-      const k = c.competenze.filter((x) => (competenza[x] ?? 0) >= 4).sort((a, b) => competenza[b] - competenza[a])[0];
+      const k = c.competenze.filter((x) => (competenza[x] ?? 0) >= 0.75).sort((a, b) => competenza[b] - competenza[a])[0];
       if (k) perche.push(`Ti senti capace di: ${minuscola(nomeCompetenza[k])}`);
     } else {
       const m = c.materie.find((x) => materia[x] && materia[x].piace >= 1.5);
       if (m) perche.push(`Materia che ti piace: ${nomeMateria[m]}`);
     }
+    if (formazioneOk && !avvisi.length) perche.push("Il tipo di studi va d'accordo con quello che hai indicato");
 
-    return { carriera: c, totale: totale - penalita + (c.scheda ? BONUS_SCHEDA : 0), perche, avviso, candidati };
+    // Candidati per la riga sugli interessi: duelli vinti, poi attività amate, poi scelte multiple.
+    const candidati: { chiave: string; testo: string }[] = [];
+    for (const x of vintiDuelli)
+      if (c.interessi.includes(x.vinto) && (zScale[x.vinto] ?? 0) >= 0.3)
+        candidati.push({ chiave: `d${x.i}`, testo: `Tra due attività hai scelto «${minuscola(testoDuello(x.i))}»` });
+    for (const q of cerchi
+      .filter((q) => c.interessi.includes(q.interesse!) && ((r.v[q.id] as number) ?? 0) >= 4 && (zScale[q.interesse!] ?? 0) >= 0.5)
+      .sort((x, y) => ((r.v[y.id] as number) ?? 0) - ((r.v[x.id] as number) ?? 0)))
+      candidati.push({ chiave: q.id, testo: `Hai risposto «${d.likert.interessi[(r.v[q.id] as number) - 1]}» a «${q.testo}»` });
+    for (const x of sceltiMulti)
+      if (c.interessi.includes(x.scala) && (zScale[x.scala] ?? 0) >= 0.3)
+        candidati.push({ chiave: `m${x.scala}${x.testo}`, testo: `Hai scelto «${minuscola(x.testo)}»` });
+
+    const parti: Parti = {
+      interessi: Math.round(((PESI.interessi * interessi + PESI.aree * aree) / (PESI.interessi + PESI.aree)) * 100),
+      valori: Math.round(valori * 100),
+      ambiente: Math.round(ambiente * 100),
+      studi: Math.round(studi * 100),
+      percorso: Math.round(limita(percorso - penalita) * 100),
+    };
+    return { carriera: c, totale: totale - penalita + (c.scheda ? BONUS_SCHEDA : 0), parti, perche, avvisi, candidati };
   });
 
   calcolate.sort((a, b) => b.totale - a.totale);
-  const pallini = (t: number): Abbinamento["pallini"] => (t >= 0.72 ? 5 : t >= 0.65 ? 4 : t >= 0.58 ? 3 : t >= 0.5 ? 2 : 1);
-  // Per le prime carriere si usano attività diverse, così il perché non si ripete uguale.
+  // Soglie dei pallini: provvisorie, da tarare con le prime risposte vere.
+  const pallini = (t: number): Abbinamento["pallini"] => (t >= 0.78 ? 5 : t >= 0.71 ? 4 : t >= 0.64 ? 3 : t >= 0.57 ? 2 : 1);
+  // Per le prime carriere si usano risposte diverse, così il perché non si ripete uguale.
   const usate = new Set<string>();
   const tutte: Abbinamento[] = calcolate.map(({ candidati, ...x }, i) => {
-    const q = candidati.find((y) => !usate.has(y.id)) ?? candidati[0];
-    if (q && i < 3) usate.add(q.id);
-    const perche = q ? [`Hai risposto «${d.scalaInteressi[r.interessi[q.id] - 1]}» a «${q.testo}»`, ...x.perche] : x.perche;
-    return { ...x, perche, posizione: i + 1, pallini: pallini(x.totale) };
+    const q = candidati.find((y) => !usate.has(y.chiave)) ?? candidati[0];
+    if (q && i < 3) usate.add(q.chiave);
+    return { ...x, perche: (q ? [q.testo, ...x.perche] : x.perche).slice(0, 4), posizione: i + 1, pallini: pallini(x.totale) };
   });
 
   const prime = tutte.slice(0, 3);
@@ -339,69 +659,17 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
   }
   const strade = [...gruppi.entries()].map(([scala, lista]) => ({ scala, carriere: lista.slice(0, 3) })).slice(0, 3);
 
-  const sceltaIdea = Object.entries(r.extra).find(([k]) => k.endsWith("-idea-quale"))?.[1];
+  const sceltaIdea = Object.entries(r.v).find(([k]) => k.endsWith("-idea-quale"))?.[1];
   const idea = typeof sceltaIdea === "string" ? tutte.find((a) => a.carriera.slug === sceltaIdea) : undefined;
 
   return { profilo: p, tutte, prime, strade, idea };
 }
 
-// Le pagine del questionario per una fascia: attività alternate tra gli interessi, poi valori,
-// poi le domande della fascia, un gruppo per pagina (le materie a sette per volta).
-export type Pagina =
-  | { tipo: "fascia" }
-  | { tipo: "interessi"; ids: string[] }
-  | { tipo: "spareggio" }
-  | { tipo: "coppie"; indici: number[] }
-  | { tipo: "gruppo"; gruppo: number; domande: string[] }
-  | { tipo: "risultato" };
-
-const aGruppi = <T,>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
-
-// Lo spareggio serve quando tutte le attività hanno una risposta e gli interessi sono tutti simili.
-export function serveSpareggio(d: Domande, r: Risposte): boolean {
-  if (d.interessi.some((q) => r.interessi[q.id] == null)) return false;
-  return profilo(d, { ...r, spareggio: undefined }).aperto;
-}
-
-export function pagine(d: Domande, fascia: Fascia | null, conSpareggio = false): Pagina[] {
-  if (!fascia) return [{ tipo: "fascia" }];
-  const perScala = d.scale.map((s) => d.interessi.filter((q) => q.scala === s.slug));
-  const alternate: string[] = [];
-  for (let i = 0; i < 3; i++) for (const g of perScala) if (g[i]) alternate.push(g[i].id);
-  const gruppi = d.fasce[fascia].gruppi.flatMap((g, i) =>
-    aGruppi(
-      g.domande.map((q) => q.id),
-      g.domande.every((q) => q.tipo === "materia") ? 7 : 12,
-    ).map((domande) => ({ tipo: "gruppo" as const, gruppo: i, domande })),
-  );
-  return [
-    { tipo: "fascia" },
-    ...aGruppi(alternate, 7).map((ids) => ({ tipo: "interessi" as const, ids })),
-    ...(conSpareggio ? [{ tipo: "spareggio" as const }] : []),
-    ...aGruppi(
-      d.coppie.map((_, i) => i),
-      4,
-    ).map((indici) => ({ tipo: "coppie" as const, indici })),
-    ...gruppi,
-    { tipo: "risultato" },
-  ];
-}
-
-// Una domanda della fascia ha una risposta valida? La carriera è facoltativa.
-export function rispostaValida(r: Risposte, q: DomandaFascia): boolean {
-  const v = r.extra[q.id];
-  if (q.tipo === "materia")
-    return q.id in r.extra && (v === null || ((v as { piace: number; riesce: number }).piace >= 0 && (v as { piace: number; riesce: number }).riesce >= 0));
-  if (q.tipo === "carriera") return true;
-  return v != null;
-}
-
-export function avanzamento(d: Domande, r: Risposte) {
-  const extra = domandeFascia(d, r.fascia);
-  const totale = d.interessi.length + d.coppie.length + extra.length;
-  const fatte =
-    d.interessi.filter((q) => r.interessi[q.id] != null).length +
-    d.coppie.filter((_, i) => r.coppie[i] != null).length +
-    extra.filter((q) => (q.tipo === "carriera" ? r.extra[q.id.replace("-quale", "")] != null : rispostaValida(r, q))).length;
-  return { fatte, totale };
+// Sintesi breve da salvare o mandare via email: le prime cinque carriere e gli interessi più forti.
+export function sintesi(ris: Risultato) {
+  return {
+    carriere: ris.tutte.slice(0, 5).map((a) => ({ slug: a.carriera.slug, nome: a.carriera.nome, pallini: a.pallini })),
+    interessi: ris.profilo.scale.slice(0, 3).map((s) => s.slug),
+    valori: ris.profilo.valori.slice(0, 3).map((v) => v.slug),
+  };
 }

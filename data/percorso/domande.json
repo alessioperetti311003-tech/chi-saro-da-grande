@@ -1,478 +1,280 @@
 {
- "versione": "bozza-2026-12-05-v2",
- "nota": "Domande scritte per Chi Sarò Da Grande, non tratte da questionari esistenti. 100 domande per fascia: 69 attività su 23 interessi specifici, 12 scelte tra valori, 19 domande della fascia. Pesi e soglie provvisori fino alla taratura.",
+ "versione": "2026-12-05-v3",
+ "nota": "Domande scritte per Chi Sarò Da Grande, non tratte da questionari esistenti. 100 domande per fascia, otto modi di rispondere. Ogni risposta è collegata alle carriere. Pesi e soglie provvisori fino alla taratura.",
  "scale": [
   {
    "slug": "mec",
    "area": "realistica",
-   "nome": "Macchine e motori"
+   "nome": "Macchine e motori",
+   "duelli": [
+    "Riparare il motore di una moto",
+    "Capire perché una macchina si è rotta",
+    "Montare un drone pezzo per pezzo"
+   ]
   },
   {
    "slug": "cos",
    "area": "realistica",
-   "nome": "Costruire con le mani"
+   "nome": "Costruire con le mani",
+   "duelli": [
+    "Costruire una casetta di legno",
+    "Rifare l'impianto elettrico di una stanza",
+    "Montare una cucina nuova"
+   ]
   },
   {
    "slug": "nat",
    "area": "realistica",
-   "nome": "Natura e animali"
+   "nome": "Natura e animali",
+   "duelli": [
+    "Curare un cavallo ferito",
+    "Far crescere un orto dal seme al raccolto",
+    "Passare la giornata in un parco naturale"
+   ]
   },
   {
    "slug": "spo",
    "area": "realistica",
-   "nome": "Sport e movimento"
+   "nome": "Sport e movimento",
+   "duelli": [
+    "Fare una gara e dare il massimo",
+    "Preparare il tuo corpo per una sfida sportiva",
+    "Passare la giornata in movimento, senza mai sederti"
+   ]
   },
   {
    "slug": "cuc",
    "area": "realistica",
-   "nome": "Cucina e cibo"
+   "nome": "Cucina e cibo",
+   "duelli": [
+    "Inventare un piatto nuovo",
+    "Preparare una torta per una festa",
+    "Cucinare per cinquanta persone"
+   ]
   },
   {
    "slug": "sal",
    "area": "investigativa",
-   "nome": "Corpo e salute"
+   "nome": "Corpo e salute",
+   "duelli": [
+    "Capire come guarisce una ferita",
+    "Scoprire come funziona il cervello",
+    "Seguire una cura e vedere che funziona"
+   ]
   },
   {
    "slug": "sci",
    "area": "investigativa",
-   "nome": "Numeri e scienze"
+   "nome": "Numeri e scienze",
+   "duelli": [
+    "Risolvere un problema di logica difficile",
+    "Fare un esperimento in laboratorio",
+    "Capire come nasce un uragano"
+   ]
   },
   {
    "slug": "tec",
    "area": "investigativa",
-   "nome": "Tecnologia e informatica"
+   "nome": "Tecnologia e informatica",
+   "duelli": [
+    "Programmare un videogioco",
+    "Costruire un'app che serve a qualcuno",
+    "Capire come funziona dall'interno una rete di computer"
+   ]
   },
   {
    "slug": "pen",
    "area": "investigativa",
-   "nome": "Idee e ricerca"
+   "nome": "Idee e ricerca",
+   "duelli": [
+    "Leggere un libro che ti fa cambiare idea",
+    "Discutere se una cosa è giusta o sbagliata",
+    "Scoprire come si viveva mille anni fa"
+   ]
   },
   {
    "slug": "art",
    "area": "artistica",
-   "nome": "Disegno e design"
+   "nome": "Disegno e design",
+   "duelli": [
+    "Disegnare il logo di un negozio",
+    "Arredare una stanza",
+    "Creare un personaggio per un fumetto"
+   ]
   },
   {
    "slug": "scr",
    "area": "artistica",
-   "nome": "Scrivere e raccontare"
+   "nome": "Scrivere e raccontare",
+   "duelli": [
+    "Scrivere un racconto",
+    "Scrivere un articolo su un fatto vero",
+    "Inventare lo slogan di una pubblicità"
+   ]
   },
   {
    "slug": "spe",
    "area": "artistica",
-   "nome": "Musica e spettacolo"
+   "nome": "Musica e spettacolo",
+   "duelli": [
+    "Suonare in un concerto",
+    "Recitare in uno spettacolo",
+    "Scrivere una canzone"
+   ]
   },
   {
    "slug": "med",
    "area": "artistica",
-   "nome": "Video, foto e social"
+   "nome": "Video, foto e social",
+   "duelli": [
+    "Montare un video per i social",
+    "Fare un servizio fotografico",
+    "Far crescere un canale online"
+   ]
   },
   {
    "slug": "ins",
    "area": "sociale",
-   "nome": "Insegnare e spiegare"
+   "nome": "Insegnare e spiegare",
+   "duelli": [
+    "Spiegare la matematica a un compagno",
+    "Preparare un gioco per una classe di bambini",
+    "Insegnare un mestiere a un ragazzo"
+   ]
   },
   {
    "slug": "cur",
    "area": "sociale",
-   "nome": "Prendersi cura"
+   "nome": "Prendersi cura",
+   "duelli": [
+    "Assistere una persona in ospedale",
+    "Aiutare un anziano nelle cose di tutti i giorni",
+    "Fare compagnia a un bambino in ospedale"
+   ]
   },
   {
    "slug": "asc",
    "area": "sociale",
-   "nome": "Ascoltare e sostenere"
+   "nome": "Ascoltare e sostenere",
+   "duelli": [
+    "Ascoltare un amico che sta male",
+    "Aiutare due persone a fare pace",
+    "Fare volontariato in un centro di accoglienza"
+   ]
   },
   {
    "slug": "cul",
    "area": "sociale",
-   "nome": "Lingue e culture"
+   "nome": "Lingue e culture",
+   "duelli": [
+    "Fare da interprete a un turista",
+    "Vivere un anno all'estero",
+    "Imparare una lingua nuova da zero"
+   ]
   },
   {
    "slug": "imp",
    "area": "intraprendente",
-   "nome": "Fare impresa"
+   "nome": "Fare impresa",
+   "duelli": [
+    "Aprire un'attività tutta tua",
+    "Lanciare un prodotto che hai inventato",
+    "Trovare i soldi per un'idea nuova"
+   ]
   },
   {
    "slug": "ven",
    "area": "intraprendente",
-   "nome": "Vendere e trattare"
+   "nome": "Vendere e trattare",
+   "duelli": [
+    "Vendere un prodotto a un cliente difficile",
+    "Trattare il prezzo di un'auto",
+    "Convincere un'azienda a lavorare con te"
+   ]
   },
   {
    "slug": "gui",
    "area": "intraprendente",
-   "nome": "Guidare persone e progetti"
+   "nome": "Guidare persone e progetti",
+   "duelli": [
+    "Fare il capitano di una squadra",
+    "Organizzare un festival",
+    "Decidere i turni di un gruppo di lavoro"
+   ]
   },
   {
    "slug": "reg",
    "area": "intraprendente",
-   "nome": "Leggi, regole e sicurezza"
+   "nome": "Leggi, regole e sicurezza",
+   "duelli": [
+    "Difendere qualcuno in tribunale",
+    "Indagare su un furto",
+    "Controllare che un locale rispetti le regole di sicurezza"
+   ]
   },
   {
    "slug": "fin",
    "area": "convenzionale",
-   "nome": "Soldi e conti"
+   "nome": "Soldi e conti",
+   "duelli": [
+    "Gestire il budget di una gita",
+    "Scegliere dove investire mille euro",
+    "Capire se un negozio guadagna o perde"
+   ]
   },
   {
    "slug": "org",
    "area": "convenzionale",
-   "nome": "Ordine e organizzazione"
+   "nome": "Ordine e organizzazione",
+   "duelli": [
+    "Mettere in ordine un archivio",
+    "Pianificare le scadenze di un progetto",
+    "Controllare che i numeri di un documento siano giusti"
+   ]
   }
  ],
- "interessi": [
-  {
-   "id": "mec1",
-   "scala": "mec",
-   "testo": "Smontare un motore o un elettrodomestico per capire come funziona"
-  },
-  {
-   "id": "mec2",
-   "scala": "mec",
-   "testo": "Riparare una bici, uno scooter o un'auto"
-  },
-  {
-   "id": "mec3",
-   "scala": "mec",
-   "testo": "Mettere a punto una macchina perché funzioni meglio"
-  },
-  {
-   "id": "cos1",
-   "scala": "cos",
-   "testo": "Costruire un mobile o un oggetto con legno o metallo"
-  },
-  {
-   "id": "cos2",
-   "scala": "cos",
-   "testo": "Montare un impianto: cavi elettrici, tubi, pannelli solari"
-  },
-  {
-   "id": "cos3",
-   "scala": "cos",
-   "testo": "Ristrutturare una stanza: muri, pavimenti, pittura"
-  },
-  {
-   "id": "nat1",
-   "scala": "nat",
-   "testo": "Prenderti cura di animali in una fattoria, in un canile o in una clinica"
-  },
-  {
-   "id": "nat2",
-   "scala": "nat",
-   "testo": "Coltivare un orto, un vigneto o un frutteto"
-  },
-  {
-   "id": "nat3",
-   "scala": "nat",
-   "testo": "Lavorare all'aperto, nei boschi, in montagna o al mare"
-  },
-  {
-   "id": "spo1",
-   "scala": "spo",
-   "testo": "Allenarti con costanza per migliorare in uno sport"
-  },
-  {
-   "id": "spo2",
-   "scala": "spo",
-   "testo": "Fare un lavoro fisico che ti tiene in movimento tutto il giorno"
-  },
-  {
-   "id": "spo3",
-   "scala": "spo",
-   "testo": "Preparare un programma di allenamento per un'altra persona"
-  },
-  {
-   "id": "cuc1",
-   "scala": "cuc",
-   "testo": "Cucinare un piatto nuovo provando ingredienti e tecniche"
-  },
-  {
-   "id": "cuc2",
-   "scala": "cuc",
-   "testo": "Preparare dolci, pane o pizza curando ogni dettaglio"
-  },
-  {
-   "id": "cuc3",
-   "scala": "cuc",
-   "testo": "Gestire una cucina nelle ore di punta, con tanti piatti da preparare insieme"
-  },
-  {
-   "id": "sal1",
-   "scala": "sal",
-   "testo": "Capire come funziona il corpo umano"
-  },
-  {
-   "id": "sal2",
-   "scala": "sal",
-   "testo": "Scoprire come agisce un farmaco o come si cura una malattia"
-  },
-  {
-   "id": "sal3",
-   "scala": "sal",
-   "testo": "Osservare al microscopio cellule e batteri"
-  },
-  {
-   "id": "sci1",
-   "scala": "sci",
-   "testo": "Risolvere problemi di matematica o di logica"
-  },
-  {
-   "id": "sci2",
-   "scala": "sci",
-   "testo": "Capire la fisica che c'è dietro un fulmine o un'eclissi"
-  },
-  {
-   "id": "sci3",
-   "scala": "sci",
-   "testo": "Fare un esperimento per verificare se un'idea è giusta"
-  },
-  {
-   "id": "tec1",
-   "scala": "tec",
-   "testo": "Programmare un'app, un sito o un videogioco"
-  },
-  {
-   "id": "tec2",
-   "scala": "tec",
-   "testo": "Capire come funziona dall'interno un computer o una rete"
-  },
-  {
-   "id": "tec3",
-   "scala": "tec",
-   "testo": "Usare l'intelligenza artificiale per costruire qualcosa di nuovo"
-  },
-  {
-   "id": "pen1",
-   "scala": "pen",
-   "testo": "Approfondire un argomento finché non l'hai capito fino in fondo"
-  },
-  {
-   "id": "pen2",
-   "scala": "pen",
-   "testo": "Discutere di grandi domande: che cosa è giusto, che cosa è vero"
-  },
-  {
-   "id": "pen3",
-   "scala": "pen",
-   "testo": "Leggere di storia, di società o di come si pensava in altre epoche"
-  },
-  {
-   "id": "art1",
-   "scala": "art",
-   "testo": "Disegnare, dipingere o creare grafiche"
-  },
-  {
-   "id": "art2",
-   "scala": "art",
-   "testo": "Progettare l'aspetto di un oggetto, di un vestito o di una stanza"
-  },
-  {
-   "id": "art3",
-   "scala": "art",
-   "testo": "Scegliere colori e forme perché qualcosa sia bello da vedere"
-  },
-  {
-   "id": "scr1",
-   "scala": "scr",
-   "testo": "Scrivere storie, articoli o testi per un blog"
-  },
-  {
-   "id": "scr2",
-   "scala": "scr",
-   "testo": "Raccontare un fatto vero in modo che tutti lo capiscano"
-  },
-  {
-   "id": "scr3",
-   "scala": "scr",
-   "testo": "Correggere e migliorare un testo scritto da altri"
-  },
-  {
-   "id": "spe1",
-   "scala": "spe",
-   "testo": "Suonare uno strumento o cantare"
-  },
-  {
-   "id": "spe2",
-   "scala": "spe",
-   "testo": "Recitare, ballare o esibirti davanti a un pubblico"
-  },
-  {
-   "id": "spe3",
-   "scala": "spe",
-   "testo": "Comporre una canzone o una colonna sonora"
-  },
-  {
-   "id": "med1",
-   "scala": "med",
-   "testo": "Girare e montare un video"
-  },
-  {
-   "id": "med2",
-   "scala": "med",
-   "testo": "Fare foto curando luce e inquadratura"
-  },
-  {
-   "id": "med3",
-   "scala": "med",
-   "testo": "Pubblicare contenuti sui social e vedere come reagisce il pubblico"
-  },
-  {
-   "id": "ins1",
-   "scala": "ins",
-   "testo": "Spiegare qualcosa a chi non l'ha capito"
-  },
-  {
-   "id": "ins2",
-   "scala": "ins",
-   "testo": "Preparare una lezione o un'attività per un gruppo di ragazzi"
-  },
-  {
-   "id": "ins3",
-   "scala": "ins",
-   "testo": "Aiutare un bambino a imparare a leggere o a fare i conti"
-  },
-  {
-   "id": "cur1",
-   "scala": "cur",
-   "testo": "Prenderti cura di una persona malata o anziana"
-  },
-  {
-   "id": "cur2",
-   "scala": "cur",
-   "testo": "Aiutare qualcuno a riprendersi dopo un infortunio"
-  },
-  {
-   "id": "cur3",
-   "scala": "cur",
-   "testo": "Lavorare in un ospedale o in un ambulatorio, dove servono calma e attenzione"
-  },
-  {
-   "id": "asc1",
-   "scala": "asc",
-   "testo": "Ascoltare una persona in difficoltà e aiutarla a trovare una strada"
-  },
-  {
-   "id": "asc2",
-   "scala": "asc",
-   "testo": "Mettere pace in una discussione"
-  },
-  {
-   "id": "asc3",
-   "scala": "asc",
-   "testo": "Fare volontariato per una causa che ti sta a cuore"
-  },
-  {
-   "id": "cul1",
-   "scala": "cul",
-   "testo": "Parlare un'altra lingua con persone di altri Paesi"
-  },
-  {
-   "id": "cul2",
-   "scala": "cul",
-   "testo": "Vivere per un periodo in un'altra città o all'estero"
-  },
-  {
-   "id": "cul3",
-   "scala": "cul",
-   "testo": "Accompagnare un gruppo di turisti alla scoperta di un luogo"
-  },
-  {
-   "id": "imp1",
-   "scala": "imp",
-   "testo": "Avviare un progetto tuo, partendo da zero"
-  },
-  {
-   "id": "imp2",
-   "scala": "imp",
-   "testo": "Trasformare un'idea in qualcosa che la gente compra"
-  },
-  {
-   "id": "imp3",
-   "scala": "imp",
-   "testo": "Puntare su un'idea nuova anche senza la certezza che funzioni"
-  },
-  {
-   "id": "ven1",
-   "scala": "ven",
-   "testo": "Convincere qualcuno che il tuo prodotto fa al caso suo"
-  },
-  {
-   "id": "ven2",
-   "scala": "ven",
-   "testo": "Trattare per ottenere un prezzo o un accordo migliore"
-  },
-  {
-   "id": "ven3",
-   "scala": "ven",
-   "testo": "Conoscere persone nuove per lavoro e tenere i contatti"
-  },
-  {
-   "id": "gui1",
-   "scala": "gui",
-   "testo": "Guidare un gruppo verso un obiettivo"
-  },
-  {
-   "id": "gui2",
-   "scala": "gui",
-   "testo": "Organizzare un evento, una festa o un torneo"
-  },
-  {
-   "id": "gui3",
-   "scala": "gui",
-   "testo": "Prendere decisioni per tutto il gruppo quando serve"
-  },
-  {
-   "id": "reg1",
-   "scala": "reg",
-   "testo": "Capire una legge e spiegare a qualcuno quali sono i suoi diritti"
-  },
-  {
-   "id": "reg2",
-   "scala": "reg",
-   "testo": "Indagare su un caso per scoprire come sono andate le cose"
-  },
-  {
-   "id": "reg3",
-   "scala": "reg",
-   "testo": "Far rispettare le regole per proteggere le persone"
-  },
-  {
-   "id": "fin1",
-   "scala": "fin",
-   "testo": "Tenere in ordine i conti, le spese o un budget"
-  },
-  {
-   "id": "fin2",
-   "scala": "fin",
-   "testo": "Capire come investire dei risparmi"
-  },
-  {
-   "id": "fin3",
-   "scala": "fin",
-   "testo": "Analizzare i numeri di un'attività per capire se guadagna"
-  },
-  {
-   "id": "org1",
-   "scala": "org",
-   "testo": "Organizzare informazioni in una tabella"
-  },
-  {
-   "id": "org2",
-   "scala": "org",
-   "testo": "Seguire una procedura precisa, passo dopo passo"
-  },
-  {
-   "id": "org3",
-   "scala": "org",
-   "testo": "Ricontrollare un documento o dei numeri per trovare gli errori"
-  }
+ "schemaDuelli": [
+  [
+   0,
+   1
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   2
+  ]
  ],
- "scalaInteressi": [
-  "Per niente",
-  "Poco",
-  "Così così",
-  "Abbastanza",
-  "Molto"
- ],
- "scaleLikert": {
+ "likert": {
+  "interessi": [
+   "Per niente",
+   "Poco",
+   "Così così",
+   "Abbastanza",
+   "Molto"
+  ],
   "accordo": [
    "Per niente",
    "Poco",
@@ -508,117 +310,201 @@
  "valori": [
   {
    "slug": "aiutare",
-   "breve": "Aiutare",
-   "nome": "Fare qualcosa di utile per gli altri"
+   "nome": "Aiutare",
+   "frase": "Fare qualcosa di utile per gli altri",
+   "conta": "aiutare gli altri"
   },
   {
    "slug": "autonomia",
-   "breve": "Autonomia",
-   "nome": "Decidere da te come organizzare il lavoro"
+   "nome": "Autonomia",
+   "frase": "Decidere da te come organizzare il lavoro",
+   "conta": "l'autonomia"
   },
   {
    "slug": "stabilita",
-   "breve": "Stabilità",
-   "nome": "Avere un lavoro stabile e sicuro"
+   "nome": "Stabilità",
+   "frase": "Avere un lavoro stabile e sicuro",
+   "conta": "la stabilità"
   },
   {
    "slug": "guadagno",
-   "breve": "Guadagno",
-   "nome": "Guadagnare bene"
+   "nome": "Guadagno",
+   "frase": "Guadagnare bene",
+   "conta": "guadagnare bene"
   },
   {
    "slug": "creativita",
-   "breve": "Creatività",
-   "nome": "Inventare cose nuove"
+   "nome": "Creatività",
+   "frase": "Inventare cose nuove",
+   "conta": "la creatività"
   },
   {
    "slug": "equilibrio",
-   "breve": "Tempo per te",
-   "nome": "Avere tempo per la vita fuori dal lavoro"
+   "nome": "Tempo per te",
+   "frase": "Avere tempo per la vita fuori dal lavoro",
+   "conta": "avere tempo per te"
   },
   {
    "slug": "imparare",
-   "breve": "Imparare",
-   "nome": "Imparare sempre cose nuove"
+   "nome": "Imparare",
+   "frase": "Imparare sempre cose nuove",
+   "conta": "imparare sempre"
   },
   {
    "slug": "varieta",
-   "breve": "Varietà",
-   "nome": "Fare cose diverse ogni giorno"
+   "nome": "Varietà",
+   "frase": "Fare cose diverse ogni giorno",
+   "conta": "la varietà"
   }
  ],
- "coppie": [
+ "offerte": [
   {
-   "a": "aiutare",
-   "b": "guadagno",
-   "testoA": "Fare qualcosa di utile per gli altri",
-   "testoB": "Guadagnare bene"
+   "id": "soldi",
+   "titolo": "Stipendio alto",
+   "testo": "Guadagni molto, ma lavori tante ore e hai poco tempo libero.",
+   "pro": [
+    "guadagno"
+   ],
+   "contro": [
+    "equilibrio"
+   ]
   },
   {
-   "a": "stabilita",
-   "b": "autonomia",
-   "testoA": "Avere un lavoro stabile e sicuro",
-   "testoB": "Decidere da te come organizzare il lavoro"
+   "id": "fisso",
+   "titolo": "Posto fisso",
+   "testo": "Contratto sicuro e orari regolari, ma fai più o meno le stesse cose ogni giorno.",
+   "pro": [
+    "stabilita",
+    "equilibrio"
+   ],
+   "contro": [
+    "varieta",
+    "creativita"
+   ]
   },
   {
-   "a": "creativita",
-   "b": "stabilita",
-   "testoA": "Inventare cose nuove",
-   "testoB": "Sapere che tra dieci anni avrai ancora il tuo posto"
+   "id": "liberta",
+   "titolo": "Libertà",
+   "testo": "Scegli tu progetti e orari, ma non sai quanto guadagnerai.",
+   "pro": [
+    "autonomia",
+    "creativita"
+   ],
+   "contro": [
+    "stabilita"
+   ]
   },
   {
-   "a": "equilibrio",
-   "b": "guadagno",
-   "testoA": "Avere tempo per la vita fuori dal lavoro",
-   "testoB": "Poter guadagnare molto se le cose vanno bene"
+   "id": "utile",
+   "titolo": "Lavoro utile",
+   "testo": "Aiuti tante persone ogni giorno, ma lo stipendio è nella media.",
+   "pro": [
+    "aiutare"
+   ],
+   "contro": [
+    "guadagno"
+   ]
   },
   {
-   "a": "imparare",
-   "b": "equilibrio",
-   "testoA": "Imparare sempre cose nuove",
-   "testoB": "Orari regolari e serate libere"
+   "id": "crescita",
+   "titolo": "Crescita",
+   "testo": "Impari tantissimo e cambi spesso ruolo, ma devi rimetterti sempre in gioco.",
+   "pro": [
+    "imparare",
+    "varieta"
+   ],
+   "contro": [
+    "stabilita",
+    "equilibrio"
+   ]
+  }
+ ],
+ "luoghi": [
+  {
+   "id": "ufficio",
+   "testo": "In un ufficio, con una scrivania tua"
   },
   {
-   "a": "varieta",
-   "b": "stabilita",
-   "testoA": "Fare cose diverse ogni giorno",
-   "testoB": "Uno stipendio fisso ogni mese"
+   "id": "aperto",
+   "testo": "All'aperto, con qualsiasi tempo"
   },
   {
-   "a": "autonomia",
-   "b": "aiutare",
-   "testoA": "Non dover chiedere il permesso per ogni cosa",
-   "testoB": "Migliorare la vita delle persone"
+   "id": "laboratorio",
+   "testo": "In un laboratorio scientifico"
   },
   {
-   "a": "creativita",
-   "b": "guadagno",
-   "testoA": "Avere spazio per le tue idee",
-   "testoB": "Uno stipendio che cresce con i risultati"
+   "id": "ospedale",
+   "testo": "In un ospedale o in un ambulatorio"
   },
   {
-   "a": "imparare",
-   "b": "varieta",
-   "testoA": "Un lavoro che ti mette alla prova",
-   "testoB": "Muoverti, non stare sempre alla stessa scrivania"
+   "id": "scuola",
+   "testo": "In una scuola o in un centro per ragazzi"
   },
   {
-   "a": "autonomia",
-   "b": "imparare",
-   "testoA": "Scegliere tu i progetti a cui lavorare",
-   "testoB": "Crescere ogni anno in quello che sai fare"
+   "id": "officina",
+   "testo": "In una bottega, un'officina, un cantiere o una fabbrica"
   },
   {
-   "a": "aiutare",
-   "b": "varieta",
-   "testoA": "Sapere che il tuo lavoro aiuta qualcuno",
-   "testoB": "Incontrare persone e situazioni sempre nuove"
+   "id": "studio",
+   "testo": "Su un palco, su un set o in uno studio creativo"
   },
   {
-   "a": "creativita",
-   "b": "equilibrio",
-   "testoA": "Creare qualcosa che prima non c'era",
-   "testoB": "Staccare davvero nel fine settimana"
+   "id": "pubblico",
+   "testo": "In un negozio, un ristorante o un hotel, tra la gente"
+  },
+  {
+   "id": "viaggio",
+   "testo": "In viaggio: aerei, navi, treni, strade"
+  },
+  {
+   "id": "casa",
+   "testo": "Da casa, al computer"
+  },
+  {
+   "id": "sport",
+   "testo": "In una palestra o su un campo sportivo"
+  }
+ ],
+ "evitare": [
+  {
+   "id": "routine",
+   "testo": "Fare sempre le stesse cose"
+  },
+  {
+   "id": "scrivania",
+   "testo": "Stare seduto alla scrivania tutto il giorno"
+  },
+  {
+   "id": "turni",
+   "testo": "Lavorare di notte o nei fine settimana"
+  },
+  {
+   "id": "pubblico",
+   "testo": "Parlare davanti a tante persone"
+  },
+  {
+   "id": "studio",
+   "testo": "Studiare molti anni prima di iniziare a lavorare"
+  },
+  {
+   "id": "incerto",
+   "testo": "Non sapere quanto guadagnerai il mese dopo"
+  },
+  {
+   "id": "fatica",
+   "testo": "Sporcarti le mani o fare fatica fisica"
+  },
+  {
+   "id": "lontano",
+   "testo": "Stare spesso lontano da casa"
+  },
+  {
+   "id": "sangue",
+   "testo": "Vedere sangue, ferite o malattie"
+  },
+  {
+   "id": "vendere",
+   "testo": "Dover vendere o cercarti i clienti"
   }
  ],
  "competenze": [
@@ -725,225 +611,3476 @@
    "nome": "Laboratori pratici"
   }
  ],
+ "parti": [
+  {
+   "numero": 1,
+   "nome": "Cosa ti piace fare"
+  },
+  {
+   "numero": 2,
+   "nome": "Come vuoi lavorare"
+  },
+  {
+   "numero": 3,
+   "nome": "Cosa conta per te"
+  },
+  {
+   "numero": 4,
+   "nome": "Il tuo momento"
+  }
+ ],
+ "tappe": [
+  {
+   "soglia": 25,
+   "titolo": "Un quarto di strada è fatto",
+   "testo": "Stai andando bene. Continua a rispondere d'istinto, senza pensarci troppo."
+  },
+  {
+   "soglia": 50,
+   "titolo": "Sei a metà",
+   "testo": "Tieni duro: la parte più lunga è alle spalle. Adesso le domande cambiano ritmo."
+  },
+  {
+   "soglia": 75,
+   "titolo": "Manca poco",
+   "testo": "Ancora qualche domanda su dove sei oggi e il tuo profilo è pronto."
+  },
+  {
+   "soglia": 100,
+   "titolo": "Ce l'hai fatta",
+   "testo": "Cento risposte. Adesso mettiamo insieme tutto quello che ci hai detto."
+  }
+ ],
+ "domande": {
+  "mec1": {
+   "id": "mec1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Smontare un motore o un elettrodomestico per capire come funziona",
+   "interesse": "mec"
+  },
+  "mec2": {
+   "id": "mec2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Riparare una bici, uno scooter o un'auto",
+   "interesse": "mec"
+  },
+  "cos1": {
+   "id": "cos1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Costruire un mobile o un oggetto con legno o metallo",
+   "interesse": "cos"
+  },
+  "cos2": {
+   "id": "cos2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Montare un impianto: cavi elettrici, tubi, pannelli solari",
+   "interesse": "cos"
+  },
+  "nat1": {
+   "id": "nat1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Prenderti cura di animali in una fattoria, in un canile o in una clinica",
+   "interesse": "nat"
+  },
+  "nat2": {
+   "id": "nat2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Coltivare un orto, un vigneto o un frutteto",
+   "interesse": "nat"
+  },
+  "spo1": {
+   "id": "spo1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Allenarti con costanza per migliorare in uno sport",
+   "interesse": "spo"
+  },
+  "spo2": {
+   "id": "spo2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Fare un lavoro fisico che ti tiene in movimento tutto il giorno",
+   "interesse": "spo"
+  },
+  "cuc1": {
+   "id": "cuc1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Cucinare un piatto nuovo provando ingredienti e tecniche",
+   "interesse": "cuc"
+  },
+  "cuc2": {
+   "id": "cuc2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Preparare dolci, pane o pizza curando ogni dettaglio",
+   "interesse": "cuc"
+  },
+  "sal1": {
+   "id": "sal1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Capire come funziona il corpo umano",
+   "interesse": "sal"
+  },
+  "sal2": {
+   "id": "sal2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Scoprire come agisce un farmaco o come si cura una malattia",
+   "interesse": "sal"
+  },
+  "sci1": {
+   "id": "sci1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Risolvere problemi di matematica o di logica",
+   "interesse": "sci"
+  },
+  "sci2": {
+   "id": "sci2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Fare un esperimento per verificare se un'idea è giusta",
+   "interesse": "sci"
+  },
+  "tec1": {
+   "id": "tec1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Programmare un'app, un sito o un videogioco",
+   "interesse": "tec"
+  },
+  "tec2": {
+   "id": "tec2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Usare l'intelligenza artificiale per costruire qualcosa di nuovo",
+   "interesse": "tec"
+  },
+  "pen1": {
+   "id": "pen1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Approfondire un argomento finché non l'hai capito fino in fondo",
+   "interesse": "pen"
+  },
+  "pen2": {
+   "id": "pen2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Discutere di grandi domande: che cosa è giusto, che cosa è vero",
+   "interesse": "pen"
+  },
+  "art1": {
+   "id": "art1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Disegnare, dipingere o creare grafiche",
+   "interesse": "art"
+  },
+  "art2": {
+   "id": "art2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Progettare l'aspetto di un oggetto, di un vestito o di una stanza",
+   "interesse": "art"
+  },
+  "scr1": {
+   "id": "scr1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Scrivere storie, articoli o testi per un blog",
+   "interesse": "scr"
+  },
+  "scr2": {
+   "id": "scr2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Raccontare un fatto vero in modo che tutti lo capiscano",
+   "interesse": "scr"
+  },
+  "spe1": {
+   "id": "spe1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Suonare uno strumento o cantare",
+   "interesse": "spe"
+  },
+  "spe2": {
+   "id": "spe2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Recitare, ballare o esibirti davanti a un pubblico",
+   "interesse": "spe"
+  },
+  "med1": {
+   "id": "med1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Girare e montare un video",
+   "interesse": "med"
+  },
+  "med2": {
+   "id": "med2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Pubblicare contenuti sui social e vedere come reagisce il pubblico",
+   "interesse": "med"
+  },
+  "ins1": {
+   "id": "ins1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Spiegare qualcosa a chi non l'ha capito",
+   "interesse": "ins"
+  },
+  "ins2": {
+   "id": "ins2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Preparare una lezione o un'attività per un gruppo di ragazzi",
+   "interesse": "ins"
+  },
+  "cur1": {
+   "id": "cur1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Prenderti cura di una persona malata o anziana",
+   "interesse": "cur"
+  },
+  "cur2": {
+   "id": "cur2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Aiutare qualcuno a riprendersi dopo un infortunio",
+   "interesse": "cur"
+  },
+  "asc1": {
+   "id": "asc1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Ascoltare una persona in difficoltà e aiutarla a trovare una strada",
+   "interesse": "asc"
+  },
+  "asc2": {
+   "id": "asc2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Mettere pace in una discussione",
+   "interesse": "asc"
+  },
+  "cul1": {
+   "id": "cul1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Parlare un'altra lingua con persone di altri Paesi",
+   "interesse": "cul"
+  },
+  "cul2": {
+   "id": "cul2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Accompagnare un gruppo di turisti alla scoperta di un luogo",
+   "interesse": "cul"
+  },
+  "imp1": {
+   "id": "imp1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Avviare un progetto tuo, partendo da zero",
+   "interesse": "imp"
+  },
+  "imp2": {
+   "id": "imp2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Trasformare un'idea in qualcosa che la gente compra",
+   "interesse": "imp"
+  },
+  "ven1": {
+   "id": "ven1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Convincere qualcuno che il tuo prodotto fa al caso suo",
+   "interesse": "ven"
+  },
+  "ven2": {
+   "id": "ven2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Trattare per ottenere un prezzo o un accordo migliore",
+   "interesse": "ven"
+  },
+  "gui1": {
+   "id": "gui1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Guidare un gruppo verso un obiettivo",
+   "interesse": "gui"
+  },
+  "gui2": {
+   "id": "gui2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Prendere decisioni per tutto il gruppo quando serve",
+   "interesse": "gui"
+  },
+  "reg1": {
+   "id": "reg1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Capire una legge e spiegare a qualcuno quali sono i suoi diritti",
+   "interesse": "reg"
+  },
+  "reg2": {
+   "id": "reg2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Indagare su un caso per scoprire come sono andate le cose",
+   "interesse": "reg"
+  },
+  "fin1": {
+   "id": "fin1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Tenere in ordine i conti, le spese o un budget",
+   "interesse": "fin"
+  },
+  "fin2": {
+   "id": "fin2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Capire come investire dei risparmi",
+   "interesse": "fin"
+  },
+  "org1": {
+   "id": "org1",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Organizzare informazioni in una tabella",
+   "interesse": "org"
+  },
+  "org2": {
+   "id": "org2",
+   "tipo": "likert",
+   "likert": "interessi",
+   "testo": "Seguire una procedura precisa, passo dopo passo",
+   "interesse": "org"
+  },
+  "mi-pomeriggio": {
+   "id": "mi-pomeriggio",
+   "tipo": "multipla",
+   "testo": "Hai un pomeriggio libero. Cosa ti va di fare?",
+   "sotto": "Scegli da una a tre cose.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "spo",
+     "testo": "Fare sport o allenarti",
+     "effetto": {
+      "scale": {
+       "spo": 1
+      }
+     }
+    },
+    {
+     "id": "cuc",
+     "testo": "Cucinare qualcosa di nuovo",
+     "effetto": {
+      "scale": {
+       "cuc": 1
+      }
+     }
+    },
+    {
+     "id": "art",
+     "testo": "Disegnare o creare qualcosa di bello",
+     "effetto": {
+      "scale": {
+       "art": 1
+      }
+     }
+    },
+    {
+     "id": "spe",
+     "testo": "Suonare, cantare o ballare",
+     "effetto": {
+      "scale": {
+       "spe": 1
+      }
+     }
+    },
+    {
+     "id": "tec",
+     "testo": "Smanettare con il computer o con un'app",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    },
+    {
+     "id": "nat",
+     "testo": "Stare all'aperto, in mezzo alla natura",
+     "effetto": {
+      "scale": {
+       "nat": 1
+      }
+     }
+    },
+    {
+     "id": "asc",
+     "testo": "Stare con un amico che ha bisogno di parlare",
+     "effetto": {
+      "scale": {
+       "asc": 1
+      }
+     }
+    },
+    {
+     "id": "imp",
+     "testo": "Lavorare a un'idea tua che potrebbe diventare un progetto",
+     "effetto": {
+      "scale": {
+       "imp": 1
+      }
+     }
+    }
+   ]
+  },
+  "mi-video": {
+   "id": "mi-video",
+   "tipo": "multipla",
+   "testo": "Quali video guarderesti fino alla fine?",
+   "sotto": "Scegli da uno a tre video.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "mec",
+     "testo": "Come si restaura un'auto d'epoca",
+     "effetto": {
+      "scale": {
+       "mec": 1
+      }
+     }
+    },
+    {
+     "id": "sal",
+     "testo": "Cosa succede nel corpo quando ci si ammala",
+     "effetto": {
+      "scale": {
+       "sal": 1
+      }
+     }
+    },
+    {
+     "id": "sci",
+     "testo": "Un esperimento di fisica spiegato bene",
+     "effetto": {
+      "scale": {
+       "sci": 1
+      }
+     }
+    },
+    {
+     "id": "pen",
+     "testo": "Un dibattito su una grande domanda",
+     "effetto": {
+      "scale": {
+       "pen": 1
+      }
+     }
+    },
+    {
+     "id": "med",
+     "testo": "Il dietro le quinte di un video virale",
+     "effetto": {
+      "scale": {
+       "med": 1
+      }
+     }
+    },
+    {
+     "id": "fin",
+     "testo": "Come si gestiscono i soldi a vent'anni",
+     "effetto": {
+      "scale": {
+       "fin": 1
+      }
+     }
+    },
+    {
+     "id": "reg",
+     "testo": "Un processo famoso, raccontato dall'inizio",
+     "effetto": {
+      "scale": {
+       "reg": 1
+      }
+     }
+    },
+    {
+     "id": "ven",
+     "testo": "Come si presenta un'idea in un minuto e la si vende",
+     "effetto": {
+      "scale": {
+       "ven": 1
+      }
+     }
+    }
+   ]
+  },
+  "mi-corso": {
+   "id": "mi-corso",
+   "tipo": "multipla",
+   "testo": "Puoi fare un corso extra, gratis. Quale scegli?",
+   "sotto": "Scegli da uno a tre corsi.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "cos",
+     "testo": "Falegnameria o impianti",
+     "effetto": {
+      "scale": {
+       "cos": 1
+      }
+     }
+    },
+    {
+     "id": "scr",
+     "testo": "Scrittura creativa",
+     "effetto": {
+      "scale": {
+       "scr": 1
+      }
+     }
+    },
+    {
+     "id": "cul",
+     "testo": "Una lingua, all'estero",
+     "effetto": {
+      "scale": {
+       "cul": 1
+      }
+     }
+    },
+    {
+     "id": "ins",
+     "testo": "Come insegnare ai più piccoli",
+     "effetto": {
+      "scale": {
+       "ins": 1
+      }
+     }
+    },
+    {
+     "id": "gui",
+     "testo": "Come guidare un gruppo",
+     "effetto": {
+      "scale": {
+       "gui": 1
+      }
+     }
+    },
+    {
+     "id": "org",
+     "testo": "Fogli di calcolo e database",
+     "effetto": {
+      "scale": {
+       "org": 1
+      }
+     }
+    },
+    {
+     "id": "cur",
+     "testo": "Primo soccorso",
+     "effetto": {
+      "scale": {
+       "cur": 1
+      }
+     }
+    },
+    {
+     "id": "cuc",
+     "testo": "Pasticceria",
+     "effetto": {
+      "scale": {
+       "cuc": 1
+      }
+     }
+    }
+   ]
+  },
+  "mi-problemi": {
+   "id": "mi-problemi",
+   "tipo": "multipla",
+   "testo": "Quali di questi problemi ti piacerebbe risolvere?",
+   "sotto": "Scegli da uno a tre problemi.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "nat",
+     "testo": "Salvare un bosco o una specie in pericolo",
+     "effetto": {
+      "scale": {
+       "nat": 1
+      }
+     }
+    },
+    {
+     "id": "tec",
+     "testo": "Far ripartire un sito che si è bloccato",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    },
+    {
+     "id": "sci",
+     "testo": "Capire perché un esperimento non dà il risultato atteso",
+     "effetto": {
+      "scale": {
+       "sci": 1
+      }
+     }
+    },
+    {
+     "id": "cur",
+     "testo": "Aiutare una persona anziana a vivere bene a casa sua",
+     "effetto": {
+      "scale": {
+       "cur": 1
+      }
+     }
+    },
+    {
+     "id": "imp",
+     "testo": "Far conoscere un prodotto nuovo che nessuno compra",
+     "effetto": {
+      "scale": {
+       "imp": 1
+      }
+     }
+    },
+    {
+     "id": "reg",
+     "testo": "Difendere qualcuno che ha subito un'ingiustizia",
+     "effetto": {
+      "scale": {
+       "reg": 1
+      }
+     }
+    },
+    {
+     "id": "fin",
+     "testo": "Far quadrare i conti di una famiglia o di un negozio",
+     "effetto": {
+      "scale": {
+       "fin": 1
+      }
+     }
+    },
+    {
+     "id": "mec",
+     "testo": "Riparare una macchina che fa un rumore strano",
+     "effetto": {
+      "scale": {
+       "mec": 1
+      }
+     }
+    }
+   ]
+  },
+  "mi-aiuto": {
+   "id": "mi-aiuto",
+   "tipo": "multipla",
+   "testo": "Per cosa ti piacerebbe che gli altri ti chiedessero aiuto?",
+   "sotto": "Scegli da una a tre cose.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "ins",
+     "testo": "Spiegare un argomento difficile",
+     "effetto": {
+      "scale": {
+       "ins": 1
+      }
+     }
+    },
+    {
+     "id": "scr",
+     "testo": "Scrivere un testo importante",
+     "effetto": {
+      "scale": {
+       "scr": 1
+      }
+     }
+    },
+    {
+     "id": "art",
+     "testo": "Scegliere colori e stile di qualcosa",
+     "effetto": {
+      "scale": {
+       "art": 1
+      }
+     }
+    },
+    {
+     "id": "gui",
+     "testo": "Organizzare una gita o un evento",
+     "effetto": {
+      "scale": {
+       "gui": 1
+      }
+     }
+    },
+    {
+     "id": "ven",
+     "testo": "Trattare un prezzo",
+     "effetto": {
+      "scale": {
+       "ven": 1
+      }
+     }
+    },
+    {
+     "id": "org",
+     "testo": "Mettere ordine in documenti e scadenze",
+     "effetto": {
+      "scale": {
+       "org": 1
+      }
+     }
+    },
+    {
+     "id": "asc",
+     "testo": "Ascoltare e dare un consiglio",
+     "effetto": {
+      "scale": {
+       "asc": 1
+      }
+     }
+    }
+   ]
+  },
+  "mi-esperienze": {
+   "id": "mi-esperienze",
+   "tipo": "multipla",
+   "testo": "Quale di queste esperienze ti regaleresti?",
+   "sotto": "Scegli da una a tre esperienze.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "spo",
+     "testo": "Una settimana in un camp sportivo",
+     "effetto": {
+      "scale": {
+       "spo": 1
+      }
+     }
+    },
+    {
+     "id": "spe",
+     "testo": "Un corso di musica o di recitazione",
+     "effetto": {
+      "scale": {
+       "spe": 1
+      }
+     }
+    },
+    {
+     "id": "med",
+     "testo": "Una giornata su un set fotografico",
+     "effetto": {
+      "scale": {
+       "med": 1
+      }
+     }
+    },
+    {
+     "id": "cos",
+     "testo": "Un weekend a costruire una casetta sull'albero",
+     "effetto": {
+      "scale": {
+       "cos": 1
+      }
+     }
+    },
+    {
+     "id": "cul",
+     "testo": "Un mese in un altro Paese",
+     "effetto": {
+      "scale": {
+       "cul": 1
+      }
+     }
+    },
+    {
+     "id": "pen",
+     "testo": "Un incontro con uno scienziato o un filosofo",
+     "effetto": {
+      "scale": {
+       "pen": 1
+      }
+     }
+    },
+    {
+     "id": "sal",
+     "testo": "Una giornata in un pronto soccorso, a vedere come funziona",
+     "effetto": {
+      "scale": {
+       "sal": 1
+      }
+     }
+    }
+   ]
+  },
+  "duello-0": {
+   "id": "duello-0",
+   "tipo": "duello",
+   "indice": 0
+  },
+  "duello-1": {
+   "id": "duello-1",
+   "tipo": "duello",
+   "indice": 1
+  },
+  "duello-2": {
+   "id": "duello-2",
+   "tipo": "duello",
+   "indice": 2
+  },
+  "duello-3": {
+   "id": "duello-3",
+   "tipo": "duello",
+   "indice": 3
+  },
+  "duello-4": {
+   "id": "duello-4",
+   "tipo": "duello",
+   "indice": 4
+  },
+  "duello-5": {
+   "id": "duello-5",
+   "tipo": "duello",
+   "indice": 5
+  },
+  "duello-6": {
+   "id": "duello-6",
+   "tipo": "duello",
+   "indice": 6
+  },
+  "duello-7": {
+   "id": "duello-7",
+   "tipo": "duello",
+   "indice": 7
+  },
+  "luoghi": {
+   "id": "luoghi",
+   "tipo": "multipla",
+   "testo": "Dove ti vedi a lavorare?",
+   "sotto": "Scegli da uno a tre posti.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "ufficio",
+     "testo": "In un ufficio, con una scrivania tua"
+    },
+    {
+     "id": "aperto",
+     "testo": "All'aperto, con qualsiasi tempo"
+    },
+    {
+     "id": "laboratorio",
+     "testo": "In un laboratorio scientifico"
+    },
+    {
+     "id": "ospedale",
+     "testo": "In un ospedale o in un ambulatorio"
+    },
+    {
+     "id": "scuola",
+     "testo": "In una scuola o in un centro per ragazzi"
+    },
+    {
+     "id": "officina",
+     "testo": "In una bottega, un'officina, un cantiere o una fabbrica"
+    },
+    {
+     "id": "studio",
+     "testo": "Su un palco, su un set o in uno studio creativo"
+    },
+    {
+     "id": "pubblico",
+     "testo": "In un negozio, un ristorante o un hotel, tra la gente"
+    },
+    {
+     "id": "viaggio",
+     "testo": "In viaggio: aerei, navi, treni, strade"
+    },
+    {
+     "id": "casa",
+     "testo": "Da casa, al computer"
+    },
+    {
+     "id": "sport",
+     "testo": "In una palestra o su un campo sportivo"
+    }
+   ]
+  },
+  "modo-squadra": {
+   "id": "modo-squadra",
+   "tipo": "cursore",
+   "testo": "Ti piace lavorare…",
+   "sinistra": "Da solo",
+   "destra": "In squadra",
+   "dimensione": "squadra"
+  },
+  "modo-mani": {
+   "id": "modo-mani",
+   "tipo": "cursore",
+   "testo": "Preferisci lavorare…",
+   "sinistra": "Con le mani",
+   "destra": "Con la testa",
+   "dimensione": "mani"
+  },
+  "modo-movimento": {
+   "id": "modo-movimento",
+   "tipo": "cursore",
+   "testo": "Durante la giornata vuoi stare…",
+   "sinistra": "Sempre nello stesso posto",
+   "destra": "Sempre in movimento",
+   "dimensione": "movimento"
+  },
+  "modo-regole": {
+   "id": "modo-regole",
+   "tipo": "cursore",
+   "testo": "Ti trovi meglio con…",
+   "sinistra": "Regole chiare da seguire",
+   "destra": "Libertà di inventare",
+   "dimensione": "regole"
+  },
+  "ruolo": {
+   "id": "ruolo",
+   "tipo": "scelta",
+   "stile": "carte",
+   "testo": "Arriva un progetto di gruppo. Che parte prendi?",
+   "opzioni": [
+    {
+     "id": "realistica",
+     "testo": "Costruisco o preparo le cose che servono",
+     "effetto": {
+      "aree": {
+       "realistica": 1
+      }
+     }
+    },
+    {
+     "id": "investigativa",
+     "testo": "Cerco le informazioni e controllo che tutto torni",
+     "effetto": {
+      "aree": {
+       "investigativa": 1
+      }
+     }
+    },
+    {
+     "id": "artistica",
+     "testo": "Curo l'aspetto: grafica, presentazione, idee nuove",
+     "effetto": {
+      "aree": {
+       "artistica": 1
+      }
+     }
+    },
+    {
+     "id": "sociale",
+     "testo": "Tengo unito il gruppo e aiuto chi resta indietro",
+     "effetto": {
+      "aree": {
+       "sociale": 1
+      }
+     }
+    },
+    {
+     "id": "intraprendente",
+     "testo": "Prendo in mano la situazione e decido",
+     "effetto": {
+      "aree": {
+       "intraprendente": 1
+      }
+     }
+    },
+    {
+     "id": "convenzionale",
+     "testo": "Preparo il piano, divido i compiti e controllo le scadenze",
+     "effetto": {
+      "aree": {
+       "convenzionale": 1
+      }
+     }
+    }
+   ]
+  },
+  "evitare": {
+   "id": "evitare",
+   "tipo": "multipla",
+   "testo": "Cosa non vorresti mai nel tuo lavoro?",
+   "sotto": "Scegli fino a tre cose. Se nessuna ti pesa, dillo.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "routine",
+     "testo": "Fare sempre le stesse cose",
+     "effetto": {
+      "evita": [
+       "routine"
+      ]
+     }
+    },
+    {
+     "id": "scrivania",
+     "testo": "Stare seduto alla scrivania tutto il giorno",
+     "effetto": {
+      "evita": [
+       "scrivania"
+      ]
+     }
+    },
+    {
+     "id": "turni",
+     "testo": "Lavorare di notte o nei fine settimana",
+     "effetto": {
+      "evita": [
+       "turni"
+      ]
+     }
+    },
+    {
+     "id": "pubblico",
+     "testo": "Parlare davanti a tante persone",
+     "effetto": {
+      "evita": [
+       "pubblico"
+      ]
+     }
+    },
+    {
+     "id": "studio",
+     "testo": "Studiare molti anni prima di iniziare a lavorare",
+     "effetto": {
+      "evita": [
+       "studio"
+      ]
+     }
+    },
+    {
+     "id": "incerto",
+     "testo": "Non sapere quanto guadagnerai il mese dopo",
+     "effetto": {
+      "evita": [
+       "incerto"
+      ]
+     }
+    },
+    {
+     "id": "fatica",
+     "testo": "Sporcarti le mani o fare fatica fisica",
+     "effetto": {
+      "evita": [
+       "fatica"
+      ]
+     }
+    },
+    {
+     "id": "lontano",
+     "testo": "Stare spesso lontano da casa",
+     "effetto": {
+      "evita": [
+       "lontano"
+      ]
+     }
+    },
+    {
+     "id": "sangue",
+     "testo": "Vedere sangue, ferite o malattie",
+     "effetto": {
+      "evita": [
+       "sangue"
+      ]
+     }
+    },
+    {
+     "id": "vendere",
+     "testo": "Dover vendere o cercarti i clienti",
+     "effetto": {
+      "evita": [
+       "vendere"
+      ]
+     }
+    }
+   ],
+   "nessuna": "Nessuna di queste mi pesa"
+  },
+  "coppia-0": {
+   "id": "coppia-0",
+   "tipo": "coppia",
+   "a": "aiutare",
+   "b": "guadagno",
+   "testoA": "Fare qualcosa di utile per gli altri",
+   "testoB": "Guadagnare bene"
+  },
+  "coppia-1": {
+   "id": "coppia-1",
+   "tipo": "coppia",
+   "a": "guadagno",
+   "b": "equilibrio",
+   "testoA": "Uno stipendio che cresce con i risultati",
+   "testoB": "Avere tempo per la vita fuori dal lavoro"
+  },
+  "coppia-2": {
+   "id": "coppia-2",
+   "tipo": "coppia",
+   "a": "equilibrio",
+   "b": "imparare",
+   "testoA": "Orari regolari e serate libere",
+   "testoB": "Imparare sempre cose nuove"
+  },
+  "coppia-3": {
+   "id": "coppia-3",
+   "tipo": "coppia",
+   "a": "imparare",
+   "b": "varieta",
+   "testoA": "Crescere ogni anno in quello che sai fare",
+   "testoB": "Fare cose diverse ogni giorno"
+  },
+  "coppia-4": {
+   "id": "coppia-4",
+   "tipo": "coppia",
+   "a": "varieta",
+   "b": "stabilita",
+   "testoA": "Incontrare persone e situazioni sempre nuove",
+   "testoB": "Avere un lavoro stabile e sicuro"
+  },
+  "coppia-5": {
+   "id": "coppia-5",
+   "tipo": "coppia",
+   "a": "stabilita",
+   "b": "autonomia",
+   "testoA": "Uno stipendio fisso ogni mese",
+   "testoB": "Decidere da te come organizzare il lavoro"
+  },
+  "coppia-6": {
+   "id": "coppia-6",
+   "tipo": "coppia",
+   "a": "autonomia",
+   "b": "creativita",
+   "testoA": "Scegliere tu i progetti a cui lavorare",
+   "testoB": "Inventare cose nuove"
+  },
+  "coppia-7": {
+   "id": "coppia-7",
+   "tipo": "coppia",
+   "a": "creativita",
+   "b": "aiutare",
+   "testoA": "Creare qualcosa che prima non c'era",
+   "testoB": "Sapere che il tuo lavoro aiuta qualcuno"
+  },
+  "valori-ordine": {
+   "id": "valori-ordine",
+   "tipo": "classifica",
+   "fonte": "valori",
+   "quanti": 3,
+   "testo": "Metti in ordine le tre cose che contano di più per te",
+   "sotto": "Tocca la prima, poi la seconda, poi la terza. Per cambiare, toccala di nuovo."
+  },
+  "offerta-meglio": {
+   "id": "offerta-meglio",
+   "tipo": "offerta",
+   "verso": "meglio",
+   "testo": "Quale accetti?"
+  },
+  "offerta-peggio": {
+   "id": "offerta-peggio",
+   "tipo": "offerta",
+   "verso": "peggio",
+   "testo": "E quale rifiuti per prima?"
+  },
+  "m-ita": {
+   "id": "m-ita",
+   "tipo": "materia",
+   "testo": "Italiano",
+   "mappa": [
+    "italiano"
+   ]
+  },
+  "m-mat": {
+   "id": "m-mat",
+   "tipo": "materia",
+   "testo": "Matematica",
+   "mappa": [
+    "matematica"
+   ]
+  },
+  "m-sci": {
+   "id": "m-sci",
+   "tipo": "materia",
+   "testo": "Scienze",
+   "mappa": [
+    "scienze",
+    "fisica",
+    "chimica"
+   ]
+  },
+  "m-tec": {
+   "id": "m-tec",
+   "tipo": "materia",
+   "testo": "Tecnologia",
+   "mappa": [
+    "informatica",
+    "laboratori"
+   ]
+  },
+  "m-ing": {
+   "id": "m-ing",
+   "tipo": "materia",
+   "testo": "Inglese",
+   "mappa": [
+    "lingue"
+   ]
+  },
+  "m-lin2": {
+   "id": "m-lin2",
+   "tipo": "materia",
+   "testo": "Seconda lingua straniera",
+   "mappa": [
+    "lingue"
+   ]
+  },
+  "m-sto": {
+   "id": "m-sto",
+   "tipo": "materia",
+   "testo": "Storia",
+   "mappa": [
+    "storia-geografia",
+    "scienze-umane"
+   ]
+  },
+  "m-geo": {
+   "id": "m-geo",
+   "tipo": "materia",
+   "testo": "Geografia",
+   "mappa": [
+    "storia-geografia"
+   ]
+  },
+  "m-art": {
+   "id": "m-art",
+   "tipo": "materia",
+   "testo": "Arte e immagine",
+   "mappa": [
+    "arte"
+   ]
+  },
+  "m-mus": {
+   "id": "m-mus",
+   "tipo": "materia",
+   "testo": "Musica",
+   "mappa": [
+    "musica"
+   ]
+  },
+  "m-mot": {
+   "id": "m-mot",
+   "tipo": "materia",
+   "testo": "Scienze motorie e sportive",
+   "mappa": [
+    "sport"
+   ]
+  },
+  "m-materie-ordine": {
+   "id": "m-materie-ordine",
+   "tipo": "classifica",
+   "fonte": "materie",
+   "quanti": 3,
+   "testo": "Le tre materie che ti piacciono di più, in ordine",
+   "sotto": "Tocca la prima, poi la seconda, poi la terza."
+  },
+  "m-tempo": {
+   "id": "m-tempo",
+   "tipo": "multipla",
+   "testo": "Nel tempo libero, cosa fai già?",
+   "sotto": "Scegli fino a tre cose.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "sport",
+     "testo": "Sport in una squadra o in palestra",
+     "effetto": {
+      "scale": {
+       "spo": 1
+      }
+     }
+    },
+    {
+     "id": "musica",
+     "testo": "Musica, canto, danza o teatro",
+     "effetto": {
+      "scale": {
+       "spe": 1
+      }
+     }
+    },
+    {
+     "id": "disegno",
+     "testo": "Disegno o creo cose",
+     "effetto": {
+      "scale": {
+       "art": 1
+      }
+     }
+    },
+    {
+     "id": "pc",
+     "testo": "Smanetto con computer, app o robot",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    },
+    {
+     "id": "leggo",
+     "testo": "Leggo libri o scrivo storie",
+     "effetto": {
+      "scale": {
+       "scr": 1
+      }
+     }
+    },
+    {
+     "id": "volontariato",
+     "testo": "Volontariato, scout o aiuto agli altri",
+     "effetto": {
+      "scale": {
+       "asc": 1
+      }
+     }
+    },
+    {
+     "id": "cucina",
+     "testo": "Cucino o aiuto in cucina",
+     "effetto": {
+      "scale": {
+       "cuc": 1
+      }
+     }
+    },
+    {
+     "id": "aggiusto",
+     "testo": "Aggiusto o costruisco oggetti",
+     "effetto": {
+      "scale": {
+       "mec": 1,
+       "cos": 1
+      }
+     }
+    },
+    {
+     "id": "animali",
+     "testo": "Sto con gli animali o nella natura",
+     "effetto": {
+      "scale": {
+       "nat": 1
+      }
+     }
+    },
+    {
+     "id": "social",
+     "testo": "Faccio video, foto o post per i social",
+     "effetto": {
+      "scale": {
+       "med": 1
+      }
+     }
+    }
+   ],
+   "nessuna": "Nessuna di queste"
+  },
+  "m-mani": {
+   "id": "m-mani",
+   "tipo": "likert",
+   "likert": "accordo",
+   "testo": "Imparo meglio quando posso fare qualcosa con le mani",
+   "effetto": {
+    "formazioni": [
+     "qualifica",
+     "diploma",
+     "its"
+    ],
+    "etichette": [
+     "senza-laurea"
+    ]
+   }
+  },
+  "m-libri": {
+   "id": "m-libri",
+   "tipo": "likert",
+   "likert": "accordo",
+   "testo": "Mi piace studiare sui libri e ragionare sulle idee",
+   "effetto": {
+    "formazioni": [
+     "laurea",
+     "laurea-magistrale",
+     "dottorato",
+     "afam"
+    ]
+   }
+  },
+  "m-gruppo": {
+   "id": "m-gruppo",
+   "tipo": "likert",
+   "likert": "accordo",
+   "testo": "Mi piace lavorare in gruppo a un progetto",
+   "effetto": {
+    "dimensioni": {
+     "squadra": 1
+    }
+   }
+  },
+  "m-pc": {
+   "id": "m-pc",
+   "tipo": "likert",
+   "likert": "accordo",
+   "testo": "Mi piace usare il computer per creare qualcosa",
+   "effetto": {
+    "etichette": [
+     "digitale"
+    ]
+   }
+  },
+  "m-dopo": {
+   "id": "m-dopo",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Dopo le superiori ti vedi…",
+   "opzioni": [
+    {
+     "id": "lavoro",
+     "testo": "A lavorare subito",
+     "effetto": {
+      "maxAnni": 5
+     }
+    },
+    {
+     "id": "breve",
+     "testo": "A fare un corso breve, uno o due anni",
+     "effetto": {
+      "maxAnni": 7
+     }
+    },
+    {
+     "id": "uni",
+     "testo": "All'università",
+     "effetto": {
+      "maxAnni": 13
+     }
+    },
+    {
+     "id": "nonso",
+     "testo": "Non lo so ancora"
+    }
+   ]
+  },
+  "m-scuola": {
+   "id": "m-scuola",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Ti piacerebbe una scuola con…",
+   "opzioni": [
+    {
+     "id": "pratica",
+     "testo": "Tanto laboratorio e stage",
+     "effetto": {
+      "formazioni": [
+       "qualifica",
+       "diploma",
+       "its"
+      ]
+     }
+    },
+    {
+     "id": "studio",
+     "testo": "Tante materie da studiare",
+     "effetto": {
+      "formazioni": [
+       "laurea",
+       "laurea-magistrale",
+       "dottorato",
+       "afam"
+      ]
+     }
+    },
+    {
+     "id": "mix",
+     "testo": "Un po' e un po'"
+    },
+    {
+     "id": "nonso",
+     "testo": "Non lo so"
+    }
+   ]
+  },
+  "m-lontano": {
+   "id": "m-lontano",
+   "tipo": "cursore",
+   "testo": "Da grande ti vedi a lavorare…",
+   "sinistra": "Vicino a casa",
+   "destra": "Anche lontano, anche all'estero",
+   "effettoSinistra": {
+    "evita": [
+     "lontano"
+    ]
+   },
+   "effettoDestra": {
+    "scale": {
+     "cul": 1
+    }
+   }
+  },
+  "m-idea": {
+   "id": "m-idea",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Hai già in mente un lavoro?",
+   "opzioni": [
+    {
+     "id": "no",
+     "testo": "No, nessuno"
+    },
+    {
+     "id": "qualcuno",
+     "testo": "Qualcuno, ma non ho ancora deciso"
+    },
+    {
+     "id": "si",
+     "testo": "Sì, uno in particolare"
+    }
+   ]
+  },
+  "m-idea-quale": {
+   "id": "m-idea-quale",
+   "tipo": "carriera",
+   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "facoltativa": true
+  },
+  "s-scuola": {
+   "id": "s-scuola",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Che scuola frequenti?",
+   "opzioni": [
+    {
+     "id": "liceo",
+     "testo": "Un liceo",
+     "effetto": {
+      "formazioni": [
+       "laurea",
+       "laurea-magistrale",
+       "dottorato",
+       "afam"
+      ]
+     }
+    },
+    {
+     "id": "tecnico",
+     "testo": "Un istituto tecnico",
+     "effetto": {
+      "formazioni": [
+       "diploma",
+       "its",
+       "laurea"
+      ]
+     }
+    },
+    {
+     "id": "professionale",
+     "testo": "Un istituto professionale",
+     "effetto": {
+      "formazioni": [
+       "qualifica",
+       "diploma",
+       "its"
+      ],
+      "etichette": [
+       "senza-laurea"
+      ]
+     }
+    },
+    {
+     "id": "iefp",
+     "testo": "Un corso di formazione professionale (IeFP)",
+     "effetto": {
+      "formazioni": [
+       "qualifica",
+       "diploma",
+       "its"
+      ],
+      "etichette": [
+       "senza-laurea"
+      ]
+     }
+    }
+   ]
+  },
+  "s-ita": {
+   "id": "s-ita",
+   "tipo": "materia",
+   "testo": "Italiano",
+   "mappa": [
+    "italiano"
+   ]
+  },
+  "s-lin": {
+   "id": "s-lin",
+   "tipo": "materia",
+   "testo": "Lingue straniere",
+   "mappa": [
+    "lingue"
+   ]
+  },
+  "s-sto": {
+   "id": "s-sto",
+   "tipo": "materia",
+   "testo": "Storia",
+   "mappa": [
+    "storia-geografia"
+   ]
+  },
+  "s-fil": {
+   "id": "s-fil",
+   "tipo": "materia",
+   "testo": "Filosofia e scienze umane",
+   "mappa": [
+    "scienze-umane"
+   ]
+  },
+  "s-mat": {
+   "id": "s-mat",
+   "tipo": "materia",
+   "testo": "Matematica",
+   "mappa": [
+    "matematica"
+   ]
+  },
+  "s-fis": {
+   "id": "s-fis",
+   "tipo": "materia",
+   "testo": "Fisica",
+   "mappa": [
+    "fisica"
+   ]
+  },
+  "s-chi": {
+   "id": "s-chi",
+   "tipo": "materia",
+   "testo": "Chimica",
+   "mappa": [
+    "chimica"
+   ]
+  },
+  "s-bio": {
+   "id": "s-bio",
+   "tipo": "materia",
+   "testo": "Biologia e scienze della Terra",
+   "mappa": [
+    "scienze"
+   ]
+  },
+  "s-inf": {
+   "id": "s-inf",
+   "tipo": "materia",
+   "testo": "Informatica",
+   "mappa": [
+    "informatica"
+   ]
+  },
+  "s-dir": {
+   "id": "s-dir",
+   "tipo": "materia",
+   "testo": "Diritto ed economia",
+   "mappa": [
+    "diritto-economia"
+   ]
+  },
+  "s-art": {
+   "id": "s-art",
+   "tipo": "materia",
+   "testo": "Arte e disegno",
+   "mappa": [
+    "arte"
+   ]
+  },
+  "s-mot": {
+   "id": "s-mot",
+   "tipo": "materia",
+   "testo": "Scienze motorie",
+   "mappa": [
+    "sport"
+   ]
+  },
+  "s-lab": {
+   "id": "s-lab",
+   "tipo": "materia",
+   "testo": "Laboratori e materie di indirizzo",
+   "mappa": [
+    "laboratori"
+   ]
+  },
+  "s-materie-ordine": {
+   "id": "s-materie-ordine",
+   "tipo": "classifica",
+   "fonte": "materie",
+   "quanti": 3,
+   "testo": "Le tre materie che ti piacciono di più, in ordine",
+   "sotto": "Tocca la prima, poi la seconda, poi la terza."
+  },
+  "s-esperienze": {
+   "id": "s-esperienze",
+   "tipo": "multipla",
+   "testo": "Quali di queste esperienze hai già fatto?",
+   "sotto": "Scegli fino a tre. Valgono anche quelle fuori da scuola.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "volontariato",
+     "testo": "Volontariato o servizio civile",
+     "effetto": {
+      "scale": {
+       "asc": 1
+      }
+     }
+    },
+    {
+     "id": "ripetizioni",
+     "testo": "Ripetizioni o aiuto nei compiti ad altri",
+     "effetto": {
+      "scale": {
+       "ins": 1
+      }
+     }
+    },
+    {
+     "id": "lavoretto",
+     "testo": "Un lavoretto in un bar, un negozio o un hotel",
+     "effetto": {
+      "scale": {
+       "ven": 1
+      }
+     }
+    },
+    {
+     "id": "sport",
+     "testo": "Sport a livello agonistico",
+     "effetto": {
+      "scale": {
+       "spo": 1
+      }
+     }
+    },
+    {
+     "id": "musica",
+     "testo": "Musica, teatro o danza con un gruppo",
+     "effetto": {
+      "scale": {
+       "spe": 1
+      }
+     }
+    },
+    {
+     "id": "coding",
+     "testo": "Progetti di programmazione o di robotica",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    },
+    {
+     "id": "gare",
+     "testo": "Gare di matematica, fisica o scienze",
+     "effetto": {
+      "scale": {
+       "sci": 1
+      }
+     }
+    },
+    {
+     "id": "giornalino",
+     "testo": "Il giornalino, un blog o i social di un progetto",
+     "effetto": {
+      "scale": {
+       "scr": 1,
+       "med": 1
+      }
+     }
+    },
+    {
+     "id": "estero",
+     "testo": "Uno scambio o una vacanza studio all'estero",
+     "effetto": {
+      "scale": {
+       "cul": 1
+      }
+     }
+    },
+    {
+     "id": "rappresentante",
+     "testo": "Rappresentante di classe o d'istituto",
+     "effetto": {
+      "scale": {
+       "gui": 1
+      }
+     }
+    },
+    {
+     "id": "manuale",
+     "testo": "Lavori manuali: aggiustare, costruire, coltivare",
+     "effetto": {
+      "scale": {
+       "cos": 1,
+       "nat": 1
+      }
+     }
+    }
+   ],
+   "nessuna": "Nessuna di queste"
+  },
+  "s-anni": {
+   "id": "s-anni",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Quanto vorresti studiare dopo il diploma?",
+   "opzioni": [
+    {
+     "id": "0",
+     "testo": "Niente, voglio lavorare",
+     "effetto": {
+      "maxAnni": 5
+     }
+    },
+    {
+     "id": "2",
+     "testo": "Uno o due anni: un ITS Academy o un corso",
+     "effetto": {
+      "maxAnni": 7
+     }
+    },
+    {
+     "id": "3",
+     "testo": "Tre anni: una laurea triennale",
+     "effetto": {
+      "maxAnni": 8
+     }
+    },
+    {
+     "id": "5",
+     "testo": "Cinque anni o più",
+     "effetto": {
+      "maxAnni": 13
+     }
+    },
+    {
+     "id": "nonso",
+     "testo": "Non lo so ancora"
+    }
+   ]
+  },
+  "s-dove": {
+   "id": "s-dove",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Dove ti vedi a studiare o a lavorare?",
+   "opzioni": [
+    {
+     "id": "casa",
+     "testo": "Vicino a casa",
+     "effetto": {
+      "evita": [
+       "lontano"
+      ]
+     }
+    },
+    {
+     "id": "citta",
+     "testo": "In un'altra città"
+    },
+    {
+     "id": "estero",
+     "testo": "Anche all'estero",
+     "effetto": {
+      "scale": {
+       "cul": 1
+      }
+     }
+    },
+    {
+     "id": "nonso",
+     "testo": "Non lo so"
+    }
+   ]
+  },
+  "s-mani": {
+   "id": "s-mani",
+   "tipo": "likert",
+   "likert": "accordo",
+   "testo": "Imparo meglio facendo, più che leggendo",
+   "effetto": {
+    "formazioni": [
+     "qualifica",
+     "diploma",
+     "its"
+    ],
+    "etichette": [
+     "senza-laurea"
+    ]
+   }
+  },
+  "s-libri": {
+   "id": "s-libri",
+   "tipo": "likert",
+   "likert": "accordo",
+   "testo": "Mi piace studiare la teoria e approfondire",
+   "effetto": {
+    "formazioni": [
+     "laurea",
+     "laurea-magistrale",
+     "dottorato",
+     "afam"
+    ]
+   }
+  },
+  "s-idea": {
+   "id": "s-idea",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Hai già in mente un lavoro?",
+   "opzioni": [
+    {
+     "id": "no",
+     "testo": "No, nessuno"
+    },
+    {
+     "id": "qualcuno",
+     "testo": "Qualcuno, ma non ho ancora deciso"
+    },
+    {
+     "id": "si",
+     "testo": "Sì, uno in particolare"
+    }
+   ]
+  },
+  "s-idea-quale": {
+   "id": "s-idea-quale",
+   "tipo": "carriera",
+   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "facoltativa": true
+  },
+  "u-ambito": {
+   "id": "u-ambito",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "In quale ambito studi?",
+   "opzioni": [
+    {
+     "id": "umanistico",
+     "testo": "Lettere, filosofia, storia, beni culturali",
+     "effetto": {
+      "settori": [
+       "cultura-pensiero",
+       "educazione-sociale",
+       "marketing-comunicazione"
+      ]
+     }
+    },
+    {
+     "id": "linguistico",
+     "testo": "Lingue e mediazione",
+     "effetto": {
+      "settori": [
+       "marketing-comunicazione",
+       "ristorazione-turismo",
+       "diritto-istituzioni"
+      ]
+     }
+    },
+    {
+     "id": "giuridico",
+     "testo": "Giurisprudenza",
+     "effetto": {
+      "settori": [
+       "diritto-istituzioni",
+       "sicurezza-difesa",
+       "economia-finanza"
+      ]
+     }
+    },
+    {
+     "id": "economico",
+     "testo": "Economia e management",
+     "effetto": {
+      "settori": [
+       "economia-finanza",
+       "impresa-management",
+       "marketing-comunicazione"
+      ]
+     }
+    },
+    {
+     "id": "politico",
+     "testo": "Scienze politiche e sociali",
+     "effetto": {
+      "settori": [
+       "diritto-istituzioni",
+       "educazione-sociale",
+       "cultura-pensiero"
+      ]
+     }
+    },
+    {
+     "id": "psicoeducativo",
+     "testo": "Psicologia e scienze della formazione",
+     "effetto": {
+      "settori": [
+       "educazione-sociale",
+       "salute-benessere",
+       "impresa-management"
+      ]
+     }
+    },
+    {
+     "id": "scientifico",
+     "testo": "Scienze: biologia, chimica, fisica, matematica",
+     "effetto": {
+      "settori": [
+       "scienza-ricerca",
+       "ambiente-energia",
+       "agricoltura-animali-cibo"
+      ]
+     }
+    },
+    {
+     "id": "informatico",
+     "testo": "Informatica e dati",
+     "effetto": {
+      "settori": [
+       "tecnologia-digitale"
+      ]
+     }
+    },
+    {
+     "id": "ingegneria",
+     "testo": "Ingegneria",
+     "effetto": {
+      "settori": [
+       "ingegneria-industria",
+       "tecnologia-digitale",
+       "ambiente-energia"
+      ]
+     }
+    },
+    {
+     "id": "architettura",
+     "testo": "Architettura e design",
+     "effetto": {
+      "settori": [
+       "architettura-territorio",
+       "arte-design-spettacolo"
+      ]
+     }
+    },
+    {
+     "id": "sanitario",
+     "testo": "Medicina e professioni sanitarie",
+     "effetto": {
+      "settori": [
+       "salute-benessere"
+      ]
+     }
+    },
+    {
+     "id": "artistico",
+     "testo": "Arte, musica, spettacolo",
+     "effetto": {
+      "settori": [
+       "arte-design-spettacolo"
+      ]
+     }
+    },
+    {
+     "id": "sport",
+     "testo": "Scienze motorie",
+     "effetto": {
+      "settori": [
+       "sport",
+       "salute-benessere"
+      ]
+     }
+    },
+    {
+     "id": "its",
+     "testo": "Un ITS Academy",
+     "effetto": {
+      "settori": [
+       "tecnologia-digitale",
+       "ingegneria-industria",
+       "ristorazione-turismo"
+      ]
+     }
+    }
+   ]
+  },
+  "u-comp-scrivere": {
+   "id": "u-comp-scrivere",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Scrivere testi chiari e convincenti",
+   "effetto": {
+    "competenza": "scrivere"
+   }
+  },
+  "u-comp-parlare": {
+   "id": "u-comp-parlare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Parlare in pubblico e presentare",
+   "effetto": {
+    "competenza": "parlare"
+   }
+  },
+  "u-comp-numeri": {
+   "id": "u-comp-numeri",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Analizzare numeri e dati",
+   "effetto": {
+    "competenza": "numeri"
+   }
+  },
+  "u-comp-digitale": {
+   "id": "u-comp-digitale",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Programmare o usare strumenti digitali avanzati",
+   "effetto": {
+    "competenza": "digitale"
+   }
+  },
+  "u-comp-organizzare": {
+   "id": "u-comp-organizzare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Organizzare progetti, tempi e scadenze",
+   "effetto": {
+    "competenza": "organizzare"
+   }
+  },
+  "u-comp-negoziare": {
+   "id": "u-comp-negoziare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Convincere, vendere, trattare",
+   "effetto": {
+    "competenza": "negoziare"
+   }
+  },
+  "u-comp-insegnare": {
+   "id": "u-comp-insegnare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Spiegare e insegnare",
+   "effetto": {
+    "competenza": "insegnare"
+   }
+  },
+  "u-comp-ascoltare": {
+   "id": "u-comp-ascoltare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Ascoltare e capire le persone",
+   "effetto": {
+    "competenza": "ascoltare"
+   }
+  },
+  "u-comp-creare": {
+   "id": "u-comp-creare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Creare grafica, foto o video",
+   "effetto": {
+    "competenza": "creare"
+   }
+  },
+  "u-comp-tecnico": {
+   "id": "u-comp-tecnico",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Risolvere problemi tecnici e pratici",
+   "effetto": {
+    "competenza": "tecnico"
+   }
+  },
+  "u-comp-lingue": {
+   "id": "u-comp-lingue",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Lavorare in una lingua straniera",
+   "effetto": {
+    "competenza": "lingue"
+   }
+  },
+  "u-comp-ordine": {
+   "id": "u-comp-ordine",
+   "tipo": "classifica",
+   "fonte": "competenze",
+   "quanti": 3,
+   "testo": "Le tre cose che ti riconoscono di più, in ordine",
+   "sotto": "Tocca la prima, poi la seconda, poi la terza."
+  },
+  "u-teoria": {
+   "id": "u-teoria",
+   "tipo": "likert",
+   "likert": "piace",
+   "testo": "Studiare la teoria e preparare gli esami",
+   "effetto": {
+    "formazioni": [
+     "laurea-magistrale",
+     "dottorato"
+    ]
+   }
+  },
+  "u-progetti": {
+   "id": "u-progetti",
+   "tipo": "likert",
+   "likert": "piace",
+   "testo": "Lavorare a progetti pratici o in laboratorio",
+   "effetto": {
+    "dimensioni": {
+     "mani": -1
+    }
+   }
+  },
+  "u-gruppo": {
+   "id": "u-gruppo",
+   "tipo": "likert",
+   "likert": "piace",
+   "testo": "Lavorare in gruppo con altre persone",
+   "effetto": {
+    "dimensioni": {
+     "squadra": 1
+    }
+   }
+  },
+  "u-esperienze": {
+   "id": "u-esperienze",
+   "tipo": "multipla",
+   "testo": "Quali di queste esperienze hai già fatto?",
+   "sotto": "Scegli fino a tre.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "ripetizioni",
+     "testo": "Ripetizioni o tutorato",
+     "effetto": {
+      "scale": {
+       "ins": 1
+      }
+     }
+    },
+    {
+     "id": "volontariato",
+     "testo": "Volontariato",
+     "effetto": {
+      "scale": {
+       "asc": 1
+      }
+     }
+    },
+    {
+     "id": "erasmus",
+     "testo": "Erasmus o un periodo all'estero",
+     "effetto": {
+      "scale": {
+       "cul": 1
+      }
+     }
+    },
+    {
+     "id": "associazione",
+     "testo": "Un'associazione studentesca o la rappresentanza",
+     "effetto": {
+      "scale": {
+       "gui": 1
+      }
+     }
+    },
+    {
+     "id": "ricerca",
+     "testo": "Un progetto di ricerca o una tesi sperimentale",
+     "effetto": {
+      "scale": {
+       "sci": 1,
+       "pen": 1
+      }
+     }
+    },
+    {
+     "id": "startup",
+     "testo": "Un progetto tuo o una startup",
+     "effetto": {
+      "scale": {
+       "imp": 1
+      }
+     }
+    },
+    {
+     "id": "contenuti",
+     "testo": "Video, podcast, blog o social curati da te",
+     "effetto": {
+      "scale": {
+       "med": 1,
+       "scr": 1
+      }
+     }
+    },
+    {
+     "id": "vendite",
+     "testo": "Un lavoro con i clienti o nelle vendite",
+     "effetto": {
+      "scale": {
+       "ven": 1
+      }
+     }
+    },
+    {
+     "id": "sport",
+     "testo": "Sport a livello agonistico",
+     "effetto": {
+      "scale": {
+       "spo": 1
+      }
+     }
+    },
+    {
+     "id": "dati",
+     "testo": "Programmazione o analisi di dati",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    }
+   ],
+   "nessuna": "Nessuna di queste"
+  },
+  "u-dopo": {
+   "id": "u-dopo",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Finito questo percorso, ti vedi…",
+   "opzioni": [
+    {
+     "id": "lavoro",
+     "testo": "A lavorare subito"
+    },
+    {
+     "id": "magistrale",
+     "testo": "A fare una magistrale o un master",
+     "effetto": {
+      "formazioni": [
+       "laurea-magistrale"
+      ]
+     }
+    },
+    {
+     "id": "dottorato",
+     "testo": "A fare un dottorato e ricerca",
+     "effetto": {
+      "formazioni": [
+       "dottorato"
+      ]
+     }
+    },
+    {
+     "id": "proprio",
+     "testo": "Ad avviare qualcosa di tuo",
+     "effetto": {
+      "etichette": [
+       "in-proprio"
+      ]
+     }
+    },
+    {
+     "id": "nonso",
+     "testo": "Non lo so ancora"
+    }
+   ]
+  },
+  "u-dove": {
+   "id": "u-dove",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "In che tipo di posto ti piacerebbe lavorare?",
+   "opzioni": [
+    {
+     "id": "azienda",
+     "testo": "In una grande azienda",
+     "effetto": {
+      "settori": [
+       "impresa-management",
+       "economia-finanza",
+       "tecnologia-digitale",
+       "marketing-comunicazione"
+      ]
+     }
+    },
+    {
+     "id": "startup",
+     "testo": "In una piccola impresa o in una startup",
+     "effetto": {
+      "settori": [
+       "impresa-management",
+       "tecnologia-digitale",
+       "marketing-comunicazione"
+      ]
+     }
+    },
+    {
+     "id": "pubblico",
+     "testo": "Nel pubblico: enti, scuola, sanità",
+     "effetto": {
+      "etichette": [
+       "concorso"
+      ]
+     }
+    },
+    {
+     "id": "libero",
+     "testo": "Come libero professionista",
+     "effetto": {
+      "etichette": [
+       "in-proprio"
+      ]
+     }
+    },
+    {
+     "id": "terzo",
+     "testo": "Nel terzo settore e nel sociale",
+     "effetto": {
+      "settori": [
+       "educazione-sociale"
+      ]
+     }
+    },
+    {
+     "id": "ricerca",
+     "testo": "Nella ricerca",
+     "effetto": {
+      "settori": [
+       "scienza-ricerca",
+       "cultura-pensiero"
+      ]
+     }
+    },
+    {
+     "id": "nonso",
+     "testo": "Non lo so ancora"
+    }
+   ]
+  },
+  "u-remoto": {
+   "id": "u-remoto",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Lavorare da casa, per te, è…",
+   "opzioni": [
+    {
+     "id": "importante",
+     "testo": "Importante",
+     "effetto": {
+      "etichette": [
+       "digitale"
+      ]
+     }
+    },
+    {
+     "id": "indifferente",
+     "testo": "Indifferente"
+    },
+    {
+     "id": "no",
+     "testo": "Meglio di no"
+    }
+   ]
+  },
+  "u-idea": {
+   "id": "u-idea",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Hai già in mente un lavoro?",
+   "opzioni": [
+    {
+     "id": "no",
+     "testo": "No, nessuno"
+    },
+    {
+     "id": "qualcuno",
+     "testo": "Qualcuno, ma non ho ancora deciso"
+    },
+    {
+     "id": "si",
+     "testo": "Sì, uno in particolare"
+    }
+   ]
+  },
+  "u-idea-quale": {
+   "id": "u-idea-quale",
+   "tipo": "carriera",
+   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "facoltativa": true
+  },
+  "l-situazione": {
+   "id": "l-situazione",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Qual è la tua situazione?",
+   "opzioni": [
+    {
+     "id": "crescere",
+     "testo": "Lavoro e voglio crescere",
+     "effetto": {
+      "stessoSettore": 0.15
+     }
+    },
+    {
+     "id": "cambiare",
+     "testo": "Lavoro e voglio cambiare strada",
+     "effetto": {
+      "stessoSettore": -0.1
+     }
+    },
+    {
+     "id": "cerco",
+     "testo": "Cerco lavoro",
+     "effetto": {
+      "stessoSettore": 0.08
+     }
+    },
+    {
+     "id": "ripartire",
+     "testo": "Riparto dopo una pausa",
+     "effetto": {
+      "stessoSettore": 0.08
+     }
+    }
+   ]
+  },
+  "l-settore": {
+   "id": "l-settore",
+   "tipo": "scelta",
+   "stile": "tendina",
+   "testo": "In quale settore lavori o hai lavorato di più?",
+   "opzioni": [
+    {
+     "id": "salute-benessere",
+     "testo": "Salute e benessere",
+     "effetto": {
+      "settoreAttuale": "salute-benessere"
+     }
+    },
+    {
+     "id": "scienza-ricerca",
+     "testo": "Scienza e ricerca",
+     "effetto": {
+      "settoreAttuale": "scienza-ricerca"
+     }
+    },
+    {
+     "id": "tecnologia-digitale",
+     "testo": "Tecnologia, dati e AI",
+     "effetto": {
+      "settoreAttuale": "tecnologia-digitale"
+     }
+    },
+    {
+     "id": "ingegneria-industria",
+     "testo": "Ingegneria e industria",
+     "effetto": {
+      "settoreAttuale": "ingegneria-industria"
+     }
+    },
+    {
+     "id": "mestieri-impianti",
+     "testo": "Mestieri e impianti",
+     "effetto": {
+      "settoreAttuale": "mestieri-impianti"
+     }
+    },
+    {
+     "id": "ambiente-energia",
+     "testo": "Ambiente ed energia",
+     "effetto": {
+      "settoreAttuale": "ambiente-energia"
+     }
+    },
+    {
+     "id": "agricoltura-animali-cibo",
+     "testo": "Agricoltura, animali e cibo",
+     "effetto": {
+      "settoreAttuale": "agricoltura-animali-cibo"
+     }
+    },
+    {
+     "id": "ristorazione-turismo",
+     "testo": "Ristorazione e turismo",
+     "effetto": {
+      "settoreAttuale": "ristorazione-turismo"
+     }
+    },
+    {
+     "id": "economia-finanza",
+     "testo": "Economia e finanza",
+     "effetto": {
+      "settoreAttuale": "economia-finanza"
+     }
+    },
+    {
+     "id": "impresa-management",
+     "testo": "Impresa e management",
+     "effetto": {
+      "settoreAttuale": "impresa-management"
+     }
+    },
+    {
+     "id": "marketing-comunicazione",
+     "testo": "Marketing e comunicazione",
+     "effetto": {
+      "settoreAttuale": "marketing-comunicazione"
+     }
+    },
+    {
+     "id": "arte-design-spettacolo",
+     "testo": "Arte, design e spettacolo",
+     "effetto": {
+      "settoreAttuale": "arte-design-spettacolo"
+     }
+    },
+    {
+     "id": "architettura-territorio",
+     "testo": "Architettura e territorio",
+     "effetto": {
+      "settoreAttuale": "architettura-territorio"
+     }
+    },
+    {
+     "id": "diritto-istituzioni",
+     "testo": "Diritto e istituzioni",
+     "effetto": {
+      "settoreAttuale": "diritto-istituzioni"
+     }
+    },
+    {
+     "id": "educazione-sociale",
+     "testo": "Educazione e sociale",
+     "effetto": {
+      "settoreAttuale": "educazione-sociale"
+     }
+    },
+    {
+     "id": "sicurezza-difesa",
+     "testo": "Sicurezza e difesa",
+     "effetto": {
+      "settoreAttuale": "sicurezza-difesa"
+     }
+    },
+    {
+     "id": "trasporti-logistica",
+     "testo": "Trasporti e logistica",
+     "effetto": {
+      "settoreAttuale": "trasporti-logistica"
+     }
+    },
+    {
+     "id": "cultura-pensiero",
+     "testo": "Cultura e pensiero",
+     "effetto": {
+      "settoreAttuale": "cultura-pensiero"
+     }
+    },
+    {
+     "id": "sport",
+     "testo": "Sport",
+     "effetto": {
+      "settoreAttuale": "sport"
+     }
+    },
+    {
+     "id": "altro",
+     "testo": "Un altro settore"
+    },
+    {
+     "id": "mai",
+     "testo": "Non ho ancora lavorato"
+    }
+   ]
+  },
+  "l-titolo": {
+   "id": "l-titolo",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Qual è il tuo titolo di studio più alto?",
+   "opzioni": [
+    {
+     "id": "media",
+     "testo": "Licenza media",
+     "effetto": {
+      "anni": 0
+     }
+    },
+    {
+     "id": "qualifica",
+     "testo": "Qualifica o diploma professionale",
+     "effetto": {
+      "anni": 3
+     }
+    },
+    {
+     "id": "diploma",
+     "testo": "Diploma di scuola superiore",
+     "effetto": {
+      "anni": 5
+     }
+    },
+    {
+     "id": "its",
+     "testo": "ITS Academy",
+     "effetto": {
+      "anni": 7
+     }
+    },
+    {
+     "id": "triennale",
+     "testo": "Laurea triennale",
+     "effetto": {
+      "anni": 8
+     }
+    },
+    {
+     "id": "magistrale",
+     "testo": "Laurea magistrale o più",
+     "effetto": {
+      "anni": 10
+     }
+    }
+   ]
+  },
+  "l-comp-scrivere": {
+   "id": "l-comp-scrivere",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Scrivere testi chiari e convincenti",
+   "effetto": {
+    "competenza": "scrivere"
+   }
+  },
+  "l-comp-parlare": {
+   "id": "l-comp-parlare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Parlare in pubblico e presentare",
+   "effetto": {
+    "competenza": "parlare"
+   }
+  },
+  "l-comp-numeri": {
+   "id": "l-comp-numeri",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Analizzare numeri e dati",
+   "effetto": {
+    "competenza": "numeri"
+   }
+  },
+  "l-comp-digitale": {
+   "id": "l-comp-digitale",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Programmare o usare strumenti digitali avanzati",
+   "effetto": {
+    "competenza": "digitale"
+   }
+  },
+  "l-comp-organizzare": {
+   "id": "l-comp-organizzare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Organizzare progetti, tempi e scadenze",
+   "effetto": {
+    "competenza": "organizzare"
+   }
+  },
+  "l-comp-negoziare": {
+   "id": "l-comp-negoziare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Convincere, vendere, trattare",
+   "effetto": {
+    "competenza": "negoziare"
+   }
+  },
+  "l-comp-insegnare": {
+   "id": "l-comp-insegnare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Spiegare e insegnare",
+   "effetto": {
+    "competenza": "insegnare"
+   }
+  },
+  "l-comp-ascoltare": {
+   "id": "l-comp-ascoltare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Ascoltare e capire le persone",
+   "effetto": {
+    "competenza": "ascoltare"
+   }
+  },
+  "l-comp-creare": {
+   "id": "l-comp-creare",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Creare grafica, foto o video",
+   "effetto": {
+    "competenza": "creare"
+   }
+  },
+  "l-comp-tecnico": {
+   "id": "l-comp-tecnico",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Risolvere problemi tecnici e pratici",
+   "effetto": {
+    "competenza": "tecnico"
+   }
+  },
+  "l-comp-lingue": {
+   "id": "l-comp-lingue",
+   "tipo": "likert",
+   "likert": "capacita",
+   "testo": "Lavorare in una lingua straniera",
+   "effetto": {
+    "competenza": "lingue"
+   }
+  },
+  "l-comp-ordine": {
+   "id": "l-comp-ordine",
+   "tipo": "classifica",
+   "fonte": "competenze",
+   "quanti": 3,
+   "testo": "Le tre cose che ti riconoscono di più, in ordine",
+   "sotto": "Tocca la prima, poi la seconda, poi la terza."
+  },
+  "l-esperienze": {
+   "id": "l-esperienze",
+   "tipo": "multipla",
+   "testo": "Nel tuo lavoro ti è già capitato di…",
+   "sotto": "Scegli fino a tre cose che ti sono piaciute.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "guidare",
+     "testo": "Guidare un gruppo di persone",
+     "effetto": {
+      "scale": {
+       "gui": 1
+      }
+     }
+    },
+    {
+     "id": "clienti",
+     "testo": "Seguire clienti o vendere",
+     "effetto": {
+      "scale": {
+       "ven": 1
+      }
+     }
+    },
+    {
+     "id": "conti",
+     "testo": "Gestire conti, budget o fatture",
+     "effetto": {
+      "scale": {
+       "fin": 1
+      }
+     }
+    },
+    {
+     "id": "formare",
+     "testo": "Formare o affiancare colleghi",
+     "effetto": {
+      "scale": {
+       "ins": 1
+      }
+     }
+    },
+    {
+     "id": "mani",
+     "testo": "Lavorare con le mani o con macchinari",
+     "effetto": {
+      "scale": {
+       "mec": 1,
+       "cos": 1
+      }
+     }
+    },
+    {
+     "id": "scrivere",
+     "testo": "Scrivere testi",
+     "effetto": {
+      "scale": {
+       "scr": 1
+      }
+     }
+    },
+    {
+     "id": "creare",
+     "testo": "Creare grafiche, foto o video",
+     "effetto": {
+      "scale": {
+       "med": 1,
+       "art": 1
+      }
+     }
+    },
+    {
+     "id": "lingua",
+     "testo": "Lavorare in un'altra lingua",
+     "effetto": {
+      "scale": {
+       "cul": 1
+      }
+     }
+    },
+    {
+     "id": "cura",
+     "testo": "Prenderti cura di persone",
+     "effetto": {
+      "scale": {
+       "cur": 1
+      }
+     }
+    },
+    {
+     "id": "dati",
+     "testo": "Programmare o lavorare con i dati",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    },
+    {
+     "id": "processi",
+     "testo": "Organizzare processi, turni o magazzini",
+     "effetto": {
+      "scale": {
+       "org": 1
+      }
+     }
+    }
+   ],
+   "nessuna": "Nessuna di queste"
+  },
+  "l-tempo": {
+   "id": "l-tempo",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Quanto tempo puoi dedicare a formarti?",
+   "opzioni": [
+    {
+     "id": "0",
+     "testo": "Niente: voglio usare quello che so già",
+     "effetto": {
+      "anniLiberi": 0
+     }
+    },
+    {
+     "id": "mesi",
+     "testo": "Qualche mese",
+     "effetto": {
+      "anniLiberi": 0.5
+     }
+    },
+    {
+     "id": "2",
+     "testo": "Uno o due anni",
+     "effetto": {
+      "anniLiberi": 2
+     }
+    },
+    {
+     "id": "3",
+     "testo": "Anche tre anni o più",
+     "effetto": {
+      "anniLiberi": 99
+     }
+    }
+   ]
+  },
+  "l-reddito": {
+   "id": "l-reddito",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Durante un cambio puoi guadagnare meno per un po'?",
+   "opzioni": [
+    {
+     "id": "no",
+     "testo": "No",
+     "effetto": {
+      "evita": [
+       "incerto"
+      ]
+     }
+    },
+    {
+     "id": "poco",
+     "testo": "Per qualche mese"
+    },
+    {
+     "id": "si",
+     "testo": "Sì"
+    }
+   ]
+  },
+  "l-proprio": {
+   "id": "l-proprio",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Ti piacerebbe metterti in proprio?",
+   "opzioni": [
+    {
+     "id": "no",
+     "testo": "No",
+     "effetto": {
+      "malusEtichette": [
+       "in-proprio"
+      ]
+     }
+    },
+    {
+     "id": "forse",
+     "testo": "Forse"
+    },
+    {
+     "id": "si",
+     "testo": "Sì",
+     "effetto": {
+      "etichette": [
+       "in-proprio"
+      ]
+     }
+    }
+   ]
+  },
+  "l-remoto": {
+   "id": "l-remoto",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Lavorare da casa, per te, è…",
+   "opzioni": [
+    {
+     "id": "importante",
+     "testo": "Importante",
+     "effetto": {
+      "etichette": [
+       "digitale"
+      ]
+     }
+    },
+    {
+     "id": "indifferente",
+     "testo": "Indifferente"
+    },
+    {
+     "id": "no",
+     "testo": "Meglio di no"
+    }
+   ]
+  },
+  "l-idea": {
+   "id": "l-idea",
+   "tipo": "scelta",
+   "stile": "elenco",
+   "testo": "Hai già in mente un lavoro?",
+   "opzioni": [
+    {
+     "id": "no",
+     "testo": "No, nessuno"
+    },
+    {
+     "id": "qualcuno",
+     "testo": "Qualcuno, ma non ho ancora deciso"
+    },
+    {
+     "id": "si",
+     "testo": "Sì, uno in particolare"
+    }
+   ]
+  },
+  "l-idea-quale": {
+   "id": "l-idea-quale",
+   "tipo": "carriera",
+   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "facoltativa": true
+  }
+ },
+ "comuni": [
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "mec1",
+    "sal1",
+    "art1",
+    "ins1",
+    "imp1",
+    "fin1",
+    "cos1"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Hai un pomeriggio libero. Cosa ti va di fare?",
+   "sotto": "Scegli da una a tre cose.",
+   "domande": [
+    "mi-pomeriggio"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "sci1",
+    "scr1",
+    "cur1",
+    "ven1",
+    "org1",
+    "nat1",
+    "tec1"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quali video guarderesti fino alla fine?",
+   "sotto": "Scegli da uno a tre video.",
+   "domande": [
+    "mi-video"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "spe1",
+    "asc1",
+    "gui1",
+    "spo1",
+    "pen1",
+    "med1",
+    "cul1"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Puoi fare un corso extra, gratis. Quale scegli?",
+   "sotto": "Scegli da uno a tre corsi.",
+   "domande": [
+    "mi-corso"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "reg1",
+    "cuc1",
+    "org2",
+    "nat2",
+    "tec2",
+    "spe2",
+    "asc2"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quali di questi problemi ti piacerebbe risolvere?",
+   "sotto": "Scegli da uno a tre problemi.",
+   "domande": [
+    "mi-problemi"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "gui2",
+    "spo2",
+    "pen2",
+    "med2",
+    "cul2",
+    "reg2",
+    "cuc2"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Per cosa ti piacerebbe che gli altri ti chiedessero aiuto?",
+   "sotto": "Scegli da una a tre cose.",
+   "domande": [
+    "mi-aiuto"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "mec2",
+    "sal2",
+    "art2",
+    "ins2",
+    "imp2",
+    "fin2",
+    "cos2"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quale di queste esperienze ti regaleresti?",
+   "sotto": "Scegli da una a tre esperienze.",
+   "domande": [
+    "mi-esperienze"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Quanto ti piacerebbe…",
+   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "domande": [
+    "sci2",
+    "scr2",
+    "cur2",
+    "ven2"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Questo o quello?",
+   "sotto": "Mettiamo a confronto le cose che ti piacciono di più. Scegli d'istinto.",
+   "domande": [
+    "duello-0",
+    "duello-1",
+    "duello-2",
+    "duello-3"
+   ]
+  },
+  {
+   "parte": 1,
+   "titolo": "Questo o quello?",
+   "sotto": "Ancora quattro. Anche se ti piacciono tutte e due, scegline una.",
+   "domande": [
+    "duello-4",
+    "duello-5",
+    "duello-6",
+    "duello-7"
+   ]
+  },
+  {
+   "parte": 2,
+   "titolo": "Dove ti vedi a lavorare?",
+   "sotto": "Scegli da uno a tre posti.",
+   "domande": [
+    "luoghi"
+   ]
+  },
+  {
+   "parte": 2,
+   "titolo": "Come ti piace lavorare",
+   "sotto": "Tocca il punto che ti somiglia di più. Al centro vuol dire che ti va bene tutti e due.",
+   "domande": [
+    "modo-squadra",
+    "modo-mani",
+    "modo-movimento",
+    "modo-regole"
+   ]
+  },
+  {
+   "parte": 2,
+   "titolo": "In un gruppo",
+   "sotto": "Pensa a come ti comporti di solito, non a come vorresti.",
+   "domande": [
+    "ruolo"
+   ]
+  },
+  {
+   "parte": 2,
+   "titolo": "Cosa non vorresti mai",
+   "sotto": "Serve a toglierti di torno le strade che non fanno per te.",
+   "domande": [
+    "evitare"
+   ]
+  },
+  {
+   "parte": 3,
+   "titolo": "Nel lavoro, per te conta di più…",
+   "sotto": "Contano tutte e due, lo sappiamo. Scegli quella a cui rinunceresti meno.",
+   "domande": [
+    "coppia-0",
+    "coppia-1",
+    "coppia-2",
+    "coppia-3"
+   ]
+  },
+  {
+   "parte": 3,
+   "titolo": "Nel lavoro, per te conta di più…",
+   "sotto": "Ancora quattro scelte.",
+   "domande": [
+    "coppia-4",
+    "coppia-5",
+    "coppia-6",
+    "coppia-7"
+   ]
+  },
+  {
+   "parte": 3,
+   "titolo": "La tua classifica",
+   "sotto": "",
+   "domande": [
+    "valori-ordine"
+   ]
+  },
+  {
+   "parte": 3,
+   "titolo": "Cinque offerte di lavoro",
+   "sotto": "Immagina che arrivino tutte oggi.",
+   "domande": [
+    "offerta-meglio",
+    "offerta-peggio"
+   ]
+  }
+ ],
  "fasce": {
   "medie": {
    "fase": "medie",
    "nome": "Sono alle medie",
    "descrizione": "Devo scegliere la scuola superiore",
    "pagaGenitore": true,
-   "gruppi": [
+   "pagine": [
     {
+     "parte": 4,
      "titolo": "Le materie",
-     "sottotitolo": "Pensa alla scuola di quest'anno.",
+     "sotto": "Pensa alla scuola di quest'anno.",
      "domande": [
-      {
-       "id": "m-ita",
-       "tipo": "materia",
-       "testo": "Italiano",
-       "mappa": [
-        "italiano"
-       ]
-      },
-      {
-       "id": "m-mat",
-       "tipo": "materia",
-       "testo": "Matematica",
-       "mappa": [
-        "matematica"
-       ]
-      },
-      {
-       "id": "m-sci",
-       "tipo": "materia",
-       "testo": "Scienze",
-       "mappa": [
-        "scienze",
-        "fisica",
-        "chimica"
-       ]
-      },
-      {
-       "id": "m-tec",
-       "tipo": "materia",
-       "testo": "Tecnologia",
-       "mappa": [
-        "informatica",
-        "laboratori"
-       ]
-      },
-      {
-       "id": "m-ing",
-       "tipo": "materia",
-       "testo": "Inglese",
-       "mappa": [
-        "lingue"
-       ]
-      },
-      {
-       "id": "m-lin2",
-       "tipo": "materia",
-       "testo": "Seconda lingua straniera",
-       "mappa": [
-        "lingue"
-       ]
-      },
-      {
-       "id": "m-sto",
-       "tipo": "materia",
-       "testo": "Storia",
-       "mappa": [
-        "storia-geografia",
-        "scienze-umane"
-       ]
-      },
-      {
-       "id": "m-geo",
-       "tipo": "materia",
-       "testo": "Geografia",
-       "mappa": [
-        "storia-geografia"
-       ]
-      },
-      {
-       "id": "m-art",
-       "tipo": "materia",
-       "testo": "Arte e immagine",
-       "mappa": [
-        "arte"
-       ]
-      },
-      {
-       "id": "m-mus",
-       "tipo": "materia",
-       "testo": "Musica",
-       "mappa": [
-        "musica"
-       ]
-      },
-      {
-       "id": "m-mot",
-       "tipo": "materia",
-       "testo": "Scienze motorie e sportive",
-       "mappa": [
-        "sport"
-       ]
-      }
+      "m-ita",
+      "m-mat",
+      "m-sci",
+      "m-tec",
+      "m-ing",
+      "m-lin2"
      ]
     },
     {
+     "parte": 4,
+     "titolo": "Le materie",
+     "sotto": "Ancora qualche materia.",
+     "domande": [
+      "m-sto",
+      "m-geo",
+      "m-art",
+      "m-mus",
+      "m-mot"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "La tua classifica delle materie",
+     "sotto": "",
+     "domande": [
+      "m-materie-ordine"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "Il tempo libero",
+     "sotto": "Conta quello che fai davvero, anche se non c'entra con la scuola.",
+     "domande": [
+      "m-tempo"
+     ]
+    },
+    {
+     "parte": 4,
      "titolo": "Come ti piace imparare",
-     "sottotitolo": "Quanto sei d'accordo?",
+     "sotto": "Quanto sei d'accordo?",
      "domande": [
-      {
-       "id": "m-mani",
-       "tipo": "likert",
-       "scala": "accordo",
-       "testo": "Imparo meglio quando posso fare qualcosa con le mani"
-      },
-      {
-       "id": "m-libri",
-       "tipo": "likert",
-       "scala": "accordo",
-       "testo": "Mi piace studiare sui libri e ragionare sulle idee"
-      },
-      {
-       "id": "m-gruppo",
-       "tipo": "likert",
-       "scala": "accordo",
-       "testo": "Mi piace lavorare in gruppo a un progetto"
-      },
-      {
-       "id": "m-pc",
-       "tipo": "likert",
-       "scala": "accordo",
-       "testo": "Mi piace usare il computer per creare qualcosa"
-      }
+      "m-mani",
+      "m-libri",
+      "m-gruppo",
+      "m-pc"
      ]
     },
     {
-     "titolo": "Dopo le superiori",
-     "sottotitolo": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
+     "parte": 4,
+     "titolo": "Dopo le medie",
+     "sotto": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
      "domande": [
-      {
-       "id": "m-dopo",
-       "tipo": "scelta",
-       "testo": "Dopo le superiori ti vedi…",
-       "opzioni": [
-        {
-         "id": "lavoro",
-         "testo": "A lavorare subito",
-         "maxAnni": 5
-        },
-        {
-         "id": "breve",
-         "testo": "A fare un corso breve, uno o due anni",
-         "maxAnni": 7
-        },
-        {
-         "id": "uni",
-         "testo": "All'università",
-         "maxAnni": 13
-        },
-        {
-         "id": "nonso",
-         "testo": "Non lo so ancora"
-        }
-       ]
-      },
-      {
-       "id": "m-scuola",
-       "tipo": "scelta",
-       "testo": "Ti piacerebbe una scuola con…",
-       "opzioni": [
-        {
-         "id": "pratica",
-         "testo": "Tanto laboratorio e stage"
-        },
-        {
-         "id": "studio",
-         "testo": "Tante materie da studiare"
-        },
-        {
-         "id": "mix",
-         "testo": "Un po' e un po'"
-        },
-        {
-         "id": "nonso",
-         "testo": "Non lo so"
-        }
-       ]
-      }
+      "m-dopo",
+      "m-scuola",
+      "m-lontano"
      ]
     },
     {
+     "parte": 4,
      "titolo": "La tua idea",
-     "sottotitolo": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
      "domande": [
-      {
-       "id": "m-idea",
-       "tipo": "scelta",
-       "testo": "Hai già in mente un lavoro?",
-       "opzioni": [
-        {
-         "id": "no",
-         "testo": "No, nessuno"
-        },
-        {
-         "id": "qualcuno",
-         "testo": "Qualcuno, ma non ho ancora deciso"
-        },
-        {
-         "id": "si",
-         "testo": "Sì, uno in particolare"
-        }
-       ]
-      },
-      {
-       "id": "m-idea-quale",
-       "tipo": "carriera",
-       "testo": "Quale? Cercalo nel catalogo, se c'è.",
-       "facoltativa": true
-      }
+      "m-idea",
+      "m-idea-quale"
      ]
     }
    ]
@@ -953,255 +4090,83 @@
    "nome": "Sono alle superiori",
    "descrizione": "Devo scegliere cosa fare dopo il diploma",
    "pagaGenitore": true,
-   "gruppi": [
+   "pagine": [
     {
+     "parte": 4,
      "titolo": "La tua scuola",
-     "sottotitolo": "",
+     "sotto": "",
      "domande": [
-      {
-       "id": "s-scuola",
-       "tipo": "scelta",
-       "testo": "Che scuola frequenti?",
-       "opzioni": [
-        {
-         "id": "liceo",
-         "testo": "Un liceo"
-        },
-        {
-         "id": "tecnico",
-         "testo": "Un istituto tecnico"
-        },
-        {
-         "id": "professionale",
-         "testo": "Un istituto professionale"
-        },
-        {
-         "id": "iefp",
-         "testo": "Un corso di formazione professionale (IeFP)"
-        }
-       ]
-      }
+      "s-scuola"
      ]
     },
     {
+     "parte": 4,
      "titolo": "Le materie",
-     "sottotitolo": "Se una materia non c'è nella tua scuola, dillo.",
+     "sotto": "Se una materia non c'è nella tua scuola, dillo.",
      "domande": [
-      {
-       "id": "s-ita",
-       "tipo": "materia",
-       "testo": "Italiano",
-       "mappa": [
-        "italiano"
-       ]
-      },
-      {
-       "id": "s-lin",
-       "tipo": "materia",
-       "testo": "Lingue straniere",
-       "mappa": [
-        "lingue"
-       ]
-      },
-      {
-       "id": "s-sto",
-       "tipo": "materia",
-       "testo": "Storia",
-       "mappa": [
-        "storia-geografia"
-       ]
-      },
-      {
-       "id": "s-fil",
-       "tipo": "materia",
-       "testo": "Filosofia e scienze umane",
-       "mappa": [
-        "scienze-umane"
-       ]
-      },
-      {
-       "id": "s-mat",
-       "tipo": "materia",
-       "testo": "Matematica",
-       "mappa": [
-        "matematica"
-       ]
-      },
-      {
-       "id": "s-fis",
-       "tipo": "materia",
-       "testo": "Fisica",
-       "mappa": [
-        "fisica"
-       ]
-      },
-      {
-       "id": "s-chi",
-       "tipo": "materia",
-       "testo": "Chimica",
-       "mappa": [
-        "chimica"
-       ]
-      },
-      {
-       "id": "s-bio",
-       "tipo": "materia",
-       "testo": "Biologia e scienze della Terra",
-       "mappa": [
-        "scienze"
-       ]
-      },
-      {
-       "id": "s-inf",
-       "tipo": "materia",
-       "testo": "Informatica",
-       "mappa": [
-        "informatica"
-       ]
-      },
-      {
-       "id": "s-dir",
-       "tipo": "materia",
-       "testo": "Diritto ed economia",
-       "mappa": [
-        "diritto-economia"
-       ]
-      },
-      {
-       "id": "s-art",
-       "tipo": "materia",
-       "testo": "Arte e disegno",
-       "mappa": [
-        "arte"
-       ]
-      },
-      {
-       "id": "s-mot",
-       "tipo": "materia",
-       "testo": "Scienze motorie",
-       "mappa": [
-        "sport"
-       ]
-      },
-      {
-       "id": "s-lab",
-       "tipo": "materia",
-       "testo": "Laboratori e materie di indirizzo",
-       "mappa": [
-        "laboratori"
-       ]
-      }
+      "s-ita",
+      "s-lin",
+      "s-sto",
+      "s-fil",
+      "s-mat",
+      "s-fis",
+      "s-chi"
      ]
     },
     {
+     "parte": 4,
+     "titolo": "Le materie",
+     "sotto": "Ancora qualche materia.",
+     "domande": [
+      "s-bio",
+      "s-inf",
+      "s-dir",
+      "s-art",
+      "s-mot",
+      "s-lab"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "La tua classifica delle materie",
+     "sotto": "",
+     "domande": [
+      "s-materie-ordine"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "Le tue esperienze",
+     "sotto": "",
+     "domande": [
+      "s-esperienze"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "Come ti piace imparare",
+     "sotto": "Quanto sei d'accordo?",
+     "domande": [
+      "s-mani",
+      "s-libri"
+     ]
+    },
+    {
+     "parte": 4,
      "titolo": "Dopo il diploma",
-     "sottotitolo": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
+     "sotto": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
      "domande": [
-      {
-       "id": "s-anni",
-       "tipo": "scelta",
-       "testo": "Quanto vorresti studiare dopo il diploma?",
-       "opzioni": [
-        {
-         "id": "0",
-         "testo": "Niente, voglio lavorare",
-         "maxAnni": 5
-        },
-        {
-         "id": "2",
-         "testo": "Uno o due anni: un ITS Academy o un corso",
-         "maxAnni": 7
-        },
-        {
-         "id": "3",
-         "testo": "Tre anni: una laurea triennale",
-         "maxAnni": 8
-        },
-        {
-         "id": "5",
-         "testo": "Cinque anni o più",
-         "maxAnni": 13
-        },
-        {
-         "id": "nonso",
-         "testo": "Non lo so ancora"
-        }
-       ]
-      },
-      {
-       "id": "s-dove",
-       "tipo": "scelta",
-       "testo": "Dove ti vedi a studiare o a lavorare?",
-       "opzioni": [
-        {
-         "id": "casa",
-         "testo": "Vicino a casa"
-        },
-        {
-         "id": "citta",
-         "testo": "In un'altra città"
-        },
-        {
-         "id": "estero",
-         "testo": "Anche all'estero",
-         "bonusScala": "cul"
-        },
-        {
-         "id": "nonso",
-         "testo": "Non lo so"
-        }
-       ]
-      },
-      {
-       "id": "s-stile",
-       "tipo": "scelta",
-       "testo": "Che tipo di studio fa per te?",
-       "opzioni": [
-        {
-         "id": "teoria",
-         "testo": "Più teoria"
-        },
-        {
-         "id": "pratica",
-         "testo": "Più pratica"
-        },
-        {
-         "id": "mix",
-         "testo": "Un mix"
-        }
-       ]
-      }
+      "s-anni",
+      "s-dove"
      ]
     },
     {
+     "parte": 4,
      "titolo": "La tua idea",
-     "sottotitolo": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
      "domande": [
-      {
-       "id": "s-idea",
-       "tipo": "scelta",
-       "testo": "Hai già in mente un lavoro?",
-       "opzioni": [
-        {
-         "id": "no",
-         "testo": "No, nessuno"
-        },
-        {
-         "id": "qualcuno",
-         "testo": "Qualcuno, ma non ho ancora deciso"
-        },
-        {
-         "id": "si",
-         "testo": "Sì, uno in particolare"
-        }
-       ]
-      },
-      {
-       "id": "s-idea-quale",
-       "tipo": "carriera",
-       "testo": "Quale? Cercalo nel catalogo, se c'è.",
-       "facoltativa": true
-      }
+      "s-idea",
+      "s-idea-quale"
      ]
     }
    ]
@@ -1211,353 +4176,83 @@
    "nome": "Sono all'università",
    "descrizione": "Studio dopo il diploma: università, ITS Academy o accademia",
    "pagaGenitore": false,
-   "gruppi": [
+   "pagine": [
     {
+     "parte": 4,
      "titolo": "Cosa studi",
-     "sottotitolo": "",
+     "sotto": "",
      "domande": [
-      {
-       "id": "u-ambito",
-       "tipo": "scelta",
-       "testo": "In quale ambito studi?",
-       "opzioni": [
-        {
-         "id": "umanistico",
-         "testo": "Lettere, filosofia, storia, beni culturali",
-         "settori": [
-          "cultura-pensiero",
-          "educazione-sociale",
-          "marketing-comunicazione"
-         ]
-        },
-        {
-         "id": "linguistico",
-         "testo": "Lingue e mediazione",
-         "settori": [
-          "marketing-comunicazione",
-          "ristorazione-turismo",
-          "diritto-istituzioni"
-         ]
-        },
-        {
-         "id": "giuridico",
-         "testo": "Giurisprudenza",
-         "settori": [
-          "diritto-istituzioni",
-          "sicurezza-difesa",
-          "economia-finanza"
-         ]
-        },
-        {
-         "id": "economico",
-         "testo": "Economia e management",
-         "settori": [
-          "economia-finanza",
-          "impresa-management",
-          "marketing-comunicazione"
-         ]
-        },
-        {
-         "id": "politico",
-         "testo": "Scienze politiche e sociali",
-         "settori": [
-          "diritto-istituzioni",
-          "educazione-sociale",
-          "cultura-pensiero"
-         ]
-        },
-        {
-         "id": "psicoeducativo",
-         "testo": "Psicologia e scienze della formazione",
-         "settori": [
-          "educazione-sociale",
-          "salute-benessere",
-          "impresa-management"
-         ]
-        },
-        {
-         "id": "scientifico",
-         "testo": "Scienze: biologia, chimica, fisica, matematica",
-         "settori": [
-          "scienza-ricerca",
-          "ambiente-energia",
-          "agricoltura-animali-cibo"
-         ]
-        },
-        {
-         "id": "informatico",
-         "testo": "Informatica e dati",
-         "settori": [
-          "tecnologia-digitale"
-         ]
-        },
-        {
-         "id": "ingegneria",
-         "testo": "Ingegneria",
-         "settori": [
-          "ingegneria-industria",
-          "tecnologia-digitale",
-          "ambiente-energia"
-         ]
-        },
-        {
-         "id": "architettura",
-         "testo": "Architettura e design",
-         "settori": [
-          "architettura-territorio",
-          "arte-design-spettacolo"
-         ]
-        },
-        {
-         "id": "sanitario",
-         "testo": "Medicina e professioni sanitarie",
-         "settori": [
-          "salute-benessere"
-         ]
-        },
-        {
-         "id": "artistico",
-         "testo": "Arte, musica, spettacolo",
-         "settori": [
-          "arte-design-spettacolo"
-         ]
-        },
-        {
-         "id": "sport",
-         "testo": "Scienze motorie",
-         "settori": [
-          "sport",
-          "salute-benessere"
-         ]
-        },
-        {
-         "id": "its",
-         "testo": "Un ITS Academy",
-         "settori": [
-          "tecnologia-digitale",
-          "ingegneria-industria",
-          "ristorazione-turismo"
-         ]
-        }
-       ]
-      }
+      "u-ambito"
      ]
     },
     {
+     "parte": 4,
      "titolo": "Quello che sai fare",
-     "sottotitolo": "Quanto ti senti capace di…",
+     "sotto": "Quanto ti senti capace di…",
      "domande": [
-      {
-       "id": "comp-scrivere",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Scrivere testi chiari e convincenti"
-      },
-      {
-       "id": "comp-parlare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Parlare in pubblico e presentare"
-      },
-      {
-       "id": "comp-numeri",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Analizzare numeri e dati"
-      },
-      {
-       "id": "comp-digitale",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Programmare o usare strumenti digitali avanzati"
-      },
-      {
-       "id": "comp-organizzare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Organizzare progetti, tempi e scadenze"
-      },
-      {
-       "id": "comp-negoziare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Convincere, vendere, trattare"
-      },
-      {
-       "id": "comp-insegnare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Spiegare e insegnare"
-      },
-      {
-       "id": "comp-ascoltare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Ascoltare e capire le persone"
-      },
-      {
-       "id": "comp-creare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Creare grafica, foto o video"
-      },
-      {
-       "id": "comp-tecnico",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Risolvere problemi tecnici e pratici"
-      },
-      {
-       "id": "comp-lingue",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Lavorare in una lingua straniera"
-      }
+      "u-comp-scrivere",
+      "u-comp-parlare",
+      "u-comp-numeri",
+      "u-comp-digitale",
+      "u-comp-organizzare",
+      "u-comp-negoziare"
      ]
     },
     {
+     "parte": 4,
+     "titolo": "Quello che sai fare",
+     "sotto": "Ancora qualche cosa.",
+     "domande": [
+      "u-comp-insegnare",
+      "u-comp-ascoltare",
+      "u-comp-creare",
+      "u-comp-tecnico",
+      "u-comp-lingue"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "La tua classifica",
+     "sotto": "",
+     "domande": [
+      "u-comp-ordine"
+     ]
+    },
+    {
+     "parte": 4,
      "titolo": "Il tuo percorso",
-     "sottotitolo": "Quanto ti piace…",
+     "sotto": "Quanto ti piace…",
      "domande": [
-      {
-       "id": "u-teoria",
-       "tipo": "likert",
-       "scala": "piace",
-       "testo": "Studiare la teoria e preparare gli esami"
-      },
-      {
-       "id": "u-progetti",
-       "tipo": "likert",
-       "scala": "piace",
-       "testo": "Lavorare a progetti pratici o in laboratorio"
-      },
-      {
-       "id": "u-gruppo",
-       "tipo": "likert",
-       "scala": "piace",
-       "testo": "Lavorare in gruppo con altre persone"
-      }
+      "u-teoria",
+      "u-progetti",
+      "u-gruppo"
      ]
     },
     {
+     "parte": 4,
+     "titolo": "Le tue esperienze",
+     "sotto": "",
+     "domande": [
+      "u-esperienze"
+     ]
+    },
+    {
+     "parte": 4,
      "titolo": "Dopo",
-     "sottotitolo": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
+     "sotto": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
      "domande": [
-      {
-       "id": "u-dopo",
-       "tipo": "scelta",
-       "testo": "Finito questo percorso, ti vedi…",
-       "opzioni": [
-        {
-         "id": "lavoro",
-         "testo": "A lavorare subito"
-        },
-        {
-         "id": "magistrale",
-         "testo": "A fare una magistrale o un master"
-        },
-        {
-         "id": "dottorato",
-         "testo": "A fare un dottorato e ricerca",
-         "bonusFormazione": "dottorato"
-        },
-        {
-         "id": "proprio",
-         "testo": "Ad avviare qualcosa di tuo",
-         "bonusEtichetta": "in-proprio"
-        },
-        {
-         "id": "nonso",
-         "testo": "Non lo so ancora"
-        }
-       ]
-      },
-      {
-       "id": "u-dove",
-       "tipo": "scelta",
-       "testo": "Dove ti piacerebbe lavorare?",
-       "opzioni": [
-        {
-         "id": "azienda",
-         "testo": "In una grande azienda",
-         "settori": [
-          "impresa-management",
-          "economia-finanza",
-          "tecnologia-digitale",
-          "marketing-comunicazione"
-         ]
-        },
-        {
-         "id": "startup",
-         "testo": "In una piccola impresa o in una startup",
-         "settori": [
-          "impresa-management",
-          "tecnologia-digitale",
-          "marketing-comunicazione"
-         ]
-        },
-        {
-         "id": "pubblico",
-         "testo": "Nel pubblico: enti, scuola, sanità",
-         "bonusEtichetta": "concorso"
-        },
-        {
-         "id": "libero",
-         "testo": "Come libero professionista",
-         "bonusEtichetta": "in-proprio"
-        },
-        {
-         "id": "terzo",
-         "testo": "Nel terzo settore e nel sociale",
-         "settori": [
-          "educazione-sociale"
-         ]
-        },
-        {
-         "id": "ricerca",
-         "testo": "Nella ricerca",
-         "settori": [
-          "scienza-ricerca",
-          "cultura-pensiero"
-         ]
-        },
-        {
-         "id": "nonso",
-         "testo": "Non lo so ancora"
-        }
-       ]
-      }
+      "u-dopo",
+      "u-dove",
+      "u-remoto"
      ]
     },
     {
+     "parte": 4,
      "titolo": "La tua idea",
-     "sottotitolo": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
      "domande": [
-      {
-       "id": "u-idea",
-       "tipo": "scelta",
-       "testo": "Hai già in mente un lavoro?",
-       "opzioni": [
-        {
-         "id": "no",
-         "testo": "No, nessuno"
-        },
-        {
-         "id": "qualcuno",
-         "testo": "Qualcuno, ma non ho ancora deciso"
-        },
-        {
-         "id": "si",
-         "testo": "Sì, uno in particolare"
-        }
-       ]
-      },
-      {
-       "id": "u-idea-quale",
-       "tipo": "carriera",
-       "testo": "Quale? Cercalo nel catalogo, se c'è.",
-       "facoltativa": true
-      }
+      "u-idea",
+      "u-idea-quale"
      ]
     }
    ]
@@ -1567,276 +4262,79 @@
    "nome": "Lavoro o cerco lavoro",
    "descrizione": "Voglio crescere, cambiare strada o ripartire",
    "pagaGenitore": false,
-   "gruppi": [
+   "pagine": [
     {
-     "titolo": "Dove sei",
-     "sottotitolo": "",
+     "parte": 4,
+     "titolo": "Da dove parti",
+     "sotto": "",
      "domande": [
-      {
-       "id": "l-situazione",
-       "tipo": "scelta",
-       "testo": "Qual è la tua situazione?",
-       "opzioni": [
-        {
-         "id": "crescere",
-         "testo": "Lavoro e voglio crescere"
-        },
-        {
-         "id": "cambiare",
-         "testo": "Lavoro e voglio cambiare strada"
-        },
-        {
-         "id": "cerco",
-         "testo": "Cerco lavoro"
-        },
-        {
-         "id": "ripartire",
-         "testo": "Riparto dopo una pausa"
-        }
-       ]
-      },
-      {
-       "id": "l-titolo",
-       "tipo": "scelta",
-       "testo": "Qual è il tuo titolo di studio più alto?",
-       "opzioni": [
-        {
-         "id": "media",
-         "testo": "Licenza media",
-         "anni": 0
-        },
-        {
-         "id": "qualifica",
-         "testo": "Qualifica o diploma professionale",
-         "anni": 3
-        },
-        {
-         "id": "diploma",
-         "testo": "Diploma di scuola superiore",
-         "anni": 5
-        },
-        {
-         "id": "its",
-         "testo": "ITS Academy",
-         "anni": 7
-        },
-        {
-         "id": "triennale",
-         "testo": "Laurea triennale",
-         "anni": 8
-        },
-        {
-         "id": "magistrale",
-         "testo": "Laurea magistrale o più",
-         "anni": 10
-        }
-       ]
-      }
+      "l-situazione",
+      "l-settore",
+      "l-titolo"
      ]
     },
     {
+     "parte": 4,
      "titolo": "Quello che sai fare",
-     "sottotitolo": "Quanto ti senti capace di…",
+     "sotto": "Quanto ti senti capace di…",
      "domande": [
-      {
-       "id": "comp-scrivere",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Scrivere testi chiari e convincenti"
-      },
-      {
-       "id": "comp-parlare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Parlare in pubblico e presentare"
-      },
-      {
-       "id": "comp-numeri",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Analizzare numeri e dati"
-      },
-      {
-       "id": "comp-digitale",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Programmare o usare strumenti digitali avanzati"
-      },
-      {
-       "id": "comp-organizzare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Organizzare progetti, tempi e scadenze"
-      },
-      {
-       "id": "comp-negoziare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Convincere, vendere, trattare"
-      },
-      {
-       "id": "comp-insegnare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Spiegare e insegnare"
-      },
-      {
-       "id": "comp-ascoltare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Ascoltare e capire le persone"
-      },
-      {
-       "id": "comp-creare",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Creare grafica, foto o video"
-      },
-      {
-       "id": "comp-tecnico",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Risolvere problemi tecnici e pratici"
-      },
-      {
-       "id": "comp-lingue",
-       "tipo": "likert",
-       "scala": "capacita",
-       "testo": "Lavorare in una lingua straniera"
-      }
+      "l-comp-scrivere",
+      "l-comp-parlare",
+      "l-comp-numeri",
+      "l-comp-digitale",
+      "l-comp-organizzare",
+      "l-comp-negoziare"
      ]
     },
     {
+     "parte": 4,
+     "titolo": "Quello che sai fare",
+     "sotto": "Ancora qualche cosa.",
+     "domande": [
+      "l-comp-insegnare",
+      "l-comp-ascoltare",
+      "l-comp-creare",
+      "l-comp-tecnico",
+      "l-comp-lingue"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "La tua classifica",
+     "sotto": "",
+     "domande": [
+      "l-comp-ordine"
+     ]
+    },
+    {
+     "parte": 4,
+     "titolo": "La tua esperienza",
+     "sotto": "",
+     "domande": [
+      "l-esperienze"
+     ]
+    },
+    {
+     "parte": 4,
      "titolo": "Cosa è possibile adesso",
-     "sottotitolo": "Servono a proporti strade realistiche.",
+     "sotto": "Servono a proporti strade realistiche.",
      "domande": [
-      {
-       "id": "l-tempo",
-       "tipo": "scelta",
-       "testo": "Quanto tempo puoi dedicare a formarti?",
-       "opzioni": [
-        {
-         "id": "0",
-         "testo": "Niente: voglio usare quello che so già",
-         "anniLiberi": 0
-        },
-        {
-         "id": "mesi",
-         "testo": "Qualche mese",
-         "anniLiberi": 0.5
-        },
-        {
-         "id": "2",
-         "testo": "Uno o due anni",
-         "anniLiberi": 2
-        },
-        {
-         "id": "3",
-         "testo": "Anche tre anni o più",
-         "anniLiberi": 99
-        }
-       ]
-      },
-      {
-       "id": "l-reddito",
-       "tipo": "scelta",
-       "testo": "Durante un cambio puoi guadagnare meno per un po'?",
-       "opzioni": [
-        {
-         "id": "no",
-         "testo": "No"
-        },
-        {
-         "id": "poco",
-         "testo": "Per qualche mese"
-        },
-        {
-         "id": "si",
-         "testo": "Sì"
-        }
-       ]
-      },
-      {
-       "id": "l-proprio",
-       "tipo": "scelta",
-       "testo": "Ti piacerebbe metterti in proprio?",
-       "opzioni": [
-        {
-         "id": "no",
-         "testo": "No",
-         "malusEtichetta": "in-proprio"
-        },
-        {
-         "id": "forse",
-         "testo": "Forse"
-        },
-        {
-         "id": "si",
-         "testo": "Sì",
-         "bonusEtichetta": "in-proprio"
-        }
-       ]
-      },
-      {
-       "id": "l-remoto",
-       "tipo": "scelta",
-       "testo": "Lavorare da casa, per te, è…",
-       "opzioni": [
-        {
-         "id": "importante",
-         "testo": "Importante",
-         "bonusEtichetta": "digitale"
-        },
-        {
-         "id": "indifferente",
-         "testo": "Indifferente"
-        },
-        {
-         "id": "no",
-         "testo": "Meglio di no"
-        }
-       ]
-      }
+      "l-tempo",
+      "l-reddito",
+      "l-proprio",
+      "l-remoto"
      ]
     },
     {
+     "parte": 4,
      "titolo": "La tua idea",
-     "sottotitolo": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
      "domande": [
-      {
-       "id": "l-idea",
-       "tipo": "scelta",
-       "testo": "Hai già in mente un lavoro?",
-       "opzioni": [
-        {
-         "id": "no",
-         "testo": "No, nessuno"
-        },
-        {
-         "id": "qualcuno",
-         "testo": "Qualcuno, ma non ho ancora deciso"
-        },
-        {
-         "id": "si",
-         "testo": "Sì, uno in particolare"
-        }
-       ]
-      },
-      {
-       "id": "l-idea-quale",
-       "tipo": "carriera",
-       "testo": "Quale? Cercalo nel catalogo, se c'è.",
-       "facoltativa": true
-      }
+      "l-idea",
+      "l-idea-quale"
      ]
     }
    ]
   }
- },
- "spareggio": {
-  "titolo": "Un'ultima scelta",
-  "testo": "Hai dato punteggi molto simili a quasi tutte le attività. Succede quando tante cose ti incuriosiscono, oppure quando si risponde in fretta. Per distinguere, scegli quelle che ti attirano di più.",
-  "min": 3,
-  "max": 5
  }
 }

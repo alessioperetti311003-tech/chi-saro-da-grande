@@ -60,3 +60,17 @@ body {
   outline-offset: 3px;
   border-radius: 4px;
 }
+
+/* L'omino guida del percorso saluta con un piccolo salto, solo se il sistema non chiede meno movimento */
+@media (prefers-reduced-motion: no-preference) {
+  .tappa-omino {
+    animation: salto 1.2s ease-in-out 2;
+    transform-origin: bottom center;
+  }
+}
+@keyframes salto {
+  0%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-14px); }
+  50% { transform: translateY(0); }
+  65% { transform: translateY(-6px); }
+}

@@ -1,5 +1,5 @@
 {
- "nota": "Per ogni carriera: interessi specifici in ordine di importanza, valori, materie e competenze. Usati dal percorso. Provvisori fino alla taratura.",
+ "nota": "Per ogni carriera: interessi specifici in ordine di importanza, valori, materie, competenze, luoghi di lavoro, modo di lavorare e cose che capitano spesso (evitare). Usati dal percorso. Provvisori fino alla taratura.",
  "carriere": {
   "medico": {
    "valori": [
@@ -20,6 +20,19 @@
    "competenze": [
     "numeri",
     "ascoltare"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "sangue"
    ]
   },
   "infermiere": {
@@ -40,6 +53,20 @@
    "competenze": [
     "ascoltare",
     "numeri"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "sangue"
    ]
   },
   "odontoiatra": {
@@ -60,6 +87,18 @@
     "numeri",
     "ascoltare",
     "tecnico"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "sangue"
    ]
   },
   "farmacista": {
@@ -79,6 +118,19 @@
    "competenze": [
     "numeri",
     "ascoltare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "fisioterapista": {
@@ -99,6 +151,19 @@
    "competenze": [
     "ascoltare",
     "numeri"
+   ],
+   "luoghi": [
+    "ospedale",
+    "sport"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "psicologo": {
@@ -120,6 +185,18 @@
     "ascoltare",
     "scrivere",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "ostetrico": {
@@ -139,6 +216,19 @@
    "competenze": [
     "ascoltare",
     "numeri"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "sangue"
    ]
   },
   "tecnico-radiologia": {
@@ -159,6 +249,18 @@
    "competenze": [
     "numeri",
     "digitale"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "logopedista": {
@@ -180,7 +282,18 @@
     "ascoltare",
     "insegnare",
     "parlare"
-   ]
+   ],
+   "luoghi": [
+    "ospedale",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "dietista": {
    "valori": [
@@ -200,7 +313,18 @@
     "numeri",
     "tecnico",
     "ascoltare"
-   ]
+   ],
+   "luoghi": [
+    "ospedale",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "nutrizionista": {
    "valori": [
@@ -220,7 +344,18 @@
     "numeri",
     "tecnico",
     "insegnare"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "igienista-dentale": {
    "valori": [
@@ -237,6 +372,18 @@
    "competenze": [
     "ascoltare",
     "numeri"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "sangue"
    ]
   },
   "tecnico-laboratorio-biomedico": {
@@ -256,6 +403,20 @@
    "competenze": [
     "numeri",
     "organizzare"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "sangue"
    ]
   },
   "psicoterapeuta": {
@@ -275,6 +436,18 @@
    "competenze": [
     "ascoltare",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "operatore-socio-sanitario": {
@@ -291,6 +464,20 @@
    ],
    "competenze": [
     "ascoltare"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "sangue"
    ]
   },
   "ottico": {
@@ -312,6 +499,19 @@
     "numeri",
     "negoziare",
     "tecnico"
+   ],
+   "luoghi": [
+    "pubblico",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "estetista": {
@@ -334,6 +534,18 @@
     "ascoltare",
     "creare",
     "negoziare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "osteopata": {
@@ -353,6 +565,18 @@
    "competenze": [
     "ascoltare",
     "numeri"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "acconciatore": {
@@ -374,6 +598,19 @@
     "creare",
     "ascoltare",
     "negoziare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "biologo": {
@@ -392,7 +629,18 @@
    "competenze": [
     "numeri",
     "tecnico"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "chimico": {
    "valori": [
@@ -408,7 +656,18 @@
    ],
    "competenze": [
     "numeri"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "fisico": {
    "valori": [
@@ -425,7 +684,18 @@
    "competenze": [
     "numeri",
     "scrivere"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "geologo": {
    "valori": [
@@ -443,6 +713,20 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "aperto",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "lontano"
    ]
   },
   "matematico": {
@@ -461,6 +745,19 @@
    "competenze": [
     "numeri",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "statistico": {
@@ -480,6 +777,19 @@
    "competenze": [
     "numeri",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "astrofisico": {
@@ -497,7 +807,18 @@
    "competenze": [
     "numeri",
     "scrivere"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "biotecnologo": {
    "valori": [
@@ -515,7 +836,18 @@
    "competenze": [
     "numeri",
     "digitale"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "ricercatore-universitario": {
    "valori": [
@@ -536,6 +868,20 @@
     "scrivere",
     "numeri",
     "insegnare"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ufficio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "divulgatore-scientifico": {
@@ -557,6 +903,19 @@
     "scrivere",
     "numeri",
     "creare"
+   ],
+   "luoghi": [
+    "studio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "bioinformatico": {
@@ -577,7 +936,18 @@
    "competenze": [
     "digitale",
     "numeri"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "astronauta": {
    "valori": [
@@ -597,6 +967,19 @@
    "competenze": [
     "numeri",
     "digitale"
+   ],
+   "luoghi": [
+    "viaggio",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "lontano"
    ]
   },
   "meteorologo": {
@@ -617,6 +1000,18 @@
     "numeri",
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "sviluppatore-web": {
@@ -636,6 +1031,19 @@
    "competenze": [
     "digitale",
     "creare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "sviluppatore-software": {
@@ -654,6 +1062,19 @@
    "competenze": [
     "digitale",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "sviluppatore-app": {
@@ -672,6 +1093,19 @@
    "competenze": [
     "digitale",
     "creare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "data-analyst": {
@@ -692,6 +1126,19 @@
     "numeri",
     "digitale",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "data-scientist": {
@@ -712,6 +1159,19 @@
     "numeri",
     "digitale",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "ingegnere-machine-learning": {
@@ -729,6 +1189,19 @@
    "competenze": [
     "digitale",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "consulente-ai": {
@@ -750,6 +1223,20 @@
     "digitale",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "esperto-cybersecurity": {
@@ -769,6 +1256,19 @@
    "competenze": [
     "digitale",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "cloud-engineer": {
@@ -787,6 +1287,19 @@
    "competenze": [
     "digitale",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "ux-ui-designer": {
@@ -808,7 +1321,19 @@
     "creare",
     "digitale",
     "ascoltare"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": []
   },
   "game-developer": {
    "valori": [
@@ -827,6 +1352,19 @@
    "competenze": [
     "digitale",
     "creare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "tecnico-informatico": {
@@ -846,7 +1384,18 @@
    "competenze": [
     "digitale",
     "tecnico"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "specialista-automazione": {
    "valori": [
@@ -866,7 +1415,18 @@
     "digitale",
     "tecnico",
     "organizzare"
-   ]
+   ],
+   "luoghi": [
+    "officina",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "ingegnere-informatico": {
    "valori": [
@@ -883,6 +1443,19 @@
    "competenze": [
     "digitale",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "product-manager": {
@@ -903,6 +1476,19 @@
     "organizzare",
     "parlare",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "tecnico-reti": {
@@ -921,7 +1507,18 @@
    "competenze": [
     "digitale",
     "tecnico"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "ingegnere-meccanico": {
    "valori": [
@@ -939,6 +1536,19 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "ingegnere-civile": {
@@ -957,6 +1567,20 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "ingegnere-gestionale": {
@@ -977,6 +1601,18 @@
     "organizzare",
     "parlare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "ingegnere-biomedico": {
@@ -996,7 +1632,18 @@
    "competenze": [
     "numeri",
     "digitale"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "ingegnere-aerospaziale": {
    "valori": [
@@ -1015,6 +1662,19 @@
     "tecnico",
     "numeri",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "ingegnere-elettronico": {
@@ -1035,7 +1695,18 @@
     "digitale",
     "numeri",
     "tecnico"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "ingegnere-robotico": {
    "valori": [
@@ -1055,7 +1726,18 @@
     "digitale",
     "tecnico",
     "numeri"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "tecnico-automazione": {
    "valori": [
@@ -1074,6 +1756,18 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "operatore-cnc": {
@@ -1092,6 +1786,19 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "fatica"
    ]
   },
   "saldatore": {
@@ -1108,6 +1815,19 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "fatica"
    ]
   },
   "disegnatore-cad": {
@@ -1130,6 +1850,19 @@
     "creare",
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "tecnico-manutenzione": {
@@ -1147,6 +1880,18 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "controllo-qualita": {
@@ -1164,6 +1909,19 @@
    "competenze": [
     "organizzare",
     "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "routine"
    ]
   },
   "ingegnere-navale": {
@@ -1183,6 +1941,20 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "lontano"
    ]
   },
   "tecnico-manifattura-additiva": {
@@ -1204,7 +1976,18 @@
     "digitale",
     "tecnico",
     "creare"
-   ]
+   ],
+   "luoghi": [
+    "officina",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "elettricista": {
    "valori": [
@@ -1224,6 +2007,20 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "idraulico": {
@@ -1242,6 +2039,20 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "meccanico": {
@@ -1258,6 +2069,19 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "carrozziere": {
@@ -1277,6 +2101,19 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "gommista": {
@@ -1293,6 +2130,20 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "fatica",
+    "vendere"
    ]
   },
   "falegname": {
@@ -1312,6 +2163,19 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "muratore": {
@@ -1328,6 +2192,19 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "piastrellista": {
@@ -1347,6 +2224,20 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "fatica",
+    "vendere"
    ]
   },
   "pittore-edile": {
@@ -1366,6 +2257,20 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "fabbro": {
@@ -1383,6 +2288,19 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "frigorista": {
@@ -1401,6 +2319,20 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "tecnico-domotica": {
@@ -1420,7 +2352,18 @@
    "competenze": [
     "digitale",
     "tecnico"
-   ]
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "riparatore-elettronica": {
    "valori": [
@@ -1440,6 +2383,19 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "sarto": {
@@ -1459,6 +2415,19 @@
    "competenze": [
     "creare",
     "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "orafo": {
@@ -1477,6 +2446,19 @@
    "competenze": [
     "creare",
     "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "energy-manager": {
@@ -1497,6 +2479,18 @@
     "numeri",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "installatore-fotovoltaico": {
@@ -1514,6 +2508,19 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "aperto",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "tecnico-ambientale": {
@@ -1531,6 +2538,19 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "aperto",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "ingegnere-ambientale": {
@@ -1549,6 +2569,19 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "esperto-sostenibilita": {
@@ -1568,6 +2601,19 @@
     "tecnico",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "fatica"
    ]
   },
   "naturalista": {
@@ -1585,6 +2631,18 @@
    "competenze": [
     "tecnico",
     "scrivere"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "tecnico-economia-circolare": {
@@ -1605,6 +2663,19 @@
     "tecnico",
     "organizzare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "tecnico-mobilita-elettrica": {
@@ -1625,6 +2696,18 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "veterinario": {
@@ -1646,6 +2729,21 @@
     "tecnico",
     "numeri",
     "ascoltare"
+   ],
+   "luoghi": [
+    "ospedale",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "sangue"
    ]
   },
   "agronomo": {
@@ -1663,6 +2761,19 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "imprenditore-agricolo": {
@@ -1683,6 +2794,20 @@
     "tecnico",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "fatica",
+    "vendere"
    ]
   },
   "allevatore": {
@@ -1701,6 +2826,20 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "vendere"
    ]
   },
   "enologo": {
@@ -1719,6 +2858,19 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "tecnologo-alimentare": {
@@ -1737,6 +2889,19 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "educatore-cinofilo": {
@@ -1756,6 +2921,19 @@
     "tecnico",
     "insegnare",
     "parlare"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "toelettatore": {
@@ -1777,6 +2955,19 @@
     "tecnico",
     "ascoltare",
     "creare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "giardiniere": {
@@ -1795,6 +2986,19 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
    ]
   },
   "tecnico-agricoltura-precisione": {
@@ -1814,6 +3018,19 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "apicoltore": {
@@ -1834,6 +3051,20 @@
     "tecnico",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "fatica",
+    "vendere"
    ]
   },
   "cuoco": {
@@ -1852,6 +3083,19 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica"
    ]
   },
   "pasticcere": {
@@ -1871,6 +3115,20 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "vendere"
    ]
   },
   "pizzaiolo": {
@@ -1886,6 +3144,20 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "vendere"
    ]
   },
   "barista": {
@@ -1905,6 +3177,20 @@
     "tecnico",
     "lingue",
     "negoziare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "turni",
+    "fatica"
    ]
   },
   "addetto-sala": {
@@ -1924,6 +3210,19 @@
     "lingue",
     "tecnico",
     "negoziare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "turni"
    ]
   },
   "sommelier": {
@@ -1943,6 +3242,20 @@
     "tecnico",
     "negoziare",
     "lingue"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "vendere"
    ]
   },
   "receptionist": {
@@ -1961,6 +3274,19 @@
    "competenze": [
     "lingue",
     "organizzare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "turni"
    ]
   },
   "hotel-manager": {
@@ -1981,6 +3307,19 @@
     "organizzare",
     "parlare",
     "lingue"
+   ],
+   "luoghi": [
+    "pubblico",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "guida-turistica": {
@@ -2003,6 +3342,20 @@
     "lingue",
     "insegnare",
     "parlare"
+   ],
+   "luoghi": [
+    "aperto",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "pubblico"
    ]
   },
   "event-planner": {
@@ -2024,6 +3377,21 @@
     "organizzare",
     "parlare",
     "lingue"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "vendere"
    ]
   },
   "animatore-turistico": {
@@ -2044,6 +3412,20 @@
     "parlare",
     "lingue",
     "insegnare"
+   ],
+   "luoghi": [
+    "aperto",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico"
    ]
   },
   "travel-designer": {
@@ -2065,6 +3447,21 @@
     "lingue",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
    ]
   },
   "consulente-finanziario": {
@@ -2086,6 +3483,20 @@
     "numeri",
     "negoziare",
     "ascoltare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "commercialista": {
@@ -2107,6 +3518,20 @@
     "numeri",
     "scrivere",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "scrivania",
+    "vendere"
    ]
   },
   "consulente-lavoro": {
@@ -2127,6 +3552,19 @@
     "scrivere",
     "organizzare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "revisore-legale": {
@@ -2147,6 +3585,19 @@
     "numeri",
     "organizzare",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
    ]
   },
   "analista-finanziario": {
@@ -2164,6 +3615,18 @@
    ],
    "competenze": [
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "impiegato-amministrativo": {
@@ -2183,6 +3646,19 @@
    "competenze": [
     "organizzare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
    ]
   },
   "bancario": {
@@ -2203,6 +3679,20 @@
     "numeri",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "vendere"
    ]
   },
   "attuario": {
@@ -2220,6 +3710,18 @@
    ],
    "competenze": [
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "agente-assicurativo": {
@@ -2239,6 +3741,20 @@
    "competenze": [
     "negoziare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "esperto-fintech": {
@@ -2259,6 +3775,19 @@
     "numeri",
     "digitale",
     "negoziare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "risk-manager": {
@@ -2278,6 +3807,19 @@
    "competenze": [
     "numeri",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
    ]
   },
   "educatore-finanziario": {
@@ -2298,6 +3840,20 @@
     "numeri",
     "insegnare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico",
+    "vendere"
    ]
   },
   "imprenditore": {
@@ -2318,6 +3874,20 @@
     "negoziare",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
    ]
   },
   "founder-startup": {
@@ -2340,6 +3910,21 @@
     "negoziare",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
    ]
   },
   "manager": {
@@ -2360,6 +3945,19 @@
     "organizzare",
     "parlare",
     "negoziare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico"
    ]
   },
   "project-manager": {
@@ -2378,6 +3976,18 @@
    "competenze": [
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "risorse-umane": {
@@ -2400,6 +4010,18 @@
     "ascoltare",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "recruiter": {
@@ -2420,6 +4042,19 @@
     "ascoltare",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "formatore-aziendale": {
@@ -2438,6 +4073,19 @@
     "insegnare",
     "parlare",
     "organizzare"
+   ],
+   "luoghi": [
+    "scuola",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "consulente-aziendale": {
@@ -2458,6 +4106,20 @@
     "organizzare",
     "parlare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "incerto",
+    "lontano"
    ]
   },
   "business-analyst": {
@@ -2479,6 +4141,18 @@
     "organizzare",
     "numeri",
     "negoziare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "commerciale": {
@@ -2499,6 +4173,21 @@
    "competenze": [
     "negoziare",
     "lingue"
+   ],
+   "luoghi": [
+    "viaggio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "incerto",
+    "lontano",
+    "vendere"
    ]
   },
   "buyer": {
@@ -2519,6 +4208,20 @@
     "negoziare",
     "organizzare",
     "lingue"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "lontano",
+    "vendere"
    ]
   },
   "venture-capital-analyst": {
@@ -2539,6 +4242,18 @@
     "numeri",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "social-media-manager": {
@@ -2560,6 +4275,19 @@
     "creare",
     "scrivere",
     "negoziare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "content-creator": {
@@ -2582,6 +4310,21 @@
     "creare",
     "parlare",
     "negoziare"
+   ],
+   "luoghi": [
+    "casa",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
    ]
   },
   "digital-marketing": {
@@ -2603,6 +4346,20 @@
     "negoziare",
     "creare",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "seo-specialist": {
@@ -2624,6 +4381,19 @@
     "digitale",
     "scrivere",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "copywriter": {
@@ -2643,6 +4413,21 @@
    "competenze": [
     "scrivere",
     "negoziare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
    ]
   },
   "ufficio-stampa": {
@@ -2663,6 +4448,19 @@
     "scrivere",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico"
    ]
   },
   "giornalista": {
@@ -2684,6 +4482,20 @@
    "competenze": [
     "scrivere",
     "creare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "lontano"
    ]
   },
   "marketing-manager": {
@@ -2704,6 +4516,20 @@
     "negoziare",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "community-manager": {
@@ -2724,6 +4550,19 @@
     "creare",
     "ascoltare",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "growth-marketer": {
@@ -2744,6 +4583,20 @@
     "negoziare",
     "numeri",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "podcaster": {
@@ -2765,6 +4618,21 @@
     "parlare",
     "scrivere",
     "creare"
+   ],
+   "luoghi": [
+    "casa",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
    ]
   },
   "ecommerce-manager": {
@@ -2786,6 +4654,20 @@
     "negoziare",
     "digitale",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "vendere"
    ]
   },
   "traduttore": {
@@ -2805,6 +4687,21 @@
    "competenze": [
     "lingue",
     "scrivere"
+   ],
+   "luoghi": [
+    "casa",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
    ]
   },
   "designer": {
@@ -2824,6 +4721,20 @@
    "competenze": [
     "creare",
     "tecnico"
+   ],
+   "luoghi": [
+    "studio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "graphic-designer": {
@@ -2842,6 +4753,20 @@
    ],
    "competenze": [
     "creare"
+   ],
+   "luoghi": [
+    "studio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "fashion-designer": {
@@ -2862,6 +4787,20 @@
     "creare",
     "tecnico",
     "negoziare"
+   ],
+   "luoghi": [
+    "studio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "illustratore": {
@@ -2879,6 +4818,20 @@
    "competenze": [
     "creare",
     "scrivere"
+   ],
+   "luoghi": [
+    "casa",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "fotografo": {
@@ -2896,6 +4849,20 @@
    ],
    "competenze": [
     "creare"
+   ],
+   "luoghi": [
+    "studio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "videomaker": {
@@ -2916,6 +4883,20 @@
    "competenze": [
     "creare",
     "parlare"
+   ],
+   "luoghi": [
+    "studio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "motion-designer": {
@@ -2935,6 +4916,19 @@
    "competenze": [
     "creare",
     "digitale"
+   ],
+   "luoghi": [
+    "studio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto"
    ]
   },
   "attore": {
@@ -2952,6 +4946,21 @@
    "competenze": [
     "parlare",
     "scrivere"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "incerto",
+    "lontano"
    ]
   },
   "musicista": {
@@ -2968,6 +4977,22 @@
    ],
    "competenze": [
     "parlare"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "incerto",
+    "lontano",
+    "vendere"
    ]
   },
   "regista": {
@@ -2987,6 +5012,20 @@
     "parlare",
     "organizzare",
     "creare"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "incerto"
    ]
   },
   "sceneggiatore": {
@@ -3005,6 +5044,19 @@
    "competenze": [
     "scrivere",
     "parlare"
+   ],
+   "luoghi": [
+    "casa",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto"
    ]
   },
   "scrittore": {
@@ -3023,6 +5075,20 @@
    ],
    "competenze": [
     "scrivere"
+   ],
+   "luoghi": [
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
    ]
   },
   "fumettista": {
@@ -3041,6 +5107,20 @@
    "competenze": [
     "creare",
     "scrivere"
+   ],
+   "luoghi": [
+    "casa",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "tecnico-audio": {
@@ -3062,6 +5142,19 @@
     "parlare",
     "digitale",
     "tecnico"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico"
    ]
   },
   "ballerino": {
@@ -3078,6 +5171,22 @@
    ],
    "competenze": [
     "parlare"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "incerto",
+    "fatica",
+    "lontano"
    ]
   },
   "producer-musicale": {
@@ -3099,6 +5208,20 @@
     "parlare",
     "digitale",
     "negoziare"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
    ]
   },
   "game-designer": {
@@ -3120,6 +5243,19 @@
     "creare",
     "digitale",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "restauratore": {
@@ -3141,7 +5277,18 @@
     "creare",
     "tecnico",
     "scrivere"
-   ]
+   ],
+   "luoghi": [
+    "laboratorio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": []
   },
   "make-up-artist": {
    "valori": [
@@ -3162,6 +5309,20 @@
     "creare",
     "ascoltare",
     "parlare"
+   ],
+   "luoghi": [
+    "studio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "tatuatore": {
@@ -3180,6 +5341,21 @@
     "creare",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "incerto",
+    "sangue",
+    "vendere"
    ]
   },
   "architetto": {
@@ -3201,7 +5377,18 @@
     "creare",
     "tecnico",
     "numeri"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": []
   },
   "geometra": {
    "valori": [
@@ -3222,6 +5409,19 @@
     "tecnico",
     "scrivere",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "urbanista": {
@@ -3242,6 +5442,19 @@
    "competenze": [
     "tecnico",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "fatica"
    ]
   },
   "interior-designer": {
@@ -3262,6 +5475,19 @@
     "creare",
     "tecnico",
     "negoziare"
+   ],
+   "luoghi": [
+    "studio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": [
+    "vendere"
    ]
   },
   "paesaggista": {
@@ -3280,6 +5506,19 @@
    "competenze": [
     "tecnico",
     "creare"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 1
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "bim-specialist": {
@@ -3300,6 +5539,19 @@
     "digitale",
     "tecnico",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "agente-immobiliare": {
@@ -3319,6 +5571,20 @@
    "competenze": [
     "negoziare",
     "scrivere"
+   ],
+   "luoghi": [
+    "pubblico",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
    ]
   },
   "topografo-droni": {
@@ -3339,7 +5605,17 @@
    "competenze": [
     "digitale",
     "tecnico"
-   ]
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "capo-cantiere": {
    "valori": [
@@ -3357,6 +5633,19 @@
     "tecnico",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "avvocato": {
@@ -3378,6 +5667,19 @@
    "competenze": [
     "scrivere",
     "ascoltare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico"
    ]
   },
   "magistrato": {
@@ -3397,6 +5699,19 @@
    ],
    "competenze": [
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico"
    ]
   },
   "notaio": {
@@ -3417,6 +5732,18 @@
     "scrivere",
     "organizzare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "funzionario-pubblico": {
@@ -3436,6 +5763,19 @@
    "competenze": [
     "organizzare",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
    ]
   },
   "diplomatico": {
@@ -3458,6 +5798,20 @@
     "lingue",
     "scrivere",
     "negoziare"
+   ],
+   "luoghi": [
+    "viaggio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico",
+    "lontano"
    ]
   },
   "giurista-impresa": {
@@ -3477,6 +5831,18 @@
     "scrivere",
     "negoziare",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "criminologo": {
@@ -3496,6 +5862,18 @@
    "competenze": [
     "scrivere",
     "ascoltare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "consulente-privacy": {
@@ -3516,6 +5894,18 @@
     "scrivere",
     "digitale",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "funzionario-ue": {
@@ -3538,6 +5928,19 @@
     "lingue",
     "scrivere",
     "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "lontano"
    ]
   },
   "insegnante": {
@@ -3559,6 +5962,18 @@
     "insegnare",
     "parlare",
     "scrivere"
+   ],
+   "luoghi": [
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "maestro-primaria": {
@@ -3581,6 +5996,18 @@
     "insegnare",
     "parlare",
     "creare"
+   ],
+   "luoghi": [
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "educatore-infanzia": {
@@ -3602,7 +6029,17 @@
     "ascoltare",
     "insegnare",
     "parlare"
-   ]
+   ],
+   "luoghi": [
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "educatore-professionale": {
    "valori": [
@@ -3622,6 +6059,19 @@
     "ascoltare",
     "insegnare",
     "parlare"
+   ],
+   "luoghi": [
+    "scuola",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "assistente-sociale": {
@@ -3640,7 +6090,18 @@
    "competenze": [
     "ascoltare",
     "scrivere"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "pedagogista": {
    "valori": [
@@ -3660,6 +6121,19 @@
     "insegnare",
     "parlare",
     "ascoltare"
+   ],
+   "luoghi": [
+    "scuola",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "orientatore": {
@@ -3680,6 +6154,20 @@
     "ascoltare",
     "insegnare",
     "parlare"
+   ],
+   "luoghi": [
+    "scuola",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico",
+    "vendere"
    ]
   },
   "docente-sostegno": {
@@ -3701,6 +6189,18 @@
     "insegnare",
     "parlare",
     "ascoltare"
+   ],
+   "luoghi": [
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "mediatore-culturale": {
@@ -3719,7 +6219,18 @@
    "competenze": [
     "lingue",
     "ascoltare"
-   ]
+   ],
+   "luoghi": [
+    "scuola",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "animatore-socioeducativo": {
    "valori": [
@@ -3740,6 +6251,18 @@
     "insegnare",
     "parlare",
     "ascoltare"
+   ],
+   "luoghi": [
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico"
    ]
   },
   "tutor-apprendimento": {
@@ -3761,6 +6284,20 @@
     "insegnare",
     "parlare",
     "ascoltare"
+   ],
+   "luoghi": [
+    "scuola",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico",
+    "vendere"
    ]
   },
   "instructional-designer": {
@@ -3781,6 +6318,20 @@
     "insegnare",
     "parlare",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico"
    ]
   },
   "operatore-terzo-settore": {
@@ -3800,7 +6351,18 @@
     "ascoltare",
     "organizzare",
     "parlare"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "poliziotto": {
    "valori": [
@@ -3820,6 +6382,19 @@
    "competenze": [
     "scrivere",
     "ascoltare"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "carabiniere": {
@@ -3838,6 +6413,21 @@
    ],
    "competenze": [
     "scrivere"
+   ],
+   "luoghi": [
+    "aperto",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "vigile-del-fuoco": {
@@ -3859,6 +6449,21 @@
    "competenze": [
     "ascoltare",
     "tecnico"
+   ],
+   "luoghi": [
+    "aperto",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "sangue"
    ]
   },
   "militare": {
@@ -3879,6 +6484,21 @@
     "scrivere",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "aperto",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "ufficiale": {
@@ -3900,6 +6520,20 @@
     "organizzare",
     "parlare",
     "scrivere"
+   ],
+   "luoghi": [
+    "aperto",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "lontano"
    ]
   },
   "polizia-locale": {
@@ -3921,6 +6555,18 @@
     "scrivere",
     "ascoltare",
     "organizzare"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "finanziere": {
@@ -3939,6 +6585,19 @@
    "competenze": [
     "scrivere",
     "numeri"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni"
    ]
   },
   "esperto-scienze-forensi": {
@@ -3958,6 +6617,18 @@
    "competenze": [
     "numeri",
     "scrivere"
+   ],
+   "luoghi": [
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "sangue"
    ]
   },
   "pilota-militare": {
@@ -3979,6 +6650,20 @@
    "competenze": [
     "tecnico",
     "numeri"
+   ],
+   "luoghi": [
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "analista-osint": {
@@ -3999,6 +6684,19 @@
    "competenze": [
     "digitale",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "pilota": {
@@ -4020,6 +6718,20 @@
     "tecnico",
     "numeri",
     "lingue"
+   ],
+   "luoghi": [
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "assistente-volo": {
@@ -4038,6 +6750,19 @@
    "competenze": [
     "lingue",
     "ascoltare"
+   ],
+   "luoghi": [
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "lontano"
    ]
   },
   "controllore-volo": {
@@ -4059,6 +6784,19 @@
     "organizzare",
     "digitale",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania",
+    "turni"
    ]
   },
   "autotrasportatore": {
@@ -4076,6 +6814,22 @@
    ],
    "competenze": [
     "tecnico"
+   ],
+   "luoghi": [
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "turni",
+    "fatica",
+    "lontano",
+    "vendere"
    ]
   },
   "macchinista": {
@@ -4094,6 +6848,20 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "supply-chain-manager": {
@@ -4114,6 +6882,18 @@
     "organizzare",
     "parlare",
     "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "magazziniere": {
@@ -4131,6 +6911,18 @@
    ],
    "competenze": [
     "organizzare"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": -1
+   },
+   "evitare": [
+    "routine"
    ]
   },
   "ufficiale-marina-mercantile": {
@@ -4151,6 +6943,20 @@
     "tecnico",
     "organizzare",
     "parlare"
+   ],
+   "luoghi": [
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "tecnico-manutenzione-aeronautica": {
@@ -4169,6 +6975,18 @@
    "competenze": [
     "tecnico",
     "digitale"
+   ],
+   "luoghi": [
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "pilota-droni": {
@@ -4189,7 +7007,17 @@
     "digitale",
     "tecnico",
     "creare"
-   ]
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "filosofo": {
    "valori": [
@@ -4210,7 +7038,18 @@
     "scrivere",
     "insegnare",
     "parlare"
-   ]
+   ],
+   "luoghi": [
+    "scuola",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": []
   },
   "eticista-ai": {
    "valori": [
@@ -4229,7 +7068,18 @@
    "competenze": [
     "scrivere",
     "digitale"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "archeologo": {
    "valori": [
@@ -4246,6 +7096,20 @@
    "competenze": [
     "scrivere",
     "tecnico"
+   ],
+   "luoghi": [
+    "aperto",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica",
+    "lontano"
    ]
   },
   "storico": {
@@ -4263,7 +7127,18 @@
    ],
    "competenze": [
     "scrivere"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": []
   },
   "bibliotecario": {
    "valori": [
@@ -4284,6 +7159,19 @@
    "competenze": [
     "organizzare",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
    ]
   },
   "archivista": {
@@ -4302,6 +7190,19 @@
    "competenze": [
     "organizzare",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
    ]
   },
   "curatore-museale": {
@@ -4322,7 +7223,18 @@
     "creare",
     "scrivere",
     "organizzare"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "studio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": []
   },
   "storico-arte": {
    "valori": [
@@ -4341,7 +7253,18 @@
    "competenze": [
     "creare",
     "scrivere"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1
+   },
+   "evitare": []
   },
   "linguista-computazionale": {
    "valori": [
@@ -4362,6 +7285,19 @@
     "digitale",
     "lingue",
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "editor": {
@@ -4379,6 +7315,19 @@
    ],
    "competenze": [
     "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 1
+   },
+   "evitare": [
+    "scrivania"
    ]
   },
   "antropologo": {
@@ -4399,7 +7348,18 @@
     "scrivere",
     "lingue",
     "ascoltare"
-   ]
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": []
   },
   "sociologo": {
    "valori": [
@@ -4419,7 +7379,18 @@
     "scrivere",
     "numeri",
     "ascoltare"
-   ]
+   ],
+   "luoghi": [
+    "ufficio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0
+   },
+   "evitare": []
   },
   "consulente-filosofico": {
    "valori": [
@@ -4438,6 +7409,21 @@
    "competenze": [
     "scrivere",
     "ascoltare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "pubblico",
+    "incerto",
+    "vendere"
    ]
   },
   "personal-trainer": {
@@ -4458,6 +7444,20 @@
     "insegnare",
     "parlare",
     "ascoltare"
+   ],
+   "luoghi": [
+    "sport"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "pubblico",
+    "fatica",
+    "vendere"
    ]
   },
   "chinesiologo": {
@@ -4477,6 +7477,19 @@
     "numeri",
     "insegnare",
     "parlare"
+   ],
+   "luoghi": [
+    "sport",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "allenatore": {
@@ -4496,6 +7509,21 @@
     "organizzare",
     "parlare",
     "insegnare"
+   ],
+   "luoghi": [
+    "sport",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "fatica"
    ]
   },
   "atleta": {
@@ -4509,7 +7537,23 @@
    "interessi": [
     "spo"
    ],
-   "competenze": []
+   "competenze": [],
+   "luoghi": [
+    "sport",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1
+   },
+   "evitare": [
+    "turni",
+    "incerto",
+    "fatica",
+    "lontano"
+   ]
   },
   "preparatore-atletico": {
    "valori": [
@@ -4526,6 +7570,19 @@
    ],
    "competenze": [
     "numeri"
+   ],
+   "luoghi": [
+    "sport",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "match-analyst": {
@@ -4546,6 +7603,19 @@
    "competenze": [
     "numeri",
     "digitale"
+   ],
+   "luoghi": [
+    "ufficio",
+    "sport"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "fatica"
    ]
   },
   "manager-sportivo": {
@@ -4566,6 +7636,21 @@
     "organizzare",
     "parlare",
     "negoziare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "sport"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "lontano"
    ]
   },
   "giocatore-esport": {
@@ -4584,6 +7669,21 @@
    ],
    "competenze": [
     "digitale"
+   ],
+   "luoghi": [
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": -1,
+    "regole": 0
+   },
+   "evitare": [
+    "scrivania",
+    "turni",
+    "incerto",
+    "vendere"
    ]
   },
   "maestro-sci": {
@@ -4605,6 +7705,21 @@
     "insegnare",
     "parlare",
     "tecnico"
+   ],
+   "luoghi": [
+    "aperto",
+    "sport"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "vendere"
    ]
   }
  }
