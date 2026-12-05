@@ -128,6 +128,14 @@ export function Risultato({
         {p.aperto ? (adulto ? "competenze." : "materie.") : "È una fotografia di oggi: con il tempo può cambiare, ed è normale."}
       </p>
 
+      {p.spareggio && (
+        <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
+          Avevi dato punteggi molto simili a quasi tutte le attività. Per distinguere abbiamo usato quelle che hai scelto
+          nell&apos;ultima domanda sugli interessi: se vuoi un risultato più preciso, rifai il percorso pensando a quanto ti
+          piacerebbe davvero ogni attività.
+        </p>
+      )}
+
       <section className="mt-8" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">
           Le tre più vicine

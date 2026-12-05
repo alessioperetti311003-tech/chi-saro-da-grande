@@ -8,6 +8,7 @@ import {
   pagine as costruisciPagine,
   rispostaValida,
   risposteVuote,
+  serveSpareggio,
   type CarrieraPerIlPercorso,
   type DomandaFascia,
   type Domande,
@@ -125,7 +126,11 @@ export function Percorso({
   const [pagina, setPagina] = useState(0);
   const [pronto, setPronto] = useState(false);
   const cima = useRef<HTMLDivElement>(null);
-  const pagine = useMemo(() => costruisciPagine(domande, risposte.fascia), [domande, risposte.fascia]);
+  const conSpareggio = serveSpareggio(domande, risposte);
+  const pagine = useMemo(
+    () => costruisciPagine(domande, risposte.fascia, conSpareggio),
+    [domande, risposte.fascia, conSpareggio],
+  );
 
   useEffect(() => {
     const s = leggi(domande.versione);
@@ -170,6 +175,8 @@ export function Percorso({
       ? risposte.fascia != null
       : p.tipo === "interessi"
         ? p.ids.every((id) => risposte.interessi[id] != null)
+        : p.tipo === "spareggio"
+          ? (risposte.spareggio?.length ?? 0) >= domande.spareggio.min
         : p.tipo === "coppie"
           ? p.indici.every((i) => risposte.coppie[i] != null)
           : p.tipo === "gruppo"
@@ -199,7 +206,7 @@ export function Percorso({
   const sezione =
     p.tipo === "fascia"
       ? "Da dove parti"
-      : p.tipo === "interessi"
+      : p.tipo === "interessi" || p.tipo === "spareggio"
         ? "Cosa ti piace fare"
         : p.tipo === "coppie"
           ? "Cosa conta per te"
@@ -275,6 +282,47 @@ export function Percorso({
                 </li>
               ))}
             </ol>
+          </section>
+        )}
+
+        {p.tipo === "spareggio" && (
+          <section>
+            <h1 className="text-[28px] font-extrabold leading-[34px]">{domande.spareggio.titolo}</h1>
+            <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{domande.spareggio.testo}</p>
+            <p className="mt-4 text-[15px] font-bold" aria-live="polite">
+              {risposte.spareggio?.length ?? 0} di {domande.spareggio.max} scelte
+              {(risposte.spareggio?.length ?? 0) < domande.spareggio.min ? ` (almeno ${domande.spareggio.min})` : ""}
+            </p>
+            <ul className="mt-4 space-y-2">
+              {domande.scale.map((s) => {
+                const attivita = domande.interessi.find((q) => q.scala === s.slug)!;
+                const scelta = risposte.spareggio?.includes(s.slug) ?? false;
+                const piene = (risposte.spareggio?.length ?? 0) >= domande.spareggio.max;
+                return (
+                  <li key={s.slug}>
+                    <button
+                      type="button"
+                      aria-pressed={scelta}
+                      disabled={!scelta && piene}
+                      onClick={() =>
+                        setRisposte((r) => {
+                          const attuali = r.spareggio ?? [];
+                          const nuove = attuali.includes(s.slug)
+                            ? attuali.filter((x) => x !== s.slug)
+                            : attuali.length < domande.spareggio.max
+                              ? [...attuali, s.slug]
+                              : attuali;
+                          return { ...r, spareggio: nuove };
+                        })
+                      }
+                      className={`block w-full rounded-md border-2 px-4 py-3 text-left text-[16px] font-bold leading-[22px] disabled:opacity-50 ${stileScelta(scelta)}`}
+                    >
+                      {attivita.testo}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
           </section>
         )}
 

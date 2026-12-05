@@ -1832,5 +1832,11 @@
     }
    ]
   }
+ },
+ "spareggio": {
+  "titolo": "Un'ultima scelta",
+  "testo": "Hai dato punteggi molto simili a quasi tutte le attività. Succede quando tante cose ti incuriosiscono, oppure quando si risponde in fretta. Per distinguere, scegli quelle che ti attirano di più.",
+  "min": 3,
+  "max": 5
  }
 }

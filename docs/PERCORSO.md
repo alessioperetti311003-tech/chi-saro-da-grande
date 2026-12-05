@@ -30,6 +30,8 @@ Per ogni carriera, in `data/percorso/abbinamenti.json`: da 1 a 3 interessi speci
 | Competenze | — | 15% |
 | Contesto (anni di studio voluti o possibili, ambito, in proprio, da remoto) | 10% | 10% |
 
+**Risposte tutte uguali** (per esempio «Molto» a tutto): se tra l'interesse più alto e il più basso ci sono meno di 25 punti, dopo le attività compare «Un'ultima scelta»: si scelgono da 3 a 5 attività, e gli interessi non scelti scendono di 30 punti. Il risultato lo dice in chiaro. Nel perché si citano solo risposte su interessi che spiccano davvero.
+
 Una carriera che chiede molti più anni di formazione di quelli indicati scende in classifica (fino a −0,12 a scuola, −0,20 per chi lavora) e mostra un avviso; non sparisce.
 
 Il risultato mostra, in quest'ordine: le tre carriere più vicine con il perché tratto dalle risposte, la carriera a cui si pensava (se indicata) con la sua posizione, le altre strade dalla quarta alla ventesima raggruppate per interesse principale, gli interessi più forti, le sei aree, i valori, materie o competenze, i passi successivi per la fascia.

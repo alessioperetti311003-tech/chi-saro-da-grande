@@ -56,6 +56,7 @@ export type Domande = {
   competenze: { slug: string; nome: string }[];
   materie: { slug: string; nome: string }[];
   fasce: Record<Fascia, DefinizioneFascia>;
+  spareggio: { titolo: string; testo: string; min: number; max: number };
 };
 
 export type RispostaMateria = { piace: number; riesce: number } | null;
@@ -66,6 +67,7 @@ export type Risposte = {
   interessi: Record<string, number>; // 1-5
   coppie: Record<number, string>; // slug del valore scelto
   extra: Record<string, RispostaFascia>; // risposte della fascia, per id di domanda
+  spareggio?: string[]; // interessi scelti nello spareggio, se le risposte erano tutte simili
 };
 
 export type PrimoPasso = { titolo: string; testo: string };
@@ -89,6 +91,7 @@ export type Profilo = {
   scale: { slug: string; punteggio: number }[]; // 0-100, in ordine decrescente
   aree: { area: SlugArea; punteggio: number }[]; // 0-100, in ordine decrescente
   aperto: boolean; // interessi tutti simili tra loro
+  spareggio: boolean; // lo spareggio è servito ed è stato usato
   valori: { slug: string; scelte: number }[]; // 0-3, in ordine decrescente
   materie: { slug: string; piace: number; riesce: number }[]; // le più forti prima
   competenze: { slug: string; voto: number }[]; // 1-5, le più forti prima
@@ -163,13 +166,19 @@ export function profilo(d: Domande, r: Risposte): Profilo {
   const voti = (filtro: (q: Domanda) => boolean) =>
     d.interessi.filter(filtro).map((q) => r.interessi[q.id]).filter((v) => v != null);
 
-  const scale = d.scale
-    .map((s) => ({ slug: s.slug, punteggio: punteggio(voti((q) => q.scala === s.slug)) }))
+  const grezze = d.scale.map((s) => ({ slug: s.slug, punteggio: punteggio(voti((q) => q.scala === s.slug)) }));
+  const ampiezza = (xs: { punteggio: number }[]) => Math.max(...xs.map((x) => x.punteggio)) - Math.min(...xs.map((x) => x.punteggio));
+  // Risposte tutte simili (per esempio «Molto» a tutto): senza spareggio non si può distinguere.
+  // Con lo spareggio, gli interessi non scelti scendono di 30 punti, così quelli scelti emergono.
+  const usaSpareggio = ampiezza(grezze) < 25 && (r.spareggio?.length ?? 0) > 0;
+  const scale = grezze
+    .map((s) => (usaSpareggio && !r.spareggio!.includes(s.slug) ? { ...s, punteggio: Math.max(0, s.punteggio - 30) } : s))
     .sort((a, b) => b.punteggio - a.punteggio);
-  const aree = ORDINE_AREE.map((area) => ({ area, punteggio: punteggio(voti((q) => areaDi[q.scala] === area)) })).sort(
-    (a, b) => b.punteggio - a.punteggio,
-  );
-  const aperto = scale[0].punteggio - scale[scale.length - 1].punteggio < 25;
+  const aree = ORDINE_AREE.map((area) => {
+    const m = media(scale.filter((s) => areaDi[s.slug] === area).map((s) => s.punteggio));
+    return { area, punteggio: Number.isNaN(m) ? 50 : Math.round(m) };
+  }).sort((a, b) => b.punteggio - a.punteggio);
+  const aperto = ampiezza(scale) < 25;
 
   const conta: Record<string, number> = Object.fromEntries(d.valori.map((v) => [v.slug, 0]));
   for (const scelto of Object.values(r.coppie)) if (scelto in conta) conta[scelto] += 1;
@@ -198,7 +207,7 @@ export function profilo(d: Domande, r: Risposte): Profilo {
     .filter((c): c is { slug: string; voto: number } => typeof c.voto === "number")
     .sort((a, b) => b.voto - a.voto);
 
-  return { scale, aree, aperto, valori, materie, competenze };
+  return { scale, aree, aperto, spareggio: usaSpareggio, valori, materie, competenze };
 }
 
 // Si guarda la forma del profilo (cosa spicca rispetto al resto), non il livello assoluto:
@@ -293,7 +302,7 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
     // Il perché parte dalle risposte vere della persona.
     // Le attività che la persona ha amato di più tra quelle legate alla carriera: la prima libera va nel perché.
     const candidati = d.interessi
-      .filter((q) => c.interessi.includes(q.scala) && (r.interessi[q.id] ?? 0) >= 4)
+      .filter((q) => c.interessi.includes(q.scala) && (r.interessi[q.id] ?? 0) >= 4 && (zScale[q.scala] ?? 0) >= 0.5)
       .sort((x, y) => (r.interessi[y.id] ?? 0) - (r.interessi[x.id] ?? 0) || (zScale[y.scala] ?? 0) - (zScale[x.scala] ?? 0));
     const perche: string[] = [];
     const valore = c.valori.filter((v) => (scelte[v] ?? 0) >= 2).sort((a, b) => scelte[b] - scelte[a])[0];
@@ -341,13 +350,20 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
 export type Pagina =
   | { tipo: "fascia" }
   | { tipo: "interessi"; ids: string[] }
+  | { tipo: "spareggio" }
   | { tipo: "coppie"; indici: number[] }
   | { tipo: "gruppo"; gruppo: number; domande: string[] }
   | { tipo: "risultato" };
 
 const aGruppi = <T,>(xs: T[], n: number) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
 
-export function pagine(d: Domande, fascia: Fascia | null): Pagina[] {
+// Lo spareggio serve quando tutte le attività hanno una risposta e gli interessi sono tutti simili.
+export function serveSpareggio(d: Domande, r: Risposte): boolean {
+  if (d.interessi.some((q) => r.interessi[q.id] == null)) return false;
+  return profilo(d, { ...r, spareggio: undefined }).aperto;
+}
+
+export function pagine(d: Domande, fascia: Fascia | null, conSpareggio = false): Pagina[] {
   if (!fascia) return [{ tipo: "fascia" }];
   const perScala = d.scale.map((s) => d.interessi.filter((q) => q.scala === s.slug));
   const alternate: string[] = [];
@@ -361,6 +377,7 @@ export function pagine(d: Domande, fascia: Fascia | null): Pagina[] {
   return [
     { tipo: "fascia" },
     ...aGruppi(alternate, 7).map((ids) => ({ tipo: "interessi" as const, ids })),
+    ...(conSpareggio ? [{ tipo: "spareggio" as const }] : []),
     ...aGruppi(
       d.coppie.map((_, i) => i),
       4,
