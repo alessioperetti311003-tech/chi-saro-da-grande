@@ -145,23 +145,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "canale",
-      "titolo": "Fabio Bencivenni HR",
-      "descrizione": "Selezione, colloqui e mercato del lavoro visti da chi lavora nelle risorse umane.",
-      "url": "https://www.youtube.com/c/FabioBencivenni"
-    },
-    {
-      "tipo": "video",
-      "titolo": "Che lavoro fai? La recruiter",
-      "descrizione": "Come si diventa recruiter e come è organizzato il mondo HR.",
-      "url": "https://www.youtube.com/watch?v=oa5jEapDVHE"
-    },
-    {
-      "tipo": "video",
-      "titolo": "Come lavorare nelle risorse umane",
-      "descrizione": "Le diverse specializzazioni HR e cosa studiare per arrivarci.",
-      "url": "https://www.youtube.com/watch?v=M5armlX-OzM",
-      "nota": "L'autore propone anche un corso a pagamento."
+      "tipo": "sito",
+      "titolo": "AIDP",
+      "descrizione": "L'Associazione italiana per la direzione del personale: congressi, ricerche, rivista.",
+      "url": "https://www.aidp.it"
     }
   ]
 }

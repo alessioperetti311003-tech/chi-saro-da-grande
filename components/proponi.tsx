@@ -10,10 +10,18 @@ const TIPO: Record<Approfondimento["tipo"], string> = {
 
 // Solo link: aprono la piattaforma dell'autore, nessun contenuto esterno viene caricato nella pagina.
 export function ElencoApprofondimenti({ voci, slug }: { voci: Approfondimento[]; slug: string }) {
+  if (voci.length === 0) {
+    return (
+      <p className="text-[17px] leading-[26px] text-ink-muted">
+        Qui mettiamo solo canali, siti e video noti o ufficiali. Per questo lavoro non ne abbiamo ancora trovati all'altezza. Ne conosci uno?{" "}
+        <a href={`/contribuisci?scheda=${slug}&tipo=link#modulo`} className="font-bold text-ink underline">Suggeriscilo</a>.
+      </p>
+    );
+  }
   return (
     <>
       <p className="mb-5 text-[17px] leading-[26px] text-ink-muted">
-        Canali, video e podcast per vedere questo lavoro da vicino. Si aprono sulle loro piattaforme.
+        Solo canali, siti e video noti o ufficiali, per vedere questo lavoro da vicino. Si aprono sulle loro piattaforme.
       </p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {voci.map((a) => (

@@ -3,6 +3,7 @@ import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Catalogo } from "@/components/catalogo";
 import { Pulsante } from "@/components/ui";
 import { CARRIERE, SETTORI } from "@/lib/carriere";
+import { formeFemminili } from "@/lib/femminili";
 
 export const metadata: Metadata = {
   title: "Carriere — Chi Sarò Da Grande",
@@ -12,6 +13,8 @@ export const metadata: Metadata = {
 export default function PaginaCarriere() {
   const voci = CARRIERE.map(({ slug, nome, altriNomi, settore, codice, tipo, inBreve, scheda, specializzazioni }) => ({
     slug, nome, altriNomi, settore, codice, tipo, inBreve, scheda, specializzazioni: specializzazioni ?? [],
+    // Forme femminili solo per la ricerca: sul sito i nomi restano in un'unica forma per tutte le carriere.
+    cercaAnche: formeFemminili(slug, [nome, ...altriNomi]),
   }));
 
   return (

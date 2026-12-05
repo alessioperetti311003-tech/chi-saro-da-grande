@@ -160,22 +160,15 @@
   "approfondimenti": [
     {
       "tipo": "canale",
-      "titolo": "Hackerpunk",
-      "descrizione": "Tecniche di ethical hacking spiegate da un pentester.",
-      "url": "https://www.youtube.com/channel/UCiAAq1h_ehRaw3gi09zlRoQ",
-      "nota": "L'autore vende anche un ebook."
+      "titolo": "Ciao Internet con Matteo Flora",
+      "descrizione": "Sicurezza, reputazione e regole del digitale da un docente di cybersecurity.",
+      "url": "https://www.youtube.com/@MgpF"
     },
     {
-      "tipo": "canale",
-      "titolo": "Hacklog",
-      "descrizione": "Serie su sicurezza informatica ed ethical hacking.",
-      "url": "https://www.youtube.com/@hacklog"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Collegio ICM del Politecnico di Torino",
-      "descrizione": "I corsi di ingegneria informatica, data science e cybersecurity raccontati dall'università.",
-      "url": "https://www.youtube.com/channel/UCdBV46wLdXYtbOdrJy3Je3Q"
+      "tipo": "sito",
+      "titolo": "Agenzia per la cybersicurezza nazionale",
+      "descrizione": "L'ente pubblico italiano per la cybersicurezza: notizie, formazione, lavora con noi.",
+      "url": "https://www.acn.gov.it"
     }
   ]
 }

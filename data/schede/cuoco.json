@@ -66,7 +66,7 @@
     {
       "fase": "superiori",
       "titolo": "Alle superiori",
-      "testo": "Impari tecniche, igiene e organizzazione. Gli stage estivi in ristoranti e hotel sono fondamentali.",
+      "testo": "Impari tecniche, igiene e organizzazione. Gli stage estivi in ristoranti e hotel contano molto.",
       "azioni": [
         "Fai stage in cucine diverse",
         "Impara le basi di un'altra lingua",
@@ -158,10 +158,10 @@
       "nota": "Vende anche un'academy di cucina a pagamento."
     },
     {
-      "tipo": "video",
-      "titolo": "ALMA, vent'anni di scuola di cucina",
-      "descrizione": "La Scuola internazionale di cucina italiana racconta come forma i cuochi.",
-      "url": "https://www.youtube.com/watch?v=-YVnF4g-gcs"
+      "tipo": "canale",
+      "titolo": "ALMA - La Scuola Internazionale di Cucina Italiana",
+      "descrizione": "Il canale della scuola di cucina di riferimento in Italia: corsi, docenti, lavoro in cucina.",
+      "url": "https://www.youtube.com/@AlmaScuoladiCucina"
     }
   ]
 }

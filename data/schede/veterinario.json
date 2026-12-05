@@ -151,16 +151,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "canale",
-      "titolo": "Dott. Leonardo Amato",
-      "descrizione": "Casi reali di medicina e chirurgia veterinaria raccontati da un veterinario.",
-      "url": "https://www.youtube.com/channel/UC03E1agACu9bibhNLjaKBsA"
-    },
-    {
-      "tipo": "video",
-      "titolo": "Come diventare medico veterinario",
-      "descrizione": "Un veterinario che dirige un ambulatorio racconta il suo percorso.",
-      "url": "https://www.youtube.com/watch?v=N1MXdHSMymU"
+      "tipo": "sito",
+      "titolo": "FNOVI",
+      "descrizione": "La Federazione nazionale degli Ordini dei veterinari: professione, formazione, notizie.",
+      "url": "https://www.fnovi.it"
     }
   ]
 }

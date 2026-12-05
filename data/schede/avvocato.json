@@ -118,6 +118,10 @@
   ],
   "regole": [
     {
+      "testo": "La laurea magistrale a ciclo unico in Giurisprudenza (classe LMG/01) dura 5 anni e vale 300 CFU.",
+      "fonte": 5
+    },
+    {
       "testo": "Dopo la laurea serve un tirocinio forense obbligatorio di 18 mesi (legge 31 dicembre 2012, n. 247, articolo 41).",
       "fonte": 2
     },
@@ -143,7 +147,7 @@
     }
   ],
   "durataFormazione": "5 anni di università, 18 mesi di tirocinio e l'esame di Stato.",
-  "prospettive": "Il numero di avvocati in Italia è alto e i primi anni possono essere economicamente difficili. Chi si specializza in ambiti richiesti, come impresa, lavoro, tecnologie e privacy, ha più strade, anche in azienda.",
+  "prospettive": "I primi anni da collaboratore di uno studio sono spesso un periodo di gavetta. Chi si specializza in ambiti richiesti, come impresa, lavoro, tecnologie e privacy, ha più strade, anche in azienda.",
   "carriereVicine": [
     "magistrato",
     "notaio",
@@ -172,6 +176,11 @@
       "titolo": "Corso obbligatorio per tirocinanti avvocati: domande frequenti",
       "ente": "Ordine degli Avvocati di Milano",
       "url": "https://www.ordineavvocatimilano.it/media/CHATBOX%20-%20MODULISTICA/CORSO-OBBLIGATORIO-TIROCINANTI/FAQ_aprile2024.pdf"
+    },
+    {
+      "titolo": "Laurea magistrale a ciclo unico in Giurisprudenza, a.a. 2026/2027",
+      "ente": "Università di Genova",
+      "url": "https://corsi.unige.it/node/163445"
     }
   ],
   "approfondimenti": [

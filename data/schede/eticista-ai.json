@@ -158,22 +158,16 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "video",
-      "titolo": "Paolo Benanti: che cos'è un algoritmo",
-      "descrizione": "Un esperto di etica delle tecnologie spiega dove il machine learning incontra l'etica.",
-      "url": "https://www.youtube.com/watch?v=ksGF2Uf3Y0A"
+      "tipo": "sito",
+      "titolo": "Paolo Benanti",
+      "descrizione": "Il sito di un teologo e docente noto in Italia per i suoi studi sull'etica dell'AI: blog, podcast, interventi.",
+      "url": "https://www.paolobenanti.com"
     },
     {
-      "tipo": "video",
-      "titolo": "Algoretica, conversazione sull'etica degli algoritmi",
-      "descrizione": "Paolo Benanti in dialogo al festivalfilosofia.",
-      "url": "https://www.youtube.com/watch?v=eUOnmzF7o3c"
-    },
-    {
-      "tipo": "podcast",
-      "titolo": "Algoritmi, il podcast di Datapizza",
-      "descrizione": "Notizie e discussioni su tecnologia, dati e intelligenza artificiale.",
-      "url": "https://www.youtube.com/playlist?list=PL7x1PPPyq2gnjQebV-tVhELmSQarVw6PU"
+      "tipo": "canale",
+      "titolo": "Ciao Internet con Matteo Flora",
+      "descrizione": "Tecnologia, regole e sicurezza dell'AI raccontate da un docente e imprenditore del digitale.",
+      "url": "https://www.youtube.com/@MgpF"
     }
   ]
 }

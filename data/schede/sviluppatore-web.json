@@ -161,10 +161,10 @@
       "nota": "L'autore vende anche corsi a pagamento."
     },
     {
-      "tipo": "video",
-      "titolo": "Corso HTML completo e gratuito",
-      "descrizione": "Dalle basi dell'HTML alla prima pagina web, partendo da zero.",
-      "url": "https://www.youtube.com/watch?v=JRJNvxoh844"
+      "tipo": "canale",
+      "titolo": "Salvatore Sanfilippo",
+      "descrizione": "Il creatore di Redis, un database usato in tutto il mondo, parla di programmazione, algoritmi e AI.",
+      "url": "https://www.youtube.com/@antirez"
     }
   ]
 }

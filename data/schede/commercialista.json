@@ -163,17 +163,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "canale",
-      "titolo": "Laura Rubini Commercialista",
-      "descrizione": "Partita IVA, regime forfettario e contributi spiegati da una commercialista.",
-      "url": "https://www.youtube.com/channel/UCMcfu8Irw85JHd-rHpw3BtA",
-      "nota": "Vende anche corsi e strumenti a pagamento."
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Caggegi & Mazzeo Commercialisti",
-      "descrizione": "Uno studio di commercialisti spiega fisco e contabilità con esempi concreti.",
-      "url": "https://www.youtube.com/channel/UCxV90OimxmhrxVTpAJvZ4CA"
+      "tipo": "sito",
+      "titolo": "Consiglio nazionale dei commercialisti",
+      "descrizione": "Il sito ufficiale della professione: albo, formazione, documenti.",
+      "url": "https://www.commercialisti.it"
     }
   ]
 }

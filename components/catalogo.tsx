@@ -13,6 +13,7 @@ type Voce = {
   inBreve: string;
   scheda: boolean;
   specializzazioni: string[];
+  cercaAnche: string[];
 };
 type Settore = { slug: string; nome: string };
 
@@ -42,7 +43,7 @@ export function Catalogo({ carriere, settori }: { carriere: Voce[]; settori: Set
       if (area && !c.codice.slice(0, 2).includes(LETTERA[area])) return false;
       if (soloSchede && !c.scheda) return false;
       if (soloEmergenti && c.tipo !== "emergente") return false;
-      if (q && !normalizza([c.nome, ...c.altriNomi, ...c.specializzazioni, c.inBreve].join(" ")).includes(q)) return false;
+      if (q && !normalizza([c.nome, ...c.altriNomi, ...c.cercaAnche, ...c.specializzazioni, c.inBreve].join(" ")).includes(q)) return false;
       return true;
     });
   }, [carriere, cerca, settore, area, soloSchede, soloEmergenti]);

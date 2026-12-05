@@ -73,9 +73,9 @@ for (const slug of fileSchede) {
   });
   for (const v of s.carriereVicine ?? []) if (!slugCarriere.has(v)) errore(dove, `carriera vicina sconosciuta: ${v}`);
 
-  // Approfondimenti: link esterni per andare oltre la scheda. Almeno due, solo https, niente doppioni.
+  // Approfondimenti: solo link noti o ufficiali e rilevanti. Può essere vuoto: meglio nessun link che uno debole.
   const app = s.approfondimenti;
-  if (!Array.isArray(app) || app.length < 2) errore(dove, "approfondimenti deve avere almeno 2 link");
+  if (!Array.isArray(app)) errore(dove, "approfondimenti deve essere una lista, anche vuota");
   const visti = new Set();
   (app ?? []).forEach((a, i) => {
     const n = `approfondimento ${i + 1}`;

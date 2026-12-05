@@ -65,7 +65,7 @@
     {
       "fase": "superiori",
       "titolo": "Alle superiori",
-      "testo": "Prepara la prova di ammissione delle professioni sanitarie: i posti per Fisioterapia sono pochi rispetto alle domande.",
+      "testo": "Prepara la prova di ammissione delle professioni sanitarie: i posti sono programmati, quindi conviene iniziare per tempo.",
       "azioni": [
         "Allenati con le simulazioni della prova",
         "Approfondisci anatomia e biologia",
@@ -168,23 +168,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "canale",
-      "titolo": "Il Fisioterapista Online",
-      "descrizione": "Divulgazione scientifica su dolore, riabilitazione e differenze tra professioni sanitarie.",
-      "url": "https://www.youtube.com/c/MarcoSalafia"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "SAFIOS",
-      "descrizione": "Una fisioterapista e osteopata parla di salute e anche di orientamento alla professione.",
-      "url": "https://www.youtube.com/@elisagobbetti"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "FisioScience",
-      "descrizione": "Fisioterapia basata sulle prove di efficacia, con molte ore di formazione gratuita.",
-      "url": "https://www.youtube.com/@FisioScience",
-      "nota": "È una realtà che organizza anche formazione a pagamento."
+      "tipo": "sito",
+      "titolo": "FNOFI",
+      "descrizione": "La Federazione nazionale degli Ordini dei fisioterapisti: albo, professione, notizie.",
+      "url": "https://www.fnofi.it"
     }
   ]
 }

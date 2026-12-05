@@ -3,7 +3,7 @@
   "verificatoIl": "2026-12-05",
   "accesso": "Serve la laurea magistrale a ciclo unico in Scienze della formazione primaria, che è abilitante. L'accesso è a numero programmato.",
   "cosaFa": "Il maestro insegna ai bambini della scuola primaria a leggere, scrivere, contare, osservare il mondo e stare insieme agli altri. Prepara le attività, le adatta a ogni bambino, valuta i progressi e lavora con colleghi e famiglie. Con la stessa laurea si può insegnare anche nella scuola dell'infanzia.",
-  "giornataTipo": "La mattina in classe: una lezione di italiano, un'attività di matematica con il materiale concreto, la ricreazione da seguire. Il pomeriggio può esserci la programmazione con le colleghe, un colloquio con una famiglia, la correzione dei quaderni. Ogni giorno qualcosa non va come previsto e bisogna adattarsi.",
+  "giornataTipo": "La mattina in classe: una lezione di italiano, un'attività di matematica con il materiale concreto, la ricreazione da seguire. Il pomeriggio può esserci la programmazione con i colleghi, un colloquio con una famiglia, la correzione dei quaderni. Ogni giorno qualcosa non va come previsto e bisogna adattarsi.",
   "doveLavora": [
     "Scuole primarie statali",
     "Scuole dell'infanzia",
@@ -36,7 +36,7 @@
   "strade": [
     {
       "nome": "Scuola primaria",
-      "testo": "Insegnamento di più materie, spesso in team con altre insegnanti."
+      "testo": "Insegnamento di più materie, spesso in team con altri insegnanti."
     },
     {
       "nome": "Scuola dell'infanzia",
@@ -59,7 +59,7 @@
       "azioni": [
         "Valuta il liceo delle scienze umane, dove studi pedagogia e psicologia",
         "Fai l'animatore in oratorio, ai centri estivi o nello sport",
-        "Chiedi alle tue ex maestre com'è il loro lavoro"
+        "Chiedi ai maestri che hai avuto com'è il loro lavoro"
       ]
     },
     {
@@ -167,18 +167,6 @@
     }
   ],
   "approfondimenti": [
-    {
-      "tipo": "canale",
-      "titolo": "Maestra Giulia",
-      "descrizione": "Una maestra di primaria condivide attività, strumenti digitali e video sul concorso.",
-      "url": "https://www.youtube.com/channel/UCtamQ8mZCsp7BzgEZzVzRfQ"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "maestra Ilaria",
-      "descrizione": "Didattica dell'italiano per la primaria, con una playlist dedicata agli insegnanti.",
-      "url": "https://www.youtube.com/channel/UCR1hKKZjcIN4KO5Yd6NHiag"
-    },
     {
       "tipo": "sito",
       "titolo": "Orizzonte Scuola",

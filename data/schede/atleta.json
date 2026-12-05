@@ -134,7 +134,7 @@
     }
   ],
   "durataFormazione": "Anni di allenamento, spesso dall'infanzia. Lo studio resta importante per il dopo-carriera.",
-  "prospettive": "Pochi riescono a vivere solo di sport, e la carriera è breve. Chi si prepara per tempo trova molte strade nel mondo sportivo: allenamento, preparazione, management, comunicazione.",
+  "prospettive": "Vivere solo di sport è possibile per una parte degli atleti, e la carriera agonistica dura pochi anni. Chi si prepara per tempo trova molte strade nel mondo sportivo: allenamento, preparazione, management, comunicazione.",
   "carriereVicine": [
     "allenatore",
     "preparatore-atletico",
@@ -162,16 +162,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "canale",
+      "tipo": "sito",
       "titolo": "CONI",
-      "descrizione": "Il canale ufficiale del Comitato Olimpico Nazionale Italiano.",
-      "url": "https://www.youtube.com/@ConiIt"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Italia Team",
-      "descrizione": "Gli atleti della squadra olimpica italiana, tra gare e allenamenti.",
-      "url": "https://www.youtube.com/@italiateam_it"
+      "descrizione": "Il sito del Comitato Olimpico Nazionale Italiano: federazioni, atleti, scuola dello sport.",
+      "url": "https://www.coni.it"
     }
   ]
 }

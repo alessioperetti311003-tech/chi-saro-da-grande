@@ -160,14 +160,8 @@
     {
       "tipo": "video",
       "titolo": "Ingegneria meccanica: gli studenti raccontano",
-      "descrizione": "Studenti del Politecnico di Milano presentano la laurea triennale.",
+      "descrizione": "Sul canale ufficiale del Politecnico di Milano, gli studenti presentano la laurea triennale.",
       "url": "https://www.youtube.com/watch?v=LAbg6tM-y5Q"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Roberto il pistone",
-      "descrizione": "Un ingegnere meccanico con quarant'anni di esperienza analizza motori e carburanti.",
-      "url": "https://www.youtube.com/@robertoilpistone"
     }
   ]
 }

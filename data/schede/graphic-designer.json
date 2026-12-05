@@ -148,18 +148,5 @@
       "url": "https://www.isiafaenza.it/wp-content/uploads/2026/06/ISIA_Faenza_Manifesto_degli_studi_25_26-NUOVO-1.pdf"
     }
   ],
-  "approfondimenti": [
-    {
-      "tipo": "canale",
-      "titolo": "Grafigata",
-      "descrizione": "Guide e tutorial per imparare la grafica in modo professionale.",
-      "url": "https://www.youtube.com/channel/UC3OlvNNokmMP0Uv551w_NLA"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Keylight Grafica",
-      "descrizione": "Tutorial di Illustrator, Photoshop e InDesign da un insegnante di laboratorio grafico.",
-      "url": "https://www.youtube.com/c/keylightgrafica"
-    }
-  ]
+  "approfondimenti": []
 }

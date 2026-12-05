@@ -40,7 +40,11 @@ Una nuova voce entra nel catalogo solo se vale almeno una di queste cose: i raga
 - `cambioStrada` è per chi riparte da un altro percorso, a qualsiasi età: `riparteDa` (la fase da cui ricominciare), `testo` e `azioni`. Tono concreto, mai «hai sbagliato».
 - Ogni voce di `regole` cita una fonte con il suo numero nell'elenco `fonti` (si parte da 1).
 - `verificatoIl` è la data in cui hai controllato le fonti, nel formato `AAAA-MM-GG`.
-- `approfondimenti` sono almeno 2 link per andare oltre la scheda: `tipo` (`canale`, `video`, `podcast`, `sito`), `titolo`, `descrizione` (al massimo 140 caratteri), `url` e, se serve, `nota`. Solo link, mai contenuti incorporati nella pagina. Contenuti gratuiti da guardare e adatti a ragazzi; se l'autore vende corsi o usa link di affiliazione, lo scriviamo nella `nota`.
+- `approfondimenti` sono i link per andare oltre la scheda: `tipo` (`canale`, `video`, `podcast`, `sito`), `titolo`, `descrizione` (al massimo 140 caratteri), `url` e, se serve, `nota`. Solo link, mai contenuti incorporati nella pagina. Entrano solo se sono rilevanti per chi sceglie quel lavoro **e** sono di uno di questi tipi:
+  - creator noti: almeno 100 mila iscritti, oppure persone riconosciute a livello nazionale nel loro campo;
+  - enti ufficiali: ministeri, autorità, Ordini e federazioni, università, scuole di riferimento. Di regola si mette il sito; il canale YouTube solo se è quello principale dell'ente e ha un pubblico ampio;
+  - testate e siti di riferimento del settore.
+  Niente video caricati da canali piccoli, anche quando parlano di persone note. Se non c'è niente di questo livello, la lista resta vuota: meglio nessun link che un canale sconosciuto. Se l'autore vende corsi o usa link di affiliazione, lo scriviamo nella `nota`.
 - `grazieA` è facoltativo: i nomi o nickname di chi ha proposto modifiche approvate e ha chiesto di comparire (vedi `docs/PROPOSTE.md`).
 
 ## Regole per scrivere

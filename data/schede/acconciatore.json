@@ -165,19 +165,5 @@
       "url": "https://www.regione.toscana.it/-/acconciatore"
     }
   ],
-  "approfondimenti": [
-    {
-      "tipo": "canale",
-      "titolo": "Taglio Capelli Facile",
-      "descrizione": "Tutorial professionali per parrucchieri e consigli per chi vuole intraprendere questa strada.",
-      "url": "https://www.youtube.com/c/FiorenzoDeNola",
-      "nota": "Alcuni video sono estratti di corsi a pagamento."
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Barber First",
-      "descrizione": "Tecniche di taglio e strumenti per la barberia.",
-      "url": "https://www.youtube.com/channel/UCgffJhi1AcSqz8EDeJlJoEw"
-    }
-  ]
+  "approfondimenti": []
 }

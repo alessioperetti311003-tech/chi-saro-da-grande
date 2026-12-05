@@ -151,15 +151,9 @@
   "approfondimenti": [
     {
       "tipo": "canale",
-      "titolo": "Datapizza",
-      "descrizione": "Una community italiana su dati, machine learning e intelligenza artificiale.",
-      "url": "https://www.youtube.com/@datapizza"
-    },
-    {
-      "tipo": "podcast",
-      "titolo": "Algoritmi, il podcast di Datapizza",
-      "descrizione": "Notizie e discussioni su tecnologia, dati e AI.",
-      "url": "https://www.youtube.com/playlist?list=PL7x1PPPyq2gnjQebV-tVhELmSQarVw6PU"
+      "titolo": "Salvatore Sanfilippo",
+      "descrizione": "Il creatore di Redis spiega intelligenza artificiale e modelli linguistici, anche nel dettaglio tecnico.",
+      "url": "https://www.youtube.com/@antirez"
     }
   ]
 }

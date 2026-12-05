@@ -36,9 +36,7 @@
   {
     "slug": "infermiere",
     "nome": "Infermiere",
-    "altriNomi": [
-      "infermiera"
-    ],
+    "altriNomi": [],
     "settore": "salute-benessere",
     "codice": "SIC",
     "formazione": "laurea",
@@ -96,9 +94,7 @@
   {
     "slug": "psicologo",
     "nome": "Psicologo",
-    "altriNomi": [
-      "psicologa"
-    ],
+    "altriNomi": [],
     "settore": "salute-benessere",
     "codice": "SIA",
     "formazione": "laurea-magistrale",
@@ -119,10 +115,8 @@
   },
   {
     "slug": "ostetrico",
-    "nome": "Ostetrica",
-    "altriNomi": [
-      "ostetrico"
-    ],
+    "nome": "Ostetrico",
+    "altriNomi": [],
     "settore": "salute-benessere",
     "codice": "SIR",
     "formazione": "laurea",
@@ -301,7 +295,6 @@
     "nome": "Acconciatore",
     "altriNomi": [
       "parrucchiere",
-      "parrucchiera",
       "barbiere",
       "hair stylist"
     ],
@@ -320,7 +313,6 @@
     "slug": "biologo",
     "nome": "Biologo",
     "altriNomi": [
-      "biologa",
       "biologo marino",
       "genetista",
       "microbiologo"
@@ -438,7 +430,6 @@
     "slug": "ricercatore-universitario",
     "nome": "Ricercatore universitario",
     "altriNomi": [
-      "ricercatrice",
       "docente universitario"
     ],
     "settore": "scienza-ricerca",
@@ -1246,7 +1237,6 @@
     "slug": "sarto",
     "nome": "Sarto",
     "altriNomi": [
-      "sarta",
       "modellista"
     ],
     "settore": "mestieri-impianti",
@@ -1650,8 +1640,7 @@
     "slug": "addetto-sala",
     "nome": "Addetto di sala",
     "altriNomi": [
-      "cameriere",
-      "cameriera"
+      "cameriere"
     ],
     "settore": "ristorazione-turismo",
     "codice": "SER",
@@ -1738,7 +1727,6 @@
     "slug": "animatore-turistico",
     "nome": "Animatore turistico",
     "altriNomi": [
-      "animatrice",
       "animatore di villaggio"
     ],
     "settore": "ristorazione-turismo",
@@ -2344,7 +2332,6 @@
     "slug": "traduttore",
     "nome": "Traduttore e interprete",
     "altriNomi": [
-      "traduttrice",
       "interprete"
     ],
     "settore": "marketing-comunicazione",
@@ -2410,9 +2397,7 @@
   {
     "slug": "illustratore",
     "nome": "Illustratore",
-    "altriNomi": [
-      "illustratrice"
-    ],
+    "altriNomi": [],
     "settore": "arte-design-spettacolo",
     "codice": "ARI",
     "formazione": "afam",
@@ -2474,9 +2459,7 @@
   {
     "slug": "attore",
     "nome": "Attore",
-    "altriNomi": [
-      "attrice"
-    ],
+    "altriNomi": [],
     "settore": "arte-design-spettacolo",
     "codice": "AES",
     "formazione": "afam",
@@ -2533,8 +2516,7 @@
     "slug": "scrittore",
     "nome": "Scrittore",
     "altriNomi": [
-      "autore",
-      "autrice"
+      "autore"
     ],
     "settore": "arte-design-spettacolo",
     "codice": "AIS",
@@ -2581,8 +2563,7 @@
     "slug": "ballerino",
     "nome": "Ballerino",
     "altriNomi": [
-      "danzatore",
-      "danzatrice"
+      "danzatore"
     ],
     "settore": "arte-design-spettacolo",
     "codice": "ARS",
@@ -2641,8 +2622,7 @@
     "slug": "make-up-artist",
     "nome": "Make-up artist",
     "altriNomi": [
-      "truccatore",
-      "truccatrice"
+      "truccatore"
     ],
     "settore": "arte-design-spettacolo",
     "codice": "ASE",
@@ -2816,9 +2796,7 @@
   {
     "slug": "avvocato",
     "nome": "Avvocato",
-    "altriNomi": [
-      "avvocata"
-    ],
+    "altriNomi": [],
     "settore": "diritto-istituzioni",
     "codice": "EIS",
     "formazione": "laurea-magistrale",
@@ -2913,9 +2891,7 @@
   {
     "slug": "criminologo",
     "nome": "Criminologo",
-    "altriNomi": [
-      "criminologa"
-    ],
+    "altriNomi": [],
     "settore": "diritto-istituzioni",
     "codice": "ISE",
     "formazione": "laurea-magistrale",
@@ -2960,7 +2936,6 @@
     "nome": "Insegnante",
     "altriNomi": [
       "professore",
-      "professoressa",
       "docente"
     ],
     "settore": "educazione-sociale",
@@ -2984,7 +2959,6 @@
     "slug": "maestro-primaria",
     "nome": "Maestro di scuola primaria",
     "altriNomi": [
-      "maestra",
       "insegnante elementare"
     ],
     "settore": "educazione-sociale",
@@ -3001,7 +2975,7 @@
     "slug": "educatore-infanzia",
     "nome": "Educatore dell'infanzia",
     "altriNomi": [
-      "educatrice di asilo nido"
+      "educatore di asilo nido"
     ],
     "settore": "educazione-sociale",
     "codice": "SAR",
@@ -3163,8 +3137,7 @@
     "slug": "poliziotto",
     "nome": "Poliziotto",
     "altriNomi": [
-      "agente di Polizia di Stato",
-      "poliziotta"
+      "agente di Polizia di Stato"
     ],
     "settore": "sicurezza-difesa",
     "codice": "RES",
@@ -3337,7 +3310,6 @@
     "slug": "assistente-volo",
     "nome": "Assistente di volo",
     "altriNomi": [
-      "hostess",
       "steward"
     ],
     "settore": "trasporti-logistica",
@@ -3698,7 +3670,6 @@
     "altriNomi": [
       "sportivo professionista",
       "calciatore",
-      "calciatrice",
       "pallavolista",
       "tennista",
       "nuotatore",

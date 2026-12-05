@@ -160,24 +160,5 @@
       "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
     }
   ],
-  "approfondimenti": [
-    {
-      "tipo": "canale",
-      "titolo": "Il Professionista Elettrico",
-      "descrizione": "Le norme del settore elettrico spiegate in modo semplice da un progettista con esperienza di cantiere.",
-      "url": "https://www.youtube.com/@ilprofessionistaelettrico"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Mirco L'Elettricista",
-      "descrizione": "Un artigiano mostra come esegue cablaggi e lavori, con la teoria che serve per capirli.",
-      "url": "https://www.youtube.com/@mircolelettricista"
-    },
-    {
-      "tipo": "podcast",
-      "titolo": "Elettricista felice",
-      "descrizione": "Podcast gratuito in cui esperti del settore rispondono alle domande degli elettricisti.",
-      "url": "https://www.youtube.com/channel/UCq489m7XQO3ycYOZq2FayBQ"
-    }
-  ]
+  "approfondimenti": []
 }

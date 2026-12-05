@@ -24,7 +24,7 @@ Il token non va mai scritto nel codice, nei messaggi o nei file del progetto.
 ## Criteri per approvare
 
 - Requisiti, date, numeri: solo con una fonte ufficiale (ministeri, Gazzetta Ufficiale, università, Ordini, Regioni, Camere di commercio).
-- Link: gratuiti da guardare, adatti a ragazzi, in italiano quando possibile. Se l'autore vende corsi o usa link di affiliazione, si scrive in `nota`.
+- Link: rilevanti e noti o ufficiali (creator con almeno 100 mila iscritti o riconosciuti a livello nazionale, enti, testate di riferimento), gratuiti da guardare, adatti a ragazzi. Se l'autore vende corsi o usa link di affiliazione, si scrive in `nota`.
 - Testi: riscritti nello stile del sito (tu ai ragazzi, frasi brevi, niente superlativi, niente parole vietate).
 - Niente dati personali nelle schede.
 

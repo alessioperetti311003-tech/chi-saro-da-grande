@@ -167,14 +167,8 @@
     {
       "tipo": "canale",
       "titolo": "Rick DuFer",
-      "descrizione": "Filosofia, attualità e pensiero critico.",
+      "descrizione": "Filosofia, attualità e pensiero critico; è anche l'autore del podcast Daily Cogito.",
       "url": "https://www.youtube.com/@rickdufer"
-    },
-    {
-      "tipo": "podcast",
-      "titolo": "Daily Cogito",
-      "descrizione": "Il podcast di Rick DuFer: ogni giorno una domanda affrontata con la filosofia.",
-      "url": "https://www.youtube.com/playlist?list=PLR20n1J9sWVpWNimnyTSDtcQp_VayCnRV"
     }
   ]
 }

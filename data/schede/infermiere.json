@@ -173,22 +173,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "video",
-      "titolo": "L'infermiere in ambulanza",
-      "descrizione": "Un infermiere racconta dieci anni di lavoro nell'emergenza fuori dall'ospedale.",
-      "url": "https://www.youtube.com/watch?v=L7yVtEmxwJk"
-    },
-    {
-      "tipo": "video",
-      "titolo": "L'assistenza domiciliare",
-      "descrizione": "Come si lavora da infermiere nelle case delle persone.",
-      "url": "https://www.youtube.com/watch?v=Bfq3TG-KMvc"
-    },
-    {
-      "tipo": "video",
-      "titolo": "La libera professione infermieristica",
-      "descrizione": "Cosa vuol dire lavorare da infermiere in proprio.",
-      "url": "https://www.youtube.com/watch?v=wnw96Y6u3Sw"
+      "tipo": "sito",
+      "titolo": "Nurse24",
+      "descrizione": "Testata online dedicata al mondo infermieristico: notizie, concorsi, professione.",
+      "url": "https://www.nurse24.it"
     }
   ]
 }

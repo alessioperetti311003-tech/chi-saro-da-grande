@@ -165,15 +165,9 @@
   "approfondimenti": [
     {
       "tipo": "canale",
-      "titolo": "Psicologia nell'Angolo",
-      "descrizione": "Uno psicologo clinico approfondisce temi clinici e relazionali con un approccio rigoroso.",
-      "url": "https://www.youtube.com/@Psicoloangolo"
-    },
-    {
-      "tipo": "canale",
-      "titolo": "Psicologa Elisa Filippi",
-      "descrizione": "Video di ripasso sui temi della psicologia generale, pensati anche per chi la studia.",
-      "url": "https://www.youtube.com/channel/UCJRVzKpBF3wNBXxw39TF_Mw"
+      "titolo": "Luca Mazzucchelli",
+      "descrizione": "Psicologo e psicoterapeuta, porta strumenti e riflessioni di psicologia nella vita di tutti i giorni.",
+      "url": "https://www.youtube.com/channel/UCTQLIHHx6tXZYRBwilRzCnw"
     }
   ]
 }

@@ -156,7 +156,7 @@ export function ModuloProposta({ carriere, schedaIniziale, tipoIniziale }: { car
           {tipo !== "link" && <span className="font-semibold text-ink-muted">(facoltativo)</span>}
         </label>
         <input id="link" type="url" inputMode="url" className={campo} value={link} maxLength={LIMITI.linkMax} onChange={(e) => setLink(e.target.value)} placeholder="https://" />
-        {tipo === "link" && <p className={aiuto}>Pubblichiamo contenuti gratuiti da guardare e adatti a ragazzi. Se l'autore vende corsi, lo scriviamo accanto al link.</p>}
+        {tipo === "link" && <p className={aiuto}>Pubblichiamo solo canali e siti noti o ufficiali, gratuiti da guardare e adatti a ragazzi. Se l'autore vende corsi, lo scriviamo accanto al link.</p>}
       </div>
 
       <div>
@@ -171,7 +171,7 @@ export function ModuloProposta({ carriere, schedaIniziale, tipoIniziale }: { car
 
       <div>
         <label htmlFor="nome" className={etichetta}>Nome da mostrare tra chi ha contribuito <span className="font-semibold text-ink-muted">(facoltativo)</span></label>
-        <input id="nome" className={campo} value={nome} maxLength={LIMITI.nomeMax} onChange={(e) => setNome(e.target.value)} placeholder="Per esempio: Giulia, infermiera" autoComplete="off" />
+        <input id="nome" className={campo} value={nome} maxLength={LIMITI.nomeMax} onChange={(e) => setNome(e.target.value)} placeholder="Un nome o un nickname" autoComplete="off" />
         <p className={aiuto}>Puoi usare solo il nome o un nickname. Se lo lasci vuoto, il contributo resta anonimo.</p>
       </div>
 

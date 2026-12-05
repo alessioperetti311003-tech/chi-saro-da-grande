@@ -164,16 +164,10 @@
   ],
   "approfondimenti": [
     {
-      "tipo": "canale",
-      "titolo": "Architetti Emergenti",
-      "descrizione": "Progetti e cultura architettonica raccontati da e per giovani studenti e professionisti.",
-      "url": "https://www.youtube.com/@simonevartolo891"
-    },
-    {
-      "tipo": "podcast",
-      "titolo": "Architettura e un po' d'arte",
-      "descrizione": "Un giovane architetto parla di sostenibilità, urbanistica, tecnologia e grandi progettisti.",
-      "url": "https://www.youtube.com/channel/UCFjDdRE5Dn7U8mrnHCyOHLA"
+      "tipo": "sito",
+      "titolo": "Domus",
+      "descrizione": "La storica rivista italiana di architettura, design e arte, con progetti e studi da tutto il mondo.",
+      "url": "https://www.domusweb.it"
     }
   ]
 }
