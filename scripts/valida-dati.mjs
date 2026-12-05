@@ -100,6 +100,49 @@ for (const slug of fileSchede) {
   controllaTesto(dove, s);
 }
 
+// Percorso di orientamento: domande e abbinamenti con le carriere.
+{
+  const dove = "percorso/domande.json";
+  const d = JSON.parse(readFileSync(join(DATI, "percorso", "domande.json"), "utf8"));
+  const AREE_OK = ["realistica", "investigativa", "artistica", "sociale", "intraprendente", "convenzionale"];
+  const ids = new Set();
+  for (const q of d.interessi) {
+    if (ids.has(q.id)) errore(dove, `domanda ${q.id} ripetuta`);
+    ids.add(q.id);
+    if (!AREE_OK.includes(q.area)) errore(dove, `domanda ${q.id}: area sconosciuta ${q.area}`);
+  }
+  for (const a of AREE_OK) {
+    const n = d.interessi.filter((q) => q.area === a).length;
+    if (n !== 8) errore(dove, `l'area ${a} ha ${n} domande invece di 8`);
+  }
+  if (d.scalaInteressi.length !== 5) errore(dove, "la scala degli interessi deve avere 5 risposte");
+  const valori = new Set(d.valori.map((v) => v.slug));
+  const volte = {};
+  const viste = new Set();
+  for (const [x, y] of d.coppie) {
+    if (!valori.has(x) || !valori.has(y) || x === y) errore(dove, `coppia non valida: ${x} / ${y}`);
+    const chiave = [x, y].sort().join("|");
+    if (viste.has(chiave)) errore(dove, `coppia ripetuta: ${x} / ${y}`);
+    viste.add(chiave);
+    volte[x] = (volte[x] ?? 0) + 1;
+    volte[y] = (volte[y] ?? 0) + 1;
+  }
+  for (const v of valori) if (volte[v] !== 4) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 4`);
+  const materie = new Set(d.materie.map((m) => m.slug));
+  if (d.situazioni.map((s) => s.fase).join(",") !== FASI.join(",")) errore(dove, `le situazioni devono essere ${FASI.join(", ")}`);
+  controllaTesto(dove, d);
+
+  const doveA = "percorso/abbinamenti.json";
+  const ab = JSON.parse(readFileSync(join(DATI, "percorso", "abbinamenti.json"), "utf8")).carriere;
+  for (const c of carriere) {
+    const x = ab[c.slug];
+    if (!x) { errore(doveA, `manca la carriera ${c.slug}`); continue; }
+    if (!x.valori?.length || x.valori.length > 3 || x.valori.some((v) => !valori.has(v))) errore(doveA, `${c.slug}: da 1 a 3 valori tra quelli delle domande`);
+    if (!x.materie?.length || x.materie.length > 4 || x.materie.some((m) => !materie.has(m))) errore(doveA, `${c.slug}: da 1 a 4 materie tra quelle delle domande`);
+  }
+  for (const slug of Object.keys(ab)) if (!carriere.some((c) => c.slug === slug)) errore(doveA, `${slug} non è nel catalogo`);
+}
+
 if (errori.length) {
   console.error(`\nCatalogo carriere: ${errori.length} errori\n`);
   for (const e of errori) console.error(" - " + e);

@@ -1,0 +1,2483 @@
+{
+ "nota": "Valori e materie collegati a ogni carriera, usati dal percorso. Provvisori fino alla taratura.",
+ "carriere": {
+  "medico": {
+   "valori": [
+    "aiutare",
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "scienze",
+    "chimica",
+    "fisica"
+   ]
+  },
+  "infermiere": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "varieta"
+   ],
+   "materie": [
+    "scienze",
+    "scienze-umane"
+   ]
+  },
+  "odontoiatra": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica",
+    "laboratori"
+   ]
+  },
+  "farmacista": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "chimica",
+    "scienze"
+   ]
+  },
+  "fisioterapista": {
+   "valori": [
+    "aiutare",
+    "autonomia",
+    "varieta"
+   ],
+   "materie": [
+    "scienze",
+    "sport"
+   ]
+  },
+  "psicologo": {
+   "valori": [
+    "aiutare",
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze-umane",
+    "scienze"
+   ]
+  },
+  "ostetrico": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "scienze-umane"
+   ]
+  },
+  "tecnico-radiologia": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "scienze",
+    "informatica"
+   ]
+  },
+  "logopedista": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano",
+    "scienze"
+   ]
+  },
+  "dietista": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "nutrizionista": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "igienista-dentale": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori"
+   ]
+  },
+  "tecnico-laboratorio-biomedico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica",
+    "laboratori"
+   ]
+  },
+  "psicoterapeuta": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "scienze"
+   ]
+  },
+  "operatore-socio-sanitario": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "laboratori"
+   ]
+  },
+  "ottico": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "fisica",
+    "laboratori"
+   ]
+  },
+  "estetista": {
+   "valori": [
+    "aiutare",
+    "creativita",
+    "autonomia"
+   ],
+   "materie": [
+    "laboratori",
+    "scienze",
+    "arte"
+   ]
+  },
+  "osteopata": {
+   "valori": [
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze",
+    "sport"
+   ]
+  },
+  "acconciatore": {
+   "valori": [
+    "creativita",
+    "autonomia",
+    "aiutare"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "biologo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "chimico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "matematica"
+   ]
+  },
+  "fisico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "matematica"
+   ]
+  },
+  "geologo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica",
+    "fisica"
+   ]
+  },
+  "matematico": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "informatica"
+   ]
+  },
+  "statistico": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "informatica"
+   ]
+  },
+  "astrofisico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "matematica"
+   ]
+  },
+  "biotecnologo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "ricercatore-universitario": {
+   "valori": [
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "matematica",
+    "scienze",
+    "scienze-umane"
+   ]
+  },
+  "divulgatore-scientifico": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze",
+    "italiano",
+    "fisica"
+   ]
+  },
+  "bioinformatico": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "scienze",
+    "matematica"
+   ]
+  },
+  "astronauta": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "fisica",
+    "matematica",
+    "sport"
+   ]
+  },
+  "meteorologo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "matematica",
+    "scienze"
+   ]
+  },
+  "sviluppatore-web": {
+   "valori": [
+    "imparare",
+    "creativita",
+    "autonomia"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "sviluppatore-software": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "sviluppatore-app": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "data-analyst": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "informatica"
+   ]
+  },
+  "data-scientist": {
+   "valori": [
+    "imparare",
+    "guadagno"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "ingegnere-machine-learning": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "consulente-ai": {
+   "valori": [
+    "imparare",
+    "guadagno",
+    "autonomia"
+   ],
+   "materie": [
+    "informatica",
+    "diritto-economia"
+   ]
+  },
+  "esperto-cybersecurity": {
+   "valori": [
+    "imparare",
+    "guadagno",
+    "varieta"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "cloud-engineer": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "ux-ui-designer": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "informatica",
+    "scienze-umane"
+   ]
+  },
+  "game-developer": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "informatica",
+    "matematica",
+    "arte"
+   ]
+  },
+  "tecnico-informatico": {
+   "valori": [
+    "varieta",
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "laboratori"
+   ]
+  },
+  "specialista-automazione": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "ingegnere-informatico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "product-manager": {
+   "valori": [
+    "imparare",
+    "guadagno"
+   ],
+   "materie": [
+    "informatica",
+    "diritto-economia"
+   ]
+  },
+  "tecnico-reti": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "informatica",
+    "laboratori"
+   ]
+  },
+  "ingegnere-meccanico": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica"
+   ]
+  },
+  "ingegnere-civile": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica"
+   ]
+  },
+  "ingegnere-gestionale": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "diritto-economia"
+   ]
+  },
+  "ingegnere-biomedico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica",
+    "scienze"
+   ]
+  },
+  "ingegnere-aerospaziale": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica"
+   ]
+  },
+  "ingegnere-elettronico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica",
+    "informatica"
+   ]
+  },
+  "ingegnere-robotico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica",
+    "informatica"
+   ]
+  },
+  "tecnico-automazione": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "informatica",
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "operatore-cnc": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "matematica"
+   ]
+  },
+  "saldatore": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori"
+   ]
+  },
+  "disegnatore-cad": {
+   "valori": [
+    "varieta",
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "arte",
+    "informatica",
+    "matematica"
+   ]
+  },
+  "tecnico-manutenzione": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "controllo-qualita": {
+   "valori": [
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "laboratori"
+   ]
+  },
+  "ingegnere-navale": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica"
+   ]
+  },
+  "tecnico-manifattura-additiva": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "informatica",
+    "laboratori",
+    "arte"
+   ]
+  },
+  "elettricista": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "idraulico": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "meccanico": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "carrozziere": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "gommista": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori"
+   ]
+  },
+  "falegname": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "muratore": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori"
+   ]
+  },
+  "piastrellista": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "pittore-edile": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "fabbro": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori"
+   ]
+  },
+  "frigorista": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "imparare"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "tecnico-domotica": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "laboratori",
+    "informatica",
+    "fisica"
+   ]
+  },
+  "riparatore-elettronica": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "imparare"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica",
+    "informatica"
+   ]
+  },
+  "sarto": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "orafo": {
+   "valori": [
+    "creativita",
+    "autonomia"
+   ],
+   "materie": [
+    "laboratori",
+    "arte"
+   ]
+  },
+  "energy-manager": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "installatore-fotovoltaico": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica"
+   ]
+  },
+  "tecnico-ambientale": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "ingegnere-ambientale": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "fisica"
+   ]
+  },
+  "esperto-sostenibilita": {
+   "valori": [
+    "guadagno",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "diritto-economia"
+   ]
+  },
+  "naturalista": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "storia-geografia"
+   ]
+  },
+  "tecnico-economia-circolare": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "tecnico-mobilita-elettrica": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "laboratori",
+    "fisica",
+    "informatica"
+   ]
+  },
+  "veterinario": {
+   "valori": [
+    "aiutare",
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "agronomo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ]
+  },
+  "imprenditore-agricolo": {
+   "valori": [
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori",
+    "diritto-economia"
+   ]
+  },
+  "allevatore": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori"
+   ]
+  },
+  "enologo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "scienze"
+   ]
+  },
+  "tecnologo-alimentare": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "scienze"
+   ]
+  },
+  "educatore-cinofilo": {
+   "valori": [
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze",
+    "scienze-umane"
+   ]
+  },
+  "toelettatore": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "scienze"
+   ]
+  },
+  "giardiniere": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori"
+   ]
+  },
+  "tecnico-agricoltura-precisione": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "informatica",
+    "scienze",
+    "laboratori"
+   ]
+  },
+  "apicoltore": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori"
+   ]
+  },
+  "cuoco": {
+   "valori": [
+    "creativita",
+    "varieta"
+   ],
+   "materie": [
+    "laboratori",
+    "lingue"
+   ]
+  },
+  "pasticcere": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "chimica"
+   ]
+  },
+  "pizzaiolo": {
+   "valori": [
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "laboratori"
+   ]
+  },
+  "barista": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "laboratori",
+    "lingue"
+   ]
+  },
+  "addetto-sala": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "laboratori"
+   ]
+  },
+  "sommelier": {
+   "valori": [
+    "creativita"
+   ],
+   "materie": [
+    "lingue",
+    "scienze"
+   ]
+  },
+  "receptionist": {
+   "valori": [
+    "stabilita",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "informatica"
+   ]
+  },
+  "hotel-manager": {
+   "valori": [
+    "guadagno",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia"
+   ]
+  },
+  "guida-turistica": {
+   "valori": [
+    "varieta",
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "lingue",
+    "storia-geografia",
+    "arte"
+   ]
+  },
+  "event-planner": {
+   "valori": [
+    "guadagno",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia"
+   ]
+  },
+  "animatore-turistico": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "sport",
+    "musica"
+   ]
+  },
+  "travel-designer": {
+   "valori": [
+    "guadagno",
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "lingue",
+    "storia-geografia"
+   ]
+  },
+  "consulente-finanziario": {
+   "valori": [
+    "guadagno",
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "commercialista": {
+   "valori": [
+    "stabilita",
+    "autonomia",
+    "guadagno"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "consulente-lavoro": {
+   "valori": [
+    "stabilita",
+    "autonomia"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "revisore-legale": {
+   "valori": [
+    "stabilita",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "analista-finanziario": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "diritto-economia"
+   ]
+  },
+  "impiegato-amministrativo": {
+   "valori": [
+    "stabilita",
+    "equilibrio"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica",
+    "informatica"
+   ]
+  },
+  "bancario": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "attuario": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "diritto-economia"
+   ]
+  },
+  "agente-assicurativo": {
+   "valori": [
+    "guadagno",
+    "autonomia",
+    "aiutare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "esperto-fintech": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "informatica",
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "risk-manager": {
+   "valori": [
+    "stabilita",
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "diritto-economia"
+   ]
+  },
+  "educatore-finanziario": {
+   "valori": [
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica",
+    "scienze-umane"
+   ]
+  },
+  "imprenditore": {
+   "valori": [
+    "autonomia",
+    "guadagno"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "founder-startup": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "informatica",
+    "italiano"
+   ]
+  },
+  "manager": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "lingue"
+   ]
+  },
+  "project-manager": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "informatica"
+   ]
+  },
+  "risorse-umane": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "imparare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "recruiter": {
+   "valori": [
+    "guadagno",
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "formatore-aziendale": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "consulente-aziendale": {
+   "valori": [
+    "guadagno",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "business-analyst": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "informatica",
+    "diritto-economia"
+   ]
+  },
+  "commerciale": {
+   "valori": [
+    "guadagno",
+    "autonomia",
+    "varieta"
+   ],
+   "materie": [
+    "diritto-economia",
+    "lingue",
+    "italiano"
+   ]
+  },
+  "buyer": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "lingue"
+   ]
+  },
+  "venture-capital-analyst": {
+   "valori": [
+    "guadagno",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "social-media-manager": {
+   "valori": [
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "informatica",
+    "arte"
+   ]
+  },
+  "content-creator": {
+   "valori": [
+    "creativita",
+    "autonomia",
+    "varieta"
+   ],
+   "materie": [
+    "italiano",
+    "arte",
+    "informatica"
+   ]
+  },
+  "digital-marketing": {
+   "valori": [
+    "guadagno",
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "diritto-economia"
+   ]
+  },
+  "seo-specialist": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "italiano",
+    "matematica"
+   ]
+  },
+  "copywriter": {
+   "valori": [
+    "creativita",
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "italiano",
+    "lingue"
+   ]
+  },
+  "ufficio-stampa": {
+   "valori": [
+    "guadagno",
+    "aiutare"
+   ],
+   "materie": [
+    "italiano",
+    "lingue"
+   ]
+  },
+  "giornalista": {
+   "valori": [
+    "varieta",
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "storia-geografia",
+    "lingue"
+   ]
+  },
+  "marketing-manager": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "community-manager": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "scienze-umane"
+   ]
+  },
+  "growth-marketer": {
+   "valori": [
+    "imparare",
+    "guadagno"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "podcaster": {
+   "valori": [
+    "creativita",
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "italiano",
+    "musica"
+   ]
+  },
+  "ecommerce-manager": {
+   "valori": [
+    "guadagno",
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "diritto-economia"
+   ]
+  },
+  "traduttore": {
+   "valori": [
+    "creativita",
+    "autonomia",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "italiano"
+   ]
+  },
+  "designer": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "matematica",
+    "laboratori"
+   ]
+  },
+  "graphic-designer": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "informatica"
+   ]
+  },
+  "fashion-designer": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "laboratori"
+   ]
+  },
+  "illustratore": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte"
+   ]
+  },
+  "fotografo": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "informatica"
+   ]
+  },
+  "videomaker": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "informatica"
+   ]
+  },
+  "motion-designer": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "informatica"
+   ]
+  },
+  "attore": {
+   "valori": [
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "musica"
+   ]
+  },
+  "musicista": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "aiutare"
+   ],
+   "materie": [
+    "musica"
+   ]
+  },
+  "regista": {
+   "valori": [
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "arte"
+   ]
+  },
+  "sceneggiatore": {
+   "valori": [
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "storia-geografia"
+   ]
+  },
+  "scrittore": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "storia-geografia"
+   ]
+  },
+  "fumettista": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "italiano"
+   ]
+  },
+  "tecnico-audio": {
+   "valori": [
+    "varieta",
+    "creativita"
+   ],
+   "materie": [
+    "musica",
+    "fisica",
+    "informatica"
+   ]
+  },
+  "ballerino": {
+   "valori": [
+    "creativita"
+   ],
+   "materie": [
+    "sport",
+    "musica"
+   ]
+  },
+  "producer-musicale": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "musica",
+    "informatica"
+   ]
+  },
+  "game-designer": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "informatica",
+    "italiano"
+   ]
+  },
+  "restauratore": {
+   "valori": [
+    "varieta",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "chimica",
+    "storia-geografia"
+   ]
+  },
+  "make-up-artist": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "aiutare"
+   ],
+   "materie": [
+    "arte",
+    "laboratori"
+   ]
+  },
+  "tatuatore": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte"
+   ]
+  },
+  "architetto": {
+   "valori": [
+    "creativita",
+    "autonomia"
+   ],
+   "materie": [
+    "arte",
+    "matematica",
+    "fisica"
+   ]
+  },
+  "geometra": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "diritto-economia",
+    "laboratori"
+   ]
+  },
+  "urbanista": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "storia-geografia",
+    "scienze-umane",
+    "arte"
+   ]
+  },
+  "interior-designer": {
+   "valori": [
+    "creativita",
+    "autonomia"
+   ],
+   "materie": [
+    "arte",
+    "matematica"
+   ]
+  },
+  "paesaggista": {
+   "valori": [
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "scienze"
+   ]
+  },
+  "bim-specialist": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "informatica",
+    "matematica"
+   ]
+  },
+  "agente-immobiliare": {
+   "valori": [
+    "guadagno",
+    "autonomia",
+    "varieta"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "topografo-droni": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "matematica",
+    "informatica",
+    "storia-geografia"
+   ]
+  },
+  "capo-cantiere": {
+   "valori": [
+    "varieta"
+   ],
+   "materie": [
+    "laboratori",
+    "matematica"
+   ]
+  },
+  "avvocato": {
+   "valori": [
+    "autonomia",
+    "guadagno",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "storia-geografia"
+   ]
+  },
+  "magistrato": {
+   "valori": [
+    "stabilita",
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "storia-geografia"
+   ]
+  },
+  "notaio": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ]
+  },
+  "funzionario-pubblico": {
+   "valori": [
+    "stabilita",
+    "equilibrio"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "storia-geografia"
+   ]
+  },
+  "diplomatico": {
+   "valori": [
+    "guadagno",
+    "stabilita",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "storia-geografia",
+    "diritto-economia"
+   ]
+  },
+  "giurista-impresa": {
+   "valori": [
+    "guadagno",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "lingue"
+   ]
+  },
+  "criminologo": {
+   "valori": [
+    "imparare",
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "diritto-economia"
+   ]
+  },
+  "consulente-privacy": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "informatica"
+   ]
+  },
+  "funzionario-ue": {
+   "valori": [
+    "guadagno",
+    "stabilita",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia",
+    "storia-geografia"
+   ]
+  },
+  "insegnante": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "scienze-umane",
+    "storia-geografia"
+   ]
+  },
+  "maestro-primaria": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano",
+    "arte"
+   ]
+  },
+  "educatore-infanzia": {
+   "valori": [
+    "aiutare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "arte",
+    "musica"
+   ]
+  },
+  "educatore-professionale": {
+   "valori": [
+    "aiutare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "assistente-sociale": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "diritto-economia"
+   ]
+  },
+  "pedagogista": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "orientatore": {
+   "valori": [
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "docente-sostegno": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "mediatore-culturale": {
+   "valori": [
+    "aiutare",
+    "creativita"
+   ],
+   "materie": [
+    "lingue",
+    "scienze-umane"
+   ]
+  },
+  "animatore-socioeducativo": {
+   "valori": [
+    "aiutare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "sport",
+    "arte"
+   ]
+  },
+  "tutor-apprendimento": {
+   "valori": [
+    "aiutare",
+    "autonomia",
+    "imparare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano",
+    "matematica"
+   ]
+  },
+  "instructional-designer": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "informatica"
+   ]
+  },
+  "operatore-terzo-settore": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "diritto-economia"
+   ]
+  },
+  "poliziotto": {
+   "valori": [
+    "stabilita",
+    "aiutare",
+    "varieta"
+   ],
+   "materie": [
+    "sport",
+    "diritto-economia"
+   ]
+  },
+  "carabiniere": {
+   "valori": [
+    "stabilita",
+    "aiutare",
+    "varieta"
+   ],
+   "materie": [
+    "sport",
+    "diritto-economia"
+   ]
+  },
+  "vigile-del-fuoco": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "varieta"
+   ],
+   "materie": [
+    "sport",
+    "fisica",
+    "laboratori"
+   ]
+  },
+  "militare": {
+   "valori": [
+    "stabilita",
+    "varieta"
+   ],
+   "materie": [
+    "sport",
+    "storia-geografia"
+   ]
+  },
+  "ufficiale": {
+   "valori": [
+    "stabilita",
+    "guadagno"
+   ],
+   "materie": [
+    "sport",
+    "storia-geografia",
+    "diritto-economia"
+   ]
+  },
+  "polizia-locale": {
+   "valori": [
+    "stabilita",
+    "aiutare",
+    "equilibrio"
+   ],
+   "materie": [
+    "diritto-economia",
+    "sport"
+   ]
+  },
+  "finanziere": {
+   "valori": [
+    "stabilita",
+    "varieta"
+   ],
+   "materie": [
+    "diritto-economia",
+    "sport"
+   ]
+  },
+  "esperto-scienze-forensi": {
+   "valori": [
+    "stabilita",
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "scienze"
+   ]
+  },
+  "pilota-militare": {
+   "valori": [
+    "stabilita",
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "matematica",
+    "sport"
+   ]
+  },
+  "analista-osint": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "informatica",
+    "lingue",
+    "storia-geografia"
+   ]
+  },
+  "pilota": {
+   "valori": [
+    "varieta",
+    "guadagno"
+   ],
+   "materie": [
+    "fisica",
+    "matematica",
+    "lingue"
+   ]
+  },
+  "assistente-volo": {
+   "valori": [
+    "varieta",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "scienze-umane"
+   ]
+  },
+  "controllore-volo": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "lingue",
+    "matematica"
+   ]
+  },
+  "autotrasportatore": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "storia-geografia",
+    "laboratori"
+   ]
+  },
+  "macchinista": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "fisica",
+    "laboratori"
+   ]
+  },
+  "supply-chain-manager": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ]
+  },
+  "magazziniere": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "informatica"
+   ]
+  },
+  "ufficiale-marina-mercantile": {
+   "valori": [
+    "varieta"
+   ],
+   "materie": [
+    "fisica",
+    "lingue",
+    "storia-geografia"
+   ]
+  },
+  "tecnico-manutenzione-aeronautica": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "laboratori"
+   ]
+  },
+  "pilota-droni": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "informatica",
+    "fisica"
+   ]
+  },
+  "filosofo": {
+   "valori": [
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze-umane",
+    "storia-geografia",
+    "italiano"
+   ]
+  },
+  "eticista-ai": {
+   "valori": [
+    "imparare",
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "informatica"
+   ]
+  },
+  "archeologo": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "storia-geografia",
+    "scienze"
+   ]
+  },
+  "storico": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "storia-geografia",
+    "italiano"
+   ]
+  },
+  "bibliotecario": {
+   "valori": [
+    "stabilita",
+    "equilibrio",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "storia-geografia",
+    "informatica"
+   ]
+  },
+  "archivista": {
+   "valori": [
+    "stabilita",
+    "equilibrio"
+   ],
+   "materie": [
+    "storia-geografia",
+    "italiano"
+   ]
+  },
+  "curatore-museale": {
+   "valori": [
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "storia-geografia"
+   ]
+  },
+  "storico-arte": {
+   "valori": [
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "storia-geografia"
+   ]
+  },
+  "linguista-computazionale": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "lingue",
+    "informatica",
+    "italiano"
+   ]
+  },
+  "editor": {
+   "valori": [
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "italiano",
+    "lingue"
+   ]
+  },
+  "antropologo": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "storia-geografia"
+   ]
+  },
+  "sociologo": {
+   "valori": [
+    "imparare",
+    "aiutare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "matematica"
+   ]
+  },
+  "consulente-filosofico": {
+   "valori": [
+    "aiutare",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "italiano"
+   ]
+  },
+  "personal-trainer": {
+   "valori": [
+    "aiutare",
+    "autonomia"
+   ],
+   "materie": [
+    "sport",
+    "scienze"
+   ]
+  },
+  "chinesiologo": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "scienze"
+   ]
+  },
+  "allenatore": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "scienze-umane"
+   ]
+  },
+  "atleta": {
+   "valori": [
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "sport"
+   ]
+  },
+  "preparatore-atletico": {
+   "valori": [
+    "varieta",
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "scienze"
+   ]
+  },
+  "match-analyst": {
+   "valori": [
+    "imparare",
+    "stabilita"
+   ],
+   "materie": [
+    "sport",
+    "matematica",
+    "informatica"
+   ]
+  },
+  "manager-sportivo": {
+   "valori": [
+    "guadagno",
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "diritto-economia"
+   ]
+  },
+  "giocatore-esport": {
+   "valori": [
+    "varieta",
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "informatica",
+    "sport"
+   ]
+  },
+  "maestro-sci": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "lingue"
+   ]
+  }
+ }
+}
