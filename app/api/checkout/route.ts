@@ -1,9 +1,8 @@
-// Crea una sessione di pagamento Stripe. L'acquisto è riservato ai maggiorenni.
+// Pagamento per sbloccare il profilo completo. L'acquisto è riservato ai maggiorenni.
 import { NextResponse } from "next/server";
-import { stripe } from "@/lib/acquisti";
+import { caricaProfilo, linkProfilo, stripe } from "@/lib/profili";
+import { emailValida } from "@/lib/accesso";
 import { indirizzoSito, prezzoCentesimi, stripeAttivo } from "@/lib/servizi";
-import { DOMANDE } from "@/lib/percorso-dati";
-import type { Fascia } from "@/lib/percorso";
 
 export const runtime = "nodejs";
 const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: false, errore: messaggio }, { status: stato });
@@ -11,24 +10,19 @@ const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: fal
 export async function POST(req: Request) {
   const s = stripe();
   if (!s || !stripeAttivo()) return errore(503, "I pagamenti non sono ancora attivi.");
-  let dati: Record<string, unknown>;
-  try {
-    dati = await req.json();
-  } catch {
-    return errore(400, "Richiesta non valida.");
-  }
-  const fascia = dati.fascia as Fascia;
-  if (!(fascia in DOMANDE.fasce)) return errore(400, "Scegli dove si trova chi farà il percorso.");
+  const dati = await req.json().catch(() => null);
+  if (!dati) return errore(400, "Richiesta non valida.");
   if (dati.maggiorenne !== true) return errore(400, "L'acquisto è riservato ai maggiorenni.");
-  if (dati.condizioni !== true || dati.recesso !== true) return errore(400, "Per continuare servono le due conferme.");
-  const email = typeof dati.email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(dati.email.trim()) ? dati.email.trim() : undefined;
-  const perAltri = dati.perAltri === true;
+  if (dati.condizioni !== true || dati.recesso !== true) return errore(400, "Per continuare servono le conferme.");
+  const profilo = await caricaProfilo(String(dati.id ?? ""), String(dati.chiave ?? ""));
+  if (!profilo) return errore(404, "Profilo non trovato.");
+  if (profilo.sbloccato) return NextResponse.json({ ok: true, url: linkProfilo(indirizzoSito(req), profilo) });
   const sito = indirizzoSito(req);
-
+  const link = linkProfilo(sito, profilo);
   const sessione = await s.checkout.sessions.create({
     mode: "payment",
     locale: "it",
-    customer_email: email,
+    customer_email: emailValida(dati.email) ? dati.email.trim() : undefined,
     line_items: [
       {
         quantity: 1,
@@ -36,19 +30,17 @@ export async function POST(req: Request) {
           currency: "eur",
           unit_amount: prezzoCentesimi(),
           product_data: {
-            name: "Percorso di orientamento Chi Sarò Da Grande",
-            description: `${DOMANDE.fasce[fascia].nome}: cento domande, profilo, carriere vicine e report PDF.`,
+            name: "Profilo di orientamento completo",
+            description: "Le carriere più vicine in ordine con il perché, il primo passo da fare e il report PDF.",
           },
         },
       },
     ],
-    metadata: { fascia, perAltri: perAltri ? "1" : "0", maggiorenne: "1", rinunciaRecesso: "1" },
-    payment_intent_data: { metadata: { fascia } },
-    custom_text: {
-      submit: { message: "Acquisto riservato ai maggiorenni. Dopo il pagamento ricevi il link personale per fare il percorso." },
-    },
-    success_url: `${sito}/acquista/fatto?sessione={CHECKOUT_SESSION_ID}`,
-    cancel_url: `${sito}/acquista?annullato=1`,
+    metadata: { risultatoId: profilo.id, maggiorenne: "1", rinunciaRecesso: "1" },
+    payment_intent_data: { metadata: { risultatoId: profilo.id } },
+    custom_text: { submit: { message: "Acquisto riservato ai maggiorenni. Il profilo si sblocca subito dopo il pagamento." } },
+    success_url: `${link}&sessione={CHECKOUT_SESSION_ID}`,
+    cancel_url: `${link}&annullato=1`,
   });
   return NextResponse.json({ ok: true, url: sessione.url });
 }

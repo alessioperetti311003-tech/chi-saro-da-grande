@@ -261,11 +261,11 @@ export default async function PaginaCarriera({ params }: Props) {
           <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
             <h2 className="text-[22px] font-extrabold leading-[28px]">Questa strada fa per te?</h2>
             <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-              Il percorso di consapevolezza mette a confronto i tuoi interessi, i tuoi valori e il tuo modo di lavorare con questa e con
-              altre carriere, e costruisce la strada a partire da dove sei. Arriva nel 2027.
+              Il questionario confronta i tuoi interessi, quello che conta per te e il modo in cui vuoi lavorare con questo e con gli altri
+              lavori del catalogo. Se lo hai già in mente, puoi indicarlo: lo ritrovi tra le sfide e nel risultato.
             </p>
             <div className="mt-4">
-              <Pulsante href="/#come-funziona">Scopri come funziona</Pulsante>
+              <Pulsante href="/questionario">Inizia il questionario</Pulsante>
             </div>
           </section>
 

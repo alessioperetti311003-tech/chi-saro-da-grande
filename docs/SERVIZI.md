@@ -5,14 +5,17 @@ ci sono le variabili giuste (vedi `lib/servizi.ts`). Nessuna chiave va scritta n
 
 | Servizio | A cosa serve | Variabili | Costo per partire |
 |---|---|---|---|
-| Supabase | accesso con email, risultati salvati, acquisti, richieste di recesso | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (o `..._ANON_KEY`), `SUPABASE_SECRET_KEY` (o `SUPABASE_SERVICE_ROLE_KEY`) | piano Free |
-| Stripe | pagamento del percorso | `STRIPE_SECRET_KEY`, facoltativa `STRIPE_WEBHOOK_SECRET` | commissioni sulle vendite |
-| Resend | email con risultato, link personale, conferme | `RESEND_API_KEY`, `EMAIL_MITTENTE` | piano Free: 100 email al giorno |
-| GitHub | proposte di modifica come issue nel repository privato | `GITHUB_TOKEN`, `PROPOSTE_REPO` (già impostata) | gratis |
-| Interruttore | percorso a pagamento obbligatorio | `PAGAMENTO_ATTIVO=1` | — |
+| Supabase | accesso con email, profili salvati, pagamenti, richieste di recesso | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (o `..._ANON_KEY`), `SUPABASE_SECRET_KEY` (o `SUPABASE_SERVICE_ROLE_KEY`), `POSTGRES_URL_NON_POOLING` per la migrazione | piano Free |
+| Stripe | sblocco del profilo completo | `STRIPE_SECRET_KEY`, facoltativa `STRIPE_WEBHOOK_SECRET` | commissioni sulle vendite |
+| Email (Gmail) | link al profilo, link di accesso, conferme | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_MITTENTE` | gratis, circa 500 email al giorno |
+| Email (Resend, alternativa) | come sopra, con un dominio proprio | `RESEND_API_KEY`, `EMAIL_MITTENTE` | piano Free, dominio a pagamento |
+| GitHub | proposte di modifica come issue nel repository privato | `GITHUB_TOKEN`, `PROPOSTE_REPO` | gratis |
+| Interruttore | profilo completo a pagamento | `PAGAMENTO_ATTIVO=1`, prezzo `PREZZO_CENTESIMI` (predefinito 999) | — |
 
-Finché `PAGAMENTO_ATTIVO` non vale `1`, il percorso è gratuito in prova anche con Stripe collegato.
-Prezzo: `PREZZO_CENTESIMI` (predefinito 1900, cioè 19 €).
+Finché `PAGAMENTO_ATTIVO` non vale `1`, il profilo completo è gratuito anche con Stripe collegato. Dopo ogni cambio di variabile:
+Redeploy. Lo stato dei collegamenti si vede su `/api/stato` (nessun segreto, solo «collegato» o no).
+
+La tabella del database si crea e si aggiorna da sola a ogni build (`scripts/migra.mjs` applica `supabase/schema.sql`).
 
 ## 1. GitHub: proposte di modifica (5 minuti)
 
@@ -27,49 +30,37 @@ Prezzo: `PREZZO_CENTESIMI` (predefinito 1900, cioè 19 €).
 
 Prova: su /contribuisci invia una proposta; deve comparire come issue nel repository privato.
 
-## 2. Supabase: account e risultati (15 minuti)
+## 2. Supabase: account e profili
 
-1. Vercel → progetto → **Storage** (o Marketplace) → Supabase → Create. Regione **Frankfurt (eu-central-1)**: i dati restano in UE,
-   come scritto nell'informativa privacy. Piano Free. Collega il progetto `chi-saro-da-grande` a Production, Preview e Development.
-   Le variabili si creano da sole.
-2. Nel pannello Supabase → **SQL Editor** → incolla tutto `supabase/schema.sql` → Run.
-3. Authentication → **URL Configuration**:
-   - Site URL: `https://chi-saro-da-grande.vercel.app` (poi il dominio).
-   - Redirect URLs: `https://chi-saro-da-grande.vercel.app/**` e `https://*-alex-abc4.vercel.app/**`.
-4. Authentication → Sign In / Providers → Email: attivo, «Confirm email» attivo.
-5. Authentication → Emails → **SMTP Settings**: va collegato Resend (punto 4), perché il server di posta incluso in Supabase manda
-   pochissime email all'ora ed è solo per le prove.
-6. Facoltativo: Authentication → Emails → Templates → «Magic Link»: oggetto «Il tuo link per entrare in Chi Sarò Da Grande».
+1. Vercel → Storage → Supabase, regione Frankfurt (dati in UE). Le variabili si creano da sole.
+2. Authentication → URL Configuration: Site URL `https://chi-saro-da-grande.vercel.app`, Redirect URLs
+   `https://chi-saro-da-grande.vercel.app/**`.
+3. Non serve configurare l'SMTP di Supabase: i link di accesso li genera il sito e li manda con la sua email.
 
-## 3. Stripe: pagamenti (10 minuti, in prova)
+## 3. Stripe: pagamenti
 
-1. Vercel → Marketplace → **Stripe** → Install → **Create sandbox**. Collega il progetto: arriva `STRIPE_SECRET_KEY`.
-2. Redeploy. Su /acquista compare il modulo di pagamento; con la carta di prova `4242 4242 4242 4242` (data futura, CVC qualsiasi)
-   il pagamento va a buon fine e arriva il link personale.
-3. Facoltativo ma consigliato: Stripe → Developers → Webhooks → endpoint `https://chi-saro-da-grande.vercel.app/api/stripe/webhook`,
-   evento `checkout.session.completed`. Copia il «Signing secret» in Vercel come `STRIPE_WEBHOOK_SECRET`.
-4. Per incassare davvero: nel pannello dell'integrazione Stripe su Vercel, collega l'account Stripe vero (serve la partita IVA per
-   compilare i dati dell'attività), poi imposta `PAGAMENTO_ATTIVO=1` e fai redeploy. Prima di farlo, aggiorna in `/termini` i dati
-   del venditore.
+1. Vercel → Marketplace → Stripe: arriva `STRIPE_SECRET_KEY` (sandbox). La prova con la carta di test la fai tu.
+2. Consigliato: Stripe → Developers → Webhooks → `https://chi-saro-da-grande.vercel.app/api/stripe/webhook`, evento
+   `checkout.session.completed`; il «Signing secret» va in Vercel come `STRIPE_WEBHOOK_SECRET`.
+3. Per incassare: collega l'account Stripe vero, compila `sede` e `partitaIva` in `lib/sito.ts`, poi `PAGAMENTO_ATTIVO=1` e Redeploy.
 
-## 4. Resend: email (10 minuti, serve il dominio)
+## 4. Email gratis con Gmail
 
-1. Crea l'account su resend.com. Domains → Add domain → il dominio del sito (per esempio `chisarodagrande.it`).
-2. Aggiungi i record DNS che Resend mostra (dal pannello del dominio su Vercel: Domains → DNS Records). Attendi la verifica.
-3. API Keys → Create (permesso «Sending access»). In Vercel: `RESEND_API_KEY` (Sensitive) e
-   `EMAIL_MITTENTE` = `Chi Sarò Da Grande <ciao@chisarodagrande.it>`.
-4. Supabase → SMTP Settings: host `smtp.resend.com`, porta `465`, utente `resend`, password la stessa API key,
-   mittente `ciao@chisarodagrande.it`, nome `Chi Sarò Da Grande`.
-5. Cambia `lib/sito.ts` (`email`) con l'indirizzo del dominio, se non vuoi mostrare la tua email personale nelle pagine legali.
+1. Crea l'account Google `chisarodagrande@gmail.com` e attiva la verifica in due passaggi.
+2. Account Google → Sicurezza → Password per le app → crea «Chi Sarò Da Grande»: 16 lettere.
+3. Vercel → Environment Variables: `SMTP_PASS` = la password per le app (Sensitive). Le altre sono già impostate:
+   `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=465`, `SMTP_USER=chisarodagrande@gmail.com`,
+   `EMAIL_MITTENTE=Chi Sarò Da Grande <chisarodagrande@gmail.com>`.
+4. Redeploy. Su `/api/stato` «email» diventa `smtp`.
 
-Senza dominio verificato Resend manda email solo al proprietario dell'account: per gli utenti veri il dominio serve.
+Gmail basta per partire (circa 500 email al giorno). Con un dominio proprio si può passare a Resend: `RESEND_API_KEY` al posto delle
+variabili `SMTP_*`.
 
 ## Cosa si accende, passo per passo
 
 | Collegato | Cosa funziona |
 |---|---|
-| niente | percorso gratuito, risultato sul dispositivo, PDF |
-| + Supabase | «Salva e ricevi via email» (link di accesso), pagina «I miei risultati», recesso registrato |
-| + Resend | email con il risultato, il link personale e le conferme |
-| + Stripe | pagina /acquista con il pagamento, link personale per il ragazzo o la ragazza |
-| + `PAGAMENTO_ATTIVO=1` | il percorso si fa solo con il link personale acquistato |
+| niente | questionario gratuito, risultato nel browser, PDF |
+| + Supabase + email | email prima di iniziare, profilo salvato con link personale, «I miei risultati», recesso registrato |
+| + Stripe | pagina di pagamento pronta (sandbox) |
+| + `PAGAMENTO_ATTIVO=1` | il profilo completo si sblocca a pagamento alla fine del questionario |

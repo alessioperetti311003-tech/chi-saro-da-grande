@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/valida-dati.mjs",
+    "prebuild": "node scripts/valida-dati.mjs && node scripts/migra.mjs",
     "build": "next build",
     "valida": "node scripts/valida-dati.mjs",
     "start": "next start",
@@ -16,6 +16,8 @@
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.120.0",
     "next": "15.5.29",
+    "nodemailer": "^10.6.4",
+    "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "stripe": "^23.2.0"
@@ -23,6 +25,8 @@
   "devDependencies": {
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "22.20.7",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "tailwindcss": "4.3.5",

@@ -100,13 +100,13 @@ for (const slug of fileSchede) {
   controllaTesto(dove, s);
 }
 
-// Percorso di orientamento: quattro questionari da 100 domande, otto modi di rispondere, abbinamenti con le carriere.
+// Questionario: quattro fasce da 75 domande in quattro parti, abbinamenti con le carriere.
 {
   const dove = "percorso/domande.json";
   const d = JSON.parse(readFileSync(join(DATI, "percorso", "domande.json"), "utf8"));
   const AREE_OK = ["realistica", "investigativa", "artistica", "sociale", "intraprendente", "convenzionale"];
-  const TIPI = ["likert", "multipla", "duello", "cursore", "scelta", "coppia", "classifica", "offerta", "materia", "carriera"];
-  const DIMENSIONI = ["squadra", "mani", "movimento", "regole"];
+  const TIPI = ["likert", "multipla", "duello", "sfida", "cursore", "scelta", "coppia", "classifica", "offerta", "materia", "carriera"];
+  const DIMENSIONI = ["squadra", "mani", "movimento", "regole", "responsabilita"];
   const scale = new Set(d.scale.map((s) => s.slug));
   const valori = new Set(d.valori.map((v) => v.slug));
   const materie = new Set(d.materie.map((m) => m.slug));
@@ -143,22 +143,27 @@ for (const slug of fileSchede) {
     controllaEffetto(id, q.effettoDestra);
     for (const o of q.opzioni ?? []) controllaEffetto(`${id}/${o.id}`, o.effetto);
   }
-  // Ogni interesse: due domande a cerchi e due presenze nelle sei scelte multiple comuni.
+  // Ogni interesse ha tre risposte nella prima parte: scelte multiple più, al massimo, un cerchio.
   for (const s of scale) {
     const cerchi = Object.values(d.domande).filter((q) => q.tipo === "likert" && q.interesse === s).length;
-    if (cerchi !== 2) errore(dove, `l'interesse ${s} ha ${cerchi} domande a cerchi invece di 2`);
     const scelte = Object.values(d.domande).filter((q) => q.id.startsWith("mi-")).flatMap((q) => q.opzioni).filter((o) => o.effetto?.scale?.[s]).length;
-    if (scelte !== 2) errore(dove, `l'interesse ${s} compare ${scelte} volte nelle scelte multiple invece di 2`);
+    if (cerchi + scelte !== 3 || scelte < 2) errore(dove, `l'interesse ${s} ha ${scelte} scelte multiple e ${cerchi} cerchi: servono 3 risposte, almeno 2 scelte`);
   }
   const volte = {};
   for (const q of Object.values(d.domande).filter((q) => q.tipo === "coppia")) for (const v of [q.a, q.b]) volte[v] = (volte[v] ?? 0) + 1;
   for (const v of valori) if (volte[v] !== 2) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 2`);
   for (const o of d.offerte) for (const v of [...o.pro, ...o.contro]) if (!valori.has(v)) errore(dove, `offerta ${o.id}: valore sconosciuto ${v}`);
   if (d.schemaDuelli.length !== Object.values(d.domande).filter((q) => q.tipo === "duello").length) errore(dove, "duelli e schema non corrispondono");
+  if (d.turniSfide.reduce((a, b) => a + b, 0) !== Object.values(d.domande).filter((q) => q.tipo === "sfida").length) errore(dove, "duelli tra lavori e turni non corrispondono");
   for (const [nome, f] of Object.entries(d.fasce)) {
     if (!FASI.includes(f.fase)) errore(dove, `fascia ${nome}: fase sconosciuta ${f.fase}`);
-    const ids = [...d.comuni, ...f.pagine].flatMap((p) => p.domande);
-    if (ids.length !== 100) errore(dove, `fascia ${nome}: ${ids.length} domande invece di 100`);
+    const pagine = [...d.comuni, ...f.pagine, ...d.finali];
+    const ids = pagine.flatMap((p) => p.domande);
+    if (ids.length !== 75) errore(dove, `fascia ${nome}: ${ids.length} domande invece di 75`);
+    for (const n of [1, 2, 3, 4]) {
+      const quante = pagine.filter((p) => p.parte === n).flatMap((p) => p.domande).length;
+      if (quante < 18 || quante > 19) errore(dove, `fascia ${nome}: la parte ${n} ha ${quante} domande, ne servono 18 o 19`);
+    }
     if (new Set(ids).size !== ids.length) errore(dove, `fascia ${nome}: domande ripetute`);
     for (const id of ids) if (!d.domande[id]) errore(dove, `fascia ${nome}: domanda ${id} non esiste`);
     const multiple = ids.filter((id) => ["multipla", "classifica"].includes(d.domande[id]?.tipo)).length;

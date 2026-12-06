@@ -28,7 +28,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -61,7 +62,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -95,7 +97,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "sangue"
@@ -127,7 +130,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "turni"
@@ -160,7 +164,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -187,17 +192,18 @@
     "numeri"
    ],
    "luoghi": [
+    "ospedale",
+    "scuola",
     "ufficio"
    ],
    "modo": {
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
-   "evitare": [
-    "scrivania"
-   ]
+   "evitare": []
   },
   "ostetrico": {
    "valori": [
@@ -224,7 +230,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -257,7 +264,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni"
@@ -291,7 +299,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -322,7 +331,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -353,7 +363,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": []
   },
@@ -380,7 +391,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "sangue"
@@ -412,7 +424,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -438,17 +451,17 @@
     "scrivere"
    ],
    "luoghi": [
+    "ospedale",
     "ufficio"
    ],
    "modo": {
     "squadra": 1,
     "mani": 1,
-    "movimento": -1,
-    "regole": 0
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 1
    },
-   "evitare": [
-    "scrivania"
-   ]
+   "evitare": []
   },
   "operatore-socio-sanitario": {
    "valori": [
@@ -472,7 +485,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -508,7 +522,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -542,7 +557,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -573,7 +589,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -607,7 +624,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -638,7 +656,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": []
   },
@@ -665,7 +684,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": []
   },
@@ -693,7 +713,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -722,7 +743,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica",
@@ -754,7 +776,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -786,7 +809,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -816,7 +840,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -845,7 +870,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -878,7 +904,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -912,7 +939,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -945,7 +973,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -976,7 +1005,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "lontano"
@@ -1008,7 +1038,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1040,7 +1071,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1071,7 +1103,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1102,7 +1135,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1135,7 +1169,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1168,7 +1203,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1198,7 +1234,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1232,7 +1269,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -1265,7 +1303,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1296,7 +1335,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1331,7 +1371,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -1361,7 +1402,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1393,7 +1435,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -1424,7 +1467,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -1452,7 +1496,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania"
@@ -1485,7 +1530,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania"
@@ -1516,7 +1562,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -1545,7 +1592,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -1577,7 +1625,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -1609,7 +1658,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania"
@@ -1641,7 +1691,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": []
   },
@@ -1671,7 +1722,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -1704,7 +1756,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": []
   },
@@ -1735,7 +1788,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -1764,7 +1818,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -1794,7 +1849,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -1823,7 +1879,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -1859,7 +1916,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -1888,7 +1946,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -1918,7 +1977,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine"
@@ -1950,7 +2010,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica",
@@ -1985,7 +2046,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -2016,7 +2078,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2048,7 +2111,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2077,7 +2141,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2109,7 +2174,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2138,7 +2204,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -2171,7 +2238,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2201,7 +2269,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2232,7 +2301,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -2266,7 +2336,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2296,7 +2367,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2328,7 +2400,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2361,7 +2434,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -2391,7 +2465,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2424,7 +2499,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -2455,7 +2531,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -2487,7 +2564,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -2517,7 +2595,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2547,7 +2626,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2578,7 +2658,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -2609,7 +2690,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -2639,7 +2721,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2672,7 +2755,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2704,7 +2788,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2738,7 +2823,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -2770,7 +2856,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -2802,7 +2889,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -2834,7 +2922,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -2867,7 +2956,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2898,7 +2988,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -2929,7 +3020,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -2963,7 +3055,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "fatica",
@@ -2994,7 +3087,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -3027,7 +3121,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -3059,7 +3154,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -3091,7 +3187,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -3123,7 +3220,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -3152,7 +3250,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -3185,7 +3284,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -3218,7 +3318,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -3250,7 +3351,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -3282,7 +3384,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -3316,7 +3419,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "turni"
@@ -3351,7 +3455,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -3386,7 +3491,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -3421,7 +3527,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": -1
    },
    "evitare": [
     "turni",
@@ -3456,7 +3563,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -3492,7 +3600,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -3526,7 +3635,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "routine",
@@ -3560,7 +3670,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -3593,7 +3704,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -3623,7 +3735,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -3654,7 +3767,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": -1
    },
    "evitare": [
     "routine",
@@ -3688,7 +3802,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -3718,7 +3833,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania"
@@ -3750,7 +3866,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -3784,7 +3901,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -3815,7 +3933,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -3848,7 +3967,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -3882,7 +4002,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -3919,7 +4040,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -3953,7 +4075,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -3984,7 +4107,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania"
@@ -4018,7 +4142,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -4050,7 +4175,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4082,7 +4208,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -4115,7 +4242,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "incerto",
@@ -4149,7 +4277,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -4182,7 +4311,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4217,7 +4347,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "lontano",
@@ -4250,7 +4381,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -4284,7 +4416,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -4319,7 +4452,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico",
@@ -4355,7 +4489,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4390,7 +4525,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -4422,7 +4558,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4456,7 +4593,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4491,7 +4629,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -4525,7 +4664,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4559,7 +4699,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -4592,7 +4733,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4627,7 +4769,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico",
@@ -4663,7 +4806,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4696,7 +4840,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -4730,7 +4875,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4762,7 +4908,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4796,7 +4943,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4827,7 +4975,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4858,7 +5007,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4892,7 +5042,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -4925,7 +5076,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto"
@@ -4954,7 +5106,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -4985,7 +5138,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -5020,7 +5174,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -5053,7 +5208,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto"
@@ -5083,7 +5239,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -5116,7 +5273,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -5150,7 +5308,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -5179,7 +5338,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -5216,7 +5376,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico",
@@ -5252,7 +5413,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -5286,7 +5448,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -5318,7 +5481,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -5350,7 +5514,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -5386,7 +5551,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 1
    },
    "evitare": []
   },
@@ -5418,7 +5584,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -5450,7 +5617,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -5484,7 +5652,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "vendere"
@@ -5515,7 +5684,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -5548,7 +5718,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -5580,7 +5751,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "incerto",
@@ -5613,7 +5785,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -5642,7 +5815,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "fatica"
@@ -5675,7 +5849,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -5707,7 +5882,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -5740,7 +5916,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania"
@@ -5771,7 +5948,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -5807,7 +5985,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 1
    },
    "evitare": [
     "pubblico",
@@ -5839,7 +6018,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -5864,17 +6044,17 @@
     "ascoltare"
    ],
    "luoghi": [
-    "ufficio"
+    "ufficio",
+    "laboratorio"
    ],
    "modo": {
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
-   "evitare": [
-    "scrivania"
-   ]
+   "evitare": []
   },
   "consulente-privacy": {
    "valori": [
@@ -5902,7 +6082,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -5937,7 +6118,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "lontano"
@@ -5970,7 +6152,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -6004,7 +6187,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -6037,7 +6221,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -6068,7 +6253,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni"
@@ -6099,7 +6285,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -6130,7 +6317,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -6163,7 +6351,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico",
@@ -6197,7 +6386,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -6228,7 +6418,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -6259,7 +6450,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico"
@@ -6293,7 +6485,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico",
@@ -6327,7 +6520,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -6360,7 +6554,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -6391,7 +6586,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni"
@@ -6422,7 +6618,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -6458,7 +6655,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -6493,7 +6691,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -6529,7 +6728,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -6563,7 +6763,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni"
@@ -6594,7 +6795,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni"
@@ -6625,7 +6827,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "sangue"
@@ -6658,7 +6861,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -6693,7 +6897,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -6726,7 +6931,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "turni",
@@ -6758,7 +6964,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": -1
    },
    "evitare": [
     "turni",
@@ -6792,7 +6999,8 @@
     "squadra": 1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 1
    },
    "evitare": [
     "scrivania",
@@ -6822,7 +7030,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -6856,7 +7065,8 @@
     "squadra": -1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -6890,7 +7100,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -6919,7 +7130,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 0,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": -1
    },
    "evitare": [
     "routine"
@@ -6951,7 +7163,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -6983,7 +7196,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -7015,7 +7229,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7047,7 +7262,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7077,7 +7293,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7105,7 +7322,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica",
@@ -7136,7 +7354,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7167,7 +7386,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -7198,7 +7418,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "routine",
@@ -7232,7 +7453,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7262,7 +7484,8 @@
     "squadra": -1,
     "mani": 0,
     "movimento": 0,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7294,7 +7517,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -7324,7 +7548,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": -1,
-    "regole": 1
+    "regole": 1,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania"
@@ -7357,7 +7582,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7388,7 +7614,8 @@
     "squadra": -1,
     "mani": 1,
     "movimento": 0,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": []
   },
@@ -7417,7 +7644,8 @@
     "squadra": 0,
     "mani": 1,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "scrivania",
@@ -7452,7 +7680,8 @@
     "squadra": 0,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "pubblico",
@@ -7486,7 +7715,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -7518,7 +7748,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -7546,7 +7777,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": -1
+    "regole": -1,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -7579,7 +7811,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -7612,7 +7845,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "fatica"
@@ -7645,7 +7879,8 @@
     "squadra": 1,
     "mani": 0,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",
@@ -7677,7 +7912,8 @@
     "squadra": 0,
     "mani": 0,
     "movimento": -1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": -1
    },
    "evitare": [
     "scrivania",
@@ -7714,7 +7950,8 @@
     "squadra": 1,
     "mani": -1,
     "movimento": 1,
-    "regole": 0
+    "regole": 0,
+    "responsabilita": 0
    },
    "evitare": [
     "turni",

@@ -1,25 +1,11 @@
 "use client";
 
-import { useMemo } from "react";
 import type { Fase } from "@/lib/carriere";
-import {
-  DIMENSIONI,
-  EVITA_BREVE,
-  LUOGO_BREVE,
-  MODO_BREVE,
-  calcola,
-  minuscola,
-  type Abbinamento,
-  type CarrieraPerIlPercorso,
-  type Domande,
-  type Fascia,
-  type PrimoPasso,
-  type Risposte,
-} from "@/lib/percorso";
-import { AzioniRisultato } from "@/components/percorso/azioni";
-import type { Servizi } from "@/components/percorso/percorso";
+import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
+import { AzioniRisultato, Sblocca } from "@/components/percorso/azioni";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string };
+export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; annullato?: boolean; email?: string | null };
 
 const PASSO: Record<Fase, string> = {
   medie: "Il primo passo, dalle medie",
@@ -30,14 +16,14 @@ const PASSO: Record<Fase, string> = {
 
 export const ADESSO: Record<Fascia, string[]> = {
   medie: [
-    "Apri le schede delle prime tre: la tappa delle superiori ti dice quali scuole portano lì.",
-    "Vai agli open day delle scuole che ti incuriosiscono, con queste carriere in mente.",
+    "Apri le schede dei primi tre lavori: la parte sulle superiori ti dice quali scuole portano lì.",
+    "Vai agli open day delle scuole che ti incuriosiscono, con questi lavori in mente.",
     "Parlane in famiglia: è un punto di partenza, non una decisione già presa.",
   ],
   superiori: [
-    "Apri le schede delle prime tre e guarda cosa si fa dopo il diploma.",
+    "Apri le schede dei primi tre lavori e guarda cosa si fa dopo il diploma.",
     "Cerca gli open day di università e ITS Academy per quei percorsi.",
-    "Chiedi a chi fa quei lavori com'è davvero la loro giornata.",
+    "Chiedi a chi fa quei lavori com'è davvero la sua giornata.",
   ],
   universita: [
     "Apri le schede e guarda cosa serve dopo la laurea: tirocini, abilitazioni, esami.",
@@ -115,25 +101,21 @@ function Perche({ a }: { a: Abbinamento }) {
 
 export function Risultato({
   domande,
-  risposte,
-  carriere,
+  fascia,
+  ris,
   primiPassi,
   aree,
-  servizi,
+  blocco,
   onRicomincia,
-  salvato,
 }: {
   domande: Domande;
-  risposte: Risposte;
-  carriere: CarrieraPerIlPercorso[];
+  fascia: Fascia;
+  ris: RisultatoCalcolato;
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
   aree: AreaVista[];
-  servizi: Servizi;
+  blocco?: Blocco; // presente quando il profilo completo non è ancora sbloccato
   onRicomincia?: () => void;
-  salvato?: boolean;
 }) {
-  const ris = useMemo(() => calcola(domande, risposte, carriere), [domande, risposte, carriere]);
-  const fascia = risposte.fascia ?? "superiori";
   const fase = domande.fasce[fascia].fase;
   const area = Object.fromEntries(aree.map((a) => [a.slug, a]));
   const scala = Object.fromEntries(domande.scale.map((s) => [s.slug, s]));
@@ -141,11 +123,46 @@ export function Risultato({
   const nomeMateria = Object.fromEntries(domande.materie.map((m) => [m.slug, m.nome]));
   const nomeCompetenza = Object.fromEntries(domande.competenze.map((c) => [c.slug, c.nome]));
   const p = ris.profilo;
-  const [uno, due, tre] = ris.prime;
+  const uno = ris.prime[0];
   const pariMerito = p.scale.filter((s) => s.punteggio >= p.scale[0].punteggio - 4).map((s) => s.slug);
   const primoInteresse = scala[uno.carriera.interessi.find((s) => pariMerito.includes(s)) ?? p.scale[0].slug];
   const adulto = fascia === "universita" || fascia === "lavoro";
   const modo = DIMENSIONI.filter((k) => p.modo[k] != null && p.modo[k] !== 0);
+
+  const interessi = (
+    <section className="mt-10" aria-labelledby="titolo-interessi">
+      <h2 id="titolo-interessi" className="text-[24px] font-extrabold">
+        I tuoi interessi più forti
+      </h2>
+      <ul className="mt-4 space-y-3">
+        {p.scale.slice(0, 6).map((s) => (
+          <li key={s.slug}>
+            <div className="flex items-baseline justify-between text-[16px]">
+              <span className="font-bold">{scala[s.slug].nome}</span>
+              <span className="text-[14px] text-ink-muted">{s.punteggio}/100</span>
+            </div>
+            <div className="mt-1 h-3 overflow-hidden rounded-pill bg-line" aria-hidden>
+              <div className={`h-full rounded-pill ${area[scala[s.slug].area].sfondo}`} style={{ width: `${Math.max(4, s.punteggio)}%` }} />
+            </div>
+          </li>
+        ))}
+      </ul>
+      <h3 className="mt-8 text-[18px] font-extrabold">Le sei aree</h3>
+      <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-3">
+        {p.aree.map((a) => (
+          <li key={a.area} className="text-[15px]">
+            <div className="flex items-baseline justify-between">
+              <span className="font-bold">{area[a.area].nome}</span>
+              <span className="text-[13px] text-ink-muted">{a.punteggio}</span>
+            </div>
+            <div className="mt-1 h-2 overflow-hidden rounded-pill bg-line" aria-hidden>
+              <div className={`h-full rounded-pill ${area[a.area].sfondo}`} style={{ width: `${Math.max(4, a.punteggio)}%` }} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 
   return (
     <div className="mx-auto max-w-3xl">
@@ -154,24 +171,24 @@ export function Risultato({
         Ti piace soprattutto <span className="evidenzia">{minuscola(primoInteresse.nome)}</span>
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-        Le carriere più vicine a te: {uno.carriera.nome}, {due.carriera.nome} e {tre.carriera.nome}. È una fotografia di oggi: con il
-        tempo può cambiare, ed è normale.
+        {blocco
+          ? `Il lavoro più vicino a te è ${uno.carriera.nome}. Qui sotto trovi il perché e i tuoi interessi; nel profilo completo ci sono tutti gli altri lavori in ordine e cosa fare adesso.`
+          : `I lavori più vicini a te: ${ris.prime.map((a) => a.carriera.nome).join(", ")}. È una fotografia di oggi: con il tempo può cambiare, ed è normale.`}
       </p>
-      {p.simili && (
+      {p.simili && !blocco && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
-          Alle attività hai dato punteggi molto simili tra loro. Per distinguere abbiamo usato soprattutto le scelte che hai fatto: le
-          domande a scelta multipla e i duelli. Se vuoi un risultato più preciso, rifai il percorso con calma.
+          Alle attività hai dato risposte molto simili tra loro: per distinguere hanno contato soprattutto i duelli.
         </p>
       )}
 
-      <AzioniRisultato domande={domande} risposte={risposte} ris={ris} aree={aree} servizi={servizi} salvato={salvato} />
+      {!blocco && <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} />}
 
       <section className="mt-8" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">
-          Le tre più vicine
+          {blocco ? "Il lavoro più vicino a te" : "I tre lavori più vicini"}
         </h2>
         <ol className="mt-4 space-y-4">
-          {ris.prime.map((a) => {
+          {(blocco ? [uno] : ris.prime).map((a) => {
             const passo = primiPassi[a.carriera.slug]?.[fase];
             return (
               <li key={a.carriera.slug} className="rounded-md border-2 border-ink bg-surface-raised p-5">
@@ -186,8 +203,8 @@ export function Risultato({
                     </div>
                     <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">{a.carriera.inBreve}</p>
                     <Perche a={a} />
-                    <PartiCarriera a={a} adulto={adulto} />
-                    {passo && (
+                    {!blocco && <PartiCarriera a={a} adulto={adulto} />}
+                    {!blocco && passo && (
                       <div className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4">
                         <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{PASSO[fase]}</p>
                         <p className="mt-1 text-[16px] font-bold leading-[24px]">{passo.titolo}</p>
@@ -198,7 +215,7 @@ export function Risultato({
                       href={`/carriere/${a.carriera.slug}${a.carriera.scheda ? "#percorso" : ""}`}
                       className="mt-4 inline-block text-[16px] font-extrabold underline"
                     >
-                      {a.carriera.scheda ? "Apri la scheda e il percorso" : "Apri la carriera"}
+                      {a.carriera.scheda ? "Apri la scheda e il percorso" : "Apri la pagina del lavoro"}
                     </a>
                   </div>
                 </div>
@@ -208,212 +225,154 @@ export function Risultato({
         </ol>
       </section>
 
-      {ris.idea && (
-        <section className="mt-10" aria-labelledby="titolo-idea">
-          <h2 id="titolo-idea" className="text-[24px] font-extrabold">
-            La carriera a cui pensavi
-          </h2>
-          <div className="mt-4 rounded-md border-2 border-line bg-surface-raised p-5">
-            <h3 className="text-[20px] font-extrabold">{ris.idea.carriera.nome}</h3>
-            <p className="mt-1 text-[16px] leading-[24px]">
-              {ris.idea.posizione <= 3 ? "È tra le tre più vicine a te." : `È al ${ris.idea.posizione}° posto su ${ris.tutte.length}.`}{" "}
-              <span className="text-ink-muted">
-                {ris.idea.posizione <= 20
-                  ? "Le tue risposte vanno nella stessa direzione."
-                  : "Le tue risposte oggi puntano altrove: vale la pena capire che cosa ti attira di questo lavoro."}
-              </span>
-            </p>
-            <Perche a={ris.idea} />
-            <PartiCarriera a={ris.idea} adulto={adulto} />
-            <a href={`/carriere/${ris.idea.carriera.slug}`} className="mt-4 inline-block text-[16px] font-extrabold underline">
-              Apri la carriera
-            </a>
-          </div>
-        </section>
+      {blocco && (
+        <>
+          <Sblocca blocco={blocco} />
+          {interessi}
+        </>
       )}
 
-      <section className="mt-10" aria-labelledby="titolo-strade">
-        <h2 id="titolo-strade" className="text-[24px] font-extrabold">
-          Altre strade vicine
-        </h2>
-        <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
-          Raggruppate per quello che le accomuna, in ordine. Ne trovi altre nel{" "}
-          <a href="/carriere" className="font-bold text-ink underline">
-            catalogo
-          </a>
-          .
-        </p>
-        <div className="mt-4 space-y-5">
-          {ris.strade.map((s) => (
-            <div key={s.scala} className="rounded-md border-2 border-line bg-surface-raised p-5">
-              <h3 className="text-[18px] font-extrabold">{scala[s.scala].nome}</h3>
-              <ol className="mt-3 divide-y-2 divide-line">
-                {s.carriere.map((a) => (
-                  <li key={a.carriera.slug} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">
-                    <span className="w-8 shrink-0 text-[16px] font-extrabold text-ink-muted">{a.posizione}.</span>
-                    <div className="min-w-0 flex-1">
-                      <a href={`/carriere/${a.carriera.slug}`} className="text-[17px] font-extrabold underline">
-                        {a.carriera.nome}
-                      </a>
-                      <p className="mt-0.5 text-[15px] leading-[22px] text-ink-muted">{a.carriera.inBreve}</p>
-                      {a.avvisi.map((x) => (
-                        <p key={x} className="mt-1 text-[14px] leading-[20px] text-ink-muted">
-                          {x}
-                        </p>
-                      ))}
-                    </div>
-                    <Pallini n={a.pallini} />
+      {!blocco && (
+        <>
+          {ris.idee.length > 0 && (
+            <section className="mt-10" aria-labelledby="titolo-idea">
+              <h2 id="titolo-idea" className="text-[24px] font-extrabold">
+                {ris.idee.length > 1 ? "I lavori a cui pensavi" : "Il lavoro a cui pensavi"}
+              </h2>
+              <ul className="mt-4 space-y-3">
+                {ris.idee.map((a) => (
+                  <li key={a.carriera.slug} className="rounded-md border-2 border-line bg-surface-raised p-5">
+                    <h3 className="text-[20px] font-extrabold">{a.carriera.nome}</h3>
+                    <p className="mt-1 text-[16px] leading-[24px]">
+                      {a.posizione <= 3 ? "È tra i tre più vicini a te." : `È al ${a.posizione}° posto su ${ris.tutte.length}.`}{" "}
+                      <span className="text-ink-muted">
+                        {a.posizione <= 20 ? "Le tue risposte vanno nella stessa direzione." : "Le tue risposte oggi puntano altrove: vale la pena capire cosa ti attira di questo lavoro."}
+                      </span>
+                    </p>
+                    <Perche a={a} />
+                    <a href={`/carriere/${a.carriera.slug}`} className="mt-3 inline-block text-[16px] font-extrabold underline">
+                      Apri la pagina del lavoro
+                    </a>
                   </li>
                 ))}
-              </ol>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="mt-10" aria-labelledby="titolo-interessi">
-        <h2 id="titolo-interessi" className="text-[24px] font-extrabold">
-          I tuoi interessi più forti
-        </h2>
-        <ul className="mt-4 space-y-3">
-          {p.scale.slice(0, 6).map((s) => {
-            const a = area[scala[s.slug].area];
-            return (
-              <li key={s.slug}>
-                <div className="flex items-baseline justify-between text-[16px]">
-                  <span className="font-bold">{scala[s.slug].nome}</span>
-                  <span className="text-[14px] text-ink-muted">{s.punteggio}/100</span>
-                </div>
-                <div className="mt-1 h-3 overflow-hidden rounded-pill bg-line" aria-hidden>
-                  <div className={`h-full rounded-pill ${a.sfondo}`} style={{ width: `${Math.max(4, s.punteggio)}%` }} />
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-        <h3 className="mt-8 text-[18px] font-extrabold">Le sei aree</h3>
-        <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-3">
-          {p.aree.map((a) => (
-            <li key={a.area} className="text-[15px]">
-              <div className="flex items-baseline justify-between">
-                <span className="font-bold">{area[a.area].nome}</span>
-                <span className="text-[13px] text-ink-muted">{a.punteggio}</span>
-              </div>
-              <div className="mt-1 h-2 overflow-hidden rounded-pill bg-line" aria-hidden>
-                <div className={`h-full rounded-pill ${area[a.area].sfondo}`} style={{ width: `${Math.max(4, a.punteggio)}%` }} />
-              </div>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="mt-10" aria-labelledby="titolo-valori">
-        <h2 id="titolo-valori" className="text-[24px] font-extrabold">
-          Cosa conta per te nel lavoro
-        </h2>
-        <ol className="mt-3 flex flex-wrap gap-2">
-          {p.valori.slice(0, 3).map((v, i) => (
-            <li key={v.slug} className="rounded-pill border-2 border-ink bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
-              {i + 1}. {valore[v.slug].nome}
-            </li>
-          ))}
-        </ol>
-        <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">
-          Per ora conta meno: {minuscola(valore[p.valori[p.valori.length - 1].slug].nome)}.
-        </p>
-      </section>
-
-      <section className="mt-10" aria-labelledby="titolo-modo">
-        <h2 id="titolo-modo" className="text-[24px] font-extrabold">
-          Come vuoi lavorare
-        </h2>
-        {p.luoghi.length > 0 && (
-          <p className="mt-3 text-[16px] leading-[24px]">
-            <span className="font-bold">Dove: </span>
-            {p.luoghi.map((l) => LUOGO_BREVE[l]).join(", ")}.
-          </p>
-        )}
-        {modo.length > 0 && (
-          <p className="mt-2 text-[16px] leading-[24px]">
-            <span className="font-bold">Come: </span>
-            {modo.map((k) => `${Math.abs(p.modo[k]!) === 2 ? "" : "un po' "}${MODO_BREVE[k][p.modo[k]! > 0 ? 1 : 0]}`).join(", ")}.
-          </p>
-        )}
-        {p.evita.length > 0 && (
-          <p className="mt-2 text-[16px] leading-[24px]">
-            <span className="font-bold">Meglio evitare: </span>
-            {p.evita.map((e) => EVITA_BREVE[e]).join(", ")}.
-          </p>
-        )}
-      </section>
-
-      {adulto
-        ? p.competenze.filter((c) => c.punteggio >= 0.75).length > 0 && (
-            <section className="mt-10" aria-labelledby="titolo-competenze">
-              <h2 id="titolo-competenze" className="text-[24px] font-extrabold">
-                Quello che sai fare meglio
-              </h2>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {p.competenze
-                  .filter((c) => c.punteggio >= 0.75)
-                  .slice(0, 4)
-                  .map((c) => (
-                    <li key={c.slug} className="rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
-                      {nomeCompetenza[c.slug]}
-                    </li>
-                  ))}
-              </ul>
-            </section>
-          )
-        : p.materie.filter((m) => m.piace >= 1.5).length > 0 && (
-            <section className="mt-10" aria-labelledby="titolo-materie">
-              <h2 id="titolo-materie" className="text-[24px] font-extrabold">
-                Le materie che ti piacciono
-              </h2>
-              <ul className="mt-3 flex flex-wrap gap-2">
-                {p.materie
-                  .filter((m) => m.piace >= 1.5)
-                  .slice(0, 4)
-                  .map((m) => (
-                    <li key={m.slug} className="rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
-                      {nomeMateria[m.slug]}
-                      {m.riesce >= 1.5 && <span className="font-normal text-ink-muted"> · ti riesce bene</span>}
-                    </li>
-                  ))}
               </ul>
             </section>
           )}
 
-      <section className="mt-10 rounded-md border-2 border-line bg-surface-raised p-5" aria-labelledby="titolo-adesso">
-        <h2 id="titolo-adesso" className="text-[22px] font-extrabold">
-          E adesso?
-        </h2>
-        <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px] text-ink-muted">
-          {ADESSO[fascia].map((x) => (
-            <li key={x}>{x}</li>
-          ))}
-        </ul>
-      </section>
+          <section className="mt-10" aria-labelledby="titolo-strade">
+            <h2 id="titolo-strade" className="text-[24px] font-extrabold">
+              Altre strade vicine
+            </h2>
+            <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
+              Raggruppate per quello che hanno in comune, in ordine. Ne trovi altre nel{" "}
+              <a href="/carriere" className="font-bold text-ink underline">
+                catalogo
+              </a>
+              .
+            </p>
+            <div className="mt-4 space-y-5">
+              {ris.strade.map((s) => (
+                <div key={s.scala} className="rounded-md border-2 border-line bg-surface-raised p-5">
+                  <h3 className="text-[18px] font-extrabold">{scala[s.scala].nome}</h3>
+                  <ol className="mt-3 divide-y-2 divide-line">
+                    {s.carriere.map((a) => (
+                      <li key={a.carriera.slug} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">
+                        <span className="w-8 shrink-0 text-[16px] font-extrabold text-ink-muted">{a.posizione}.</span>
+                        <div className="min-w-0 flex-1">
+                          <a href={`/carriere/${a.carriera.slug}`} className="text-[17px] font-extrabold underline">
+                            {a.carriera.nome}
+                          </a>
+                          <p className="mt-0.5 text-[15px] leading-[22px] text-ink-muted">{a.carriera.inBreve}</p>
+                        </div>
+                        <Pallini n={a.pallini} />
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ))}
+            </div>
+          </section>
 
-      <section className="mt-10 text-[15px] leading-[22px] text-ink-muted">
-        <p>
-          Come leggiamo le tue risposte: ogni parte del percorso pesa su ogni carriera. Gli interessi contano di più, poi valori, modo
-          di lavorare, {adulto ? "competenze" : "materie"} e quanto la strada è realistica da dove sei.{" "}
-          <a href="/percorso#come-calcoliamo" className="font-bold text-ink underline">
-            Il calcolo spiegato
-          </a>
-          .
-        </p>
-      </section>
+          {interessi}
+
+          <section className="mt-10" aria-labelledby="titolo-valori">
+            <h2 id="titolo-valori" className="text-[24px] font-extrabold">
+              Cosa conta per te nel lavoro
+            </h2>
+            <ol className="mt-3 flex flex-wrap gap-2">
+              {p.valori.slice(0, 3).map((v, i) => (
+                <li key={v.slug} className="rounded-pill border-2 border-ink bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
+                  {i + 1}. {valore[v.slug].nome}
+                </li>
+              ))}
+            </ol>
+            <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">Per ora conta meno: {minuscola(valore[p.valori[p.valori.length - 1].slug].nome)}.</p>
+          </section>
+
+          <section className="mt-10" aria-labelledby="titolo-modo">
+            <h2 id="titolo-modo" className="text-[24px] font-extrabold">
+              Come vuoi lavorare
+            </h2>
+            {p.luoghi.length > 0 && (
+              <p className="mt-3 text-[16px] leading-[24px]">
+                <span className="font-bold">Dove: </span>
+                {p.luoghi.map((l) => LUOGO_BREVE[l]).join(", ")}.
+              </p>
+            )}
+            {modo.length > 0 && (
+              <p className="mt-2 text-[16px] leading-[24px]">
+                <span className="font-bold">Come: </span>
+                {modo.map((k) => `${Math.abs(p.modo[k]!) === 2 ? "" : "un po' "}${MODO_BREVE[k][p.modo[k]! > 0 ? 1 : 0]}`).join(", ")}.
+              </p>
+            )}
+            {p.evita.length > 0 && (
+              <p className="mt-2 text-[16px] leading-[24px]">
+                <span className="font-bold">Meglio evitare: </span>
+                {p.evita.map((e) => EVITA_BREVE[e]).join(", ")}.
+              </p>
+            )}
+          </section>
+
+          {(adulto ? p.competenze.filter((c) => c.punteggio >= 0.75) : p.materie.filter((m) => m.piace >= 1.5)).length > 0 && (
+            <section className="mt-10" aria-labelledby="titolo-studi">
+              <h2 id="titolo-studi" className="text-[24px] font-extrabold">
+                {adulto ? "Quello che sai fare meglio" : "Le materie che ti piacciono"}
+              </h2>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {(adulto
+                  ? p.competenze.filter((c) => c.punteggio >= 0.75).slice(0, 4).map((c) => nomeCompetenza[c.slug])
+                  : p.materie.filter((m) => m.piace >= 1.5).slice(0, 4).map((m) => nomeMateria[m.slug])
+                ).map((x) => (
+                  <li key={x} className="rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
+                    {x}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          <section className="mt-10 rounded-md border-2 border-line bg-surface-raised p-5" aria-labelledby="titolo-adesso">
+            <h2 id="titolo-adesso" className="text-[22px] font-extrabold">
+              E adesso?
+            </h2>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px] text-ink-muted">
+              {ADESSO[fascia].map((x) => (
+                <li key={x}>{x}</li>
+              ))}
+            </ul>
+          </section>
+
+          <p className="mt-8 text-[15px] leading-[22px] text-ink-muted">
+            Come leggiamo le risposte: ogni parte del questionario pesa su ogni lavoro, gli interessi più di tutto, e i duelli tra lavori
+            spostano la classifica.
+          </p>
+        </>
+      )}
 
       {onRicomincia && (
         <div className="mt-8">
-          <button
-            type="button"
-            onClick={onRicomincia}
-            className="rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink"
-          >
-            Ricomincia da capo
+          <button type="button" onClick={onRicomincia} className="rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink">
+            Rifai il questionario
           </button>
         </div>
       )}

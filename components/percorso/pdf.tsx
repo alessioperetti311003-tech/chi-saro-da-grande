@@ -9,7 +9,7 @@ import {
   minuscola,
   type Abbinamento,
   type Domande,
-  type Risposte,
+  type Fascia,
   type Risultato,
 } from "@/lib/percorso";
 import { ADESSO, NOMI_PARTI, type AreaVista } from "@/components/percorso/risultato";
@@ -129,8 +129,7 @@ function Piede({ data }: { data: string }) {
   );
 }
 
-function Report({ domande, risposte, ris, aree }: { domande: Domande; risposte: Risposte; ris: Risultato; aree: AreaVista[] }) {
-  const fascia = risposte.fascia ?? "superiori";
+function Report({ domande, fascia, ris, aree }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[] }) {
   const adulto = fascia === "universita" || fascia === "lavoro";
   const scala = Object.fromEntries(domande.scale.map((x) => [x.slug, x]));
   const valore = Object.fromEntries(domande.valori.map((v) => [v.slug, v]));
@@ -167,14 +166,14 @@ function Report({ domande, risposte, ris, aree }: { domande: Domande; risposte: 
               Ti piace soprattutto <Text style={s.evidenzia}> {minuscola(primo.nome)} </Text>
             </Text>
             <Text style={s.sotto}>
-              Le carriere più vicine a te: {ris.prime.map((a) => a.carriera.nome).join(", ")}. È una fotografia di oggi: con il tempo può
+              I lavori più vicini a te: {ris.prime.map((a) => a.carriera.nome).join(", ")}. È una fotografia di oggi: con il tempo può
               cambiare, ed è normale.
             </Text>
           </View>
           <OminoGuida />
         </View>
 
-        <Text style={s.h2}>Le tre più vicine</Text>
+        <Text style={s.h2}>I tre lavori più vicini</Text>
         {ris.prime.map((a) => (
           <View key={a.carriera.slug} style={s.carta} wrap={false}>
             <View style={{ flexDirection: "row", gap: 10 }}>
@@ -201,15 +200,15 @@ function Report({ domande, risposte, ris, aree }: { domande: Domande; risposte: 
             </View>
           </View>
         ))}
-        {ris.idea && (
-          <View style={s.cartaChiara} wrap={false}>
-            <Text style={s.occhiello}>La carriera a cui pensavi</Text>
-            <Text style={[s.nome, { marginTop: 3 }]}>{ris.idea.carriera.nome}</Text>
-            <Text style={{ marginTop: 3 }}>
-              {ris.idea.posizione <= 3 ? "È tra le tre più vicine a te." : `È al ${ris.idea.posizione}° posto su ${ris.tutte.length}.`}
+        {ris.idee.map((a) => (
+          <View key={a.carriera.slug} style={s.cartaChiara} wrap={false}>
+            <Text style={s.occhiello}>Il lavoro a cui pensavi</Text>
+            <Text style={[s.nome, { marginTop: 3 }]}>{a.carriera.nome}</Text>
+            <Text style={{ marginTop: 3, fontSize: 10, lineHeight: 1.3 }}>
+              {a.posizione <= 3 ? "È tra i tre più vicini a te." : `È al ${a.posizione}° posto su ${ris.tutte.length}.`}
             </Text>
           </View>
-        )}
+        ))}
         <Piede data={data} />
       </Page>
 
@@ -312,7 +311,7 @@ function Report({ domande, risposte, ris, aree }: { domande: Domande; risposte: 
           ))}
         </View>
         <Text style={[s.muted, { fontSize: 8.5, marginTop: 8, lineHeight: 1.4 }]}>
-          Questo profilo nasce dalle tue risposte a un percorso di consapevolezza: non è una valutazione psicologica e non decide al posto
+          Questo profilo nasce dalle tue risposte al questionario: non è una valutazione psicologica e non decide al posto
           tuo. Le schede delle carriere, con fonti ufficiali e date di verifica, sono su chi-saro-da-grande.vercel.app.
         </Text>
         <Piede data={data} />
@@ -321,7 +320,7 @@ function Report({ domande, risposte, ris, aree }: { domande: Domande; risposte: 
   );
 }
 
-export async function scaricaPdf(x: { domande: Domande; risposte: Risposte; ris: Risultato; aree: AreaVista[] }) {
+export async function scaricaPdf(x: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[] }) {
   registraFont();
   const blob = await pdf(<Report {...x} />).toBlob();
   const url = URL.createObjectURL(blob);

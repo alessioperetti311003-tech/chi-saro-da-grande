@@ -1,41 +1,49 @@
--- Database di Chi Sarò Da Grande (Supabase). Da eseguire una volta nell'editor SQL del progetto.
--- Le tabelle hanno la sicurezza per riga (RLS) attiva: ognuno vede solo i propri dati.
+-- Database di Chi Sarò Da Grande (Supabase). Si applica da solo a ogni build (scripts/migra.mjs) se c'è
+-- POSTGRES_URL_NON_POOLING; si può anche incollare a mano nell'editor SQL. Ogni comando si può ripetere senza danni.
+-- Tutte le tabelle hanno la sicurezza per riga (RLS): dal browser ognuno vede solo i propri dati.
 
--- Acquisti: li scrive solo il server, dopo la conferma di Stripe.
-create table if not exists public.acquisti (
-  id uuid primary key default gen_random_uuid(),
-  stripe_sessione text unique not null,
-  email text not null,
-  fascia text not null check (fascia in ('medie','superiori','universita','lavoro')),
-  per_altri boolean not null default false,
-  codice text unique not null,
-  importo integer not null,
-  creato timestamptz not null default now()
-);
-alter table public.acquisti enable row level security;
-drop policy if exists "leggo i miei acquisti" on public.acquisti;
-create policy "leggo i miei acquisti" on public.acquisti for select
-  using (lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
-
--- Risultati: di un account (user_id) oppure di un link personale (acquisto_id).
+-- Profili: le risposte al questionario e la sintesi del risultato. «chiave» è il codice segreto del link personale.
 create table if not exists public.risultati (
   id uuid primary key default gen_random_uuid(),
-  user_id uuid references auth.users(id) on delete cascade,
-  acquisto_id uuid references public.acquisti(id) on delete cascade,
+  user_id uuid references auth.users(id) on delete set null,
+  email text,
   fascia text not null,
   versione text not null,
   risposte jsonb not null,
   sintesi jsonb not null,
   creato timestamptz not null default now()
 );
-create unique index if not exists risultati_un_per_acquisto on public.risultati (acquisto_id) where acquisto_id is not null;
+alter table public.risultati add column if not exists email text;
+alter table public.risultati add column if not exists chiave text;
+alter table public.risultati add column if not exists sbloccato boolean not null default true;
+alter table public.risultati drop column if exists acquisto_id cascade;
+update public.risultati set chiave = replace(gen_random_uuid()::text, '-', '') where chiave is null;
+create index if not exists risultati_email on public.risultati (lower(email));
 alter table public.risultati enable row level security;
 drop policy if exists "leggo i miei risultati" on public.risultati;
-create policy "leggo i miei risultati" on public.risultati for select using (auth.uid() = user_id);
+create policy "leggo i miei risultati" on public.risultati for select
+  using (auth.uid() = user_id or lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
 drop policy if exists "salvo i miei risultati" on public.risultati;
-create policy "salvo i miei risultati" on public.risultati for insert with check (auth.uid() = user_id);
 drop policy if exists "cancello i miei risultati" on public.risultati;
-create policy "cancello i miei risultati" on public.risultati for delete using (auth.uid() = user_id);
+create policy "cancello i miei risultati" on public.risultati for delete
+  using (auth.uid() = user_id or lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
+
+-- Acquisti: li scrive solo il server, dopo la conferma di Stripe. Un acquisto sblocca un profilo.
+create table if not exists public.acquisti (
+  id uuid primary key default gen_random_uuid(),
+  stripe_sessione text unique not null,
+  email text not null,
+  importo integer not null,
+  creato timestamptz not null default now()
+);
+alter table public.acquisti add column if not exists risultato_id uuid references public.risultati(id) on delete set null;
+alter table public.acquisti drop column if exists codice;
+alter table public.acquisti drop column if exists fascia;
+alter table public.acquisti drop column if exists per_altri;
+alter table public.acquisti enable row level security;
+drop policy if exists "leggo i miei acquisti" on public.acquisti;
+create policy "leggo i miei acquisti" on public.acquisti for select
+  using (lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
 
 -- Richieste di recesso: le scrive solo il server.
 create table if not exists public.recessi (

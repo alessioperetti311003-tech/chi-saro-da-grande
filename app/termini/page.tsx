@@ -1,94 +1,74 @@
 import type { Metadata } from "next";
 import { PaginaLegale, Parte } from "@/components/legale";
+import { ModuloRecesso } from "@/components/modulo-recesso";
 import { SITO } from "@/lib/sito";
-import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { prezzoTesto } from "@/lib/servizi";
 
-export const metadata: Metadata = { title: "Condizioni d'uso e di vendita — Chi Sarò Da Grande" };
+export const metadata: Metadata = { title: "Condizioni di vendita e recesso — Chi Sarò Da Grande" };
 export const dynamic = "force-dynamic";
 
 export default function Termini() {
-  const vendite = pagamentoObbligatorio();
+  const mail = <a href={`mailto:${SITO.email}`}>{SITO.email}</a>;
   return (
     <PaginaLegale
       occhiello="Condizioni"
-      titolo={<>Condizioni d&apos;uso e di <span className="evidenzia">vendita</span></>}
-      intro="Le regole per usare il sito e, quando le vendite saranno aperte, per acquistare il percorso. Le abbiamo scritte in modo semplice: se qualcosa non è chiaro, scrivici."
+      titolo={<>Condizioni di vendita e <span className="evidenzia">recesso</span></>}
+      intro="Cosa offre il sito, cosa si paga e come recedere."
     >
-      <Parte titolo="1. Chi siamo">
+      <Parte titolo="Chi vende">
         <p>
-          Chi Sarò Da Grande è un progetto di {SITO.titolare}, {SITO.citta}. Contatti: <a href={`mailto:${SITO.email}`}>{SITO.email}</a>.
-          {vendite
-            ? ""
-            : " Prima di aprire le vendite pubblicheremo qui i dati completi del venditore, compresi partita IVA e sede, come chiede la legge sul commercio elettronico (d.lgs. 70/2003)."}
+          {SITO.titolare}
+          {SITO.sede ? `, ${SITO.sede}` : `, ${SITO.citta}`}
+          {SITO.partitaIva ? `, partita IVA ${SITO.partitaIva}` : ""}. Contatti: {mail}.
         </p>
       </Parte>
 
-      <Parte titolo="2. Cosa offre il sito">
+      <Parte titolo="Cosa offre il sito">
         <ul>
-          <li>Un catalogo di carriere, consultabile gratis, con schede che indicano le fonti ufficiali e la data di verifica.</li>
+          <li>Il catalogo delle carriere, gratuito, con le fonti ufficiali e la data di verifica.</li>
+          <li>Il questionario, gratuito: alla fine vedi il lavoro più vicino a te, le tue aree di interesse e alcune ragioni del risultato.</li>
           <li>
-            Un percorso di orientamento di cento domande che produce un profilo e le carriere più vicine a chi risponde, con un report in PDF.
+            Il profilo completo, a pagamento: tutti i lavori in ordine con il loro perché, valori, modo di lavorare, studi, strade per arrivarci
+            e il PDF.
           </li>
         </ul>
         <p>
-          Il percorso è uno strumento di consapevolezza: non è una valutazione psicologica, non sostituisce il parere di un orientatore o di
-          uno psicologo e non garantisce risultati scolastici o di lavoro. Le informazioni su scuole, corsi, concorsi e requisiti cambiano nel
-          tempo: prima di decidere, controlla sempre le fonti ufficiali indicate nelle schede.
+          È un profilo di orientamento: non è una valutazione psicologica, non sostituisce un orientatore e non garantisce risultati di studio
+          o di lavoro. Prima di decidere, controlla le fonti ufficiali indicate nelle schede.
         </p>
       </Parte>
 
-      <Parte titolo="3. Fase di prova">
-        <p>
-          {vendite
-            ? "La fase di prova gratuita è conclusa."
-            : "Oggi il percorso è in fase di prova ed è gratuito. Domande, calcolo e risultato possono cambiare mentre li miglioriamo. Quando le vendite apriranno, i risultati salvati durante la prova resteranno disponibili."}
-        </p>
-      </Parte>
-
-      <Parte titolo="4. Acquisto">
+      <Parte titolo="Prezzo e pagamento">
         <ul>
-          <li>Prezzo: {vendite ? prezzoTesto() : "indicato nella pagina di acquisto prima del pagamento"}, una volta sola, senza abbonamenti né rinnovi.</li>
-          <li>L&apos;acquisto è riservato ai maggiorenni. Per chi è alle medie o alle superiori acquista un genitore o un tutore.</li>
-          <li>Il pagamento avviene su Stripe con i metodi mostrati al momento. I dati della carta non passano dal nostro sito.</li>
-          <li>
-            Dopo il pagamento ricevi, nella pagina di conferma e via email, un link personale per fare il percorso nella fascia scelta. Il link
-            vale per una persona; rifacendo il percorso con lo stesso link, il risultato si aggiorna.
-          </li>
-          <li>Il risultato resta salvato nel link: chi ha il link può vederlo, quindi va tenuto per sé.</li>
+          <li>Il profilo completo costa {prezzoTesto()}, IVA inclusa se dovuta, una volta sola: niente abbonamenti né rinnovi.</li>
+          <li>Il prezzo è indicato prima di iniziare il questionario e di nuovo prima di pagare.</li>
+          <li>Paga solo un maggiorenne. Se chi ha fatto il questionario è minorenne, il link al profilo arriva via email e lo può aprire un adulto.</li>
+          <li>Si paga sulle pagine di Stripe. Dopo il pagamento il profilo si sblocca subito e ricevi il link anche via email.</li>
+          <li>Il link al profilo è personale: chi ce l&apos;ha può vederlo, quindi va tenuto per sé.</li>
         </ul>
       </Parte>
 
-      <Parte titolo="5. Diritto di recesso">
-        <p>
-          Hai 14 giorni dall&apos;acquisto per recedere senza dare motivazioni. Il percorso è un contenuto digitale: se chiedi di iniziare
-          subito e dichiari di sapere che, una volta iniziato, perdi il diritto di recesso, il recesso non vale più dal momento in cui il
-          percorso inizia (art. 59, comma 1, lettera o, del Codice del consumo). Prima di iniziare puoi sempre recedere.
-        </p>
-        <p>
-          Per recedere usa la <a href="/recesso">funzione di recesso</a> o scrivi a <a href={`mailto:${SITO.email}`}>{SITO.email}</a>. Ti
-          confermiamo la ricezione via email e ti rimborsiamo entro 14 giorni, sullo stesso metodo di pagamento.
-        </p>
-      </Parte>
+      <section id="recesso" className="scroll-mt-24">
+        <Parte titolo="Diritto di recesso">
+          <p>
+            Il profilo completo è un contenuto digitale che ricevi subito. Prima di pagare ti chiediamo di confermare che vuoi vederlo subito e
+            che, una volta sbloccato, perdi il diritto di recesso di 14 giorni (art. 59, comma 1, lettera o, del Codice del consumo).
+          </p>
+          <p>
+            Se il profilo non si sblocca, non si apre o il PDF non si scarica, hai comunque diritto a una soluzione o al rimborso (artt.
+            135-octies e seguenti del Codice del consumo). Puoi chiedere il recesso o segnalare un problema qui sotto, oppure scrivendo a{" "}
+            {mail} con oggetto «Recesso». Ti confermiamo la ricezione via email e, se spetta, rimborsiamo entro 14 giorni sullo stesso metodo di
+            pagamento.
+          </p>
+          <ModuloRecesso />
+        </Parte>
+      </section>
 
-      <Parte titolo="6. Se qualcosa non funziona">
+      <Parte titolo="Contenuti e legge applicabile">
         <p>
-          Il contenuto digitale deve funzionare come descritto (artt. 135-octies e seguenti del Codice del consumo). Se il link non funziona,
-          il percorso non si completa o il PDF non si scarica, scrivici: lo sistemiamo e, se non è possibile, ti rimborsiamo.
-        </p>
-      </Parte>
-
-      <Parte titolo="7. Uso corretto e contenuti">
-        <p>
-          Testi, grafica, omini e calcolo del percorso sono di Chi Sarò Da Grande e non si possono copiare per usi commerciali. Le proposte
-          inviate con il modulo «Contribuisci» possono essere usate, modificate e pubblicate nelle schede; chi le invia dichiara di poterlo fare
-          e non riceve compensi.
-        </p>
-      </Parte>
-
-      <Parte titolo="8. Legge e controversie">
-        <p>
-          Si applica la legge italiana. Per i consumatori è competente il giudice del luogo in cui il consumatore risiede. Prima di andare per
-          vie legali, scrivici: cerchiamo sempre una soluzione.
+          Testi, grafica, omini e calcolo sono di Chi Sarò Da Grande e non si possono copiare per usi commerciali. Le proposte inviate con
+          «Contribuisci» possono essere modificate e pubblicate nelle schede, senza compenso. Si applica la legge italiana; per i consumatori
+          è competente il giudice del luogo di residenza. Prima di andare per vie legali, scrivici.
         </p>
       </Parte>
     </PaginaLegale>

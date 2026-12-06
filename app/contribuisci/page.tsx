@@ -7,15 +7,15 @@ import { TIPI_PROPOSTA, type TipoProposta } from "@/lib/proposte";
 
 export const metadata: Metadata = {
   title: "Contribuisci — Chi Sarò Da Grande",
-  description: "Le schede delle carriere le scriviamo insieme. Proponi un canale, una correzione o la tua esperienza: la verifichiamo e la pubblichiamo.",
+  description: "Proponi una correzione, un canale da seguire o la tua esperienza di lavoro per le schede delle carriere: la controlliamo e, se è corretta, la pubblichiamo.",
 };
 
 type Props = { searchParams: Promise<{ scheda?: string; tipo?: string }> };
 
 const PASSI = [
-  { titolo: "Proponi", testo: "Aggiungi, correggi o togli una parte di una scheda. Non serve registrarsi e non ti chiediamo l'email." },
-  { titolo: "Verifichiamo", testo: "Ogni proposta la legge una persona del team. Requisiti, date e numeri passano solo con una fonte ufficiale." },
-  { titolo: "Va online", testo: "Se è corretta e utile entra nella scheda. Se vuoi, il tuo nome compare tra chi ha contribuito." },
+  { titolo: "Scrivi la proposta", testo: "Scegli la scheda e cosa vuoi fare: aggiungere, correggere o togliere una parte. Non serve un account e non ti chiediamo l'email." },
+  { titolo: "La controlliamo", testo: "Una persona del team legge ogni proposta. Requisiti, date e numeri li pubblichiamo solo se c'è una fonte ufficiale che li conferma." },
+  { titolo: "La pubblichiamo", testo: "Se è corretta e utile, entra nella scheda, a volte riscritta per restare chiara. Se vuoi, il tuo nome compare tra chi ha contribuito." },
 ];
 
 const SI = [
@@ -45,11 +45,12 @@ export default async function PaginaContribuisci({ searchParams }: Props) {
         <div className="mx-auto max-w-3xl">
           <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Contribuisci</p>
           <h1 className="text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">
-            Le schede le scriviamo <span className="evidenzia">insieme</span>
+            Aiutaci a migliorare le <span className="evidenzia">schede</span>
           </h1>
           <p className="mt-4 text-[18px] leading-[28px] text-ink-muted">
-            Chi un lavoro lo fa già, o lo sta studiando, sa cose che nessuna fonte ufficiale racconta. Proponi una modifica: la leggiamo, la
-            controlliamo e, se è corretta, la pubblichiamo.
+            Ogni carriera del catalogo ha una scheda: cosa si fa, come ci si arriva, cosa conta da dove parti. Le informazioni ufficiali le
+            prendiamo da ministeri, università e Ordini professionali. Quello che manca spesso è com&apos;è il lavoro visto da dentro: se lo fai
+            già o lo stai studiando, puoi proporre una modifica da questa pagina.
           </p>
 
           <ol className="mt-8 grid gap-3 sm:grid-cols-3">

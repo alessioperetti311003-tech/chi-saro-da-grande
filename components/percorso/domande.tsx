@@ -24,6 +24,7 @@ type Props = {
   imposta: (v: ValoreRisposta | undefined) => void;
   fascia: Fascia | null;
   duelli: [string, string][];
+  sfide: [string, string][];
   carriere: CarrieraPerIlPercorso[];
   offertaMeglio?: string;
   numeroDuello?: number;
@@ -63,6 +64,30 @@ export function DomandaVista(p: Props) {
         </Scheda>
       );
     }
+    case "sfida": {
+      const coppia = p.sfide[q.indice];
+      if (!coppia) return null;
+      const c = coppia.map((slug) => p.carriere.find((x) => x.slug === slug)!);
+      if (c.some((x) => !x)) return null;
+      return (
+        <Scheda testo={`Duello tra lavori ${q.indice + 1} di ${p.d.turniSfide.reduce((a, b) => a + b, 0)}`} piccolo>
+          <QuestoOQuello
+            etichetta={`${c[0].nome} oppure ${c[1].nome}`}
+            lati={c.map((x) => ({ id: x.slug, testo: x.nome, sotto: x.inBreve }))}
+            valore={p.valore as string | undefined}
+            onScegli={p.imposta}
+          />
+          <button
+            type="button"
+            aria-pressed={p.valore === "nessuno"}
+            onClick={() => p.imposta("nessuno")}
+            className={`mt-2 rounded-pill border-2 px-4 py-1.5 text-[14px] font-bold ${stileScelta(p.valore === "nessuno")}`}
+          >
+            Nessuno dei due
+          </button>
+        </Scheda>
+      );
+    }
     case "coppia": {
       const lati = [
         { id: q.a, testo: q.testoA },
@@ -92,7 +117,7 @@ export function DomandaVista(p: Props) {
     case "carriera":
       return (
         <Scheda testo={q.testo}>
-          <SceltaCarriera carriere={p.carriere} valore={typeof p.valore === "string" ? p.valore : undefined} onScegli={p.imposta} />
+          <SceltaCarriere carriere={p.carriere} valore={Array.isArray(p.valore) ? p.valore : []} max={q.max ?? 1} onScegli={p.imposta} />
         </Scheda>
       );
   }
@@ -159,7 +184,7 @@ function QuestoOQuello({
   onScegli,
 }: {
   etichetta: string;
-  lati: { id: string; testo: string }[];
+  lati: { id: string; testo: string; sotto?: string }[];
   valore: string | undefined;
   onScegli: (v: string) => void;
 }) {
@@ -179,6 +204,7 @@ function QuestoOQuello({
             }`}
           >
             {l.testo}
+            {l.sotto && <span className={`mt-1 block text-[14px] font-normal leading-[20px] ${scelta ? "" : "text-ink-muted"}`}>{l.sotto}</span>}
           </button>
         );
         return k === 0
@@ -522,41 +548,64 @@ function Materia({
   );
 }
 
-// Ricerca nel catalogo: il nome scelto diventa lo slug della carriera.
-function SceltaCarriera({
+// Ricerca nel catalogo: si cercano fino a «max» carriere, anche con altri nomi o al femminile.
+function SceltaCarriere({
   carriere,
   valore,
+  max,
   onScegli,
 }: {
   carriere: CarrieraPerIlPercorso[];
-  valore: string | undefined;
-  onScegli: (slug: string | undefined) => void;
+  valore: string[];
+  max: number;
+  onScegli: (slug: string[]) => void;
 }) {
   const nomi = useMemo(() => [...carriere].sort((a, b) => a.nome.localeCompare(b.nome, "it")), [carriere]);
-  const scelta = carriere.find((c) => c.slug === valore);
-  const [testo, setTesto] = useState(scelta?.nome ?? "");
+  const [testo, setTesto] = useState("");
+  const scelte = valore.map((s) => carriere.find((c) => c.slug === s)).filter((c): c is CarrieraPerIlPercorso => !!c);
   return (
     <div>
-      <input
-        type="text"
-        list="elenco-carriere"
-        value={testo}
-        placeholder="Per esempio: veterinario"
-        aria-label="Cerca una carriera"
-        onChange={(e) => {
-          setTesto(e.target.value);
-          const trovata = carriere.find((c) => c.nome.toLowerCase() === e.target.value.trim().toLowerCase());
-          onScegli(trovata?.slug);
-        }}
-        className="w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none"
-      />
+      {scelte.length > 0 && (
+        <ul className="mb-3 flex flex-wrap gap-2">
+          {scelte.map((c) => (
+            <li key={c.slug}>
+              <button
+                type="button"
+                onClick={() => onScegli(valore.filter((x) => x !== c.slug))}
+                className="rounded-pill border-2 border-ink bg-highlight px-3 py-1 text-[15px] font-bold"
+                aria-label={`Togli ${c.nome}`}
+              >
+                {c.nome} <span aria-hidden>×</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      {scelte.length < max && (
+        <input
+          type="text"
+          list="elenco-carriere"
+          value={testo}
+          placeholder="Per esempio: veterinario"
+          aria-label="Cerca un lavoro"
+          onChange={(e) => {
+            const t = e.target.value;
+            const trovata = carriere.find((c) => c.nome.toLowerCase() === t.trim().toLowerCase());
+            if (trovata && !valore.includes(trovata.slug)) {
+              onScegli([...valore, trovata.slug]);
+              setTesto("");
+            } else setTesto(t);
+          }}
+          className="w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none"
+        />
+      )}
       <datalist id="elenco-carriere">
         {nomi.map((c) => (
           <option key={c.slug} value={c.nome} />
         ))}
       </datalist>
       <p className="mt-2 text-[14px] text-ink-muted">
-        {scelta ? `Trovata: ${scelta.nome}. Nel risultato ti diciamo quanto è vicina.` : "Facoltativa: se non la trovi, vai pure avanti."}
+        {scelte.length ? `Li mettiamo nei duelli tra lavori. Puoi sceglierne fino a ${max}.` : "Facoltativa: se non lo trovi, vai pure avanti."}
       </p>
     </div>
   );

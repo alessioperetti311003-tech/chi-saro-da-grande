@@ -1,6 +1,6 @@
 {
- "versione": "2026-12-05-v3",
- "nota": "Domande scritte per Chi Sarò Da Grande, non tratte da questionari esistenti. 100 domande per fascia, otto modi di rispondere. Ogni risposta è collegata alle carriere. Pesi e soglie provvisori fino alla taratura.",
+ "versione": "2026-12-06-v4",
+ "nota": "Domande scritte per Chi Sarò Da Grande, non tratte da questionari esistenti. 75 domande per fascia in quattro parti uguali. Ogni risposta è collegata alle carriere. Pesi e soglie provvisori fino alla taratura.",
  "scale": [
   {
    "slug": "mec",
@@ -243,20 +243,12 @@
    3
   ],
   [
-   4,
-   5
-  ],
-  [
    0,
    2
   ],
   [
    1,
-   4
-  ],
-  [
-   3,
-   5
+   3
   ],
   [
    0,
@@ -266,6 +258,11 @@
    1,
    2
   ]
+ ],
+ "turniSfide": [
+  5,
+  5,
+  2
  ],
  "likert": {
   "interessi": [
@@ -622,147 +619,42 @@
   },
   {
    "numero": 3,
-   "nome": "Cosa conta per te"
+   "nome": "Dove sei oggi"
   },
   {
    "numero": 4,
-   "nome": "Il tuo momento"
+   "nome": "Questo o quello"
   }
  ],
  "tappe": [
   {
    "soglia": 25,
-   "titolo": "Un quarto di strada è fatto",
-   "testo": "Stai andando bene. Continua a rispondere d'istinto, senza pensarci troppo."
+   "titolo": "Un quarto è fatto",
+   "testo": "Ci hai detto cosa ti piace fare. Adesso qualche domanda su come vuoi lavorare e su cosa conta per te."
   },
   {
    "soglia": 50,
    "titolo": "Sei a metà",
-   "testo": "Tieni duro: la parte più lunga è alle spalle. Adesso le domande cambiano ritmo."
+   "testo": "Adesso tocca a dove sei oggi: la scuola, gli studi o il lavoro."
   },
   {
    "soglia": 75,
-   "titolo": "Manca poco",
-   "testo": "Ancora qualche domanda su dove sei oggi e il tuo profilo è pronto."
+   "titolo": "Ultima parte: i duelli",
+   "testo": "Scegli tra due attività, poi tra due lavori. I lavori li scegliamo noi, partendo da quello che hai risposto finora."
   },
   {
    "soglia": 100,
-   "titolo": "Ce l'hai fatta",
-   "testo": "Cento risposte. Adesso mettiamo insieme tutto quello che ci hai detto."
+   "titolo": "Fatto",
+   "testo": "Settantacinque risposte. Adesso mettiamo insieme il tuo profilo."
   }
  ],
  "domande": {
-  "mec1": {
-   "id": "mec1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Smontare un motore o un elettrodomestico per capire come funziona",
-   "interesse": "mec"
-  },
-  "mec2": {
-   "id": "mec2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Riparare una bici, uno scooter o un'auto",
-   "interesse": "mec"
-  },
-  "cos1": {
-   "id": "cos1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Costruire un mobile o un oggetto con legno o metallo",
-   "interesse": "cos"
-  },
-  "cos2": {
-   "id": "cos2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Montare un impianto: cavi elettrici, tubi, pannelli solari",
-   "interesse": "cos"
-  },
-  "nat1": {
-   "id": "nat1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Prenderti cura di animali in una fattoria, in un canile o in una clinica",
-   "interesse": "nat"
-  },
-  "nat2": {
-   "id": "nat2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Coltivare un orto, un vigneto o un frutteto",
-   "interesse": "nat"
-  },
   "spo1": {
    "id": "spo1",
    "tipo": "likert",
    "likert": "interessi",
    "testo": "Allenarti con costanza per migliorare in uno sport",
    "interesse": "spo"
-  },
-  "spo2": {
-   "id": "spo2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Fare un lavoro fisico che ti tiene in movimento tutto il giorno",
-   "interesse": "spo"
-  },
-  "cuc1": {
-   "id": "cuc1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Cucinare un piatto nuovo provando ingredienti e tecniche",
-   "interesse": "cuc"
-  },
-  "cuc2": {
-   "id": "cuc2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Preparare dolci, pane o pizza curando ogni dettaglio",
-   "interesse": "cuc"
-  },
-  "sal1": {
-   "id": "sal1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Capire come funziona il corpo umano",
-   "interesse": "sal"
-  },
-  "sal2": {
-   "id": "sal2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Scoprire come agisce un farmaco o come si cura una malattia",
-   "interesse": "sal"
-  },
-  "sci1": {
-   "id": "sci1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Risolvere problemi di matematica o di logica",
-   "interesse": "sci"
-  },
-  "sci2": {
-   "id": "sci2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Fare un esperimento per verificare se un'idea è giusta",
-   "interesse": "sci"
-  },
-  "tec1": {
-   "id": "tec1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Programmare un'app, un sito o un videogioco",
-   "interesse": "tec"
-  },
-  "tec2": {
-   "id": "tec2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Usare l'intelligenza artificiale per costruire qualcosa di nuovo",
-   "interesse": "tec"
   },
   "pen1": {
    "id": "pen1",
@@ -771,53 +663,11 @@
    "testo": "Approfondire un argomento finché non l'hai capito fino in fondo",
    "interesse": "pen"
   },
-  "pen2": {
-   "id": "pen2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Discutere di grandi domande: che cosa è giusto, che cosa è vero",
-   "interesse": "pen"
-  },
-  "art1": {
-   "id": "art1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Disegnare, dipingere o creare grafiche",
-   "interesse": "art"
-  },
-  "art2": {
-   "id": "art2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Progettare l'aspetto di un oggetto, di un vestito o di una stanza",
-   "interesse": "art"
-  },
-  "scr1": {
-   "id": "scr1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Scrivere storie, articoli o testi per un blog",
-   "interesse": "scr"
-  },
-  "scr2": {
-   "id": "scr2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Raccontare un fatto vero in modo che tutti lo capiscano",
-   "interesse": "scr"
-  },
   "spe1": {
    "id": "spe1",
    "tipo": "likert",
    "likert": "interessi",
-   "testo": "Suonare uno strumento o cantare",
-   "interesse": "spe"
-  },
-  "spe2": {
-   "id": "spe2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Recitare, ballare o esibirti davanti a un pubblico",
+   "testo": "Esibirti davanti a un pubblico: suonare, cantare, recitare o ballare",
    "interesse": "spe"
   },
   "med1": {
@@ -827,53 +677,11 @@
    "testo": "Girare e montare un video",
    "interesse": "med"
   },
-  "med2": {
-   "id": "med2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Pubblicare contenuti sui social e vedere come reagisce il pubblico",
-   "interesse": "med"
-  },
-  "ins1": {
-   "id": "ins1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Spiegare qualcosa a chi non l'ha capito",
-   "interesse": "ins"
-  },
-  "ins2": {
-   "id": "ins2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Preparare una lezione o un'attività per un gruppo di ragazzi",
-   "interesse": "ins"
-  },
-  "cur1": {
-   "id": "cur1",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Prenderti cura di una persona malata o anziana",
-   "interesse": "cur"
-  },
-  "cur2": {
-   "id": "cur2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Aiutare qualcuno a riprendersi dopo un infortunio",
-   "interesse": "cur"
-  },
   "asc1": {
    "id": "asc1",
    "tipo": "likert",
    "likert": "interessi",
    "testo": "Ascoltare una persona in difficoltà e aiutarla a trovare una strada",
-   "interesse": "asc"
-  },
-  "asc2": {
-   "id": "asc2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Mettere pace in una discussione",
    "interesse": "asc"
   },
   "cul1": {
@@ -883,25 +691,11 @@
    "testo": "Parlare un'altra lingua con persone di altri Paesi",
    "interesse": "cul"
   },
-  "cul2": {
-   "id": "cul2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Accompagnare un gruppo di turisti alla scoperta di un luogo",
-   "interesse": "cul"
-  },
   "imp1": {
    "id": "imp1",
    "tipo": "likert",
    "likert": "interessi",
    "testo": "Avviare un progetto tuo, partendo da zero",
-   "interesse": "imp"
-  },
-  "imp2": {
-   "id": "imp2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Trasformare un'idea in qualcosa che la gente compra",
    "interesse": "imp"
   },
   "ven1": {
@@ -911,25 +705,11 @@
    "testo": "Convincere qualcuno che il tuo prodotto fa al caso suo",
    "interesse": "ven"
   },
-  "ven2": {
-   "id": "ven2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Trattare per ottenere un prezzo o un accordo migliore",
-   "interesse": "ven"
-  },
   "gui1": {
    "id": "gui1",
    "tipo": "likert",
    "likert": "interessi",
    "testo": "Guidare un gruppo verso un obiettivo",
-   "interesse": "gui"
-  },
-  "gui2": {
-   "id": "gui2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Prendere decisioni per tutto il gruppo quando serve",
    "interesse": "gui"
   },
   "reg1": {
@@ -939,39 +719,18 @@
    "testo": "Capire una legge e spiegare a qualcuno quali sono i suoi diritti",
    "interesse": "reg"
   },
-  "reg2": {
-   "id": "reg2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Indagare su un caso per scoprire come sono andate le cose",
-   "interesse": "reg"
-  },
   "fin1": {
    "id": "fin1",
    "tipo": "likert",
    "likert": "interessi",
-   "testo": "Tenere in ordine i conti, le spese o un budget",
-   "interesse": "fin"
-  },
-  "fin2": {
-   "id": "fin2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Capire come investire dei risparmi",
+   "testo": "Capire come investire dei risparmi e far quadrare i conti",
    "interesse": "fin"
   },
   "org1": {
    "id": "org1",
    "tipo": "likert",
    "likert": "interessi",
-   "testo": "Organizzare informazioni in una tabella",
-   "interesse": "org"
-  },
-  "org2": {
-   "id": "org2",
-   "tipo": "likert",
-   "likert": "interessi",
-   "testo": "Seguire una procedura precisa, passo dopo passo",
+   "testo": "Organizzare informazioni e scadenze in modo preciso",
    "interesse": "org"
   },
   "mi-pomeriggio": {
@@ -1448,6 +1207,115 @@
     }
    ]
   },
+  "mi-settimana": {
+   "id": "mi-settimana",
+   "tipo": "multipla",
+   "testo": "Puoi provare un lavoro per una settimana. Dove vai?",
+   "sotto": "Scegli da uno a tre posti.",
+   "min": 1,
+   "max": 3,
+   "opzioni": [
+    {
+     "id": "mec",
+     "testo": "In un'officina che ripara auto e moto",
+     "effetto": {
+      "scale": {
+       "mec": 1
+      }
+     }
+    },
+    {
+     "id": "cos",
+     "testo": "In un cantiere che costruisce una casa in legno",
+     "effetto": {
+      "scale": {
+       "cos": 1
+      }
+     }
+    },
+    {
+     "id": "nat",
+     "testo": "In un rifugio per animali",
+     "effetto": {
+      "scale": {
+       "nat": 1
+      }
+     }
+    },
+    {
+     "id": "cuc",
+     "testo": "Nella cucina di un ristorante",
+     "effetto": {
+      "scale": {
+       "cuc": 1
+      }
+     }
+    },
+    {
+     "id": "sal",
+     "testo": "In un laboratorio che studia nuovi farmaci",
+     "effetto": {
+      "scale": {
+       "sal": 1
+      }
+     }
+    },
+    {
+     "id": "sci",
+     "testo": "In un centro di ricerca sullo spazio e sul clima",
+     "effetto": {
+      "scale": {
+       "sci": 1
+      }
+     }
+    },
+    {
+     "id": "tec",
+     "testo": "In un'azienda che crea app",
+     "effetto": {
+      "scale": {
+       "tec": 1
+      }
+     }
+    },
+    {
+     "id": "art",
+     "testo": "In uno studio di design",
+     "effetto": {
+      "scale": {
+       "art": 1
+      }
+     }
+    },
+    {
+     "id": "scr",
+     "testo": "Nella redazione di un giornale",
+     "effetto": {
+      "scale": {
+       "scr": 1
+      }
+     }
+    },
+    {
+     "id": "ins",
+     "testo": "In una scuola, accanto a un insegnante",
+     "effetto": {
+      "scale": {
+       "ins": 1
+      }
+     }
+    },
+    {
+     "id": "cur",
+     "testo": "In un reparto d'ospedale, accanto agli infermieri",
+     "effetto": {
+      "scale": {
+       "cur": 1
+      }
+     }
+    }
+   ]
+  },
   "duello-0": {
    "id": "duello-0",
    "tipo": "duello",
@@ -1478,15 +1346,65 @@
    "tipo": "duello",
    "indice": 5
   },
-  "duello-6": {
-   "id": "duello-6",
-   "tipo": "duello",
+  "sfida-0": {
+   "id": "sfida-0",
+   "tipo": "sfida",
+   "indice": 0
+  },
+  "sfida-1": {
+   "id": "sfida-1",
+   "tipo": "sfida",
+   "indice": 1
+  },
+  "sfida-2": {
+   "id": "sfida-2",
+   "tipo": "sfida",
+   "indice": 2
+  },
+  "sfida-3": {
+   "id": "sfida-3",
+   "tipo": "sfida",
+   "indice": 3
+  },
+  "sfida-4": {
+   "id": "sfida-4",
+   "tipo": "sfida",
+   "indice": 4
+  },
+  "sfida-5": {
+   "id": "sfida-5",
+   "tipo": "sfida",
+   "indice": 5
+  },
+  "sfida-6": {
+   "id": "sfida-6",
+   "tipo": "sfida",
    "indice": 6
   },
-  "duello-7": {
-   "id": "duello-7",
-   "tipo": "duello",
+  "sfida-7": {
+   "id": "sfida-7",
+   "tipo": "sfida",
    "indice": 7
+  },
+  "sfida-8": {
+   "id": "sfida-8",
+   "tipo": "sfida",
+   "indice": 8
+  },
+  "sfida-9": {
+   "id": "sfida-9",
+   "tipo": "sfida",
+   "indice": 9
+  },
+  "sfida-10": {
+   "id": "sfida-10",
+   "tipo": "sfida",
+   "indice": 10
+  },
+  "sfida-11": {
+   "id": "sfida-11",
+   "tipo": "sfida",
+   "indice": 11
   },
   "luoghi": {
    "id": "luoghi",
@@ -1573,6 +1491,14 @@
    "sinistra": "Regole chiare da seguire",
    "destra": "Libertà di inventare",
    "dimensione": "regole"
+  },
+  "modo-responsabilita": {
+   "id": "modo-responsabilita",
+   "tipo": "cursore",
+   "testo": "Quanta responsabilità vuoi nel lavoro?",
+   "sinistra": "Poca: faccio bene la mia parte",
+   "destra": "Tanta: decido io e ne rispondo",
+   "dimensione": "responsabilita"
   },
   "ruolo": {
    "id": "ruolo",
@@ -1856,18 +1782,10 @@
     "laboratori"
    ]
   },
-  "m-ing": {
-   "id": "m-ing",
+  "m-lin": {
+   "id": "m-lin",
    "tipo": "materia",
-   "testo": "Inglese",
-   "mappa": [
-    "lingue"
-   ]
-  },
-  "m-lin2": {
-   "id": "m-lin2",
-   "tipo": "materia",
-   "testo": "Seconda lingua straniera",
+   "testo": "Lingue straniere",
    "mappa": [
     "lingue"
    ]
@@ -1875,18 +1793,10 @@
   "m-sto": {
    "id": "m-sto",
    "tipo": "materia",
-   "testo": "Storia",
+   "testo": "Storia e geografia",
    "mappa": [
     "storia-geografia",
     "scienze-umane"
-   ]
-  },
-  "m-geo": {
-   "id": "m-geo",
-   "tipo": "materia",
-   "testo": "Geografia",
-   "mappa": [
-    "storia-geografia"
    ]
   },
   "m-art": {
@@ -2053,17 +1963,6 @@
     ]
    }
   },
-  "m-gruppo": {
-   "id": "m-gruppo",
-   "tipo": "likert",
-   "likert": "accordo",
-   "testo": "Mi piace lavorare in gruppo a un progetto",
-   "effetto": {
-    "dimensioni": {
-     "squadra": 1
-    }
-   }
-  },
   "m-pc": {
    "id": "m-pc",
    "tipo": "likert",
@@ -2187,7 +2086,8 @@
   "m-idea-quale": {
    "id": "m-idea-quale",
    "tipo": "carriera",
-   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "max": 3,
+   "testo": "Quali? Cercali nel catalogo, fino a tre: li mettiamo nei duelli tra lavori.",
    "facoltativa": true
   },
   "s-scuola": {
@@ -2335,14 +2235,6 @@
    "testo": "Arte e disegno",
    "mappa": [
     "arte"
-   ]
-  },
-  "s-mot": {
-   "id": "s-mot",
-   "tipo": "materia",
-   "testo": "Scienze motorie",
-   "mappa": [
-    "sport"
    ]
   },
   "s-lab": {
@@ -2513,46 +2405,13 @@
     }
    ]
   },
-  "s-dove": {
-   "id": "s-dove",
-   "tipo": "scelta",
-   "stile": "elenco",
-   "testo": "Dove ti vedi a studiare o a lavorare?",
-   "opzioni": [
-    {
-     "id": "casa",
-     "testo": "Vicino a casa",
-     "effetto": {
-      "evita": [
-       "lontano"
-      ]
-     }
-    },
-    {
-     "id": "citta",
-     "testo": "In un'altra città"
-    },
-    {
-     "id": "estero",
-     "testo": "Anche all'estero",
-     "effetto": {
-      "scale": {
-       "cul": 1
-      }
-     }
-    },
-    {
-     "id": "nonso",
-     "testo": "Non lo so"
-    }
-   ]
-  },
-  "s-mani": {
-   "id": "s-mani",
-   "tipo": "likert",
-   "likert": "accordo",
-   "testo": "Imparo meglio facendo, più che leggendo",
-   "effetto": {
+  "s-stile": {
+   "id": "s-stile",
+   "tipo": "cursore",
+   "testo": "Come impari meglio?",
+   "sinistra": "Facendo, con le mani",
+   "destra": "Studiando la teoria",
+   "effettoSinistra": {
     "formazioni": [
      "qualifica",
      "diploma",
@@ -2561,14 +2420,8 @@
     "etichette": [
      "senza-laurea"
     ]
-   }
-  },
-  "s-libri": {
-   "id": "s-libri",
-   "tipo": "likert",
-   "likert": "accordo",
-   "testo": "Mi piace studiare la teoria e approfondire",
-   "effetto": {
+   },
+   "effettoDestra": {
     "formazioni": [
      "laurea",
      "laurea-magistrale",
@@ -2600,7 +2453,8 @@
   "s-idea-quale": {
    "id": "s-idea-quale",
    "tipo": "carriera",
-   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "max": 3,
+   "testo": "Quali? Cercali nel catalogo, fino a tre: li mettiamo nei duelli tra lavori.",
    "facoltativa": true
   },
   "u-ambito": {
@@ -2864,38 +2718,22 @@
    "testo": "Le tre cose che ti riconoscono di più, in ordine",
    "sotto": "Tocca la prima, poi la seconda, poi la terza."
   },
-  "u-teoria": {
-   "id": "u-teoria",
-   "tipo": "likert",
-   "likert": "piace",
-   "testo": "Studiare la teoria e preparare gli esami",
-   "effetto": {
+  "u-stile": {
+   "id": "u-stile",
+   "tipo": "cursore",
+   "testo": "Del tuo percorso ti piace di più…",
+   "sinistra": "Progetti pratici e laboratori",
+   "destra": "Teoria ed esami",
+   "effettoSinistra": {
+    "dimensioni": {
+     "mani": -1
+    }
+   },
+   "effettoDestra": {
     "formazioni": [
      "laurea-magistrale",
      "dottorato"
     ]
-   }
-  },
-  "u-progetti": {
-   "id": "u-progetti",
-   "tipo": "likert",
-   "likert": "piace",
-   "testo": "Lavorare a progetti pratici o in laboratorio",
-   "effetto": {
-    "dimensioni": {
-     "mani": -1
-    }
-   }
-  },
-  "u-gruppo": {
-   "id": "u-gruppo",
-   "tipo": "likert",
-   "likert": "piace",
-   "testo": "Lavorare in gruppo con altre persone",
-   "effetto": {
-    "dimensioni": {
-     "squadra": 1
-    }
    }
   },
   "u-esperienze": {
@@ -3116,31 +2954,6 @@
     }
    ]
   },
-  "u-remoto": {
-   "id": "u-remoto",
-   "tipo": "scelta",
-   "stile": "elenco",
-   "testo": "Lavorare da casa, per te, è…",
-   "opzioni": [
-    {
-     "id": "importante",
-     "testo": "Importante",
-     "effetto": {
-      "etichette": [
-       "digitale"
-      ]
-     }
-    },
-    {
-     "id": "indifferente",
-     "testo": "Indifferente"
-    },
-    {
-     "id": "no",
-     "testo": "Meglio di no"
-    }
-   ]
-  },
   "u-idea": {
    "id": "u-idea",
    "tipo": "scelta",
@@ -3164,7 +2977,8 @@
   "u-idea-quale": {
    "id": "u-idea-quale",
    "tipo": "carriera",
-   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "max": 3,
+   "testo": "Quali? Cercali nel catalogo, fino a tre: li mettiamo nei duelli tra lavori.",
    "facoltativa": true
   },
   "l-situazione": {
@@ -3657,86 +3471,6 @@
     }
    ]
   },
-  "l-reddito": {
-   "id": "l-reddito",
-   "tipo": "scelta",
-   "stile": "elenco",
-   "testo": "Durante un cambio puoi guadagnare meno per un po'?",
-   "opzioni": [
-    {
-     "id": "no",
-     "testo": "No",
-     "effetto": {
-      "evita": [
-       "incerto"
-      ]
-     }
-    },
-    {
-     "id": "poco",
-     "testo": "Per qualche mese"
-    },
-    {
-     "id": "si",
-     "testo": "Sì"
-    }
-   ]
-  },
-  "l-proprio": {
-   "id": "l-proprio",
-   "tipo": "scelta",
-   "stile": "elenco",
-   "testo": "Ti piacerebbe metterti in proprio?",
-   "opzioni": [
-    {
-     "id": "no",
-     "testo": "No",
-     "effetto": {
-      "malusEtichette": [
-       "in-proprio"
-      ]
-     }
-    },
-    {
-     "id": "forse",
-     "testo": "Forse"
-    },
-    {
-     "id": "si",
-     "testo": "Sì",
-     "effetto": {
-      "etichette": [
-       "in-proprio"
-      ]
-     }
-    }
-   ]
-  },
-  "l-remoto": {
-   "id": "l-remoto",
-   "tipo": "scelta",
-   "stile": "elenco",
-   "testo": "Lavorare da casa, per te, è…",
-   "opzioni": [
-    {
-     "id": "importante",
-     "testo": "Importante",
-     "effetto": {
-      "etichette": [
-       "digitale"
-      ]
-     }
-    },
-    {
-     "id": "indifferente",
-     "testo": "Indifferente"
-    },
-    {
-     "id": "no",
-     "testo": "Meglio di no"
-    }
-   ]
-  },
   "l-idea": {
    "id": "l-idea",
    "tipo": "scelta",
@@ -3760,25 +3494,12 @@
   "l-idea-quale": {
    "id": "l-idea-quale",
    "tipo": "carriera",
-   "testo": "Quale? Cercalo nel catalogo, se c'è.",
+   "max": 3,
+   "testo": "Quali? Cercali nel catalogo, fino a tre: li mettiamo nei duelli tra lavori.",
    "facoltativa": true
   }
  },
  "comuni": [
-  {
-   "parte": 1,
-   "titolo": "Quanto ti piacerebbe…",
-   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
-   "domande": [
-    "mec1",
-    "sal1",
-    "art1",
-    "ins1",
-    "imp1",
-    "fin1",
-    "cos1"
-   ]
-  },
   {
    "parte": 1,
    "titolo": "Hai un pomeriggio libero. Cosa ti va di fare?",
@@ -3792,13 +3513,10 @@
    "titolo": "Quanto ti piacerebbe…",
    "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
    "domande": [
-    "sci1",
-    "scr1",
-    "cur1",
+    "imp1",
+    "fin1",
     "ven1",
-    "org1",
-    "nat1",
-    "tec1"
+    "org1"
    ]
   },
   {
@@ -3807,20 +3525,6 @@
    "sotto": "Scegli da uno a tre video.",
    "domande": [
     "mi-video"
-   ]
-  },
-  {
-   "parte": 1,
-   "titolo": "Quanto ti piacerebbe…",
-   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
-   "domande": [
-    "spe1",
-    "asc1",
-    "gui1",
-    "spo1",
-    "pen1",
-    "med1",
-    "cul1"
    ]
   },
   {
@@ -3836,13 +3540,10 @@
    "titolo": "Quanto ti piacerebbe…",
    "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
    "domande": [
-    "reg1",
-    "cuc1",
-    "org2",
-    "nat2",
-    "tec2",
-    "spe2",
-    "asc2"
+    "spe1",
+    "asc1",
+    "gui1",
+    "spo1"
    ]
   },
   {
@@ -3851,20 +3552,6 @@
    "sotto": "Scegli da uno a tre problemi.",
    "domande": [
     "mi-problemi"
-   ]
-  },
-  {
-   "parte": 1,
-   "titolo": "Quanto ti piacerebbe…",
-   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
-   "domande": [
-    "gui2",
-    "spo2",
-    "pen2",
-    "med2",
-    "cul2",
-    "reg2",
-    "cuc2"
    ]
   },
   {
@@ -3880,13 +3567,10 @@
    "titolo": "Quanto ti piacerebbe…",
    "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
    "domande": [
-    "mec2",
-    "sal2",
-    "art2",
-    "ins2",
-    "imp2",
-    "fin2",
-    "cos2"
+    "pen1",
+    "med1",
+    "cul1",
+    "reg1"
    ]
   },
   {
@@ -3899,35 +3583,10 @@
   },
   {
    "parte": 1,
-   "titolo": "Quanto ti piacerebbe…",
-   "sotto": "Non conta se lo sai già fare: conta quanto ti piacerebbe.",
+   "titolo": "Puoi provare un lavoro per una settimana. Dove vai?",
+   "sotto": "Scegli da uno a tre posti.",
    "domande": [
-    "sci2",
-    "scr2",
-    "cur2",
-    "ven2"
-   ]
-  },
-  {
-   "parte": 1,
-   "titolo": "Questo o quello?",
-   "sotto": "Mettiamo a confronto le cose che ti piacciono di più. Scegli d'istinto.",
-   "domande": [
-    "duello-0",
-    "duello-1",
-    "duello-2",
-    "duello-3"
-   ]
-  },
-  {
-   "parte": 1,
-   "titolo": "Questo o quello?",
-   "sotto": "Ancora quattro. Anche se ti piacciono tutte e due, scegline una.",
-   "domande": [
-    "duello-4",
-    "duello-5",
-    "duello-6",
-    "duello-7"
+    "mi-settimana"
    ]
   },
   {
@@ -3941,12 +3600,13 @@
   {
    "parte": 2,
    "titolo": "Come ti piace lavorare",
-   "sotto": "Tocca il punto che ti somiglia di più. Al centro vuol dire che ti va bene tutti e due.",
+   "sotto": "Tocca il punto che ti somiglia di più. Al centro vuol dire che ti vanno bene tutti e due.",
    "domande": [
     "modo-squadra",
     "modo-mani",
     "modo-movimento",
-    "modo-regole"
+    "modo-regole",
+    "modo-responsabilita"
    ]
   },
   {
@@ -3966,7 +3626,7 @@
    ]
   },
   {
-   "parte": 3,
+   "parte": 2,
    "titolo": "Nel lavoro, per te conta di più…",
    "sotto": "Contano tutte e due, lo sappiamo. Scegli quella a cui rinunceresti meno.",
    "domande": [
@@ -3977,7 +3637,7 @@
    ]
   },
   {
-   "parte": 3,
+   "parte": 2,
    "titolo": "Nel lavoro, per te conta di più…",
    "sotto": "Ancora quattro scelte.",
    "domande": [
@@ -3988,7 +3648,7 @@
    ]
   },
   {
-   "parte": 3,
+   "parte": 2,
    "titolo": "La tua classifica",
    "sotto": "",
    "domande": [
@@ -3996,12 +3656,67 @@
    ]
   },
   {
-   "parte": 3,
+   "parte": 2,
    "titolo": "Cinque offerte di lavoro",
    "sotto": "Immagina che arrivino tutte oggi.",
    "domande": [
     "offerta-meglio",
     "offerta-peggio"
+   ]
+  }
+ ],
+ "finali": [
+  {
+   "parte": 4,
+   "titolo": "Questo o quello: le attività",
+   "sotto": "Le cose che ti piacciono di più, a due a due. Scegli d'istinto.",
+   "domande": [
+    "duello-0",
+    "duello-1",
+    "duello-2"
+   ]
+  },
+  {
+   "parte": 4,
+   "titolo": "Questo o quello: le attività",
+   "sotto": "Ancora tre.",
+   "domande": [
+    "duello-3",
+    "duello-4",
+    "duello-5"
+   ]
+  },
+  {
+   "parte": 4,
+   "titolo": "Questo o quello: i lavori",
+   "sotto": "Ecco alcuni lavori vicini alle tue risposte. Quale ti attira di più?",
+   "domande": [
+    "sfida-0",
+    "sfida-1",
+    "sfida-2",
+    "sfida-3",
+    "sfida-4"
+   ]
+  },
+  {
+   "parte": 4,
+   "titolo": "Questo o quello: i lavori",
+   "sotto": "Secondo giro: si sfidano quelli che hai scelto.",
+   "domande": [
+    "sfida-5",
+    "sfida-6",
+    "sfida-7",
+    "sfida-8",
+    "sfida-9"
+   ]
+  },
+  {
+   "parte": 4,
+   "titolo": "Questo o quello: la finale",
+   "sotto": "Gli ultimi due confronti.",
+   "domande": [
+    "sfida-10",
+    "sfida-11"
    ]
   }
  ],
@@ -4013,7 +3728,7 @@
    "pagaGenitore": true,
    "pagine": [
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Le materie",
      "sotto": "Pensa alla scuola di quest'anno.",
      "domande": [
@@ -4021,24 +3736,22 @@
       "m-mat",
       "m-sci",
       "m-tec",
-      "m-ing",
-      "m-lin2"
+      "m-lin"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Le materie",
      "sotto": "Ancora qualche materia.",
      "domande": [
       "m-sto",
-      "m-geo",
       "m-art",
       "m-mus",
       "m-mot"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua classifica delle materie",
      "sotto": "",
      "domande": [
@@ -4046,7 +3759,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Il tempo libero",
      "sotto": "Conta quello che fai davvero, anche se non c'entra con la scuola.",
      "domande": [
@@ -4054,18 +3767,17 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Come ti piace imparare",
      "sotto": "Quanto sei d'accordo?",
      "domande": [
       "m-mani",
       "m-libri",
-      "m-gruppo",
       "m-pc"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Dopo le medie",
      "sotto": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
      "domande": [
@@ -4075,9 +3787,9 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua idea",
-     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la mettiamo nei duelli tra lavori.",
      "domande": [
       "m-idea",
       "m-idea-quale"
@@ -4092,15 +3804,16 @@
    "pagaGenitore": true,
    "pagine": [
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua scuola",
      "sotto": "",
      "domande": [
-      "s-scuola"
+      "s-scuola",
+      "s-stile"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Le materie",
      "sotto": "Se una materia non c'è nella tua scuola, dillo.",
      "domande": [
@@ -4109,25 +3822,24 @@
       "s-sto",
       "s-fil",
       "s-mat",
-      "s-fis",
-      "s-chi"
+      "s-fis"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Le materie",
      "sotto": "Ancora qualche materia.",
      "domande": [
+      "s-chi",
       "s-bio",
       "s-inf",
       "s-dir",
       "s-art",
-      "s-mot",
       "s-lab"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua classifica delle materie",
      "sotto": "",
      "domande": [
@@ -4135,7 +3847,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Le tue esperienze",
      "sotto": "",
      "domande": [
@@ -4143,27 +3855,17 @@
      ]
     },
     {
-     "parte": 4,
-     "titolo": "Come ti piace imparare",
-     "sotto": "Quanto sei d'accordo?",
-     "domande": [
-      "s-mani",
-      "s-libri"
-     ]
-    },
-    {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Dopo il diploma",
      "sotto": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
      "domande": [
-      "s-anni",
-      "s-dove"
+      "s-anni"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua idea",
-     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la mettiamo nei duelli tra lavori.",
      "domande": [
       "s-idea",
       "s-idea-quale"
@@ -4178,15 +3880,16 @@
    "pagaGenitore": false,
    "pagine": [
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Cosa studi",
      "sotto": "",
      "domande": [
-      "u-ambito"
+      "u-ambito",
+      "u-stile"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Quello che sai fare",
      "sotto": "Quanto ti senti capace di…",
      "domande": [
@@ -4199,7 +3902,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Quello che sai fare",
      "sotto": "Ancora qualche cosa.",
      "domande": [
@@ -4211,7 +3914,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua classifica",
      "sotto": "",
      "domande": [
@@ -4219,17 +3922,7 @@
      ]
     },
     {
-     "parte": 4,
-     "titolo": "Il tuo percorso",
-     "sotto": "Quanto ti piace…",
-     "domande": [
-      "u-teoria",
-      "u-progetti",
-      "u-gruppo"
-     ]
-    },
-    {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Le tue esperienze",
      "sotto": "",
      "domande": [
@@ -4237,19 +3930,18 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Dopo",
      "sotto": "Non c'è una risposta giusta: dicci come ti vedi oggi.",
      "domande": [
       "u-dopo",
-      "u-dove",
-      "u-remoto"
+      "u-dove"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua idea",
-     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la mettiamo nei duelli tra lavori.",
      "domande": [
       "u-idea",
       "u-idea-quale"
@@ -4264,7 +3956,7 @@
    "pagaGenitore": false,
    "pagine": [
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Da dove parti",
      "sotto": "",
      "domande": [
@@ -4274,7 +3966,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Quello che sai fare",
      "sotto": "Quanto ti senti capace di…",
      "domande": [
@@ -4287,7 +3979,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "Quello che sai fare",
      "sotto": "Ancora qualche cosa.",
      "domande": [
@@ -4299,7 +3991,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua classifica",
      "sotto": "",
      "domande": [
@@ -4307,7 +3999,7 @@
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua esperienza",
      "sotto": "",
      "domande": [
@@ -4315,20 +4007,17 @@
      ]
     },
     {
-     "parte": 4,
-     "titolo": "Cosa è possibile adesso",
-     "sotto": "Servono a proporti strade realistiche.",
+     "parte": 3,
+     "titolo": "Quanto tempo hai",
+     "sotto": "Serve a proporti strade realistiche.",
      "domande": [
-      "l-tempo",
-      "l-reddito",
-      "l-proprio",
-      "l-remoto"
+      "l-tempo"
      ]
     },
     {
-     "parte": 4,
+     "parte": 3,
      "titolo": "La tua idea",
-     "sotto": "Se ne hai una, la cerchiamo nel risultato.",
+     "sotto": "Se ne hai una, la mettiamo nei duelli tra lavori.",
      "domande": [
       "l-idea",
       "l-idea-quale"

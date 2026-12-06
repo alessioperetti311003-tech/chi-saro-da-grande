@@ -1,18 +1,22 @@
 "use client";
 
+// Il questionario: email, fascia, quattro parti con l'omino guida alla fine di ognuna, poi il profilo.
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Fase } from "@/lib/carriere";
 import {
   FASCE,
   avanzamento,
+  calcola,
   coppieDuelli,
   domandaVisibile,
   pagine as costruisciPagine,
+  prossimeSfide,
   rispostaValida,
   risposteVuote,
   type CarrieraPerIlPercorso,
   type Domande,
   type Fascia,
+  type Pagina,
   type PrimoPasso,
   type Risposte,
   type Tappa,
@@ -21,24 +25,29 @@ import {
 import { DomandaVista, stileScelta } from "@/components/percorso/domande";
 import { Risultato, type AreaVista } from "@/components/percorso/risultato";
 
-// Le risposte restano su questo dispositivo (localStorage) finché non le salvi con la tua email.
-export const CHIAVE_PERCORSO = "csdg-percorso-v3";
-type Stato = { risposte: Risposte; pagina: number; tappe: number[] };
+// Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
+export const CHIAVE_PERCORSO = "csdg-questionario-v4";
+export const CHIAVE_ULTIMO = "csdg-ultimo-profilo";
+type Stato = { risposte: Risposte; pagina: number; tappe: number[]; email: string; consenso: boolean };
 
 function leggi(versione: string): Stato | null {
   try {
     const x = JSON.parse(localStorage.getItem(CHIAVE_PERCORSO) ?? "null");
-    if (x && x.risposte?.versione === versione) return { tappe: [], ...x };
+    if (x && x.risposte?.versione === versione) return { tappe: [], email: "", consenso: false, ...x };
   } catch {}
   return null;
 }
-function salva(stato: Stato) {
+function scrivi(chiave: string, valore: unknown) {
   try {
-    localStorage.setItem(CHIAVE_PERCORSO, JSON.stringify(stato));
+    if (valore == null) localStorage.removeItem(chiave);
+    else localStorage.setItem(chiave, JSON.stringify(valore));
   } catch {}
 }
 
-export type Servizi = { account: boolean; pagamento: boolean; codice?: string | null; fasciaCodice?: Fascia | null };
+export type Servizi = { account: boolean; pagamento: boolean; prezzo: string; utente: string | null };
+
+const serveSfida = (p: Pagina, r: Risposte) =>
+  p.tipo === "domande" && p.domande.some((id) => id.startsWith("sfida-") && Number(id.split("-")[1]) >= (r.sfide?.coppie.length ?? 0));
 
 export function Percorso({
   domande,
@@ -57,38 +66,66 @@ export function Percorso({
   const [pagina, setPagina] = useState(0);
   const [tappe, setTappe] = useState<number[]>([]);
   const [tappa, setTappa] = useState<Tappa | null>(null);
+  const [email, setEmail] = useState("");
+  const [consenso, setConsenso] = useState(false);
+  const [emailOk, setEmailOk] = useState(false);
+  const [ultimo, setUltimo] = useState<{ id: string; chiave: string } | null>(null);
+  const [salvataggio, setSalvataggio] = useState<"" | "invio" | "errore">("");
   const [pronto, setPronto] = useState(false);
   const cima = useRef<HTMLDivElement>(null);
   const pagine = useMemo(() => costruisciPagine(domande, risposte.fascia), [domande, risposte.fascia]);
+  const chiediEmail = servizi.account && !servizi.utente;
 
   useEffect(() => {
     const s = leggi(domande.versione);
     if (s) {
-      // Con un link personale la fascia è quella dell'acquisto.
-      if (servizi.fasciaCodice && s.risposte.fascia && s.risposte.fascia !== servizi.fasciaCodice) {
-        setRisposte({ ...risposteVuote(domande.versione), fascia: servizi.fasciaCodice });
-      } else {
-        setRisposte(s.risposte);
-        setPagina(s.pagina);
-        setTappe(s.tappe);
-      }
-    } else if (servizi.fasciaCodice) {
-      setRisposte((r) => ({ ...r, fascia: servizi.fasciaCodice! }));
+      setRisposte(s.risposte);
+      setPagina(s.pagina);
+      setTappe(s.tappe);
+      setEmail(s.email);
+      setConsenso(s.consenso);
+      setEmailOk(!!s.email && s.consenso);
     }
+    try {
+      setUltimo(JSON.parse(localStorage.getItem(CHIAVE_ULTIMO) ?? "null"));
+    } catch {}
     setPronto(true);
-  }, [domande.versione, servizi.fasciaCodice]);
+  }, [domande.versione]);
 
   useEffect(() => {
-    if (pronto) salva({ risposte, pagina, tappe });
-  }, [risposte, pagina, tappe, pronto]);
+    if (pronto) scrivi(CHIAVE_PERCORSO, { risposte, pagina, tappe, email, consenso });
+  }, [risposte, pagina, tappe, email, consenso, pronto]);
 
   const p = pagine[Math.min(pagina, pagine.length - 1)];
 
-  // Le coppie dei duelli si fissano quando si arriva alla loro pagina, così non cambiano tornando indietro.
+  // Coppie dei duelli: si fissano quando si arriva alla loro pagina, così non cambiano tornando indietro.
   useEffect(() => {
-    if (p.tipo === "domande" && p.domande.some((id) => id.startsWith("duello-")) && !risposte.duelli)
-      setRisposte((r) => ({ ...r, duelli: coppieDuelli(domande, r) }));
-  }, [p, risposte.duelli, domande]);
+    if (p.tipo !== "domande") return;
+    if (p.domande.some((id) => id.startsWith("duello-")) && !risposte.duelli) setRisposte((r) => ({ ...r, duelli: coppieDuelli(domande, r) }));
+    if (serveSfida(p, risposte)) {
+      const nuove = prossimeSfide(domande, risposte, carriere);
+      if (nuove.coppie.length > (risposte.sfide?.coppie.length ?? 0)) setRisposte((r) => ({ ...r, sfide: nuove }));
+    }
+  }, [p, risposte, domande, carriere]);
+
+  // Finito: il profilo si salva sul server e si apre la sua pagina.
+  useEffect(() => {
+    if (!pronto || p.tipo !== "risultato" || !servizi.account || salvataggio) return;
+    setSalvataggio("invio");
+    fetch("/api/risultati", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ risposte, email }),
+    })
+      .then(async (r) => {
+        const x = await r.json().catch(() => ({}));
+        if (!r.ok || !x.id) throw new Error(x.errore);
+        scrivi(CHIAVE_ULTIMO, { id: x.id, chiave: x.chiave });
+        scrivi(CHIAVE_PERCORSO, null);
+        window.location.href = `/profilo/${x.id}?k=${x.chiave}&nuovo=1`;
+      })
+      .catch(() => setSalvataggio("errore"));
+  }, [p, pronto, servizi.account, salvataggio, risposte, email]);
 
   const vai = (n: number) => {
     setPagina(n);
@@ -103,8 +140,9 @@ export function Percorso({
       return { ...r, v: nuove };
     });
   const ricomincia = () => {
-    setRisposte({ ...risposteVuote(domande.versione), fascia: servizi.fasciaCodice ?? null });
+    setRisposte(risposteVuote(domande.versione));
     setTappe([]);
+    setSalvataggio("");
     vai(0);
   };
 
@@ -113,31 +151,67 @@ export function Percorso({
   const { fatte, totale } = avanzamento(domande, risposte);
   const percento = Math.round((fatte / totale) * 100);
 
+  // L'omino guida compare alla fine di ogni parte: 25, 50, 75 e 100%.
   const avanti = () => {
     const prossima = pagine[pagina + 1];
-    if (prossima?.tipo === "domande" && prossima.domande.some((id) => id.startsWith("duello-")) && !risposte.duelli)
-      setRisposte((r) => ({ ...r, duelli: coppieDuelli(domande, r) }));
-    // Lo stickman compare a ogni quarto di strada, una volta sola.
-    const nuova = domande.tappe.filter((t) => percento >= t.soglia && !tappe.includes(t.soglia)).pop();
-    if (nuova && p.tipo === "domande") {
-      setTappe((x) => [...x, ...domande.tappe.filter((t) => t.soglia <= nuova.soglia && !x.includes(t.soglia)).map((t) => t.soglia)]);
-      setTappa(nuova);
-      cima.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-      return;
+    if (p.tipo === "domande") {
+      const fine = !prossima || prossima.tipo !== "domande" || prossima.parte !== p.parte;
+      const soglia = p.parte * 25;
+      const t = domande.tappe.find((x) => x.soglia === soglia);
+      if (fine && t && !tappe.includes(soglia)) {
+        setTappe((x) => [...x, soglia]);
+        setTappa(t);
+        cima.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
     }
     vai(pagina + 1);
   };
 
+  if (chiediEmail && !emailOk) {
+    return (
+      <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-8">
+        <SchermataEmail
+          email={email}
+          setEmail={setEmail}
+          consenso={consenso}
+          setConsenso={setConsenso}
+          servizi={servizi}
+          ultimo={ultimo}
+          onContinua={() => setEmailOk(true)}
+        />
+      </main>
+    );
+  }
+
   if (p.tipo === "risultato") {
+    if (servizi.account) {
+      return (
+        <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-12">
+          <div className="mx-auto max-w-xl text-center" aria-live="polite">
+            {salvataggio === "errore" ? (
+              <>
+                <h1 className="text-[28px] font-extrabold">Non sono riuscito a salvare il profilo</h1>
+                <p className="mt-3 text-[17px] text-ink-muted">Le risposte sono ancora qui. Controlla la connessione e riprova.</p>
+                <button type="button" onClick={() => setSalvataggio("")} className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold">
+                  Riprova
+                </button>
+              </>
+            ) : (
+              <h1 className="text-[28px] font-extrabold">Sto preparando il tuo profilo…</h1>
+            )}
+          </div>
+        </main>
+      );
+    }
     return (
       <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-8">
         <Risultato
           domande={domande}
-          risposte={risposte}
-          carriere={carriere}
+          fascia={risposte.fascia ?? "superiori"}
+          ris={calcola(domande, risposte, carriere)}
           primiPassi={primiPassi}
           aree={aree}
-          servizi={servizi}
           onRicomincia={ricomincia}
         />
       </main>
@@ -147,7 +221,7 @@ export function Percorso({
   if (tappa) {
     return (
       <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-8">
-        <SchermataTappa tappa={tappa} tappe={domande.tappe} percento={percento} onContinua={() => vai(pagina + 1)} />
+        <SchermataTappa tappa={tappa} tappe={domande.tappe} onContinua={() => vai(pagina + 1)} />
       </main>
     );
   }
@@ -169,14 +243,14 @@ export function Percorso({
                 {fatte} di {totale}
               </span>
             </div>
-            <div className="relative mt-2 h-2 rounded-pill bg-line" aria-hidden>
-              <div className="h-full rounded-pill bg-ink transition-all" style={{ width: `${percento}%` }} />
-              {[25, 50, 75].map((s) => (
-                <span
-                  key={s}
-                  className={`absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-pill border-2 border-ink ${percento >= s ? "bg-highlight" : "bg-surface"}`}
-                  style={{ left: `${s}%` }}
-                />
+            <div className="mt-2 grid grid-cols-4 gap-1.5" aria-hidden>
+              {[1, 2, 3, 4].map((n) => (
+                <div key={n} className="h-2 overflow-hidden rounded-pill bg-line">
+                  <div
+                    className="h-full rounded-pill bg-ink transition-all"
+                    style={{ width: `${n < p.parte ? 100 : n > p.parte ? 0 : Math.min(100, Math.max(0, (percento - (n - 1) * 25) * 4))}%` }}
+                  />
+                </div>
               ))}
             </div>
           </div>
@@ -186,22 +260,20 @@ export function Percorso({
           <section>
             <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[40px] md:leading-[46px]">Dove sei adesso?</h1>
             <p className="mt-2 text-[18px] leading-[28px] text-ink-muted">
-              Le domande cambiano in base a dove sei: cento in tutto, circa mezz&apos;ora. Il risultato ha la stessa forma per tutti.
+              L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti.
             </p>
             <div role="radiogroup" aria-label="Dove sei adesso" className="mt-6 grid gap-3 sm:grid-cols-2">
               {FASCE.map((f) => {
                 const def = domande.fasce[f];
                 const scelta = risposte.fascia === f;
-                const bloccata = !!servizi.fasciaCodice && servizi.fasciaCodice !== f;
                 return (
                   <button
                     key={f}
                     type="button"
                     role="radio"
                     aria-checked={scelta}
-                    disabled={bloccata}
                     onClick={() => setRisposte((r) => (r.fascia === f ? r : { ...risposteVuote(domande.versione), fascia: f as Fascia }))}
-                    className={`rounded-md border-2 p-5 text-left disabled:opacity-40 ${stileScelta(scelta)}`}
+                    className={`rounded-md border-2 p-5 text-left ${stileScelta(scelta)}`}
                   >
                     <span className="block text-[20px] font-extrabold leading-[26px]">{def.nome}</span>
                     <span className={`mt-1 block text-[16px] leading-[22px] ${scelta ? "" : "text-ink-muted"}`}>{def.descrizione}</span>
@@ -209,25 +281,13 @@ export function Percorso({
                 );
               })}
             </div>
-            {risposte.fascia && servizi.codice && (
-              <p className="mt-5 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
-                Stai usando un link personale. Il risultato lo potrete vedere tu e chi ha acquistato il percorso.
-              </p>
-            )}
-            {risposte.fascia && !servizi.codice && !servizi.pagamento && (
-              <p className="mt-5 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
-                Il percorso è in fase di prova: per ora non si paga. Le risposte restano su questo dispositivo finché non decidi di
-                salvarle.
-              </p>
-            )}
           </section>
         )}
 
         {p.tipo === "domande" && (
           <section>
             <h1 className="text-[28px] font-extrabold leading-[34px]">{p.titolo}</h1>
-            {p.sotto && p.domande.length > 1 && <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{p.sotto}</p>}
-            {p.sotto && p.domande.length === 1 && domande.domande[p.domande[0]].tipo !== "classifica" && (
+            {p.sotto && !(p.domande.length === 1 && domande.domande[p.domande[0]].tipo === "classifica") && (
               <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{p.sotto}</p>
             )}
             <ol className="mt-5 space-y-4">
@@ -240,6 +300,7 @@ export function Percorso({
                   imposta={(v) => imposta(q.id, v)}
                   fascia={risposte.fascia}
                   duelli={risposte.duelli ?? []}
+                  sfide={risposte.sfide?.coppie ?? []}
                   carriere={carriere}
                   offertaMeglio={risposte.v["offerta-meglio"] as string | undefined}
                 />
@@ -250,11 +311,7 @@ export function Percorso({
 
         <div className="mt-8 flex items-center justify-between gap-3">
           {pagina > 0 ? (
-            <button
-              type="button"
-              onClick={() => vai(pagina - 1)}
-              className="rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink"
-            >
+            <button type="button" onClick={() => vai(pagina - 1)} className="rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink">
               Indietro
             </button>
           ) : (
@@ -275,17 +332,102 @@ export function Percorso({
   );
 }
 
-// L'omino guida spunta a ogni quarto di strada, sul sentiero con le sue bandierine.
-function SchermataTappa({ tappa, tappe, percento, onContinua }: { tappa: Tappa; tappe: Tappa[]; percento: number; onContinua: () => void }) {
+function SchermataEmail({
+  email,
+  setEmail,
+  consenso,
+  setConsenso,
+  servizi,
+  ultimo,
+  onContinua,
+}: {
+  email: string;
+  setEmail: (x: string) => void;
+  consenso: boolean;
+  setConsenso: (x: boolean) => void;
+  servizi: Servizi;
+  ultimo: { id: string; chiave: string } | null;
+  onContinua: () => void;
+}) {
+  const valida = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+  return (
+    <div className="mx-auto max-w-xl">
+      <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[40px] md:leading-[46px]">
+        Prima di iniziare, la tua <span className="evidenzia">email</span>
+      </h1>
+      <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
+        Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo
+        per altro.
+      </p>
+      {servizi.pagamento && (
+        <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
+          Il questionario è gratuito. Alla fine vedi il lavoro più vicino a te e i tuoi interessi; il profilo completo costa {servizi.prezzo}, una
+          volta sola.
+        </p>
+      )}
+      <form
+        className="mt-6"
+        onSubmit={(e) => {
+          e.preventDefault();
+          if (valida && consenso) onContinua();
+        }}
+      >
+        <label htmlFor="email-inizio" className="block text-[16px] font-bold">
+          Email
+        </label>
+        <input
+          id="email-inizio"
+          type="email"
+          required
+          autoComplete="email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          placeholder="nome@esempio.it"
+          className="mt-2 w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none"
+        />
+        <label className="mt-4 flex gap-3 text-[15px] leading-[22px]">
+          <input type="checkbox" checked={consenso} onChange={(e) => setConsenso(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
+          <span>
+            Ho almeno 14 anni, oppure un genitore sa che faccio il questionario. Ho letto l&apos;
+            <a href="/privacy" className="font-bold underline">
+              informativa privacy
+            </a>
+            .
+          </span>
+        </label>
+        <button
+          type="submit"
+          disabled={!valida || !consenso}
+          className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink disabled:cursor-not-allowed disabled:border-line disabled:bg-line disabled:text-ink-muted"
+        >
+          Continua
+        </button>
+      </form>
+      <p className="mt-6 text-[15px] text-ink-muted">
+        Hai già fatto il questionario?{" "}
+        {ultimo ? (
+          <a href={`/profilo/${ultimo.id}?k=${ultimo.chiave}`} className="font-bold text-ink underline">
+            Riapri il tuo ultimo profilo
+          </a>
+        ) : (
+          <a href="/accedi?prossima=/account" className="font-bold text-ink underline">
+            Entra con la tua email
+          </a>
+        )}
+        .
+      </p>
+    </div>
+  );
+}
+
+// L'omino guida spunta alla fine di ogni parte, sul sentiero con le sue bandierine.
+function SchermataTappa({ tappa, tappe, onContinua }: { tappa: Tappa; tappe: Tappa[]; onContinua: () => void }) {
   return (
     <div className="mx-auto max-w-2xl text-center" role="status" aria-live="polite">
       <div className="relative mx-auto mt-4 max-w-md rounded-md border-2 border-ink bg-surface-raised px-6 py-5">
         <p className="text-[26px] font-extrabold leading-[32px]">{tappa.titolo}</p>
         <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{tappa.testo}</p>
-        <span
-          aria-hidden
-          className="absolute -bottom-[11px] left-1/2 h-5 w-5 -translate-x-1/2 rotate-45 border-b-2 border-r-2 border-ink bg-surface-raised"
-        />
+        <span aria-hidden className="absolute -bottom-[11px] left-1/2 h-5 w-5 -translate-x-1/2 rotate-45 border-b-2 border-r-2 border-ink bg-surface-raised" />
       </div>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/brand/omini/omino-guida.svg" alt="L'omino guida ti saluta dal sentiero" width={120} height={160} className="tappa-omino mx-auto mt-4 h-40 w-auto" />
@@ -293,16 +435,12 @@ function SchermataTappa({ tappa, tappe, percento, onContinua }: { tappa: Tappa; 
         <div className="sentiero" />
         <div className="absolute inset-x-4 top-1/2 flex -translate-y-1/2 justify-between">
           {[0, ...tappe.map((t) => t.soglia)].map((s) => (
-            <span key={s} className={`h-4 w-4 rounded-pill border-2 border-ink ${percento >= s ? "bg-highlight" : "bg-surface"}`} />
+            <span key={s} className={`h-4 w-4 rounded-pill border-2 border-ink ${tappa.soglia >= s ? "bg-highlight" : "bg-surface"}`} />
           ))}
         </div>
       </div>
-      <p className="mt-4 text-[15px] font-bold text-ink-muted">{Math.min(100, percento)}% del percorso</p>
-      <button
-        type="button"
-        onClick={onContinua}
-        className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink"
-      >
+      <p className="mt-4 text-[15px] font-bold text-ink-muted">{tappa.soglia}% del questionario</p>
+      <button type="button" onClick={onContinua} className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink">
         {tappa.soglia >= 100 ? "Vedi il tuo profilo" : "Continua"}
       </button>
     </div>

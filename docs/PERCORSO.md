@@ -1,55 +1,55 @@
-# Il percorso di orientamento
+# Il questionario di orientamento
 
-Stato: **fase di prova, gratuita**. Il percorso è sul sito principale (/percorso). Pagamento e account sono pronti nel codice e si
-accendono con i servizi esterni: vedi `docs/SERVIZI.md`. Finché non ci sono, le risposte restano sul dispositivo (localStorage).
+Sul sito si chiama **questionario** (/questionario). Il questionario è gratuito; con `PAGAMENTO_ATTIVO=1` il profilo completo si
+sblocca a pagamento alla fine (vedi «Flusso» e `docs/SERVIZI.md`).
 
-## Come è fatto: quattro questionari da 100 domande, otto modi di rispondere
+## Come è fatto: quattro fasce da 75 domande, quattro parti uguali
 
-Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le domande della quarta parte cambiano, il risultato ha la
-stessa forma per tutti. Generatore: `gen_percorso_v3.py` (fuori dal repository) → `data/percorso/domande.json`.
+Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le parti coincidono con i quarti: l'omino guida compare al 25,
+50, 75 e 100%. Generatore: `gen_percorso_v4.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-06-v4`.
 
-| Parte | Domande | Modi di rispondere |
+| Parte | Domande | Com'è fatta |
 |---|---|---|
-| 1. Cosa ti piace fare | 60 | 46 attività a cerchi (23 interessi × 2), 6 scelte multiple (ogni interesse compare 2 volte), 8 duelli |
-| 2. Come vuoi lavorare | 7 | luoghi (scelta multipla), 4 cursori, ruolo nel gruppo (carte), cose da evitare (scelta multipla) |
-| 3. Cosa conta per te | 11 | 8 scelte tra due valori (ogni valore 2 volte), classifica dei primi tre, offerta accettata e rifiutata |
-| 4. Il tuo momento | 22 | materie e classifica (scuola) o competenze e classifica (adulti), esperienze, tempi, la tua idea |
+| 1. Cosa ti piace fare | 19 | 7 scelte multiple e 12 cerchi: ogni interesse ha esattamente 3 risposte |
+| 2. Come vuoi lavorare | 19 | luoghi, 5 cursori (squadra, mani, movimento, regole, responsabilità), ruolo, cose da evitare, 8 coppie di valori, classifica, offerte |
+| 3. Dove sei oggi | 19 | cambia per fascia: materie o competenze, classifica, esperienze, tempi, fino a 3 lavori che hai in mente |
+| 4. Questo o quello | 18 | 6 duelli tra i 4 interessi più forti, poi 12 sfide tra lavori in 3 turni (5, 5, 2) |
 
-I duelli sono adattivi: quando si arriva alla loro pagina si prendono i sei interessi più forti (cerchi 65%, scelte 35%, più le
-esperienze) e si confrontano a coppie secondo `schemaDuelli`. Le coppie si fissano nelle risposte, così non cambiano tornando indietro.
-
-Lo stickman (omino guida) compare al 25, 50, 75 e 100% (`tappe` nel JSON).
+Le sfide tra lavori sono adattive. Candidati (`candidatiSfide`): i lavori indicati da chi risponde, poi quote 3/3/2/2 di lavori il cui
+interesse principale è uno dei 4 più forti, fino a 10. Turno 1: il primo contro il sesto, e così via; turno 2: abbinamento svizzero
+senza rivincite; turno 3: i primi 4. Le coppie si fissano nelle risposte, così non cambiano tornando indietro.
 
 ## Come si calcola (`lib/percorso.ts`)
 
-Ogni carriera, in `data/percorso/abbinamenti.json`, ha: interessi (1-3, in ordine), valori, materie, competenze, luoghi (1-3),
-modo di lavorare (squadra, mani, movimento, regole: -1, 0, 1) e cose che capitano spesso (`evitare`).
+Ogni carriera, in `data/percorso/abbinamenti.json`, ha interessi (1-3, in ordine), valori, materie, competenze, luoghi (1-3), modo di
+lavorare (squadra, mani, movimento, regole, responsabilità: -1, 0, 1) e cose che capitano spesso (`evitare`).
 Generatori: `gen_abbinamenti.py` e poi `gen_ambiente.py`.
 
 | Parte | Peso |
 |---|---|
-| Interessi specifici (forma del profilo, pesi 1 / 0,6 / 0,35) | 38% |
-| Aree (codice a tre lettere, pesi 3/2/1) | 8% |
-| Valori (coppie, classifica, offerte; relativi alla persona) | 16% |
-| Modo di lavorare (luoghi 50%, cursori 50%) | 14% |
-| Materie (scuola) o competenze (adulti), con la classifica | 12% |
-| Percorso: anni di studio, tipo di scuola, settori, etichette, settore in cui si lavora | 12% |
+| Interessi (media delle 3 risposte, più esperienze e duelli) | 38% |
+| Aree | 6% |
+| Valori | 15% |
+| Ambiente (luoghi 40%, modo di lavorare 60%) | 13% |
+| Materie o competenze | 14% |
+| Percorso: anni di studio, tipo di scuola, settori | 14% |
 
-Penalità: anni di studio oltre quelli indicati (fino a 0,12 a scuola, 0,20 per chi lavora); ogni cosa da evitare che nella carriera
-capita spesso −0,05, fino a −0,15. Le carriere con scheda completa hanno +0,01.
+Penalità: anni di formazione oltre quelli indicati; ogni cosa da evitare −0,05, fino a −0,15. Sfide tra lavori: +0,05 per ogni
+vittoria, −0,03 per ogni sconfitta («Nessuno dei due» conta come sconfitta per entrambi). Pallini: 5 da 0,85, 4 da 0,77, 3 da 0,69,
+2 da 0,61. Provvisori: da tarare con le risposte vere. La spiegazione pubblica, in breve, è in /trasparenza#calcolo.
 
-Ogni carriera mostra quanto somiglia parte per parte (0-100) e un perché con le risposte vere: un duello vinto o un'attività amata,
-un valore, un luogo o un modo di lavorare, una materia o competenza, il tipo di studi.
+## Flusso
 
-Pallini: 5 da 0,78, 4 da 0,71, 3 da 0,64, 2 da 0,57. Provvisori: da tarare con le prime risposte vere.
+1. Con gli account attivi, prima di iniziare si chiede l'email con la conferma «almeno 14 anni, oppure un genitore è d'accordo» e,
+   se il pagamento è attivo, il prezzo.
+2. Le risposte restano nel browser (`csdg-questionario-v4`) fino alla fine.
+3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
+   `/profilo/[id]?k=chiave`.
+4. Se `PAGAMENTO_ATTIVO=1` il profilo è bloccato: si vedono il primo lavoro con due ragioni, interessi e aree. Lo sblocca un
+   maggiorenne con Stripe (`/api/checkout`); il ritorno da Stripe e il webhook chiamano `sbloccaDaSessione`.
+5. Senza account il risultato si calcola nel browser e si scarica in PDF.
 
 ## Risultato e PDF
 
 `components/percorso/risultato.tsx` mostra il profilo; `components/percorso/pdf.tsx` crea il report nel browser con
 `@react-pdf/renderer` e i font in `public/fonts/`. Nota: nel PDF, ogni stile con `lineHeight` deve avere anche `fontSize`.
-
-## Acquisto e link personale
-
-`/acquista` → Stripe Checkout (`/api/checkout`) → `/acquista/fatto` registra l'acquisto (anche il webhook lo fa) e crea il codice.
-Il link `/percorso/inizia?codice=…` vale per la fascia acquistata; alla fine il risultato si salva nel link (`/api/risultati/codice`).
-Con un account, il risultato si salva con `/api/risultati` e si riapre da `/risultati/[id]`.

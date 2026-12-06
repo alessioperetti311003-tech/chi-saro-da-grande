@@ -1,6 +1,6 @@
 # Chi Sarò Da Grande — regole del progetto
 
-Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. Slogan: «Parti dalla fine.» Il founder è Alessio; il codice si scrive in vibe coding con Claude.
+Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 17-21) e per i loro genitori. Lo slogan «Parti dalla fine» non si usa più in apertura: chi lo leggeva pensava alla fine del sito. Il founder è Alessio; il codice si scrive in vibe coding con Claude.
 
 ## Stack
 
@@ -12,7 +12,8 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori.
 
 - Tutto il sito è in italiano. Si dà del «tu» ai ragazzi; con i genitori tono adulto e rassicurante.
 - Frasi brevi e concrete, niente emoji, niente superlativi, niente frasi che mettono ansia.
-- Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento è un «percorso di consapevolezza» o «profilo di orientamento».
+- Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento si chiama «questionario» e produce un «profilo di orientamento».
+- Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
 - Le proposte di modifica degli utenti arrivano come issue in un repository privato e vanno online solo dopo la revisione: procedura in `docs/PROPOSTE.md`. Mai token o chiavi nel codice.
@@ -27,9 +28,9 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori.
 
 ## Percorso, servizi e pagine legali
 
-- Il percorso è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere.
-- Account, pagamenti ed email si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il pagamento obbligatorio parte solo con `PAGAMENTO_ATTIVO=1`.
-- Pagine legali: /privacy, /cookie, /termini, /recesso, /trasparenza. Se cambia il trattamento dei dati, si aggiornano insieme al codice.
+- Il questionario (/questionario, 75 domande in quattro parti) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere.
+- Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo completo è a pagamento solo con `PAGAMENTO_ATTIVO=1`. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
+- Pagine legali: /privacy (con i cookie), /termini (con il recesso), /trasparenza. Se cambia il trattamento dei dati, si aggiornano insieme al codice.
 
 ## Privacy
 

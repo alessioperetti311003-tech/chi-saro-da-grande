@@ -1,37 +1,53 @@
-// Salva il risultato nell'account di chi è entrato con la sua email, e glielo manda per posta.
+// Salva il profilo alla fine del questionario e manda il link personale per email.
+// Serve l'email (chiesta prima di iniziare) oppure l'accesso già fatto.
 import { NextResponse } from "next/server";
-import { supabaseSessione } from "@/lib/supabase/server";
+import { supabaseAmministratore, supabaseSessione } from "@/lib/supabase/server";
 import { DOMANDE, carrierePercorso, risposteValide } from "@/lib/percorso-dati";
 import { calcola, sintesi } from "@/lib/percorso";
 import { inviaEmail, modello } from "@/lib/email";
-import { indirizzoSito } from "@/lib/servizi";
+import { emailValida } from "@/lib/accesso";
+import { linkProfilo, nuovaChiave } from "@/lib/profili";
+import { indirizzoSito, pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
 
 export const runtime = "nodejs";
 
 export async function POST(req: Request) {
-  const sb = await supabaseSessione();
-  if (!sb) return NextResponse.json({ ok: false, errore: "Gli account non sono ancora attivi." }, { status: 503 });
-  const { data: u } = await sb.auth.getUser();
-  if (!u.user) return NextResponse.json({ ok: false, errore: "Entra con la tua email per salvare." }, { status: 401 });
+  const db = supabaseAmministratore();
+  if (!db) return NextResponse.json({ ok: false, errore: "Il salvataggio non è ancora attivo." }, { status: 503 });
   const corpo = await req.json().catch(() => null);
   const risposte = corpo?.risposte;
   if (!risposteValide(risposte)) return NextResponse.json({ ok: false, errore: "Risposte non valide o di una versione precedente." }, { status: 400 });
+  const sb = await supabaseSessione();
+  const { data: u } = sb ? await sb.auth.getUser() : { data: { user: null } };
+  const email = u.user?.email ?? (emailValida(corpo?.email) ? corpo.email.trim().toLowerCase() : null);
+  if (!email) return NextResponse.json({ ok: false, errore: "Manca l'email." }, { status: 400 });
+
   const ris = calcola(DOMANDE, risposte, carrierePercorso());
   const breve = sintesi(ris);
-  const { data, error } = await sb
+  const chiave = nuovaChiave();
+  const bloccato = pagamentoObbligatorio();
+  const { data, error } = await db
     .from("risultati")
-    .insert({ user_id: u.user.id, fascia: risposte.fascia, versione: risposte.versione, risposte, sintesi: breve })
+    .insert({ user_id: u.user?.id ?? null, email, fascia: risposte.fascia, versione: risposte.versione, risposte, sintesi: breve, chiave, sbloccato: !bloccato })
     .select("id")
     .single();
-  if (error) return NextResponse.json({ ok: false, errore: "Salvataggio non riuscito." }, { status: 500 });
-  if (u.user.email) {
-    const m = modello({
-      titolo: "Il tuo profilo di orientamento",
-      paragrafi: ["Ecco le carriere più vicine a te, in ordine. Nel profilo trovi il perché di ognuna, il primo passo da dove sei e il PDF da scaricare."],
-      elenco: breve.carriere.slice(0, 3).map((c) => c.nome),
-      pulsante: { testo: "Apri il profilo completo", url: `${indirizzoSito(req)}/risultati/${data.id}` },
-    });
-    await inviaEmail({ a: u.user.email, oggetto: "Il tuo profilo di orientamento", ...m });
+  if (error || !data) {
+    console.error("Salvataggio profilo", error);
+    return NextResponse.json({ ok: false, errore: "Salvataggio non riuscito." }, { status: 500 });
   }
-  return NextResponse.json({ ok: true, id: data.id });
+  const link = linkProfilo(indirizzoSito(req), { id: data.id, chiave });
+  const m = modello({
+    titolo: "Il tuo profilo è pronto",
+    paragrafi: bloccato
+      ? [
+          `Hai finito il questionario. Il lavoro più vicino a te è ${breve.carriere[0].nome}.`,
+          `Dal link qui sotto vedi l'inizio del profilo e puoi sbloccare quello completo (${prezzoTesto()}, una volta sola): le carriere in ordine con il perché, il primo passo da fare e il PDF.`,
+        ]
+      : ["Hai finito il questionario. Ecco i lavori più vicini a te, in ordine. Nel profilo trovi il perché di ognuno, il primo passo da fare e il PDF."],
+    elenco: bloccato ? undefined : breve.carriere.slice(0, 3).map((c) => c.nome),
+    pulsante: { testo: "Apri il profilo", url: link },
+    nota: "Il link è personale: chi lo ha può vedere il profilo. Lo ritrovi anche entrando nel sito con questa email.",
+  });
+  const posta = await inviaEmail({ a: email, oggetto: "Il tuo profilo Chi Sarò Da Grande", ...m });
+  return NextResponse.json({ ok: true, id: data.id, chiave, email: posta.ok });
 }

@@ -1,167 +1,99 @@
 "use client";
 
-// Le azioni sul risultato: scaricare il PDF e salvarlo (con la propria email o nel link personale).
-import { useEffect, useRef, useState } from "react";
-import type { Domande, Risposte, Risultato } from "@/lib/percorso";
-import type { AreaVista } from "@/components/percorso/risultato";
-import type { Servizi } from "@/components/percorso/percorso";
-import { supabaseBrowser } from "@/lib/supabase/client";
+// Le azioni sul profilo: scaricare il PDF e, se il profilo non è ancora sbloccato, il pagamento.
+import { useState } from "react";
+import type { Domande, Fascia, Risultato } from "@/lib/percorso";
+import type { AreaVista, Blocco } from "@/components/percorso/risultato";
 
 const pulsante = "rounded-pill border-2 px-5 py-3 text-[16px] font-extrabold disabled:opacity-60";
 
-export function AzioniRisultato({
-  domande,
-  risposte,
-  ris,
-  aree,
-  servizi,
-  salvato,
-}: {
-  domande: Domande;
-  risposte: Risposte;
-  ris: Risultato;
-  aree: AreaVista[];
-  servizi: Servizi;
-  salvato?: boolean;
-}) {
+export function AzioniRisultato({ domande, fascia, ris, aree }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[] }) {
   const [pdf, setPdf] = useState<"pronto" | "lavoro" | "errore">("pronto");
   const scarica = async () => {
     setPdf("lavoro");
     try {
       const { scaricaPdf } = await import("@/components/percorso/pdf");
-      await scaricaPdf({ domande, risposte, ris, aree });
+      await scaricaPdf({ domande, fascia, ris, aree });
       setPdf("pronto");
     } catch (e) {
       console.error(e);
       setPdf("errore");
     }
   };
-
   return (
-    <div className="mt-6 rounded-md border-2 border-line bg-surface-raised p-5">
-      <div className="flex flex-wrap gap-3">
-        <button type="button" onClick={scarica} disabled={pdf === "lavoro"} className={`${pulsante} border-ink bg-highlight text-ink`}>
-          {pdf === "lavoro" ? "Preparo il PDF…" : "Scarica il PDF"}
-        </button>
-      </div>
-      {pdf === "errore" && <p className="mt-3 text-[15px] text-ink-muted">Il PDF non è partito. Riprova tra un attimo.</p>}
-      {salvato ? (
-        <p className="mt-3 text-[15px] leading-[22px] text-ink-muted">Questo risultato è salvato: lo ritrovi quando vuoi.</p>
-      ) : servizi.codice ? (
-        <SalvaConCodice codice={servizi.codice} risposte={risposte} />
-      ) : servizi.account ? (
-        <SalvaConEmail risposte={risposte} />
-      ) : (
-        <p className="mt-3 text-[15px] leading-[22px] text-ink-muted">
-          Il risultato resta su questo dispositivo: riaprendo il percorso lo ritrovi qui. Scarica il PDF per tenerlo. A breve potrai
-          salvarlo con la tua email e riceverlo per posta.
-        </p>
-      )}
+    <div className="mt-6 flex flex-wrap items-center gap-3">
+      <button type="button" onClick={scarica} disabled={pdf === "lavoro"} className={`${pulsante} border-ink bg-highlight text-ink`}>
+        {pdf === "lavoro" ? "Preparo il PDF…" : "Scarica il PDF"}
+      </button>
+      <a href="/account" className={`${pulsante} border-line bg-surface-raised hover:border-ink`}>
+        I miei risultati
+      </a>
+      {pdf === "errore" && <p className="w-full text-[15px] text-ink-muted">Il PDF non è partito. Riprova tra un attimo.</p>}
     </div>
   );
 }
 
-// Con un link personale il risultato si salva da solo, una volta.
-function SalvaConCodice({ codice, risposte }: { codice: string; risposte: Risposte }) {
-  const [stato, setStato] = useState<"invio" | "ok" | "errore">("invio");
-  const fatto = useRef(false);
-  useEffect(() => {
-    if (fatto.current) return;
-    fatto.current = true;
-    fetch("/api/risultati/codice", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ codice, risposte }) })
-      .then((r) => setStato(r.ok ? "ok" : "errore"))
-      .catch(() => setStato("errore"));
-  }, [codice, risposte]);
-  return (
-    <p className="mt-3 text-[15px] leading-[22px] text-ink-muted" aria-live="polite">
-      {stato === "invio" && "Salvo il risultato nel tuo link personale…"}
-      {stato === "ok" && "Risultato salvato: riaprendo il tuo link personale lo ritrovi. Chi ha acquistato il percorso riceve un'email."}
-      {stato === "errore" && "Non sono riuscito a salvare il risultato. Scarica il PDF intanto, e riapri il link più tardi."}
-    </p>
-  );
-}
-
-function SalvaConEmail({ risposte }: { risposte: Risposte }) {
-  const [utente, setUtente] = useState<string | null | undefined>(undefined);
-  const [email, setEmail] = useState("");
-  const [stato, setStato] = useState<"" | "invio" | "inviata" | "salvato" | "errore">("");
-  useEffect(() => {
-    const sb = supabaseBrowser();
-    if (!sb) return setUtente(null);
-    sb.auth.getUser().then(({ data }) => setUtente(data.user?.email ?? null));
-  }, []);
-
-  const salvaNelAccount = async () => {
+// Il riquadro per sbloccare il profilo completo. Acquisto riservato ai maggiorenni.
+export function Sblocca({ blocco }: { blocco: Blocco }) {
+  const [maggiorenne, setMaggiorenne] = useState(false);
+  const [condizioni, setCondizioni] = useState(false);
+  const [recesso, setRecesso] = useState(false);
+  const [stato, setStato] = useState("");
+  const pronto = maggiorenne && condizioni && recesso;
+  const paga = async () => {
     setStato("invio");
-    const r = await fetch("/api/risultati", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ risposte }) });
-    setStato(r.ok ? "salvato" : "errore");
-  };
-  const mandaLink = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const sb = supabaseBrowser();
-    if (!sb) return setStato("errore");
-    setStato("invio");
-    const { error } = await sb.auth.signInWithOtp({
-      email: email.trim(),
-      options: { emailRedirectTo: `${window.location.origin}/account/conferma?prossima=${encodeURIComponent("/account?salva=1")}` },
+    const r = await fetch("/api/checkout", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id: blocco.id, chiave: blocco.chiave, email: blocco.email, maggiorenne, condizioni, recesso }),
     });
-    setStato(error ? "errore" : "inviata");
+    const x = await r.json().catch(() => ({}));
+    if (r.ok && x.url) window.location.href = x.url;
+    else setStato(x.errore ?? "Il pagamento non è partito. Riprova tra un attimo.");
   };
-
-  if (utente === undefined) return null;
-  if (stato === "salvato")
-    return (
-      <p className="mt-3 text-[15px] leading-[22px]" aria-live="polite">
-        Salvato. Lo trovi in <a href="/account" className="font-bold underline">I miei risultati</a> e ti arriva anche via email.
-      </p>
-    );
-  if (utente)
-    return (
-      <div className="mt-4">
-        <p className="text-[15px] leading-[22px] text-ink-muted">Sei entrato come {utente}.</p>
-        <button type="button" onClick={salvaNelAccount} disabled={stato === "invio"} className={`${pulsante} mt-3 border-ink bg-surface-raised`}>
-          {stato === "invio" ? "Salvo…" : "Salva e ricevi via email"}
-        </button>
-        {stato === "errore" && <p className="mt-2 text-[15px] text-ink-muted">Qualcosa non ha funzionato. Riprova tra un attimo.</p>}
-      </div>
-    );
   return (
-    <form onSubmit={mandaLink} className="mt-4">
-      <label htmlFor="email-salva" className="block text-[16px] font-bold">
-        Salva il risultato e ricevilo via email
-      </label>
-      <p className="mt-1 text-[15px] leading-[22px] text-ink-muted">
-        Ti mandiamo un link: aprilo e il risultato si salva nel tuo account, da riaprire quando vuoi. Niente password.
-      </p>
-      {stato === "inviata" ? (
-        <p className="mt-3 text-[16px] font-bold" aria-live="polite">
-          Fatto. Controlla la posta e apri il link da questo dispositivo.
-        </p>
+    <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-5" aria-labelledby="titolo-sblocca">
+      <h2 id="titolo-sblocca" className="text-[24px] font-extrabold leading-[30px]">
+        Il profilo completo, <span className="evidenzia">{blocco.prezzo}</span>
+      </h2>
+      <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">Una volta sola, niente abbonamenti. Dentro trovi:</p>
+      <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
+        <li>i lavori più vicini a te in ordine, con il perché di ognuno e quanto ti somigliano parte per parte;</li>
+        <li>il primo passo da fare adesso, da dove sei, e le altre strade vicine;</li>
+        <li>dove si trovano i lavori a cui pensavi, cosa conta per te e come vuoi lavorare;</li>
+        <li>il report in PDF da scaricare e tenere.</li>
+      </ul>
+      {blocco.annullato && <p className="mt-3 text-[15px] font-bold">Pagamento annullato: non ti è stato addebitato nulla.</p>}
+      {!blocco.pagamentiAttivi ? (
+        <p className="mt-4 text-[15px] text-ink-muted">I pagamenti non sono ancora attivi. Riprova più tardi.</p>
       ) : (
-        <div className="mt-3 flex flex-wrap gap-2">
-          <input
-            id="email-salva"
-            type="email"
-            required
-            autoComplete="email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="nome@esempio.it"
-            className="min-w-0 flex-1 rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none"
-          />
-          <button type="submit" disabled={stato === "invio"} className={`${pulsante} border-ink bg-surface-raised`}>
-            {stato === "invio" ? "Invio…" : "Mandami il link"}
+        <div className="mt-4 space-y-3 text-[15px] leading-[22px]">
+          <p className="rounded-md border-2 border-dashed border-ink-muted p-3 text-ink-muted">
+            L&apos;acquisto è riservato ai maggiorenni. Se hai meno di 18 anni, a sbloccare il profilo deve essere un adulto: il link di
+            questa pagina è anche nell&apos;email che hai ricevuto.
+          </p>
+          <label className="flex gap-3">
+            <input type="checkbox" checked={maggiorenne} onChange={(e) => setMaggiorenne(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
+            <span>Ho almeno 18 anni.</span>
+          </label>
+          <label className="flex gap-3">
+            <input type="checkbox" checked={condizioni} onChange={(e) => setCondizioni(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
+            <span>
+              Ho letto le <a href="/termini" className="font-bold underline">condizioni di vendita</a> e l&apos;
+              <a href="/privacy" className="font-bold underline">informativa privacy</a>.
+            </span>
+          </label>
+          <label className="flex gap-3">
+            <input type="checkbox" checked={recesso} onChange={(e) => setRecesso(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
+            <span>Voglio vedere subito il profilo completo e so che, una volta sbloccato, perdo il diritto di recesso di 14 giorni.</span>
+          </label>
+          <button type="button" onClick={paga} disabled={!pronto || stato === "invio"} className={`${pulsante} border-ink bg-highlight text-ink disabled:border-line disabled:bg-line disabled:text-ink-muted`}>
+            {stato === "invio" ? "Ti porto al pagamento…" : `Sblocca il profilo, ${blocco.prezzo}`}
           </button>
+          {stato && stato !== "invio" && <p className="text-ink-muted">{stato}</p>}
+          <p className="text-[13px] text-ink-muted">Il pagamento avviene su Stripe: i dati della carta non passano da questo sito.</p>
         </div>
       )}
-      {stato === "errore" && <p className="mt-2 text-[15px] text-ink-muted">Non sono riuscito a mandare il link. Riprova tra un attimo.</p>}
-      <p className="mt-2 text-[13px] leading-[19px] text-ink-muted">
-        Se hai meno di 14 anni, chiedi a un genitore di farlo con te. Leggi l&apos;
-        <a href="/privacy" className="underline">
-          informativa privacy
-        </a>
-        .
-      </p>
-    </form>
+    </section>
   );
 }

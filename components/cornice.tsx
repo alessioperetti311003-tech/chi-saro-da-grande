@@ -9,11 +9,10 @@ export function Intestazione() {
           <Logo />
         </a>
         <nav className="flex items-center gap-4 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
-          <a href="/percorso" className="hidden hover:underline md:inline">Il percorso</a>
+          <a href="/questionario" className="hidden hover:underline md:inline">Il questionario</a>
           <a href="/carriere" className="hover:underline">Carriere</a>
-          <a href="/#genitori" className="hidden hover:underline md:inline">Per i genitori</a>
-          <a href="/contribuisci" className="hidden hover:underline lg:inline">Contribuisci</a>
-          <a href="/percorso" className="rounded-pill border-2 border-ink bg-highlight px-4 py-1.5 text-[14px] font-extrabold">
+          <a href="/contribuisci" className="hidden hover:underline sm:inline">Contribuisci</a>
+          <a href="/questionario" className="rounded-pill border-2 border-ink bg-highlight px-4 py-1.5 text-[14px] font-extrabold">
             Inizia
           </a>
         </nav>
@@ -23,8 +22,8 @@ export function Intestazione() {
 }
 
 const LINK = [
-  { titolo: "Il sito", voci: [["Il percorso", "/percorso"], ["Carriere", "/carriere"], ["Per i genitori", "/#genitori"], ["Contribuisci", "/contribuisci"], ["I miei risultati", "/account"]] },
-  { titolo: "Regole", voci: [["Privacy", "/privacy"], ["Cookie", "/cookie"], ["Condizioni di vendita", "/termini"], ["Recesso", "/recesso"], ["Trasparenza e AI", "/trasparenza"]] },
+  { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["I miei risultati", "/account"]] },
+  { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni di vendita e recesso", "/termini"], ["Trasparenza e AI", "/trasparenza"]] },
 ] as const;
 
 export function PieDiPagina() {
@@ -34,7 +33,7 @@ export function PieDiPagina() {
         <div>
           <Logo />
           <p className="mt-3 max-w-xs leading-[21px]">
-            Orientamento dalle medie al lavoro. Parti dalla fine. Progetto di {SITO.titolare}, {SITO.citta}.
+            Orientamento dalle medie al lavoro: i lavori che ti somigliano e la strada per arrivarci. Progetto di {SITO.titolare}, {SITO.citta}.
           </p>
           <p className="mt-2">
             <a href={`mailto:${SITO.email}`} className="font-bold underline">{SITO.email}</a>
@@ -53,7 +52,7 @@ export function PieDiPagina() {
           </nav>
         ))}
       </div>
-      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">© 2026 Chi Sarò Da Grande · Il percorso è in fase di prova</p>
+      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">© 2026 Chi Sarò Da Grande</p>
     </footer>
   );
 }

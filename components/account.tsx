@@ -1,25 +1,20 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { supabaseBrowser } from "@/lib/supabase/client";
-import { CHIAVE_PERCORSO } from "@/components/percorso/percorso";
 
 export function ModuloAccesso({ prossima }: { prossima: string }) {
   const [email, setEmail] = useState("");
-  const [stato, setStato] = useState<"" | "invio" | "inviata" | "errore">("");
+  const [stato, setStato] = useState<"" | "invio" | "inviata" | string>("");
   const invia = async (e: React.FormEvent) => {
     e.preventDefault();
-    const sb = supabaseBrowser();
-    if (!sb) return setStato("errore");
     setStato("invio");
-    const { error } = await sb.auth.signInWithOtp({
-      email: email.trim(),
-      options: { emailRedirectTo: `${window.location.origin}/account/conferma?prossima=${encodeURIComponent(prossima)}` },
-    });
-    setStato(error ? "errore" : "inviata");
+    const r = await fetch("/api/accedi", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, prossima }) });
+    const x = await r.json().catch(() => ({}));
+    setStato(r.ok ? "inviata" : (x.errore ?? "Non sono riuscito a mandare il link. Riprova tra un attimo."));
   };
   if (stato === "inviata")
-    return <p className="mt-6 text-[18px] font-bold" aria-live="polite">Fatto. Controlla la posta e apri il link da questo dispositivo.</p>;
+    return <p className="mt-6 text-[18px] font-bold" aria-live="polite">Fatto. Controlla la posta (anche lo spam) e apri il link entro un&apos;ora.</p>;
   return (
     <form onSubmit={invia} className="mt-6">
       <label htmlFor="email-accesso" className="block text-[16px] font-bold">
@@ -39,37 +34,9 @@ export function ModuloAccesso({ prossima }: { prossima: string }) {
           {stato === "invio" ? "Invio…" : "Mandami il link"}
         </button>
       </div>
-      {stato === "errore" && <p className="mt-2 text-[15px] text-ink-muted">Non sono riuscito a mandare il link. Riprova tra un attimo.</p>}
-      <p className="mt-3 text-[13px] leading-[19px] text-ink-muted">
-        Se hai meno di 14 anni, serve un genitore. Leggi l&apos;<a href="/privacy" className="underline">informativa privacy</a>.
-      </p>
+      {stato && stato !== "invio" && <p className="mt-2 text-[15px] text-ink-muted">{stato}</p>}
     </form>
   );
-}
-
-// Dopo il link nell'email: salva il risultato che era rimasto su questo dispositivo.
-export function SalvaRisultatoLocale() {
-  const [stato, setStato] = useState<"" | "ok" | "nessuno" | "errore">("");
-  const fatto = useRef(false);
-  useEffect(() => {
-    if (fatto.current) return;
-    fatto.current = true;
-    let risposte = null;
-    try {
-      risposte = JSON.parse(localStorage.getItem(CHIAVE_PERCORSO) ?? "null")?.risposte ?? null;
-    } catch {}
-    if (!risposte) return setStato("nessuno");
-    fetch("/api/risultati", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ risposte }) })
-      .then((r) => {
-        setStato(r.ok ? "ok" : "errore");
-        if (r.ok) window.location.replace("/account");
-      })
-      .catch(() => setStato("errore"));
-  }, []);
-  if (!stato) return <p className="mt-4 text-[16px]">Salvo il tuo risultato…</p>;
-  if (stato === "nessuno") return <p className="mt-4 text-[16px] text-ink-muted">Su questo dispositivo non c&apos;è un risultato da salvare.</p>;
-  if (stato === "errore") return <p className="mt-4 text-[16px] text-ink-muted">Non sono riuscito a salvare il risultato. Riprova dalla pagina del percorso.</p>;
-  return null;
 }
 
 export function Esci() {

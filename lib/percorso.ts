@@ -1,5 +1,5 @@
-// Il percorso di orientamento, versione 3: cento domande per fascia, otto modi di rispondere,
-// un solo calcolo e un solo tipo di risultato. Ogni risposta è collegata alle carriere.
+// Il questionario, versione 4: 75 domande per fascia in quattro parti uguali, un solo calcolo e un solo tipo
+// di risultato. Ogni risposta è collegata alle carriere; l'ultima parte mette a confronto i lavori candidati.
 // Funzioni pure, senza accesso a file: le usa il browser mentre si risponde e il server quando salva.
 // Pesi e soglie sono provvisori fino alla taratura con le prime risposte.
 
@@ -18,8 +18,8 @@ export const ORDINE_AREE: SlugArea[] = ["realistica", "investigativa", "artistic
 
 export type Fascia = "medie" | "superiori" | "universita" | "lavoro";
 export const FASCE: Fascia[] = ["medie", "superiori", "universita", "lavoro"];
-export type Dimensione = "squadra" | "mani" | "movimento" | "regole";
-export const DIMENSIONI: Dimensione[] = ["squadra", "mani", "movimento", "regole"];
+export type Dimensione = "squadra" | "mani" | "movimento" | "regole" | "responsabilita";
+export const DIMENSIONI: Dimensione[] = ["squadra", "mani", "movimento", "regole", "responsabilita"];
 
 // Quello che una risposta sposta nel calcolo.
 export type Effetto = {
@@ -44,6 +44,7 @@ export type Domanda =
   | { id: string; tipo: "likert"; likert: string; testo: string; interesse?: string; effetto?: Effetto }
   | { id: string; tipo: "multipla"; testo: string; sotto: string; min: number; max: number; opzioni: Opzione[]; nessuna?: string }
   | { id: string; tipo: "duello"; indice: number }
+  | { id: string; tipo: "sfida"; indice: number }
   | {
       id: string;
       tipo: "cursore";
@@ -59,7 +60,7 @@ export type Domanda =
   | { id: string; tipo: "classifica"; fonte: "valori" | "materie" | "competenze"; quanti: number; testo: string; sotto: string }
   | { id: string; tipo: "offerta"; verso: "meglio" | "peggio"; testo: string }
   | { id: string; tipo: "materia"; testo: string; mappa: string[] }
-  | { id: string; tipo: "carriera"; testo: string; facoltativa?: boolean };
+  | { id: string; tipo: "carriera"; testo: string; max?: number; facoltativa?: boolean };
 
 export type PaginaDomande = { parte: number; titolo: string; sotto: string; domande: string[] };
 export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagaGenitore: boolean; pagine: PaginaDomande[] };
@@ -72,6 +73,7 @@ export type Domande = {
   versione: string;
   scale: Scala[];
   schemaDuelli: [number, number][];
+  turniSfide: number[];
   likert: Record<string, string[]>;
   scalaPiace: string[];
   scalaRiesce: string[];
@@ -85,6 +87,7 @@ export type Domande = {
   tappe: Tappa[];
   domande: Record<string, Domanda>;
   comuni: PaginaDomande[];
+  finali: PaginaDomande[];
   fasce: Record<Fascia, DefinizioneFascia>;
 };
 
@@ -95,6 +98,7 @@ export type Risposte = {
   fascia: Fascia | null;
   v: Record<string, ValoreRisposta>; // per id di domanda
   duelli?: [string, string][]; // coppie di interessi fissate quando si arriva ai duelli
+  sfide?: { pool: string[]; coppie: [string, string][] }; // duelli tra lavori: candidati e coppie, turno dopo turno
 };
 
 export type PrimoPasso = { titolo: string; testo: string };
@@ -135,6 +139,7 @@ export type Abbinamento = {
   carriera: CarrieraPerIlPercorso;
   posizione: number; // 1 = la più vicina
   totale: number;
+  base: number; // prima di penalità e duelli tra lavori: serve a scegliere i candidati dei duelli
   pallini: 1 | 2 | 3 | 4 | 5;
   parti: Parti; // 0-100 per ogni parte del questionario
   perche: string[];
@@ -146,10 +151,13 @@ export type Risultato = {
   tutte: Abbinamento[];
   prime: Abbinamento[];
   strade: { scala: string; carriere: Abbinamento[] }[];
-  idea?: Abbinamento;
+  idee: Abbinamento[];
 };
 
-const PESI = { interessi: 0.38, aree: 0.08, valori: 0.16, ambiente: 0.14, studi: 0.12, percorso: 0.12 };
+const PESI = { interessi: 0.38, aree: 0.06, valori: 0.15, ambiente: 0.13, studi: 0.14, percorso: 0.14 };
+// Duelli tra lavori: ogni scelta vale +0,05, ogni volta che un lavoro perde (o «nessuno dei due») -0,03.
+const SFIDA_VINTA = 0.05;
+const SFIDA_PERSA = 0.03;
 export const BONUS_SCHEDA = 0.01;
 const PESI_POSIZIONE = [1, 0.6, 0.35];
 
@@ -191,6 +199,7 @@ export const MODO_BREVE: Record<Dimensione, [string, string]> = {
   mani: ["con le mani", "con la testa"],
   movimento: ["sempre nello stesso posto", "sempre in movimento"],
   regole: ["con regole chiare", "con libertà di inventare"],
+  responsabilita: ["con poche responsabilità", "con tante responsabilità"],
 };
 export const EVITA_BREVE: Record<string, string> = {
   routine: "fare sempre le stesse cose",
@@ -221,14 +230,20 @@ export function pagine(d: Domande, fascia: Fascia | null): Pagina[] {
   if (!fascia) return [{ tipo: "fascia" }];
   return [
     { tipo: "fascia" },
-    ...[...d.comuni, ...d.fasce[fascia].pagine].map((p) => ({ tipo: "domande" as const, ...p })),
+    ...[...d.comuni, ...d.fasce[fascia].pagine, ...d.finali].map((p) => ({ tipo: "domande" as const, ...p })),
     { tipo: "risultato" },
   ];
 }
 
 export function idDomande(d: Domande, fascia: Fascia | null): string[] {
   if (!fascia) return [];
-  return [...d.comuni, ...d.fasce[fascia].pagine].flatMap((p) => p.domande);
+  return [...d.comuni, ...d.fasce[fascia].pagine, ...d.finali].flatMap((p) => p.domande);
+}
+
+// Le carriere indicate dalla persona come idea (fino a tre).
+export function idee(r: Risposte): string[] {
+  const v = Object.entries(r.v).find(([k]) => k.endsWith("-idea-quale"))?.[1];
+  return Array.isArray(v) ? (v as string[]).slice(0, 3) : typeof v === "string" ? [v] : [];
 }
 
 // Le opzioni di una classifica: valori, materie della fascia o competenze.
@@ -304,38 +319,47 @@ function effettiScelti(d: Domande, r: Risposte): { id: string; effetto: Effetto;
 
 type Grezzi = { slug: string; cerchi: number; scelte: number; extra: number; base: number }[];
 
-// Punteggi degli interessi prima dei duelli: cerchi (65%), scelte multiple (35%), esperienze reali (+8 l'una).
+// Punteggi degli interessi prima dei duelli: media delle tre risposte di ogni interesse (scelta = 1, non scelta = 0,
+// cerchi da 0 a 1), in centesimi, più le esperienze reali (+8 l'una, fino a +16).
 function interessiGrezzi(d: Domande, r: Risposte): Grezzi {
   const ids = idDomande(d, r.fascia);
+  const punti: Record<string, number[]> = {};
   const voti: Record<string, number[]> = {};
   const scelte: Record<string, number> = {};
   const extra: Record<string, number> = {};
   for (const id of ids) {
     const q = d.domande[id];
     const v = r.v[id];
-    if (q.tipo === "likert" && q.interesse && typeof v === "number") (voti[q.interesse] ??= []).push(v);
+    if (q.tipo === "likert" && q.interesse && typeof v === "number") {
+      (voti[q.interesse] ??= []).push(v);
+      (punti[q.interesse] ??= []).push((v - 1) / 4);
+    }
     if (q.tipo === "multipla" && id.startsWith("mi-") && Array.isArray(v))
-      for (const o of q.opzioni) if (v.includes(o.id)) for (const s of Object.keys(o.effetto?.scale ?? {})) scelte[s] = (scelte[s] ?? 0) + 1;
+      for (const o of q.opzioni)
+        for (const s of Object.keys(o.effetto?.scale ?? {})) {
+          const preso = v.includes(o.id);
+          (punti[s] ??= []).push(preso ? 1 : 0);
+          if (preso) scelte[s] = (scelte[s] ?? 0) + 1;
+        }
   }
   for (const e of effettiScelti(d, r)) {
     if (e.id.startsWith("mi-")) continue;
     for (const [s, k] of Object.entries(e.effetto.scale ?? {})) extra[s] = Math.min(16, (extra[s] ?? 0) + 8 * k);
   }
   return d.scale.map((s) => {
-    const m = media(voti[s.slug] ?? []);
-    const cerchi = Number.isNaN(m) ? 50 : ((m - 1) / 4) * 100;
-    const sc = ((scelte[s.slug] ?? 0) / 2) * 100;
-    return { slug: s.slug, cerchi, scelte: scelte[s.slug] ?? 0, extra: extra[s.slug] ?? 0, base: 0.65 * cerchi + 0.35 * sc + (extra[s.slug] ?? 0) };
+    const m = media(punti[s.slug] ?? []);
+    const cerchi = Number.isNaN(media(voti[s.slug] ?? [])) ? 50 : ((media(voti[s.slug]) - 1) / 4) * 100;
+    return { slug: s.slug, cerchi, scelte: scelte[s.slug] ?? 0, extra: extra[s.slug] ?? 0, base: (Number.isNaN(m) ? 0.5 : m) * 100 + (extra[s.slug] ?? 0) };
   });
 }
 
-// I sei interessi più forti prima dei duelli, e le otto coppie da mettere a confronto.
+// I quattro interessi più forti prima dei duelli, e le coppie da mettere a confronto.
 export function coppieDuelli(d: Domande, r: Risposte): [string, string][] {
   if (r.duelli?.length === d.schemaDuelli.length) return r.duelli;
   const ordine = Object.fromEntries(d.scale.map((s, i) => [s.slug, i]));
   const primi = interessiGrezzi(d, r)
     .sort((a, b) => b.base - a.base || b.scelte - a.scelte || ordine[a.slug] - ordine[b.slug])
-    .slice(0, 6)
+    .slice(0, 4)
     .map((x) => x.slug);
   return d.schemaDuelli.map(([a, b]) => [primi[a], primi[b]]);
 }
@@ -370,8 +394,8 @@ export function profilo(d: Domande, r: Risposte): Profilo {
       punteggio: Math.round(limita(g.base + 12 * ((vinti[g.slug] ?? 0) - (giocati[g.slug] ?? 0) / 2), 0, 100)),
     }))
     .sort((a, b) => b.punteggio - a.punteggio);
-  const cerchi = grezzi.map((g) => g.cerchi);
-  const simili = Math.max(...cerchi) - Math.min(...cerchi) < 25;
+  const basi = grezzi.map((g) => g.base);
+  const simili = Math.max(...basi) - Math.min(...basi) < 25;
 
   const effetti = effettiScelti(d, r);
   const bonusAree: Partial<Record<SlugArea, number>> = {};
@@ -479,8 +503,24 @@ function punteggiZ(valori: { chiave: string; punteggio: number }[]): Record<stri
 
 // --- Calcolo delle carriere ----------------------------------------------------------------------
 
-export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso[]): Risultato {
+// Esito dei duelli tra lavori: vittorie e duelli giocati per ogni carriera. «Nessuno dei due» conta come sconfitta per entrambi.
+export function esitoSfide(r: Risposte): Record<string, { vinte: number; giocate: number }> {
+  const out: Record<string, { vinte: number; giocate: number }> = {};
+  (r.sfide?.coppie ?? []).forEach(([a, b], i) => {
+    const v = r.v[`sfida-${i}`];
+    if (typeof v !== "string") return;
+    for (const x of [a, b]) {
+      out[x] ??= { vinte: 0, giocate: 0 };
+      out[x].giocate += 1;
+    }
+    if (v === a || v === b) out[v].vinte += 1;
+  });
+  return out;
+}
+
+export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso[], senzaSfide = false): Risultato {
   const p = profilo(d, r);
+  const sfide = senzaSfide ? {} : esitoSfide(r);
   const adulto = r.fascia === "universita" || r.fascia === "lavoro";
   const ids = idDomande(d, r.fascia);
   const zScale = punteggiZ(p.scale.map((s) => ({ chiave: s.slug, punteggio: s.punteggio })));
@@ -530,10 +570,10 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
     const valori = c.valori.length ? media(c.valori.map((v) => valore[v] ?? 0.5)) : 0.5;
 
     // 3. Ambiente: luoghi di lavoro e modo di lavorare.
-    const luoghi = p.luoghi.length ? (c.luoghi.some((l) => p.luoghi.includes(l)) ? 1 : 0.15) : 0.5;
+    const luoghi = p.luoghi.length ? (c.luoghi.some((l) => p.luoghi.includes(l)) ? 1 : 0.3) : 0.5;
     const dims = DIMENSIONI.filter((k) => p.modo[k] != null);
     const modo = dims.length ? media(dims.map((k) => 1 - Math.abs((p.modo[k] as number) / 2 - (c.modo[k] ?? 0)) / 2)) : 0.5;
-    const ambiente = 0.5 * luoghi + 0.5 * modo;
+    const ambiente = 0.4 * luoghi + 0.6 * modo;
 
     // 4. Studi: materie a scuola, competenze per chi studia all'università o lavora.
     const studi = adulto
@@ -635,18 +675,28 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
       studi: Math.round(studi * 100),
       percorso: Math.round(limita(percorso - penalita) * 100),
     };
-    return { carriera: c, totale: totale - penalita + (c.scheda ? BONUS_SCHEDA : 0), parti, perche, avvisi, candidati };
+    // Duelli tra lavori: la scelta diretta della persona sposta la carriera in classifica.
+    const es = sfide[c.slug];
+    const bonusSfide = es ? SFIDA_VINTA * es.vinte - SFIDA_PERSA * (es.giocate - es.vinte) : 0;
+    if (es && es.vinte > 0)
+      candidati.unshift({
+        chiave: `s${c.slug}`,
+        testo: es.vinte === es.giocate ? `Nei duelli tra lavori l'hai scelto ogni volta (${es.vinte} su ${es.giocate})` : `Nei duelli tra lavori l'hai scelto ${es.vinte} volte su ${es.giocate}`,
+      });
+    return { carriera: c, totale: totale - penalita + bonusSfide + (c.scheda ? BONUS_SCHEDA : 0), base: totale, parti, perche, avvisi, candidati };
   });
 
   calcolate.sort((a, b) => b.totale - a.totale);
   // Soglie dei pallini: provvisorie, da tarare con le prime risposte vere.
-  const pallini = (t: number): Abbinamento["pallini"] => (t >= 0.78 ? 5 : t >= 0.71 ? 4 : t >= 0.64 ? 3 : t >= 0.57 ? 2 : 1);
+  const pallini = (t: number): Abbinamento["pallini"] => (t >= 0.85 ? 5 : t >= 0.77 ? 4 : t >= 0.69 ? 3 : t >= 0.61 ? 2 : 1);
   // Per le prime carriere si usano risposte diverse, così il perché non si ripete uguale.
   const usate = new Set<string>();
   const tutte: Abbinamento[] = calcolate.map(({ candidati, ...x }, i) => {
-    const q = candidati.find((y) => !usate.has(y.chiave)) ?? candidati[0];
+    const sfida = candidati[0]?.chiave.startsWith("s") ? candidati[0] : undefined;
+    const q = candidati.find((y) => !y.chiave.startsWith("s") && !usate.has(y.chiave)) ?? candidati.find((y) => !y.chiave.startsWith("s"));
     if (q && i < 3) usate.add(q.chiave);
-    return { ...x, perche: (q ? [q.testo, ...x.perche] : x.perche).slice(0, 4), posizione: i + 1, pallini: pallini(x.totale) };
+    const righe = [sfida?.testo, q?.testo, ...x.perche].filter((y): y is string => !!y);
+    return { ...x, perche: righe.slice(0, 4), posizione: i + 1, pallini: pallini(x.totale) };
   });
 
   const prime = tutte.slice(0, 3);
@@ -659,10 +709,67 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
   }
   const strade = [...gruppi.entries()].map(([scala, lista]) => ({ scala, carriere: lista.slice(0, 3) })).slice(0, 3);
 
-  const sceltaIdea = Object.entries(r.v).find(([k]) => k.endsWith("-idea-quale"))?.[1];
-  const idea = typeof sceltaIdea === "string" ? tutte.find((a) => a.carriera.slug === sceltaIdea) : undefined;
+  const scelteIdee = idee(r)
+    .map((slug) => tutte.find((a) => a.carriera.slug === slug))
+    .filter((a): a is Abbinamento => !!a);
 
-  return { profilo: p, tutte, prime, strade, idea };
+  return { profilo: p, tutte, prime, strade, idee: scelteIdee };
+}
+
+// --- Duelli tra lavori --------------------------------------------------------------------------
+
+// Dieci candidati: le idee della persona, poi le carriere migliori per i quattro interessi più forti (3, 3, 2, 2),
+// poi le prime in classifica. Si guarda il punteggio prima delle penalità: se un lavoro ha i turni di notte ma ti piace
+// tutto il resto, nel duello decidi tu. Così si sfidano strade diverse tra loro, non dieci varianti dello stesso lavoro.
+export function candidatiSfide(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso[]): string[] {
+  const calcolo = calcola(d, r, carriere, true);
+  const perBase = [...calcolo.tutte].sort((a, b) => b.base - a.base);
+  const pool: string[] = idee(r).filter((s) => carriere.some((c) => c.slug === s));
+  const aggiungi = (slug: string) => pool.length < 10 && !pool.includes(slug) && pool.push(slug);
+  calcolo.profilo.scale.slice(0, 4).forEach((x, k) => {
+    const quanti = [3, 3, 2, 2][k];
+    const lista = perBase.filter((a) => a.carriera.interessi[0] === x.slug && !pool.includes(a.carriera.slug));
+    const riserva = perBase.filter((a) => a.carriera.interessi.slice(0, 2).includes(x.slug) && !pool.includes(a.carriera.slug));
+    for (const a of (lista.length >= quanti ? lista : [...lista, ...riserva]).slice(0, quanti)) aggiungi(a.carriera.slug);
+  });
+  for (const a of perBase) aggiungi(a.carriera.slug);
+  const base = calcolo;
+  // In ordine di classifica, con le idee comunque dentro.
+  const pos = Object.fromEntries(base.tutte.map((a) => [a.carriera.slug, a.posizione]));
+  return pool.sort((a, b) => pos[a] - pos[b]);
+}
+
+// Le coppie dei duelli tra lavori fino al prossimo turno: 1° turno a semi (1-6, 2-7, …), poi abbinamenti per risultato
+// senza ripetere una sfida già fatta, infine i primi quattro.
+export function prossimeSfide(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso[]): NonNullable<Risposte["sfide"]> {
+  const turni = d.turniSfide;
+  if (!r.sfide) {
+    const pool = candidatiSfide(d, r, carriere);
+    const meta = Math.floor(pool.length / 2);
+    const coppie = Array.from({ length: Math.min(turni[0], meta) }, (_, i) => [pool[i], pool[i + meta]] as [string, string]);
+    return { pool, coppie };
+  }
+  const { pool, coppie } = r.sfide;
+  const giocate = coppie.length;
+  const fineTurno = turni.reduce<number[]>((acc, t) => [...acc, (acc.at(-1) ?? 0) + t], []);
+  const turno = fineTurno.findIndex((f) => f > giocate);
+  if (turno < 0 || coppie.some((_, i) => typeof r.v[`sfida-${i}`] !== "string")) return r.sfide;
+  const esito = esitoSfide(r);
+  const giaFatte = new Set(coppie.map(([a, b]) => [a, b].sort().join("|")));
+  const ordine = [...pool].sort(
+    (a, b) => (esito[b]?.vinte ?? 0) - (esito[a]?.vinte ?? 0) || (esito[a]?.giocate ?? 0) - (esito[b]?.giocate ?? 0) || pool.indexOf(a) - pool.indexOf(b),
+  );
+  const quanti = turni[turno];
+  const lista = turno === turni.length - 1 ? ordine.slice(0, quanti * 2) : ordine;
+  const nuove: [string, string][] = [];
+  const liberi = [...lista];
+  while (nuove.length < quanti && liberi.length >= 2) {
+    const a = liberi.shift()!;
+    const j = liberi.findIndex((b) => !giaFatte.has([a, b].sort().join("|")));
+    const b = liberi.splice(j >= 0 ? j : 0, 1)[0];
+    nuove.push([a, b]);
+  }
+  return { pool, coppie: [...coppie, ...nuove] };
 }
 
 // Sintesi breve da salvare o mandare via email: le prime cinque carriere e gli interessi più forti.
