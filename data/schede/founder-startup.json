@@ -165,5 +165,32 @@
       "descrizione": "Storie di innovazione e di chi fa impresa in Italia.",
       "url": "https://startupitalia.eu/podcast/"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "All'inizio spesso non c'è stipendio: si vive di risparmi, bandi o investimenti. Se l'impresa cresce, si guadagna con lo stipendio da amministratore e il valore delle quote."
+    },
+    "costi": {
+      "testo": "Più della formazione costa il tempo. Incubatori e bandi pubblici aiutano a partire con poco."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Costruisci qualcosa di tuo",
+      "Impari in fretta molte cose",
+      "Decidi tu la direzione"
+    ],
+    "contro": [
+      "Molte idee non funzionano al primo tentativo",
+      "Entrate incerte all'inizio",
+      "Tante ore e tante responsabilità"
+    ]
+  },
+  "stradeMigliori": [
+    "Lavora prima in una startup per vedere come funziona",
+    "Parti da un problema vero che conosci",
+    "Cerca soci con competenze diverse dalle tue"
+  ],
+  "ai": "L'AI permette di fare prototipi e prove con pochi soldi e poche persone. Le startup aumentano, e conta di più capire bene il problema e i clienti."
 }

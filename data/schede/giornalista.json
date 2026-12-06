@@ -175,5 +175,32 @@
       "descrizione": "Regole per diventare pubblicista o professionista.",
       "url": "https://odg.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Molti iniziano come collaboratori pagati a pezzo, con compensi bassi. Da redattore assunto lo stipendio segue il contratto nazionale giornalistico."
+    },
+    "costi": {
+      "testo": "Le scuole di giornalismo riconosciute dall'Ordine si pagano; in alternativa si diventa pubblicisti collaborando con una testata."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Racconti fatti che contano",
+      "Incontri persone e luoghi diversi",
+      "Scrittura, video e podcast: molti formati"
+    ],
+    "contro": [
+      "Ingresso lento e spesso precario",
+      "Ritmi legati alle notizie",
+      "Il settore cambia in fretta"
+    ]
+  },
+  "stradeMigliori": [
+    "Scrivi e pubblica presto: giornali locali, radio, siti",
+    "Specializzati in un tema: scienza, sport, economia, dati",
+    "Impara video, podcast e verifica delle fonti"
+  ],
+  "ai": "L'AI scrive notizie semplici e riassunti. Cresce il valore di chi verifica, fa inchieste e trova storie nuove."
 }

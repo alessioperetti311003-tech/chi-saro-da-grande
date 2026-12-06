@@ -159,6 +159,16 @@
       "titolo": "Dottore commercialista, esperto contabile, revisore legale",
       "ente": "Università Ca' Foscari Venezia",
       "url": "https://www.unive.it/pag/10159/"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -168,5 +178,34 @@
       "descrizione": "Il sito ufficiale della professione: albo, formazione, documenti.",
       "url": "https://www.commercialisti.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da praticante si guadagna poco; dopo l'iscrizione all'albo il guadagno cresce, in uno studio o in uno tuo.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto da aziende e persone",
+      "Puoi avere uno studio tuo",
+      "Capisci come funzionano le imprese"
+    ],
+    "contro": [
+      "Scadenze fiscali con periodi molto pieni",
+      "Le norme cambiano spesso",
+      "Tante ore davanti al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai il tirocinio in uno studio con clienti diversi",
+    "Specializzati: crisi d'impresa, revisione, consulenza alle startup",
+    "Impara a usare bene i software gestionali"
+  ],
+  "ai": "L'AI automatizza registrazioni e dichiarazioni semplici. Cresce il valore della consulenza: aiutare un'impresa a decidere."
 }

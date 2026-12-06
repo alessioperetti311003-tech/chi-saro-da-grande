@@ -181,6 +181,16 @@
       "titolo": "Laurea magistrale a ciclo unico in Giurisprudenza, a.a. 2026/2027",
       "ente": "Università di Genova",
       "url": "https://corsi.unige.it/node/163445"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -196,5 +206,34 @@
       "descrizione": "Il testo commentato dell'articolo che regola il tirocinio per diventare avvocato.",
       "url": "https://brocardi.it/legge-professione-forense/titolo-iv/capo-i/art41.html"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Durante la pratica il compenso è spesso basso; cresce con clienti, specializzazione e anni.",
+      "fonte": 6
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Molti aggiungono un corso per preparare l'esame di Stato.",
+      "fonte": 7
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Difendi i diritti delle persone",
+      "Tanti campi in cui specializzarti",
+      "Puoi lavorare in proprio o in azienda"
+    ],
+    "contro": [
+      "Formazione lunga: università, pratica ed esame",
+      "Gli inizi sono faticosi e poco pagati",
+      "Scadenze e responsabilità continue"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli presto un campo: famiglia, lavoro, impresa, digitale",
+    "Fai la pratica in uno studio che ti insegni davvero",
+    "Le lingue aprono il lavoro con imprese estere"
+  ],
+  "ai": "L'AI cerca sentenze e prepara bozze in pochi secondi. Restano tuoi la strategia, la responsabilità e il rapporto con il cliente; chi la sa usare lavora più in fretta."
 }

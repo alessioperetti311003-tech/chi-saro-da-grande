@@ -160,6 +160,16 @@
       "titolo": "Esami di Stato 2026: procedura di iscrizione e date",
       "ente": "Sapienza Università di Roma",
       "url": "https://www.uniroma1.it/it/pagina/esami-di-stato-procedura-di-iscrizione-e-informazioni-sessione-corso"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -169,5 +179,34 @@
       "descrizione": "La storica rivista italiana di architettura, design e arte, con progetti e studi da tutto il mondo.",
       "url": "https://www.domusweb.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. All'inizio molti lavorano in studio con partita IVA; il guadagno cresce con l'esperienza e i clienti.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Progetti spazi che restano nel tempo",
+      "Unisci creatività e tecnica",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Gli inizi hanno spesso compensi bassi",
+      "Scadenze e pratiche burocratiche",
+      "Il lavoro segue l'andamento dell'edilizia"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tirocini in studio durante l'università",
+    "Costruisci un portfolio dei tuoi progetti",
+    "Impara bene i software di modellazione"
+  ],
+  "ai": "L'AI crea immagini e varianti di un progetto in pochi minuti. Restano tuoi il progetto vero: chi userà lo spazio, le norme, il cantiere."
 }

@@ -154,6 +154,16 @@
       "titolo": "Ingegnere e ingegnere junior: esame di abilitazione",
       "ente": "Università di Pisa",
       "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -163,5 +173,34 @@
       "descrizione": "Sul canale ufficiale del Politecnico di Milano, gli studenti presentano la laurea triennale.",
       "url": "https://www.youtube.com/watch?v=LAbg6tM-y5Q"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Progetti cose che funzionano",
+      "Molti settori: auto, energia, robotica",
+      "Lavoro richiesto"
+    ],
+    "contro": [
+      "Studi impegnativi in matematica e fisica",
+      "Scadenze e responsabilità sui progetti",
+      "A volte trasferte negli stabilimenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Tirocinio in azienda durante la magistrale",
+    "Impara CAD, simulazione e un linguaggio di programmazione",
+    "Le lingue aprono progetti internazionali"
+  ],
+  "ai": "L'AI aiuta a simulare e migliorare i progetti. Servono ingegneri che la sappiano usare e che controllino i risultati."
 }

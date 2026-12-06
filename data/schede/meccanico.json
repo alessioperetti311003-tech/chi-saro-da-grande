@@ -152,7 +152,43 @@
       "titolo": "Guida per le imprese di autoriparazione",
       "ente": "Camera di Commercio di Genova",
       "url": "https://www.ge.camcom.gov.it/it/elementi-homepage/notizie/guida-autoriparatori.pdf/view"
+    },
+    {
+      "titolo": "La domanda di professioni e di formazione delle imprese italiane nel 2025, Tavola 7",
+      "ente": "Unioncamere e Ministero del Lavoro, Sistema Informativo Excelsior",
+      "url": "https://www.as.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/15_domanda_professioni_formazione_imprese.pdf"
     }
   ],
-  "approfondimenti": []
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del settore; con un'officina tua il guadagno dipende da clienti e costi."
+    },
+    "costi": {
+      "testo": "La scuola superiore statale e i corsi regionali di qualifica costano poco: si spende soprattutto per libri, attrezzi e trasporti."
+    },
+    "lavoro": {
+      "testo": "Nel 2025 le imprese hanno cercato 43.310 meccanici e riparatori di auto e per il 78,3% hanno faticato a trovarli.",
+      "fonte": 2
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro pratico: vedi il risultato",
+      "Richiesto ovunque",
+      "Auto elettriche e ibride aprono nuove specializzazioni"
+    ],
+    "contro": [
+      "Ambiente rumoroso e sporco",
+      "Fatica fisica",
+      "Tecnologie che cambiano in fretta"
+    ]
+  },
+  "stradeMigliori": [
+    "Stage in officina durante la scuola",
+    "Specializzati su elettrico, ibrido e controlli elettronici",
+    "Segui i corsi dei costruttori per restare aggiornato"
+  ],
+  "ai": "I controlli sono sempre più digitali e l'AI suggerisce i guasti. Serve chi sa leggere i dati e mettere le mani sul motore."
 }

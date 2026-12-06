@@ -153,7 +153,43 @@
       "titolo": "Guida per gli impiantisti 2024",
       "ente": "Camera di Commercio di Salerno",
       "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
+    },
+    {
+      "titolo": "La domanda di professioni e di formazione delle imprese italiane nel 2025, Tavola 7",
+      "ente": "Unioncamere e Ministero del Lavoro, Sistema Informativo Excelsior",
+      "url": "https://www.as.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/15_domanda_professioni_formazione_imprese.pdf"
     }
   ],
-  "approfondimenti": []
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del settore; in proprio, con i requisiti per firmare gli impianti, il guadagno dipende da clienti e lavori."
+    },
+    "costi": {
+      "testo": "La scuola superiore statale e i corsi regionali di qualifica costano poco: si spende soprattutto per libri, attrezzi e trasporti."
+    },
+    "lavoro": {
+      "testo": "Nel 2025 le imprese hanno cercato 44.110 idraulici e posatori di tubazioni e per il 77,4% hanno faticato a trovarli.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto ovunque",
+      "Puoi metterti in proprio",
+      "Pompe di calore e risparmio energetico aprono nuovi lavori"
+    ],
+    "contro": [
+      "Spazi stretti e scomodi",
+      "Chiamate urgenti anche fuori orario",
+      "Fatica fisica"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica con un installatore già durante la scuola",
+    "Specializzati in impianti termici e rinnovabili",
+    "Ottieni i requisiti per lavorare in proprio"
+  ],
+  "ai": "Nessuna AI ripara un impianto: il lavoro resta manuale. Caldaie e impianti diventano più digitali, e serve chi li sappia installare e regolare."
 }

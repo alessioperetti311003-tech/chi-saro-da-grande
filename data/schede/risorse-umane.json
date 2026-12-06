@@ -141,6 +141,16 @@
       "titolo": "Albo nazionale delle Agenzie per il lavoro",
       "ente": "Ministero del Lavoro e delle Politiche Sociali",
       "url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -150,5 +160,34 @@
       "descrizione": "L'Associazione italiana per la direzione del personale: congressi, ricerche, rivista.",
       "url": "https://www.aidp.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Si entra spesso con uno stage; il guadagno cresce con la specializzazione: selezione, formazione, gestione del personale.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con le persone dentro le aziende",
+      "Molti percorsi: selezione, formazione, welfare",
+      "Utile in ogni settore"
+    ],
+    "contro": [
+      "Spesso si inizia con uno stage",
+      "Situazioni delicate da gestire",
+      "Molta burocrazia sul lavoro"
+    ]
+  },
+  "stradeMigliori": [
+    "Stage in un'agenzia per il lavoro o in un ufficio del personale",
+    "Impara diritto del lavoro e strumenti digitali",
+    "Un master dopo la laurea aiuta a entrare"
+  ],
+  "ai": "L'AI legge i curriculum e automatizza parte della selezione, con regole europee severe per i sistemi che decidono sulle persone. Cresce il lavoro su colloqui, formazione e clima in azienda."
 }

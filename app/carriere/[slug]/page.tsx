@@ -90,7 +90,7 @@ export default async function PaginaCarriera({ params }: Props) {
             ))}
           </div>
           <p className="mt-2 text-[13px] text-ink-muted">
-            I colori indicano le aree di interesse più vicine a questo lavoro. Sono una prima stima: le confermeremo con il test.
+            I colori indicano le aree di interesse più vicine a questo lavoro. Sono una stima: la affiniamo con le risposte al questionario.
           </p>
 
           {c.specializzazioni && (
@@ -192,6 +192,63 @@ export default async function PaginaCarriera({ params }: Props) {
                 <h3 className="mt-5 text-[19px] font-extrabold">Prospettive</h3>
                 <p className="mt-1 text-[17px] leading-[26px]">{s.prospettive}</p>
               </Blocco>
+
+              {s.soldi && (
+                <Blocco titolo="Soldi e lavoro" id="soldi">
+                  {(
+                    [
+                      ["Quanto si guadagna", s.soldi.guadagno],
+                      ["Quanto costa formarsi", s.soldi.costi],
+                      ["Quanto si trova lavoro", s.soldi.lavoro],
+                    ] as const
+                  ).map(([titolo, v]) =>
+                    v ? (
+                      <div key={titolo} className="mb-5 last:mb-0">
+                        <h3 className="text-[19px] font-extrabold">{titolo}</h3>
+                        <p className="mt-1 text-[17px] leading-[26px]">
+                          {v.testo}
+                          {v.fonte && (
+                            <a href="#fonti" className="ml-1 text-[14px] font-bold text-ink-muted underline">
+                              [fonte {v.fonte}]
+                            </a>
+                          )}
+                        </p>
+                      </div>
+                    ) : null,
+                  )}
+                  <p className="mt-4 text-[15px] text-ink-muted">
+                    Medie e minimi sono un riferimento: il guadagno vero dipende da zona, contratto ed esperienza. Dati verificati il{" "}
+                    {new Date(s.soldi.verificatoIl).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" })}.
+                  </p>
+                </Blocco>
+              )}
+
+              {s.proContro && (
+                <Blocco titolo="Pro e contro">
+                  <div className="grid gap-6 sm:grid-cols-2">
+                    <div>
+                      <h3 className="mb-2 text-[19px] font-extrabold">Cosa piace</h3>
+                      <Elenco voci={s.proContro.pro} />
+                    </div>
+                    <div>
+                      <h3 className="mb-2 text-[19px] font-extrabold">Cosa pesa</h3>
+                      <Elenco voci={s.proContro.contro} />
+                    </div>
+                  </div>
+                </Blocco>
+              )}
+
+              {s.stradeMigliori && (
+                <Blocco titolo="Cosa aiuta ad arrivarci">
+                  <Elenco voci={s.stradeMigliori} />
+                </Blocco>
+              )}
+
+              {s.ai && (
+                <Blocco titolo="E l'intelligenza artificiale?">
+                  <p className="text-[17px] leading-[26px]">{s.ai}</p>
+                </Blocco>
+              )}
 
               <Blocco titolo="Per approfondire" id="approfondire">
                 <ElencoApprofondimenti voci={s.approfondimenti} slug={c.slug} />

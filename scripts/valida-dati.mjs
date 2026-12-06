@@ -73,6 +73,21 @@ for (const slug of fileSchede) {
   });
   for (const v of s.carriereVicine ?? []) if (!slugCarriere.has(v)) errore(dove, `carriera vicina sconosciuta: ${v}`);
 
+  // Soldi e lavoro: i numeri devono citare una fonte; pro e contro, strade e AI sono testi brevi.
+  if (s.soldi) {
+    if (!s.soldi.guadagno?.testo || !s.soldi.costi?.testo) errore(dove, "soldi: servono guadagno e costi");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(s.soldi.verificatoIl ?? "")) errore(dove, "soldi.verificatoIl deve essere una data AAAA-MM-GG");
+    for (const k of ["guadagno", "costi", "lavoro"]) {
+      const v = s.soldi[k];
+      if (!v) continue;
+      if (v.fonte !== undefined && (!Number.isInteger(v.fonte) || v.fonte < 1 || v.fonte > s.fonti.length)) errore(dove, `soldi.${k} cita una fonte che non esiste`);
+      if (/\d[\d.,]*\s*(€|%)/.test(v.testo) && v.fonte === undefined) errore(dove, `soldi.${k} ha un numero senza fonte`);
+    }
+  }
+  if (s.proContro && (!s.proContro.pro?.length || !s.proContro.contro?.length)) errore(dove, "proContro: servono pro e contro");
+  for (const t of [...(s.proContro?.pro ?? []), ...(s.proContro?.contro ?? []), ...(s.stradeMigliori ?? [])])
+    if (t.length > 120) errore(dove, `testo troppo lungo: ${t.slice(0, 40)}…`);
+
   // Approfondimenti: solo link noti o ufficiali e rilevanti. Può essere vuoto: meglio nessun link che uno debole.
   const app = s.approfondimenti;
   if (!Array.isArray(app)) errore(dove, "approfondimenti deve essere una lista, anche vuota");

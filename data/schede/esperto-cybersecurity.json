@@ -155,6 +155,16 @@
       "titolo": "Istituti Tecnologici Superiori (ITS Academy)",
       "ente": "Regione Friuli Venezia Giulia",
       "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/istruzione-ricerca/studiare/FOGLIA18/"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -170,5 +180,34 @@
       "descrizione": "L'ente pubblico italiano per la cybersicurezza: notizie, formazione, lavora con noi.",
       "url": "https://www.acn.gov.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Proteggi persone e aziende",
+      "Lavoro richiesto",
+      "Ogni giorno un problema diverso"
+    ],
+    "contro": [
+      "Devi aggiornarti di continuo",
+      "Emergenze anche fuori orario",
+      "Responsabilità alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Informatica, ingegneria o un ITS Academy come base",
+    "Allenati con sfide pratiche e laboratori autorizzati",
+    "Le certificazioni riconosciute aiutano a entrare"
+  ],
+  "ai": "L'AI la usano sia chi attacca sia chi difende. Serve chi capisce i sistemi e sa usare questi strumenti in modo corretto."
 }

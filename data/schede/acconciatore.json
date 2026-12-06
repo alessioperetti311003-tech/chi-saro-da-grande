@@ -163,7 +163,43 @@
       "titolo": "Acconciatore: requisiti di accesso",
       "ente": "Regione Toscana",
       "url": "https://www.regione.toscana.it/-/acconciatore"
+    },
+    {
+      "titolo": "Bollettino Excelsior di maggio 2025",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/pn-giovani-donne-lavoro/comunicazione/notizie/bollettino-excelsior-528mila-assunzioni-maggio"
     }
   ],
-  "approfondimenti": []
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del settore. Con un salone tuo il guadagno dipende da clienti, zona e costi."
+    },
+    "costi": {
+      "testo": "I corsi regionali di qualifica di solito sono gratuiti; le accademie private si pagano. Per aprire un salone servono locale e attrezzature."
+    },
+    "lavoro": {
+      "testo": "A maggio 2025 le imprese hanno detto di faticare a trovare il 69,3% degli operatori della cura estetica che cercavano.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi subito il risultato del tuo lavoro",
+      "Puoi aprire un salone tuo",
+      "Costruisci un rapporto stabile con i clienti"
+    ],
+    "contro": [
+      "Si sta molto in piedi",
+      "Spesso si lavora il sabato",
+      "All'inizio il guadagno è basso"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica in un salone già durante il corso",
+    "Aggiornati su tagli, colori e prodotti",
+    "Prima di aprire un salone, lavora qualche anno da dipendente"
+  ],
+  "ai": "L'AI non taglia i capelli: il lavoro resta manuale e di relazione. Può aiutarti con prenotazioni, social e prove di look sullo schermo."
 }

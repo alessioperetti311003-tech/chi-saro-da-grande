@@ -16,7 +16,7 @@ export type Carriera = {
   nome: string;
   altriNomi: string[];
   settore: string;
-  codice: string; // lettere RIASEC, provvisorie fino alla taratura del test
+  codice: string; // lettere RIASEC, provvisorie fino alla taratura del questionario
   formazione: Formazione;
   tipo: "consolidata" | "emergente";
   etichette: Etichetta[];
@@ -59,7 +59,14 @@ export type Scheda = {
   fonti: Fonte[];
   approfondimenti: Approfondimento[];
   grazieA?: string[]; // nomi o nickname di chi ha proposto modifiche approvate
+  // Aggiunte di dicembre 2026: soldi e lavoro (i numeri citano una fonte), pro e contro, strade che funzionano, AI.
+  soldi?: { guadagno: Voce; costi: Voce; lavoro?: Voce; verificatoIl: string };
+  proContro?: { pro: string[]; contro: string[] };
+  stradeMigliori?: string[];
+  ai?: string;
 };
+
+export type Voce = { testo: string; fonte?: number };
 
 export const SETTORI = settoriJson as Settore[];
 export const CARRIERE = carriereJson as Carriera[];

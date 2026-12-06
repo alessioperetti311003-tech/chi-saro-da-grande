@@ -165,5 +165,32 @@
       "url": "https://www.youtube.com/@dariovignali",
       "nota": "Marketers vende anche corsi a pagamento."
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "In agenzia o in azienda con uno stipendio, oppure da freelance con più clienti. Contano i risultati che sai mostrare."
+    },
+    "costi": {
+      "testo": "Molti corsi brevi online costano poco o niente; i master si pagano. Il portfolio conta più del titolo."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e con i numeri",
+      "Puoi lavorare da remoto",
+      "Ogni settore ha bisogno di comunicare"
+    ],
+    "contro": [
+      "Sempre connesso, anche nel fine settimana",
+      "Le piattaforme cambiano spesso le regole",
+      "Molta concorrenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Gestisci profili veri: un'associazione, un negozio, un progetto tuo",
+    "Impara a leggere i dati e a fare pubblicità a pagamento",
+    "Specializzati in un settore"
+  ],
+  "ai": "L'AI scrive post e crea immagini. Restano tuoi la strategia, il tono del marchio e il rapporto con chi ti segue."
 }

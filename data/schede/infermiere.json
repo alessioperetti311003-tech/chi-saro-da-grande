@@ -169,6 +169,21 @@
       "titolo": "Bando di ammissione ai corsi di laurea delle professioni sanitarie, a.a. 2026/2027",
       "ente": "Università di Parma",
       "url": "https://www.unipr.it/sites/default/files/2026-08/BANDO%20PROF.SAN_.%202026_rev1.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    },
+    {
+      "titolo": "La domanda di professioni e di formazione delle imprese italiane nel 2025, Tavola 7",
+      "ente": "Unioncamere e Ministero del Lavoro, Sistema Informativo Excelsior",
+      "url": "https://www.as.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/15_domanda_professioni_formazione_imprese.pdf"
     }
   ],
   "approfondimenti": [
@@ -178,5 +193,38 @@
       "descrizione": "Testata online dedicata al mondo infermieristico: notizie, concorsi, professione.",
       "url": "https://www.nurse24.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nel pubblico lo stipendio segue il contratto nazionale della sanità; notti e festivi aggiungono indennità.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "lavoro": {
+      "testo": "Nel 2025 le imprese private hanno cercato 36.110 infermieri e ostetriche e per il 70,3% hanno faticato a trovarli.",
+      "fonte": 7
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Ti prendi cura delle persone",
+      "Lavoro richiesto in Italia e all'estero",
+      "Molti ambiti: ospedale, territorio, scuola, sport"
+    ],
+    "contro": [
+      "Turni di notte e nei festivi",
+      "Carico emotivo",
+      "Responsabilità alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Vivi i tirocini con attenzione: sono la tua prima rete",
+    "Master per specializzarti: area critica, territorio, coordinamento",
+    "Valuta qualche anno all'estero"
+  ],
+  "ai": "AI e sistemi digitali aiutano con monitoraggio e documentazione. Assistenza, osservazione e relazione con il paziente restano lavoro umano."
 }

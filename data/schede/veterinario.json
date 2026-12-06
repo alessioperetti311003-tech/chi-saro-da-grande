@@ -147,6 +147,16 @@
       "titolo": "Legge 8 novembre 2021, n. 163: titoli universitari abilitanti",
       "ente": "Normattiva",
       "url": "https://www.normattiva.it/eli/id/2021/11/19/21G00176/CONSOLIDATED/20240508"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -156,5 +166,34 @@
       "descrizione": "La Federazione nazionale degli Ordini dei veterinari: professione, formazione, notizie.",
       "url": "https://www.fnovi.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In clinica privata gli inizi sono spesso con partita IVA; il guadagno cresce con l'esperienza o con una struttura tua.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Curi gli animali",
+      "Molti ambiti: piccoli animali, allevamenti, sicurezza degli alimenti",
+      "Puoi aprire un ambulatorio tuo"
+    ],
+    "contro": [
+      "Formazione lunga",
+      "Emergenze e reperibilità",
+      "Carico emotivo"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara bene il test di ingresso",
+    "Fai tirocini in strutture diverse",
+    "Valuta anche sanità pubblica e sicurezza degli alimenti"
+  ],
+  "ai": "L'AI aiuta a leggere radiografie ed ecografie e a gestire l'ambulatorio. Visita, cura e rapporto con i proprietari restano umani."
 }

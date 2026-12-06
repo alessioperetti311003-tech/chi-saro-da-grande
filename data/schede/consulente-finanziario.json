@@ -146,6 +146,11 @@
       "titolo": "Presentazione della Relazione annuale dell'OCF, intervento del 7 luglio 2026",
       "ente": "CONSOB",
       "url": "https://www.consob.it/documents/d/asset-library-1912910/intervento-comporti-relazione-ocf-7-luglio-2026"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -162,5 +167,33 @@
       "url": "https://www.youtube.com/@mr_rip",
       "nota": "Nei video ci sono link di affiliazione a servizi finanziari."
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora come agente, a provvigione: il guadagno dipende dai clienti che segui. In banca invece c'è uno stipendio fisso con premi."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Per l'esame dell'albo molti seguono un corso di preparazione.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a gestire i risparmi",
+      "Il guadagno cresce con il tuo lavoro",
+      "Molta autonomia"
+    ],
+    "contro": [
+      "All'inizio costruire i clienti è lento",
+      "I mercati non dipendono da te",
+      "Regole e controlli severi"
+    ]
+  },
+  "stradeMigliori": [
+    "Parti da una banca o da una rete per imparare",
+    "Prepara l'esame dell'albo con calma",
+    "Comunicazione e fiducia contano quanto i numeri"
+  ],
+  "ai": "Gli strumenti automatici gestiscono già portafogli semplici. Resta umano il lavoro di capire obiettivi e timori di chi investe."
 }

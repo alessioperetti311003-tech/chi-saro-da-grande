@@ -155,6 +155,11 @@
       "titolo": "Piani di studio dei percorsi abilitanti (DPCM 4 agosto 2023)",
       "ente": "Università della Tuscia",
       "url": "https://www.unitus.it/wp-content/uploads/2026/02/Piani-di-studi-Percorsi-abilitanti_rev.pdf"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -170,5 +175,33 @@
       "descrizione": "Notizie su percorsi abilitanti, concorsi e graduatorie.",
       "url": "https://www.orizzontescuola.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Nella scuola statale lo stipendio è fissato dal contratto nazionale e cresce con gli anni di servizio. Prima del ruolo, di solito, si lavora con supplenze."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Accompagni la crescita dei ragazzi",
+      "Stabilità una volta di ruolo",
+      "Tempo per studiare la tua materia"
+    ],
+    "contro": [
+      "Anni di supplenze prima del ruolo",
+      "Classi numerose e burocrazia",
+      "Lo stipendio cresce lentamente"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una laurea che dia accesso alla classe di concorso che vuoi",
+    "Fai supplenze per fare esperienza",
+    "Informati su quali classi di concorso hanno più posti nella tua regione"
+  ],
+  "ai": "L'AI prepara esercizi e materiali in fretta. Spiegare, motivare e valutare restano il cuore del lavoro, e insegnare a usare bene l'AI ne diventa una parte."
 }

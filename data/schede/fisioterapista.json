@@ -164,6 +164,16 @@
       "titolo": "Laurea in Infermieristica: la prova finale delle professioni sanitarie",
       "ente": "Università di Bologna",
       "url": "https://corsi.unibo.it/laurea/Infermieristica-Ravenna/prova-finale"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -173,5 +183,34 @@
       "descrizione": "La Federazione nazionale degli Ordini dei fisioterapisti: albo, professione, notizie.",
       "url": "https://www.fnofi.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Molti lavorano con partita IVA in studi o a domicilio; nel pubblico si entra con un concorso.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a recuperare il movimento",
+      "Vedi i progressi dei pazienti",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Lavoro fisicamente impegnativo",
+      "Posti limitati all'università",
+      "Aggiornamento obbligatorio per tutta la carriera"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara bene il test di ingresso",
+    "Scegli un ambito: sport, neurologia, anziani, bambini",
+    "Master e corsi dopo la laurea per specializzarti"
+  ],
+  "ai": "Sensori e app aiutano a misurare i progressi e a seguire gli esercizi a casa. Il trattamento con le mani e la relazione restano centrali."
 }

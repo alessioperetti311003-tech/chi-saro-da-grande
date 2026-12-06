@@ -148,5 +148,32 @@
       "url": "https://www.isiafaenza.it/wp-content/uploads/2026/06/ISIA_Faenza_Manifesto_degli_studi_25_26-NUOVO-1.pdf"
     }
   ],
-  "approfondimenti": []
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si lavora in agenzia, in azienda o da freelance. Da freelance il guadagno dipende dai clienti e dai prezzi che sai chiedere."
+    },
+    "costi": {
+      "testo": "Accademie e scuole private si pagano; accademie statali e università pubbliche costano meno. Servono computer e software."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Il portfolio conta più del titolo",
+      "Puoi lavorare da remoto"
+    ],
+    "contro": [
+      "Molta concorrenza",
+      "Tempi stretti e tante modifiche",
+      "Strumenti che cambiano in fretta"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci un portfolio con progetti veri, anche piccoli",
+    "Specializzati: marchi, interfacce, editoria, animazione",
+    "Impara a presentare le tue idee ai clienti"
+  ],
+  "ai": "L'AI genera immagini e varianti in pochi secondi. Contano di più l'idea, la coerenza di un marchio e la capacità di guidare questi strumenti."
 }

@@ -150,6 +150,21 @@
       "titolo": "Istituti Tecnologici Superiori (ITS Academy)",
       "ente": "Regione Friuli Venezia Giulia",
       "url": "https://www.regione.fvg.it/rafvg/cms/RAFVG/istruzione-ricerca/studiare/FOGLIA18/"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    },
+    {
+      "titolo": "La domanda di professioni e di formazione delle imprese italiane nel 2025, Tavola 7",
+      "ente": "Unioncamere e Ministero del Lavoro, Sistema Informativo Excelsior",
+      "url": "https://www.as.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/15_domanda_professioni_formazione_imprese.pdf"
     }
   ],
   "approfondimenti": [
@@ -166,5 +181,38 @@
       "descrizione": "Il creatore di Redis, un database usato in tutto il mondo, parla di programmazione, algoritmi e AI.",
       "url": "https://www.youtube.com/@antirez"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Esistono anche percorsi brevi, gratuiti o a pagamento: controlla cosa insegnano davvero.",
+      "fonte": 4
+    },
+    "lavoro": {
+      "testo": "Nel 2025 le imprese hanno cercato 24.340 analisti e progettisti di software e per il 69,0% hanno faticato a trovarli.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Crei cose che le persone usano",
+      "Lavoro richiesto e spesso da remoto",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Devi aggiornarti sempre",
+      "Scadenze e errori da risolvere in fretta",
+      "Tante ore al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci progetti veri da mostrare",
+    "Informatica, ITS Academy o un percorso intensivo come base",
+    "Impara a lavorare in squadra con altri sviluppatori"
+  ],
+  "ai": "L'AI scrive codice. Serve sempre di più chi sa progettare, controllare e far funzionare insieme i pezzi: il lavoro cambia più che sparire."
 }

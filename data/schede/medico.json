@@ -177,6 +177,11 @@
       "titolo": "Corso di formazione specifica in medicina generale: guida per lo studente",
       "ente": "Regione Emilia-Romagna",
       "url": "https://salute.regione.emilia-romagna.it/normativa-e-documentazione/materiale-informativo/archivio/manuali/corso-di-formazione-specifica-in-medicina-generale-guida-per-lo-studente"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -186,5 +191,33 @@
       "descrizione": "La Federazione nazionale degli Ordini dei medici: professione, formazione, notizie.",
       "url": "https://portale.fnomceo.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Durante la specializzazione hai un contratto di formazione retribuito. Dopo, da medico dipendente nel pubblico, lo stipendio segue il contratto nazionale; si può anche lavorare in privato."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Molti seguono corsi a pagamento per preparare il test di ingresso.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Curi le persone",
+      "Lavoro richiesto e stabile",
+      "Tante specializzazioni diverse"
+    ],
+    "contro": [
+      "Formazione lunga: 6 anni più la specializzazione",
+      "Turni, notti e reperibilità",
+      "Responsabilità e carico emotivo"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara il test con metodo e con anticipo",
+    "Durante gli studi prova reparti diversi prima di scegliere",
+    "Informati su posti e richieste delle specializzazioni"
+  ],
+  "ai": "L'AI aiuta a leggere immagini, esami e cartelle. Decidere la cura e parlare con il paziente restano compiti del medico."
 }

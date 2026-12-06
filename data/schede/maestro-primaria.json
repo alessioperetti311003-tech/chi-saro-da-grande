@@ -164,6 +164,11 @@
       "titolo": "Bando di ammissione a Scienze della formazione primaria, a.a. 2026/2027",
       "ente": "Università della Campania Luigi Vanvitelli",
       "url": "https://www.dilbec.unicampania.it/dipartimento/avvisi/4754-corso-di-laurea-magistrale-a-ciclo-unico-in-scienze-della-formazione-primaria-a-a-2026-2027-bando-di-ammissione"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -173,5 +178,33 @@
       "descrizione": "Notizie su concorsi, graduatorie e novità della scuola.",
       "url": "https://www.orizzontescuola.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Nella scuola statale lo stipendio è fissato dal contratto nazionale e cresce con gli anni di servizio. Prima del ruolo, di solito, si lavora con supplenze."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con i bambini mentre imparano le basi",
+      "La laurea ti abilita già a insegnare",
+      "Stabilità una volta di ruolo"
+    ],
+    "contro": [
+      "Supplenze prima del ruolo",
+      "Rapporto impegnativo con le famiglie",
+      "Fatica fisica e della voce"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara bene il test di ingresso",
+    "Fai attività con i bambini già durante gli studi",
+    "Valuta la specializzazione sul sostegno"
+  ],
+  "ai": "L'AI prepara materiali e giochi didattici. Stare con i bambini, osservarli e guidarli resta un lavoro umano."
 }

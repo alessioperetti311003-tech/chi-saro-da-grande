@@ -174,5 +174,32 @@
       "descrizione": "Linee guida, codice di condotta e domande frequenti.",
       "url": "https://www.agcom.it/influencer-linee-guida-codice-di-condotta-e-faq"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Molto variabile: si guadagna con pubblicità, sponsor, prodotti e collaborazioni. Pochi vivono solo di questo; molti lo affiancano a un altro lavoro."
+    },
+    "costi": {
+      "testo": "Si parte con poco: telefono e computer. Corsi di video, grafica o marketing possono aiutare."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Crei contenuti su ciò che ti interessa",
+      "Scegli tu orari e progetti",
+      "Impari video, scrittura e marketing"
+    ],
+    "contro": [
+      "Entrate irregolari",
+      "Dipendi dagli algoritmi delle piattaforme",
+      "Esposizione pubblica e commenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli un tema preciso e pubblica con costanza",
+    "Impara il lato business: contratti, fatture, sponsor",
+    "Tieni aperta una strada di studio o lavoro parallela"
+  ],
+  "ai": "L'AI genera testi, immagini e video, e i contenuti si moltiplicano. Contano di più la tua voce, la fiducia del pubblico e le idee originali."
 }

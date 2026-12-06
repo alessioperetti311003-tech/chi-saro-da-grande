@@ -146,6 +146,16 @@
       "titolo": "Regolamento didattico della laurea magistrale in Data Science (LM-DATA)",
       "ente": "Università di Messina",
       "url": "https://www.unime.it/sites/default/files/2025-08/86%20LM-DATA-Regolamento%20-%20Versione%20dell%271%20Agosto%202025.pdf"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -155,5 +165,34 @@
       "descrizione": "Il creatore di Redis spiega intelligenza artificiale e modelli linguistici, anche nel dettaglio tecnico.",
       "url": "https://www.youtube.com/@antirez"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati. Chi viene da statistica o matematica ha percorsi simili.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Dati in ogni settore: sanità, sport, finanza",
+      "Lavoro richiesto e spesso da remoto",
+      "Risolvi problemi concreti con la logica"
+    ],
+    "contro": [
+      "Serve studiare matematica e statistica sul serio",
+      "Tanto tempo a sistemare i dati",
+      "Strumenti che cambiano in fretta"
+    ]
+  },
+  "stradeMigliori": [
+    "Statistica, informatica, matematica o ingegneria come base",
+    "Progetti personali su dati veri da mostrare",
+    "Impara a spiegare i risultati a chi non è tecnico"
+  ],
+  "ai": "L'AI scrive codice e analisi standard. Cresce la richiesta di chi sa fare le domande giuste, controllare i risultati e costruire modelli."
 }

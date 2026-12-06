@@ -160,6 +160,16 @@
       "titolo": "Il tirocinio pratico valutativo nella laurea abilitante in Psicologia (4 maggio 2026)",
       "ente": "Università di Bologna",
       "url": "https://corsi.unibo.it/s/3424/p/it/tpv/presentazione-bertini-tpv-4-maggio-2026.pdf/@@download/file/Presentazione%20Bertini%20TPV%204%20maggio%202026.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
     }
   ],
   "approfondimenti": [
@@ -169,5 +179,34 @@
       "descrizione": "Psicologo e psicoterapeuta, porta strumenti e riflessioni di psicologia nella vita di tutti i giorni.",
       "url": "https://www.youtube.com/channel/UCTQLIHHx6tXZYRBwilRzCnw"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. All'inizio spesso si lavora con più collaborazioni e partita IVA; il guadagno cresce con specializzazione e clienti.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. La scuola di psicoterapia, se la scegli, dura 4 anni e di solito è a pagamento.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a stare meglio",
+      "Molti ambiti: clinica, scuola, lavoro, sport",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Formazione lunga, soprattutto per la psicoterapia",
+      "Inizi spesso precari",
+      "Carico emotivo"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli il tirocinio in base all'ambito che ti interessa",
+    "Valuta anche psicologia del lavoro e scolastica, non solo clinica",
+    "Cura supervisione e aggiornamento"
+  ],
+  "ai": "App e chatbot offrono esercizi e primi supporti. Valutazione, relazione e responsabilità restano dello psicologo; servono anche psicologi che studino gli effetti della tecnologia."
 }

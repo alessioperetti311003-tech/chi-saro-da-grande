@@ -44,7 +44,7 @@ function scrivi(chiave: string, valore: unknown) {
   } catch {}
 }
 
-export type Servizi = { account: boolean; pagamento: boolean; prezzo: string; utente: string | null };
+export type Servizi = { account: boolean; email: boolean; pagamento: boolean; prezzo: string; utente: string | null };
 
 const serveSfida = (p: Pagina, r: Risposte) =>
   p.tipo === "domande" && p.domande.some((id) => id.startsWith("sfida-") && Number(id.split("-")[1]) >= (r.sfide?.coppie.length ?? 0));
@@ -356,8 +356,9 @@ function SchermataEmail({
         Prima di iniziare, la tua <span className="evidenzia">email</span>
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-        Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo
-        per altro.
+        {servizi.email
+          ? "Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro."
+          : "Salviamo il profilo con questo indirizzo e alla fine ti diamo il link personale per riaprirlo: conservalo. Non usiamo l'email per altro."}
       </p>
       {servizi.pagamento && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">

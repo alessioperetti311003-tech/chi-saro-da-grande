@@ -167,5 +167,32 @@
       "descrizione": "Il sito del Comitato Olimpico Nazionale Italiano: federazioni, atleti, scuola dello sport.",
       "url": "https://www.coni.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Solo una parte degli atleti vive dello sport. Molti lo affiancano a studio o lavoro; nei gruppi sportivi militari e delle forze di polizia si ha uno stipendio."
+    },
+    "costi": {
+      "testo": "Allenamenti, attrezzatura, trasferte e gare costano, soprattutto all'inizio. Società e federazioni a volte aiutano."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Fai di una passione il tuo lavoro",
+      "Impari disciplina e gestione della pressione",
+      "Puoi restare nello sport dopo: allenatore, preparatore, dirigente"
+    ],
+    "contro": [
+      "La carriera da atleta è breve",
+      "Infortuni e risultati pesano molto",
+      "Studio e allenamenti sono difficili da conciliare"
+    ]
+  },
+  "stradeMigliori": [
+    "Non lasciare la scuola: serve anche dopo la carriera",
+    "Valuta i gruppi sportivi militari e le università con programmi per atleti",
+    "Prepara presto un piano B nello sport"
+  ],
+  "ai": "Dati e AI analizzano gesti, carichi di lavoro e avversari. Gareggiare resta tuo; cresce il lavoro di chi sa leggere quei dati."
 }

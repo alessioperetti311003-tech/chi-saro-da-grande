@@ -163,5 +163,32 @@
       "descrizione": "Il canale della scuola di cucina di riferimento in Italia: corsi, docenti, lavoro in cucina.",
       "url": "https://www.youtube.com/@AlmaScuoladiCucina"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del turismo e dei pubblici esercizi; il guadagno cresce con il ruolo, fino a chef. Con un locale tuo dipende da clienti e costi."
+    },
+    "costi": {
+      "testo": "L'istituto alberghiero statale e i corsi regionali costano poco; le accademie private di cucina si pagano."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e pratico",
+      "Si trova lavoro anche all'estero",
+      "Lavori in squadra"
+    ],
+    "contro": [
+      "Turni serali e nei fine settimana",
+      "Ritmi intensi e caldo",
+      "Gli inizi sono faticosi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in cucine diverse già a scuola",
+    "Lavora qualche stagione all'estero o in località turistiche",
+    "Impara anche costi e gestione del menu"
+  ],
+  "ai": "L'AI aiuta a gestire ordini, scorte e menu. Cucinare, assaggiare e guidare una brigata restano lavori umani."
 }

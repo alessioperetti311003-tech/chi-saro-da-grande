@@ -165,5 +165,32 @@
       "descrizione": "Il portale ufficiale per candidarsi ai concorsi.",
       "url": "https://concorsionline.poliziadistato.it"
     }
-  ]
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dal contratto delle forze di polizia e cresce con grado, anzianità e indennità per turni e servizi."
+    },
+    "costi": {
+      "testo": "Il corso da allievo è a carico dello Stato. Per il concorso molti si preparano da soli, altri con corsi a pagamento."
+    },
+    "verificatoIl": "2026-12-06"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per la comunità",
+      "Posto stabile",
+      "Molte specialità: stradale, scientifica, cinofili"
+    ],
+    "contro": [
+      "Turni, notti e possibili trasferimenti",
+      "Situazioni di rischio e stress",
+      "Regole e gerarchia"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati per le prove fisiche",
+    "Studia i bandi degli anni passati",
+    "Valuta anche i ruoli tecnici, con il diploma o la laurea richiesti"
+  ],
+  "ai": "Videosorveglianza e analisi dei dati usano sempre più AI, con regole europee severe. Il lavoro sul territorio resta umano."
 }
