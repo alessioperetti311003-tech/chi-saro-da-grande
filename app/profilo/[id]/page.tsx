@@ -106,7 +106,7 @@ export default async function PaginaProfilo({
           blocco={
             riga.sbloccato
               ? undefined
-              : { id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), annullato: !!annullato, email: riga.email }
+              : { id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), annullato: !!annullato, email: riga.email }
           }
         />
         <div className="mx-auto mt-8 max-w-3xl">

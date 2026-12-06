@@ -435,12 +435,21 @@ function SchermataTappa({ tappa, tappe, onContinua }: { tappa: Tappa; tappe: Tap
       <div className="relative mx-auto mt-2 max-w-md px-4" aria-hidden>
         <div className="sentiero" />
         <div className="absolute inset-x-4 top-1/2 flex -translate-y-1/2 justify-between">
-          {[0, ...tappe.map((t) => t.soglia)].map((s) => (
-            <span key={s} className={`h-4 w-4 rounded-pill border-2 border-ink ${tappa.soglia >= s ? "bg-highlight" : "bg-surface"}`} />
+          {tappe.map((t) => (
+            <span key={t.soglia} className={`h-5 w-5 rounded-pill border-2 border-ink ${tappa.soglia >= t.soglia ? "bg-highlight" : "bg-surface"}`} />
           ))}
         </div>
       </div>
-      <p className="mt-4 text-[15px] font-bold text-ink-muted">{tappa.soglia}% del questionario</p>
+      <div className="mx-auto mt-2 flex max-w-md justify-between px-2 text-[13px] font-bold text-ink-muted" aria-hidden>
+        {tappe.map((t, i) => (
+          <span key={t.soglia} className="w-12 text-center">
+            Parte {i + 1}
+          </span>
+        ))}
+      </div>
+      <p className="mt-4 text-[15px] font-bold text-ink-muted">
+        Parte {tappe.findIndex((t) => t.soglia === tappa.soglia) + 1} di {tappe.length} completata · {tappa.soglia}%
+      </p>
       <button type="button" onClick={onContinua} className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink">
         {tappa.soglia >= 100 ? "Vedi il tuo profilo" : "Continua"}
       </button>

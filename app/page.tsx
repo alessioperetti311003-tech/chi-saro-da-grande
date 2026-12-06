@@ -2,7 +2,8 @@ import { AREE, CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
 import { CARRIERE } from "@/lib/carriere";
 import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
-import { Omino, Pulsante, Sezione } from "@/components/ui";
+import { Omino, Pulsante } from "@/components/ui";
+import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 
 export const dynamic = "force-dynamic";
 
@@ -16,48 +17,65 @@ const TAPPE = [
 const PASSI = [
   {
     titolo: "Rispondi al questionario",
-    testo:
-      "Quattro parti: cosa ti piace fare, come vuoi lavorare, dove sei oggi e una serie di sfide «questo o quello». Le domande cambiano se sei alle medie, alle superiori, all'università o al lavoro.",
+    testo: "Quattro parti. Le domande cambiano se sei alle medie, alle superiori, all'università o al lavoro.",
+    omini: ["omino-guida"],
   },
   {
     titolo: "Guarda i lavori più vicini a te",
-    testo:
-      "Ricevi una lista di lavori in ordine. Per ognuno ti spieghiamo perché è lì e quanto si avvicina ai tuoi interessi, a quello che conta per te e al modo in cui vuoi lavorare.",
+    testo: "Una lista in ordine. Per ogni lavoro ti diciamo perché è lì e quanto ti somiglia, parte per parte.",
+    omini: ["omino-medico", "omino-sviluppatore", "omino-cuoco"],
   },
   {
     titolo: "Scopri la strada per arrivarci",
-    testo:
-      "Per ogni lavoro vedi il primo passo da fare da dove sei, le scelte che pesano di più, come scuola, università o corsi, e le alternative. Puoi scaricare tutto in PDF.",
+    testo: "Il primo passo da fare da dove sei, le scelte che pesano di più e le alternative. Anche in PDF.",
+    omini: [],
   },
 ];
 
 const MISURA = [
-  {
-    titolo: "Cosa ti piace fare",
-    testo: "Le attività che ti attirano: aggiustare un motore, risolvere un problema di logica, disegnare, ascoltare qualcuno, organizzare un evento.",
-  },
-  {
-    titolo: "Come vuoi lavorare",
-    testo: "In ufficio, in ospedale o all'aperto. In squadra o da solo, con le mani o al computer, e quanta responsabilità vuoi avere.",
-  },
-  {
-    titolo: "Cosa conta per te",
-    testo: "Quando non puoi avere tutto, cosa metti prima tra guadagno, stabilità, tempo libero, autonomia e aiutare gli altri.",
-  },
-  {
-    titolo: "Dove sei oggi",
-    testo: "La scuola o l'università che fai, le materie o le competenze in cui vai bene, le esperienze che hai già, quanti anni vuoi ancora studiare.",
-  },
+  { icona: "cuore", titolo: "Cosa ti piace fare", testo: "Le attività che ti attirano: aggiustare un motore, risolvere un problema di logica, disegnare, ascoltare qualcuno." },
+  { icona: "cursori", titolo: "Come vuoi lavorare", testo: "In ufficio o all'aperto, in squadra o da solo, con le mani o al computer, e quanta responsabilità vuoi." },
+  { icona: "bilancia", titolo: "Cosa conta per te", testo: "Quando non puoi avere tutto, cosa metti prima tra guadagno, stabilità, tempo libero, autonomia e aiutare gli altri." },
+  { icona: "segnaposto", titolo: "Dove sei oggi", testo: "La scuola o l'università che fai, le materie o le competenze in cui vai bene, quanti anni vuoi ancora studiare." },
+];
+
+const PARTI = [
+  { nome: "Cosa ti piace fare", testo: "Scegli le attività che senti tue e dai un voto a quelle che ti incuriosiscono." },
+  { nome: "Come vuoi lavorare", testo: "Cursori, coppie e classifiche: dove, con chi e per cosa ti piacerebbe lavorare." },
+  { nome: "Dove sei oggi", testo: "Domande diverse per medie, superiori, università o lavoro, più i lavori che hai già in mente." },
+  { nome: "Questo o quello", testo: "Sfide tra due attività, poi tra due lavori scelti a partire dalle tue risposte." },
 ];
 
 export default function Home() {
   const pagamento = pagamentoObbligatorio();
+  const DA_SAPERE = [
+    {
+      icona: "euro",
+      titolo: "Quanto costa",
+      testo: pagamento
+        ? `Il questionario è gratuito. Alla fine vedi gratis il lavoro più vicino a te e i tuoi interessi; il profilo completo costa ${prezzoTesto()}, una volta sola.`
+        : "Il questionario e il profilo sono gratuiti.",
+    },
+    {
+      icona: "persone",
+      titolo: "Se hai meno di 18 anni",
+      testo: pagamento
+        ? "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il pagamento lo può fare solo un adulto: il link al profilo arriva via email."
+        : "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il link al profilo arriva via email, da guardare anche insieme.",
+    },
+    {
+      icona: "lucchetto",
+      titolo: "I tuoi dati",
+      testo: "Ti chiediamo solo l'email. Niente pubblicità e niente tracciamento; puoi cancellare il profilo quando vuoi.",
+    },
+  ];
+
   return (
     <>
       <Intestazione />
       <main>
-        {/* Apertura: cos'è il sito, l'omino, il sentiero e la meta */}
-        <section className="px-6 pb-12 pt-10 md:pb-20 md:pt-16">
+        {/* Apertura */}
+        <section className="bg-surface px-6 py-14 md:py-20">
           <div className="mx-auto grid max-w-5xl items-center gap-10 md:grid-cols-[1.25fr_1fr]">
             <div>
               <h1 className="text-[46px] font-extrabold leading-[50px] tracking-tight md:text-[64px] md:leading-[66px]">
@@ -75,11 +93,11 @@ export default function Home() {
                 </Pulsante>
               </div>
             </div>
-            <div className="mx-auto w-full max-w-[220px] md:max-w-sm">
+            <div className="mx-auto w-full max-w-[240px] md:max-w-sm">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/brand/logo-marchio.svg"
-                alt="Un omino con lo zaino cammina sul sentiero tratteggiato verso la bandierina della meta"
+                alt="Un omino con la valigetta cammina sul sentiero tratteggiato verso la bandierina della meta"
                 className="w-full"
                 width={160}
                 height={160}
@@ -88,62 +106,88 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Il problema */}
-        <Sezione occhiello="Perché esiste" titolo="Di solito si sceglie un pezzo alla volta">
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {/* Perché esiste: le tappe di sempre, poi il contrario */}
+        <Fascia chiara>
+          <Testata occhiello="Perché esiste" titolo="Di solito si sceglie un pezzo alla volta" />
+          <ol className="relative grid gap-6 md:grid-cols-4 md:gap-4">
+            <span aria-hidden className="absolute bottom-3 left-[11px] top-3 border-l-[3px] border-dashed border-ink md:hidden" />
+            <span aria-hidden className="absolute left-3 right-3 top-[11px] hidden border-t-[3px] border-dashed border-ink md:block" />
             {TAPPE.map((t, i) => (
-              <div
-                key={t.quando}
-                className={`rounded-md border-2 p-6 ${i === TAPPE.length - 1 ? "border-dashed border-ink-muted" : "border-line bg-surface-raised"}`}
-              >
+              <li key={t.quando} className="relative pl-10 md:pl-0 md:pt-10">
+                <span
+                  aria-hidden
+                  className={`absolute left-0 top-0 h-6 w-6 rounded-pill border-[3px] border-ink ${i === TAPPE.length - 1 ? "border-dashed bg-surface-raised" : "bg-surface-raised"}`}
+                />
                 <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{t.quando}</p>
-                <p className="mt-2 text-[22px] font-extrabold leading-[28px]">{t.domanda}</p>
-              </div>
-            ))}
-          </div>
-          <div className="sentiero my-8" aria-hidden="true" />
-          <p className="max-w-3xl text-[19px] leading-[29px]">
-            A ogni passaggio si decide guardando solo il tratto successivo, e spesso senza sapere dove porta. Qui fai il contrario: prima vedi
-            quali lavori ti somigliano, poi quali scuole, corsi ed esperienze servono per arrivarci da dove sei.
-          </p>
-        </Sezione>
-
-        {/* Come funziona */}
-        <Sezione id="come-funziona" occhiello="Come funziona" titolo="Tre passi">
-          <ol className="grid gap-4 md:grid-cols-3">
-            {PASSI.map((p, i) => (
-              <li key={p.titolo} className="rounded-md border-2 border-ink bg-surface-raised p-6">
-                <span className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-pill bg-highlight text-[20px] font-extrabold">
-                  {i + 1}
-                </span>
-                <h3 className="text-[20px] font-bold leading-[26px]">{p.titolo}</h3>
-                <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{p.testo}</p>
+                <p className="mt-1 text-[21px] font-extrabold leading-[27px]">{t.domanda}</p>
               </li>
             ))}
           </ol>
-        </Sezione>
+          <div className="mt-10 flex flex-col gap-4 rounded-md border-2 border-ink bg-surface p-6 sm:flex-row sm:items-center">
+            <Bandierina className="h-12 w-12 shrink-0" />
+            <p className="text-[18px] leading-[28px]">
+              Ogni volta si guarda solo il tratto successivo. Qui fai il contrario: prima vedi quali lavori ti somigliano, cioè la{" "}
+              <strong>meta</strong>, poi quali scuole, corsi ed esperienze servono per arrivarci da dove sei.
+            </p>
+          </div>
+        </Fascia>
 
-        {/* Cosa guarda */}
-        <Sezione id="cosa-guarda" occhiello="Cosa guarda il questionario" titolo="Quattro cose su di te">
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {MISURA.map((p) => (
-              <div key={p.titolo} className="rounded-md border-2 border-line bg-surface-raised p-5">
-                <h3 className="text-[19px] font-extrabold leading-[25px]">{p.titolo}</h3>
-                <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">{p.testo}</p>
+        {/* Come funziona */}
+        <Fascia id="come-funziona">
+          <Testata occhiello="Come funziona" titolo="Tre passi" />
+          <ol className="grid gap-4 md:grid-cols-3">
+            {PASSI.map((p, i) => (
+              <li key={p.titolo} className="flex flex-col overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
+                <div className="flex h-36 items-end justify-center gap-1 border-b-2 border-line bg-surface px-4 pt-4">
+                  {p.omini.length ? (
+                    p.omini.map((o) => <Omino key={o} nome={o} alt="" className={p.omini.length > 1 ? "h-24 w-auto" : "h-32 w-auto"} />)
+                  ) : (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src="/brand/logo-marchio.svg" alt="" className="h-32 w-auto" width={160} height={160} />
+                  )}
+                </div>
+                <div className="p-6">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-highlight text-[18px] font-extrabold">
+                    {i + 1}
+                  </span>
+                  <h3 className="mt-3 text-[20px] font-extrabold leading-[26px]">{p.titolo}</h3>
+                  <p className="mt-2 text-[16px] leading-[25px] text-ink-muted">{p.testo}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </Fascia>
+
+        {/* Quattro cose */}
+        <Fascia chiara id="cosa-guarda">
+          <Testata occhiello="Cosa guarda il questionario" titolo="Quattro cose su di te" />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {MISURA.map((m) => (
+              <div key={m.titolo} className="flex gap-4 rounded-md border-2 border-line bg-surface p-5">
+                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-ink">
+                  <Icona nome={m.icona} className="h-8 w-8" />
+                </span>
+                <div>
+                  <h3 className="text-[19px] font-extrabold leading-[25px]">{m.titolo}</h3>
+                  <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">{m.testo}</p>
+                </div>
               </div>
             ))}
           </div>
+        </Fascia>
 
-          <h3 className="mt-14 text-[30px] font-extrabold leading-[36px] md:text-[40px] md:leading-[46px]">Gli interessi: sei aree</h3>
-          <p className="mb-8 mt-3 max-w-3xl text-[18px] leading-[28px] text-ink-muted">
-            Le attività che ti piacciono si raggruppano in sei aree. Quasi tutti ne hanno due o tre forti: il risultato guarda la tua
-            combinazione, non solo l&apos;area più alta.
-          </p>
+        {/* Sei aree */}
+        <Fascia id="aree">
+          <Testata
+            occhiello="Gli interessi"
+            titolo="Sei aree"
+            testo="Le attività che ti piacciono si raggruppano in sei aree. Quasi tutti ne hanno due o tre forti: il risultato guarda la tua combinazione, non solo l'area più alta."
+          />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {AREE.map((a) => (
               <article key={a.slug} className="overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
                 <div className={`${a.sfondo} ${a.testo} px-5 py-3`}>
-                  <h4 className="text-[22px] font-extrabold leading-[28px]">{a.nome}</h4>
+                  <h3 className="text-[22px] font-extrabold leading-[28px]">{a.nome}</h3>
                 </div>
                 <div className="p-5">
                   <p className="text-[16px] leading-[24px]">{a.descrizione}</p>
@@ -152,31 +196,51 @@ export default function Home() {
               </article>
             ))}
           </div>
-        </Sezione>
+        </Fascia>
 
-        {/* Il questionario */}
-        <Sezione occhiello="Il questionario" titolo="Com'è fatto">
-          <div className="flex flex-col items-center gap-6 rounded-md border-2 border-line bg-surface-raised p-6 sm:flex-row">
-            <Omino nome="omino-guida" alt="L'omino guida con la bandierina" className="h-32 w-auto shrink-0" />
-            <div className="space-y-3 text-[17px] leading-[26px]">
-              <p>
-                Le domande sono di otto tipi diversi, dalle scelte multiple alle classifiche. Nell&apos;ultima parte le sfide «questo o quello»
-                si adattano a quello che hai risposto prima.
-              </p>
-              <p>A ogni quarto di strada l&apos;omino guida ti mostra a che punto sei.</p>
-              <p className="text-ink-muted">
-                Mentre rispondi, le risposte restano sul tuo dispositivo: puoi fermarti e riprendere quando vuoi.
-              </p>
-            </div>
+        {/* Il questionario, parte per parte */}
+        <Fascia chiara id="questionario">
+          <Testata
+            occhiello="Il questionario"
+            titolo="Com'è fatto, parte per parte"
+            testo="Domande di otto tipi diversi, divise in quattro parti uguali. Mentre rispondi, le risposte restano sul tuo dispositivo: puoi fermarti e riprendere quando vuoi."
+          />
+          <ol className="grid gap-6 md:grid-cols-4 md:gap-3">
+            {PARTI.map((p, i) => (
+              <li key={p.nome}>
+                <div className="flex items-center gap-2">
+                  <span className="h-3 flex-1 rounded-pill bg-ink" aria-hidden />
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center" aria-hidden>
+                    {i === PARTI.length - 1 ? (
+                      <Bandierina className="h-8 w-8" />
+                    ) : (
+                      <span className="h-5 w-5 rounded-pill border-[3px] border-ink bg-surface-raised" />
+                    )}
+                  </span>
+                </div>
+                <p className="mt-4 text-[13px] font-bold uppercase tracking-wider text-ink-muted">
+                  Parte {i + 1} · {(i + 1) * 25}%
+                </p>
+                <h3 className="mt-1 text-[19px] font-extrabold leading-[25px]">{p.nome}</h3>
+                <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">{p.testo}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-10 flex items-center gap-5 rounded-md border-2 border-dashed border-ink-muted bg-surface p-5">
+            <Omino nome="omino-guida" alt="L'omino guida con la bandierina" className="h-24 w-auto shrink-0" />
+            <p className="text-[17px] leading-[26px]">
+              Alla fine di ogni parte compare l&apos;omino guida: ti dice a che punto sei e cosa ti aspetta dopo.
+            </p>
           </div>
-        </Sezione>
+        </Fascia>
 
         {/* Carriere */}
-        <Sezione id="carriere" occhiello="Le carriere" titolo="Un omino per ogni carriera">
-          <p className="-mt-4 mb-8 max-w-3xl text-[17px] leading-[26px] text-ink-muted">
-            {CARRIERE.length} lavori in {new Set(CARRIERE.map((c) => c.settore)).size} settori. Le schede complete spiegano cosa si fa, come ci si
-            arriva e cosa conta da dove sei, con le fonti ufficiali.
-          </p>
+        <Fascia id="carriere">
+          <Testata
+            occhiello="Le carriere"
+            titolo="Un omino per ogni carriera"
+            testo={`${CARRIERE.length} lavori in ${new Set(CARRIERE.map((c) => c.settore)).size} settori. Le schede complete spiegano cosa si fa, come ci si arriva, quanto si guadagna e cosa conta da dove sei, con le fonti ufficiali.`}
+          />
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {CARRIERE_VETRINA.map((c) => {
               const a = areaDaSlug(c.area);
@@ -203,37 +267,40 @@ export default function Home() {
               <p className="mt-1 text-[14px] text-ink-muted">Tutto il catalogo, per settore e per area</p>
             </a>
           </div>
-        </Sezione>
+        </Fascia>
 
-        {/* Genitori */}
-        <Sezione id="genitori" occhiello="Per i genitori" titolo="Se chi risponde è minorenne">
-          <div className="max-w-3xl space-y-3 rounded-md bg-surface-raised p-6 text-[17px] leading-[26px] ring-2 ring-line">
-            <p>
-              {pagamento
-                ? `Il questionario è gratuito. Il profilo completo costa ${prezzoTesto()}, una volta sola, e lo può sbloccare solo un adulto: il link arriva via email a chi ha risposto.`
-                : "Il questionario è pensato per chi deve scegliere. Il risultato arriva via email a chi ha risposto, con un link personale da guardare insieme."}
-            </p>
-            <p className="text-ink-muted">
-              Raccogliamo solo l&apos;email, niente pubblicità e niente tracciamento. Il profilo non è una valutazione psicologica: è uno spunto per
-              parlarne.
-            </p>
+        {/* Da sapere, anche per i genitori */}
+        <Fascia chiara id="da-sapere">
+          <Testata occhiello="Anche per i genitori" titolo="Da sapere prima di iniziare" />
+          <div className="grid gap-4 md:grid-cols-3">
+            {DA_SAPERE.map((d) => (
+              <div key={d.titolo} className="rounded-md border-2 border-line bg-surface p-6">
+                <span className="flex h-14 w-14 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-ink">
+                  <Icona nome={d.icona} className="h-8 w-8" />
+                </span>
+                <h3 className="mt-4 text-[19px] font-extrabold leading-[25px]">{d.titolo}</h3>
+                <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">{d.testo}</p>
+              </div>
+            ))}
           </div>
-        </Sezione>
+        </Fascia>
 
         {/* Chiusura */}
-        <section className="px-6 pb-16">
-          <div className="mx-auto flex max-w-5xl flex-col gap-6 rounded-md bg-ink px-6 py-10 text-on-dark md:flex-row md:items-center md:justify-between md:px-12">
-            <div>
-              <h2 className="text-[28px] font-extrabold leading-[34px] md:text-[36px] md:leading-[42px]">Da dove parti tu?</h2>
-              <p className="mt-2 max-w-xl text-[17px] leading-[26px] text-on-dark/80">
-                Rispondi alle domande e guarda quali lavori ti somigliano e come arrivarci.
+        <Fascia>
+          <div className="flex flex-col items-center gap-8 rounded-md border-2 border-ink bg-surface-raised p-6 text-center md:flex-row md:p-10 md:text-left">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/logo-marchio.svg" alt="" className="h-36 w-36 shrink-0" width={160} height={160} />
+            <div className="flex-1">
+              <h2 className="text-[28px] font-extrabold leading-[34px] md:text-[36px] md:leading-[42px]">Il primo passo è il questionario</h2>
+              <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
+                Dal telefono o dal computer. Alla fine vedi i lavori più vicini a te e la strada per arrivarci.
               </p>
             </div>
             <div className="shrink-0">
               <Pulsante href="/questionario">Inizia il questionario</Pulsante>
             </div>
           </div>
-        </section>
+        </Fascia>
       </main>
       <PieDiPagina />
     </>

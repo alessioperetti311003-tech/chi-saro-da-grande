@@ -92,6 +92,11 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
           </button>
           {stato && stato !== "invio" && <p className="text-ink-muted">{stato}</p>}
           <p className="text-[13px] text-ink-muted">Il pagamento avviene su Stripe: i dati della carta non passano da questo sito.</p>
+          {blocco.prova && (
+            <p className="rounded-md border-2 border-dashed border-ink-muted p-3 text-[14px] font-bold">
+              Pagamenti in modalità prova: nessun addebito reale.
+            </p>
+          )}
         </div>
       )}
     </section>

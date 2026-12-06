@@ -8,12 +8,11 @@ export function Intestazione() {
         <a href="/" aria-label="Chi Sarò Da Grande, vai alla pagina iniziale">
           <Logo />
         </a>
-        <nav className="flex items-center gap-4 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
-          <a href="/questionario" className="hidden hover:underline md:inline">Il questionario</a>
-          <a href="/carriere" className="hover:underline">Carriere</a>
-          <a href="/contribuisci" className="hidden hover:underline sm:inline">Contribuisci</a>
-          <a href="/questionario" className="rounded-pill border-2 border-ink bg-highlight px-4 py-1.5 text-[14px] font-extrabold">
-            Inizia
+        <nav className="flex items-center gap-3 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
+          <a href="/carriere" className="hidden hover:underline min-[420px]:inline">Carriere</a>
+          <a href="/contribuisci" className="hidden hover:underline md:inline">Contribuisci</a>
+          <a href="/questionario" className="whitespace-nowrap rounded-pill border-2 border-ink bg-highlight px-4 py-2 text-[14px] font-extrabold sm:px-5 sm:text-[15px]">
+            Inizia il questionario
           </a>
         </nav>
       </div>
