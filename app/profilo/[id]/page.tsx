@@ -5,7 +5,7 @@ import { Pulsante } from "@/components/ui";
 import { DOMANDE, areeVista, carrierePercorso, primiPassi } from "@/lib/percorso-dati";
 import { calcola, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
 import { caricaProfilo, sbloccaDaSessione, stripe } from "@/lib/profili";
-import { indirizzoSito, prezzoTesto, stripeAttivo } from "@/lib/servizi";
+import { indirizzoSito, prezzoTesto, stripeAttivo, emailAttive } from "@/lib/servizi";
 import { headers } from "next/headers";
 
 export const metadata: Metadata = { title: "Il tuo profilo — Chi Sarò Da Grande", robots: { index: false, follow: false } };
@@ -106,7 +106,7 @@ export default async function PaginaProfilo({
           blocco={
             riga.sbloccato
               ? undefined
-              : { id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), annullato: !!annullato, email: riga.email }
+              : { id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }
           }
         />
         <div className="mx-auto mt-8 max-w-3xl">

@@ -5,7 +5,7 @@ import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbin
 import { AzioniRisultato, Sblocca } from "@/components/percorso/azioni";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string };
-export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; prova?: boolean; annullato?: boolean; email?: string | null };
+export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; prova?: boolean; posta?: boolean; annullato?: boolean; email?: string | null };
 
 const PASSO: Record<Fase, string> = {
   medie: "Il primo passo, dalle medie",

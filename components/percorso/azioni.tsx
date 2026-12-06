@@ -69,8 +69,8 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
       ) : (
         <div className="mt-4 space-y-3 text-[15px] leading-[22px]">
           <p className="rounded-md border-2 border-dashed border-ink-muted p-3 text-ink-muted">
-            L&apos;acquisto è riservato ai maggiorenni. Se hai meno di 18 anni, a sbloccare il profilo deve essere un adulto: il link di
-            questa pagina è anche nell&apos;email che hai ricevuto.
+            L&apos;acquisto è riservato ai maggiorenni. Se hai meno di 18 anni, a sbloccare il profilo deve essere un adulto:{" "}
+            {blocco.posta ? "il link di questa pagina è anche nell'email che hai ricevuto." : "il link di questa pagina si può aprire da qualsiasi dispositivo."}
           </p>
           <label className="flex gap-3">
             <input type="checkbox" checked={maggiorenne} onChange={(e) => setMaggiorenne(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
