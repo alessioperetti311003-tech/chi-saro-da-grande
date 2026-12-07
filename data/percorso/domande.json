@@ -89,7 +89,17 @@
    "duelli": [
     "Leggere un libro che ti fa cambiare idea",
     "Discutere se una cosa è giusta o sbagliata",
-    "Scoprire come si viveva mille anni fa"
+    "Fare una ricerca e scoprire una cosa che nessuno sapeva"
+   ]
+  },
+  {
+   "slug": "pat",
+   "area": "artistica",
+   "nome": "Arte, storia e libri",
+   "duelli": [
+    "Raccontare la storia di un quadro ai visitatori di un museo",
+    "Catalogare i libri antichi di una biblioteca",
+    "Scoprire chi ha dipinto un quadro senza firma"
    ]
   },
   {
@@ -460,6 +470,10 @@
   {
    "id": "sport",
    "testo": "In una palestra o su un campo sportivo"
+  },
+  {
+   "id": "cultura",
+   "testo": "In un museo, una biblioteca o un archivio"
   }
  ],
  "evitare": [
@@ -553,7 +567,7 @@
  "materie": [
   {
    "slug": "italiano",
-   "nome": "Italiano e scrittura"
+   "nome": "Italiano, letteratura e scrittura"
   },
   {
    "slug": "lingue",
@@ -585,7 +599,7 @@
   },
   {
    "slug": "arte",
-   "nome": "Arte e disegno"
+   "nome": "Arte, storia dell'arte e disegno"
   },
   {
    "slug": "musica",
@@ -812,6 +826,15 @@
        "imp": 1
       }
      }
+    },
+    {
+     "id": "pat",
+     "testo": "Visitare un museo, una mostra o un centro storico",
+     "effetto": {
+      "scale": {
+       "pat": 1
+      }
+     }
     }
    ]
   },
@@ -892,6 +915,15 @@
      "effetto": {
       "scale": {
        "ven": 1
+      }
+     }
+    },
+    {
+     "id": "pat",
+     "testo": "La storia segreta di un quadro famoso o di una città antica",
+     "effetto": {
+      "scale": {
+       "pat": 1
       }
      }
     }
@@ -1204,6 +1236,15 @@
        "sal": 1
       }
      }
+    },
+    {
+     "id": "pat",
+     "testo": "Una settimana dietro le quinte di un museo o di una biblioteca storica",
+     "effetto": {
+      "scale": {
+       "pat": 1
+      }
+     }
     }
    ]
   },
@@ -1457,6 +1498,10 @@
     {
      "id": "sport",
      "testo": "In una palestra o su un campo sportivo"
+    },
+    {
+     "id": "cultura",
+     "testo": "In un museo, una biblioteca o un archivio"
     }
    ]
   },
@@ -1929,6 +1974,15 @@
        "med": 1
       }
      }
+    },
+    {
+     "id": "musei",
+     "testo": "Visito musei, mostre o luoghi storici",
+     "effetto": {
+      "scale": {
+       "pat": 1
+      }
+     }
     }
    ],
    "nessuna": "Nessuna di queste"
@@ -2232,7 +2286,7 @@
   "s-art": {
    "id": "s-art",
    "tipo": "materia",
-   "testo": "Arte e disegno",
+   "testo": "Storia dell'arte e disegno",
    "mappa": [
     "arte"
    ]
@@ -2361,6 +2415,15 @@
        "nat": 1
       }
      }
+    },
+    {
+     "id": "cultura",
+     "testo": "Visite, laboratori o volontariato in un museo, una biblioteca o un archivio",
+     "effetto": {
+      "scale": {
+       "pat": 1
+      }
+     }
     }
    ],
    "nessuna": "Nessuna di queste"
@@ -2465,7 +2528,7 @@
    "opzioni": [
     {
      "id": "umanistico",
-     "testo": "Lettere, filosofia, storia, beni culturali",
+     "testo": "Lettere, filosofia, storia, storia dell'arte, beni culturali",
      "effetto": {
       "settori": [
        "cultura-pensiero",
@@ -2833,6 +2896,15 @@
      "effetto": {
       "scale": {
        "tec": 1
+      }
+     }
+    },
+    {
+     "id": "cultura",
+     "testo": "Un tirocinio in un museo, una biblioteca o un archivio",
+     "effetto": {
+      "scale": {
+       "pat": 1
       }
      }
     }
@@ -3429,6 +3501,15 @@
      "effetto": {
       "scale": {
        "org": 1
+      }
+     }
+    },
+    {
+     "id": "cultura",
+     "testo": "Lavorare con libri, archivi o beni culturali",
+     "effetto": {
+      "scale": {
+       "pat": 1
       }
      }
     }

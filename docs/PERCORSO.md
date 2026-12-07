@@ -59,3 +59,19 @@ di oggi, duelli). Compare nel profilo sbloccato e nel PDF: serve a rileggere il 
 
 `components/percorso/risultato.tsx` mostra il profilo; `components/percorso/pdf.tsx` crea il report nel browser con
 `@react-pdf/renderer` e i font in `public/fonts/`. Nota: nel PDF, ogni stile con `lineHeight` deve avere anche `fontSize`.
+
+## Aggiornamento del 7 dicembre 2026: arte, storia e libri
+
+Prima i lavori umanistici (storia dell'arte, musei, biblioteche, archivi, editoria) uscivano poco: nessun interesse parlava di arte
+come patrimonio, di storia o di libri, e nessun luogo di lavoro era un museo o una biblioteca. Ora:
+
+- 24 interessi: il nuovo `pat` «Arte, storia e libri» (area artistica) ha tre risposte nelle scelte multiple (pomeriggio, video,
+  esperienze) e tre attività per i duelli;
+- nuovo luogo `cultura` «In un museo, una biblioteca o un archivio»;
+- un'opzione sui musei nelle esperienze di ogni fascia (parte 3) e materie con la storia dell'arte e la letteratura nel nome;
+- sette carriere nuove: educatore museale, libraio, gallerista, funzionario dei beni culturali, progettista culturale, insegnante di
+  italiano per stranieri, esperto di digital humanities. Le carriere umanistiche hanno `pat` tra gli interessi e `cultura` tra i luoghi.
+
+Le domande restano 75 e la versione resta `2026-12-06-v4`: le opzioni nuove si aggiungono a domande esistenti, quindi le risposte già
+salvate restano valide. Prova fatta con profili di esempio (chi ama arte, storia e libri trova nei primi dieci archivista, storico,
+bibliotecario, educatore museale, storico dell'arte, curatore museale).

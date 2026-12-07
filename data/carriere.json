@@ -2653,6 +2653,23 @@
   "scheda": false
  },
  {
+  "slug": "gallerista",
+  "nome": "Gallerista",
+  "altriNomi": [
+   "mercante d'arte",
+   "art advisor"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "EAS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Scopre artisti, organizza mostre in galleria e vende opere d'arte a collezionisti, aziende e musei.",
+  "scheda": false
+ },
+ {
   "slug": "architetto",
   "nome": "Architetto",
   "altriNomi": [],
@@ -2938,7 +2955,9 @@
   "nome": "Insegnante",
   "altriNomi": [
    "professore",
-   "docente"
+   "docente",
+   "professore di lettere",
+   "docente di lettere"
   ],
   "settore": "educazione-sociale",
   "codice": "SAI",
@@ -3134,6 +3153,21 @@
   "etichette": [],
   "inBreve": "Progetta e gestisce iniziative sociali per associazioni, cooperative e ONG.",
   "scheda": true
+ },
+ {
+  "slug": "insegnante-italiano-stranieri",
+  "nome": "Insegnante di italiano per stranieri",
+  "altriNomi": [
+   "docente di italiano L2",
+   "insegnante di italiano L2"
+  ],
+  "settore": "educazione-sociale",
+  "codice": "SAI",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Insegna l'italiano a chi arriva da altri Paesi: a scuola, nei centri per adulti, nelle università o online.",
+  "scheda": false
  },
  {
   "slug": "poliziotto",
@@ -3506,7 +3540,9 @@
  {
   "slug": "bibliotecario",
   "nome": "Bibliotecario",
-  "altriNomi": [],
+  "altriNomi": [
+   "bibliotecaria"
+  ],
   "settore": "cultura-pensiero",
   "codice": "CSA",
   "formazione": "laurea",
@@ -3544,7 +3580,10 @@
  {
   "slug": "storico-arte",
   "nome": "Storico dell'arte",
-  "altriNomi": [],
+  "altriNomi": [
+   "critico d'arte",
+   "esperto d'arte"
+  ],
   "settore": "cultura-pensiero",
   "codice": "AIS",
   "formazione": "laurea-magistrale",
@@ -3571,7 +3610,8 @@
   "slug": "editor",
   "nome": "Editor",
   "altriNomi": [
-   "redattore editoriale"
+   "redattore editoriale",
+   "correttore di bozze"
   ],
   "settore": "cultura-pensiero",
   "codice": "AIC",
@@ -3619,6 +3659,93 @@
    "in-proprio"
   ],
   "inBreve": "Aiuta persone e organizzazioni a chiarire domande e decisioni con gli strumenti della filosofia.",
+  "scheda": false
+ },
+ {
+  "slug": "educatore-museale",
+  "nome": "Educatore museale",
+  "altriNomi": [
+   "mediatore museale",
+   "operatore dei servizi educativi museali",
+   "guida museale"
+  ],
+  "settore": "cultura-pensiero",
+  "codice": "SAI",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Progetta visite e laboratori nei musei per scuole, famiglie e adulti, e fa scoprire le opere in modo vivo.",
+  "scheda": false
+ },
+ {
+  "slug": "libraio",
+  "nome": "Libraio",
+  "altriNomi": [
+   "libraia",
+   "commesso di libreria"
+  ],
+  "settore": "cultura-pensiero",
+  "codice": "EAS",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea",
+   "in-proprio"
+  ],
+  "inBreve": "Sceglie i libri da tenere in negozio, consiglia chi legge e organizza presentazioni e incontri con gli autori.",
+  "scheda": false
+ },
+ {
+  "slug": "funzionario-beni-culturali",
+  "nome": "Funzionario dei beni culturali",
+  "altriNomi": [
+   "funzionario storico dell'arte",
+   "funzionario archeologo",
+   "funzionario bibliotecario",
+   "funzionario archivista",
+   "funzionario del Ministero della Cultura"
+  ],
+  "settore": "cultura-pensiero",
+  "codice": "CIA",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "concorso"
+  ],
+  "inBreve": "Tutela e valorizza musei, archivi, biblioteche e siti archeologici per lo Stato o per un ente pubblico.",
+  "scheda": false
+ },
+ {
+  "slug": "progettista-culturale",
+  "nome": "Progettista culturale",
+  "altriNomi": [
+   "operatore culturale",
+   "organizzatore di eventi culturali",
+   "manager culturale"
+  ],
+  "settore": "cultura-pensiero",
+  "codice": "EAS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Inventa e organizza festival, mostre e progetti culturali, e trova i fondi per realizzarli.",
+  "scheda": false
+ },
+ {
+  "slug": "esperto-digital-humanities",
+  "nome": "Esperto di digital humanities",
+  "altriNomi": [
+   "umanista digitale",
+   "digitalizzazione dei beni culturali"
+  ],
+  "settore": "cultura-pensiero",
+  "codice": "IAC",
+  "formazione": "laurea-magistrale",
+  "tipo": "emergente",
+  "etichette": [
+   "digitale"
+  ],
+  "inBreve": "Usa strumenti digitali per catalogare, studiare e far conoscere testi, archivi e opere d'arte.",
   "scheda": false
  },
  {

@@ -3439,16 +3439,17 @@
    ],
    "interessi": [
     "cul",
-    "ins",
-    "pen"
+    "pat",
+    "ins"
    ],
    "competenze": [
     "lingue",
-    "insegnare",
-    "parlare"
+    "scrivere",
+    "insegnare"
    ],
    "luoghi": [
     "aperto",
+    "cultura",
     "viaggio"
    ],
    "modo": {
@@ -5227,7 +5228,8 @@
    ],
    "interessi": [
     "scr",
-    "pen"
+    "pen",
+    "pat"
    ],
    "competenze": [
     "scrivere"
@@ -5432,16 +5434,17 @@
    ],
    "interessi": [
     "art",
-    "cos",
-    "pen"
+    "pat",
+    "cos"
    ],
    "competenze": [
     "creare",
-    "tecnico",
-    "scrivere"
+    "scrivere",
+    "tecnico"
    ],
    "luoghi": [
     "laboratorio",
+    "cultura",
     "officina"
    ],
    "modo": {
@@ -5520,6 +5523,43 @@
    "evitare": [
     "incerto",
     "sangue",
+    "vendere"
+   ]
+  },
+  "gallerista": {
+   "valori": [
+    "creativita",
+    "autonomia",
+    "guadagno"
+   ],
+   "materie": [
+    "arte",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "pat",
+    "ven",
+    "imp"
+   ],
+   "competenze": [
+    "scrivere",
+    "negoziare",
+    "organizzare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "cultura",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
     "vendere"
    ]
   },
@@ -6560,6 +6600,41 @@
    },
    "evitare": []
   },
+  "insegnante-italiano-stranieri": {
+   "valori": [
+    "aiutare",
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "italiano",
+    "lingue",
+    "scienze-umane"
+   ],
+   "interessi": [
+    "ins",
+    "cul",
+    "scr"
+   ],
+   "competenze": [
+    "insegnare",
+    "parlare",
+    "lingue"
+   ],
+   "luoghi": [
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico"
+   ]
+  },
   "poliziotto": {
    "valori": [
     "stabilita",
@@ -7308,6 +7383,7 @@
     "scienze"
    ],
    "interessi": [
+    "pat",
     "pen",
     "nat"
    ],
@@ -7317,7 +7393,8 @@
    ],
    "luoghi": [
     "aperto",
-    "laboratorio"
+    "laboratorio",
+    "cultura"
    ],
    "modo": {
     "squadra": 1,
@@ -7341,6 +7418,7 @@
     "italiano"
    ],
    "interessi": [
+    "pat",
     "pen",
     "scr"
    ],
@@ -7349,6 +7427,7 @@
    ],
    "luoghi": [
     "ufficio",
+    "cultura",
     "scuola"
    ],
    "modo": {
@@ -7372,28 +7451,26 @@
     "informatica"
    ],
    "interessi": [
+    "pat",
     "org",
-    "pen",
     "scr"
    ],
    "competenze": [
-    "organizzare",
-    "scrivere"
+    "scrivere",
+    "organizzare"
    ],
    "luoghi": [
+    "cultura",
     "ufficio"
    ],
    "modo": {
     "squadra": -1,
     "mani": 1,
-    "movimento": -1,
+    "movimento": 0,
     "regole": 0,
     "responsabilita": 0
    },
-   "evitare": [
-    "routine",
-    "scrivania"
-   ]
+   "evitare": []
   },
   "archivista": {
    "valori": [
@@ -7405,26 +7482,27 @@
     "italiano"
    ],
    "interessi": [
+    "pat",
     "org",
     "pen"
    ],
    "competenze": [
-    "organizzare",
-    "scrivere"
+    "scrivere",
+    "organizzare"
    ],
    "luoghi": [
+    "cultura",
     "ufficio"
    ],
    "modo": {
     "squadra": -1,
     "mani": 1,
-    "movimento": -1,
-    "regole": -1,
+    "movimento": 0,
+    "regole": 0,
     "responsabilita": 0
    },
    "evitare": [
-    "routine",
-    "scrivania"
+    "routine"
    ]
   },
   "curatore-museale": {
@@ -7437,21 +7515,21 @@
     "storia-geografia"
    ],
    "interessi": [
+    "pat",
     "art",
-    "pen",
     "gui"
    ],
    "competenze": [
-    "creare",
     "scrivere",
+    "creare",
     "organizzare"
    ],
    "luoghi": [
-    "ufficio",
-    "studio"
+    "cultura",
+    "ufficio"
    ],
    "modo": {
-    "squadra": -1,
+    "squadra": 0,
     "mani": 0,
     "movimento": 0,
     "regole": 1,
@@ -7461,29 +7539,30 @@
   },
   "storico-arte": {
    "valori": [
-    "creativita",
-    "imparare"
+    "imparare",
+    "creativita"
    ],
    "materie": [
     "arte",
     "storia-geografia"
    ],
    "interessi": [
+    "pat",
     "art",
-    "pen",
     "scr"
    ],
    "competenze": [
-    "creare",
-    "scrivere"
+    "scrivere",
+    "creare"
    ],
    "luoghi": [
+    "cultura",
     "ufficio",
     "scuola"
    ],
    "modo": {
     "squadra": -1,
-    "mani": 0,
+    "mani": 1,
     "movimento": 0,
     "regole": 1,
     "responsabilita": 0
@@ -7536,6 +7615,7 @@
    ],
    "interessi": [
     "scr",
+    "pat",
     "pen"
    ],
    "competenze": [
@@ -7654,6 +7734,178 @@
     "incerto",
     "vendere"
    ]
+  },
+  "educatore-museale": {
+   "valori": [
+    "aiutare",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "storia-geografia",
+    "italiano"
+   ],
+   "interessi": [
+    "pat",
+    "ins",
+    "scr"
+   ],
+   "competenze": [
+    "scrivere",
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "cultura",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "pubblico"
+   ]
+  },
+  "libraio": {
+   "valori": [
+    "autonomia",
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "lingue"
+   ],
+   "interessi": [
+    "pat",
+    "ven",
+    "scr"
+   ],
+   "competenze": [
+    "scrivere",
+    "negoziare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "cultura"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "vendere"
+   ]
+  },
+  "funzionario-beni-culturali": {
+   "valori": [
+    "stabilita",
+    "imparare"
+   ],
+   "materie": [
+    "storia-geografia",
+    "arte",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "pat",
+    "org",
+    "reg"
+   ],
+   "competenze": [
+    "scrivere",
+    "organizzare"
+   ],
+   "luoghi": [
+    "cultura",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "progettista-culturale": {
+   "valori": [
+    "creativita",
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "arte",
+    "italiano",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "pat",
+    "gui",
+    "imp"
+   ],
+   "competenze": [
+    "scrivere",
+    "organizzare",
+    "parlare"
+   ],
+   "luoghi": [
+    "cultura",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "esperto-digital-humanities": {
+   "valori": [
+    "imparare",
+    "creativita"
+   ],
+   "materie": [
+    "informatica",
+    "storia-geografia",
+    "italiano"
+   ],
+   "interessi": [
+    "pat",
+    "tec",
+    "org"
+   ],
+   "competenze": [
+    "scrivere",
+    "digitale",
+    "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "cultura",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
   },
   "personal-trainer": {
    "valori": [

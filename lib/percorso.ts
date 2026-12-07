@@ -193,6 +193,7 @@ export const LUOGO_BREVE: Record<string, string> = {
   viaggio: "in viaggio",
   casa: "da casa",
   sport: "in palestra o su un campo sportivo",
+  cultura: "in un museo, una biblioteca o un archivio",
 };
 export const MODO_BREVE: Record<Dimensione, [string, string]> = {
   squadra: ["da solo", "in squadra"],
