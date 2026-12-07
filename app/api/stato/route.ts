@@ -22,5 +22,5 @@ export async function GET() {
     pagamentoObbligatorio: pagamentoObbligatorio(),
     prezzo: prezzoTesto(),
     proposte: !!process.env.GITHUB_TOKEN && !!process.env.PROPOSTE_REPO,
-  });
+  }, { headers: { "Content-Type": "application/json; charset=utf-8" } });
 }
