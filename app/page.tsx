@@ -53,7 +53,7 @@ export default function Home() {
       icona: "euro",
       titolo: "Quanto costa",
       testo: pagamento
-        ? `Il questionario è gratuito. Alla fine vedi gratis il lavoro più vicino a te e i tuoi interessi; il profilo completo costa ${prezzoTesto()}, una volta sola.`
+        ? `Rispondere al questionario è gratuito. Il profilo con i risultati, il report e il PDF costa ${prezzoTesto()}, una volta sola.`
         : "Il questionario e il profilo sono gratuiti.",
     },
     {

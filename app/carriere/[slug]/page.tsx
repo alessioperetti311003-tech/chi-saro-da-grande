@@ -14,6 +14,8 @@ import {
   schedaDaSlug,
   settoreDaSlug,
 } from "@/lib/carriere";
+import { DOMANDE, carrierePercorso } from "@/lib/percorso-dati";
+import { EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, DIMENSIONI } from "@/lib/percorso";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -59,6 +61,21 @@ export default async function PaginaCarriera({ params }: Props) {
   const vicine = (s?.carriereVicine ?? [])
     .map((v) => carrieraDaSlug(v))
     .filter((v): v is NonNullable<typeof v> => Boolean(v));
+  const tutte = carrierePercorso();
+  const ab = tutte.find((x) => x.slug === c.slug);
+  const nomeScala = Object.fromEntries(DOMANDE.scale.map((x) => [x.slug, x.nome]));
+  const nomeValore = Object.fromEntries(DOMANDE.valori.map((x) => [x.slug, x.nome]));
+  const nomeMateria = Object.fromEntries(DOMANDE.materie.map((x) => [x.slug, x.nome]));
+  const nomeCompetenza = Object.fromEntries(DOMANDE.competenze.map((x) => [x.slug, x.nome]));
+  const maiuscola = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+  const simili = ab
+    ? tutte
+        .filter((x) => x.slug !== c.slug && x.interessi?.[0] === ab.interessi?.[0])
+        .map((x) => ({ x, comuni: x.interessi.filter((i) => ab.interessi.includes(i)).length + (x.settore === c.settore ? 1 : 0) }))
+        .sort((a, b) => b.comuni - a.comuni || Number(b.x.scheda) - Number(a.x.scheda))
+        .slice(0, 6)
+        .map((v) => CARRIERE.find((y) => y.slug === v.x.slug)!)
+    : [];
   const stessoSettore = CARRIERE.filter((x) => x.settore === c.settore && x.slug !== c.slug)
     .sort((a, b) => Number(b.scheda) - Number(a.scheda))
     .slice(0, 6);
@@ -279,6 +296,13 @@ export default async function PaginaCarriera({ params }: Props) {
                   ))}
                 </ol>
                 <p className="mt-4 text-[14px] font-semibold text-ink-muted">Informazioni verificate il {dataEstesa(s.verificatoIl)}. I testi della scheda sono nostri.</p>
+                <p className="mt-2 text-[14px] text-ink-muted">
+                  Le norme e i numeri cambiano: se noti un dato non aggiornato o una piccola imprecisione,{" "}
+                  <a href={`/contribuisci?scheda=${c.slug}&tipo=correzione#modulo`} className="font-bold text-ink underline">
+                    proponi una correzione
+                  </a>
+                  . Ogni proposta viene controllata prima di andare online.
+                </p>
                 {s.grazieA && s.grazieA.length > 0 && (
                   <p className="mt-2 text-[14px] text-ink-muted">Hanno contribuito a questa scheda: {s.grazieA.join(", ")}. Grazie.</p>
                 )}
@@ -288,13 +312,80 @@ export default async function PaginaCarriera({ params }: Props) {
             </>
           ) : (
             <>
+              {ab && (
+                <Blocco titolo="Com'è questo lavoro, in breve" id="in-breve">
+                  <dl className="grid gap-4 sm:grid-cols-2">
+                    {ab.interessi?.length > 0 && (
+                      <div className="rounded-md border-2 border-line bg-surface-raised p-4">
+                        <dt className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Piace a chi ama</dt>
+                        <dd className="mt-1 text-[17px] leading-[25px]">{ab.interessi.map((i) => nomeScala[i]).filter(Boolean).join(", ")}</dd>
+                      </div>
+                    )}
+                    {ab.luoghi?.length > 0 && (
+                      <div className="rounded-md border-2 border-line bg-surface-raised p-4">
+                        <dt className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Dove si lavora</dt>
+                        <dd className="mt-1 text-[17px] leading-[25px]">{maiuscola(ab.luoghi.map((l) => LUOGO_BREVE[l] ?? l).join(", "))}</dd>
+                      </div>
+                    )}
+                    {DIMENSIONI.some((k) => ab.modo?.[k]) && (
+                      <div className="rounded-md border-2 border-line bg-surface-raised p-4">
+                        <dt className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Come si lavora</dt>
+                        <dd className="mt-1 text-[17px] leading-[25px]">
+                          {maiuscola(DIMENSIONI.filter((k) => ab.modo[k]).map((k) => MODO_BREVE[k][ab.modo[k] > 0 ? 1 : 0]).join(", "))}
+                        </dd>
+                      </div>
+                    )}
+                    {ab.valori?.length > 0 && (
+                      <div className="rounded-md border-2 border-line bg-surface-raised p-4">
+                        <dt className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Cosa dà, di solito</dt>
+                        <dd className="mt-1 text-[17px] leading-[25px]">{ab.valori.map((v) => nomeValore[v]).filter(Boolean).join(", ")}</dd>
+                      </div>
+                    )}
+                    {ab.evitare?.length > 0 && (
+                      <div className="rounded-md border-2 border-line bg-surface-raised p-4">
+                        <dt className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Cosa capita spesso</dt>
+                        <dd className="mt-1 text-[17px] leading-[25px]">{maiuscola(ab.evitare.map((e) => EVITA_BREVE[e] ?? e).join(", "))}</dd>
+                      </div>
+                    )}
+                    {(ab.materie?.length > 0 || ab.competenze?.length > 0) && (
+                      <div className="rounded-md border-2 border-line bg-surface-raised p-4">
+                        <dt className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Materie e capacità utili</dt>
+                        <dd className="mt-1 text-[17px] leading-[25px]">
+                          {[...ab.materie.map((m) => nomeMateria[m]), ...ab.competenze.map((k) => nomeCompetenza[k]?.toLowerCase())].filter(Boolean).join(", ")}
+                        </dd>
+                      </div>
+                    )}
+                  </dl>
+                  <p className="mt-4 text-[14px] leading-[21px] text-ink-muted">
+                    Sono le caratteristiche che usiamo per confrontare questo lavoro con le risposte al questionario: una nostra stima, non una
+                    descrizione ufficiale. Se fai questo lavoro e qualcosa non torna, proponi una correzione.
+                  </p>
+                </Blocco>
+              )}
+
               <div className="mt-8 rounded-md border-2 border-dashed border-ink-muted p-6">
                 <h2 className="text-[22px] font-extrabold leading-[28px]">Scheda completa in preparazione</h2>
                 <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-                  Il percorso passo per passo, i requisiti e le fonti li pubblichiamo solo dopo averli controllati su fonti ufficiali. Questa carriera è
-                  nella lista.
+                  La giornata tipo, il percorso passo per passo, i requisiti, quanto si guadagna e le fonti li pubblichiamo solo dopo averli
+                  controllati su fonti ufficiali. Completiamo prima le schede dei lavori che escono più spesso nei profili.
                 </p>
               </div>
+
+              {simili.length > 0 && (
+                <Blocco titolo="Lavori vicini, con interessi simili">
+                  <ul className="grid gap-3 sm:grid-cols-2">
+                    {simili.map((v) => (
+                      <li key={v.slug}>
+                        <a href={`/carriere/${v.slug}`} className="block h-full rounded-md border-2 border-line bg-surface-raised p-4 hover:border-ink">
+                          <span className="block text-[17px] font-extrabold">{v.nome}</span>
+                          <span className="mt-1 block text-[15px] leading-[22px] text-ink-muted">{v.inBreve}</span>
+                          {v.scheda && <span className="mt-2 inline-block rounded-pill border-2 border-ink px-2.5 py-0.5 text-[12px] font-bold">Scheda completa</span>}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </Blocco>
+              )}
               {stessoSettore.length > 0 && (
                 <Blocco titolo={`Altre carriere in ${settore.nome}`}>
                   <ul className="grid gap-3 sm:grid-cols-2">

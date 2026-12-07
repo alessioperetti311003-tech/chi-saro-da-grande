@@ -6327,7 +6327,8 @@
   "orientatore": {
    "valori": [
     "aiutare",
-    "autonomia"
+    "imparare",
+    "varieta"
    ],
    "materie": [
     "scienze-umane",
@@ -7957,6 +7958,382 @@
     "turni",
     "fatica",
     "vendere"
+   ]
+  },
+  "podologo": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori"
+   ],
+   "interessi": [
+    "sal",
+    "cur",
+    "cos"
+   ],
+   "competenze": [
+    "numeri",
+    "ascoltare",
+    "tecnico"
+   ],
+   "luoghi": [
+    "studio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "tecnico-ortopedico": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "laboratori",
+    "scienze",
+    "fisica"
+   ],
+   "interessi": [
+    "cos",
+    "sal",
+    "cur"
+   ],
+   "competenze": [
+    "tecnico",
+    "numeri",
+    "ascoltare"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "fatica"
+   ]
+  },
+  "infermiere-pediatrico": {
+   "valori": [
+    "aiutare",
+    "stabilita",
+    "varieta"
+   ],
+   "materie": [
+    "scienze",
+    "scienze-umane"
+   ],
+   "interessi": [
+    "cur",
+    "sal",
+    "asc"
+   ],
+   "competenze": [
+    "ascoltare",
+    "numeri"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "sangue"
+   ]
+  },
+  "erborista": {
+   "valori": [
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ],
+   "interessi": [
+    "nat",
+    "sal",
+    "ven"
+   ],
+   "competenze": [
+    "tecnico",
+    "numeri",
+    "negoziare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
+   ]
+  },
+  "commesso": {
+   "valori": [
+    "guadagno",
+    "aiutare"
+   ],
+   "materie": [
+    "italiano",
+    "lingue"
+   ],
+   "interessi": [
+    "ven",
+    "asc",
+    "org"
+   ],
+   "competenze": [
+    "negoziare",
+    "ascoltare",
+    "organizzare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "routine",
+    "turni",
+    "vendere"
+   ]
+  },
+  "panettiere": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "chimica"
+   ],
+   "interessi": [
+    "cuc",
+    "cos"
+   ],
+   "competenze": [
+    "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica",
+    "vendere"
+   ]
+  },
+  "barman": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "laboratori",
+    "lingue"
+   ],
+   "interessi": [
+    "cuc",
+    "art",
+    "ven"
+   ],
+   "competenze": [
+    "tecnico",
+    "creare",
+    "negoziare"
+   ],
+   "luoghi": [
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica"
+   ]
+  },
+  "carpentiere": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "laboratori",
+    "matematica"
+   ],
+   "interessi": [
+    "cos",
+    "mec"
+   ],
+   "competenze": [
+    "tecnico"
+   ],
+   "luoghi": [
+    "aperto",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "fatica"
+   ]
+  },
+  "interprete": {
+   "valori": [
+    "creativita",
+    "autonomia",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "italiano"
+   ],
+   "interessi": [
+    "cul",
+    "spe",
+    "scr"
+   ],
+   "competenze": [
+    "lingue",
+    "parlare",
+    "scrivere"
+   ],
+   "luoghi": [
+    "viaggio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
+    "lontano",
+    "vendere"
+   ]
+  },
+  "biologo-marino": {
+   "valori": [
+    "imparare",
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ],
+   "interessi": [
+    "nat",
+    "sci"
+   ],
+   "competenze": [
+    "tecnico",
+    "numeri"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "aperto",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "fatica",
+    "lontano"
+   ]
+  },
+  "assistente-studio-odontoiatrico": {
+   "valori": [
+    "aiutare",
+    "stabilita"
+   ],
+   "materie": [
+    "scienze",
+    "laboratori"
+   ],
+   "interessi": [
+    "cur",
+    "sal",
+    "org"
+   ],
+   "competenze": [
+    "ascoltare",
+    "numeri",
+    "organizzare"
+   ],
+   "luoghi": [
+    "studio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "sangue"
    ]
   }
  }

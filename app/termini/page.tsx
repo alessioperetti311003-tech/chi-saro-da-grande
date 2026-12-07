@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PaginaLegale, Parte } from "@/components/legale";
 import { ModuloRecesso } from "@/components/modulo-recesso";
 import { SITO } from "@/lib/sito";
-import { prezzoTesto } from "@/lib/servizi";
+import { prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
 
 export const metadata: Metadata = { title: "Condizioni di vendita e recesso — Chi Sarò Da Grande" };
 export const dynamic = "force-dynamic";
@@ -26,11 +26,12 @@ export default function Termini() {
       <Parte titolo="Cosa offre il sito">
         <ul>
           <li>Il catalogo delle carriere, gratuito, con le fonti ufficiali e la data di verifica.</li>
-          <li>Il questionario, gratuito: alla fine vedi il lavoro più vicino a te, le tue aree di interesse e alcune ragioni del risultato.</li>
+          <li>Il questionario: rispondere è gratuito.</li>
           <li>
-            Il profilo completo, a pagamento: tutti i lavori in ordine con il loro perché, valori, modo di lavorare, studi, strade per arrivarci
-            e il PDF.
+            Il profilo di orientamento, a pagamento: tutti i lavori in ordine con il loro perché, il report del questionario parte per parte,
+            interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF. Prima del pagamento non si vede nessun risultato.
           </li>
+          <li>La consulenza individuale di orientamento, a pagamento, per chi ha il profilo completo.</li>
         </ul>
         <p>
           È un profilo di orientamento: non è una valutazione psicologica, non sostituisce un orientatore e non garantisce risultati di studio
@@ -61,6 +62,31 @@ export default function Termini() {
             pagamento.
           </p>
           <ModuloRecesso />
+        </Parte>
+      </section>
+
+      <section id="consulenza" className="scroll-mt-24">
+        <Parte titolo="Consulenza individuale di orientamento">
+          <ul>
+            <li>
+              Costa {prezzoConsulenzaTesto()}, IVA inclusa se dovuta. Dura 50 minuti, in videochiamata, nel giorno e nell&apos;ora scelti al
+              momento della prenotazione. Il link e l&apos;invito al calendario arrivano via email dopo il pagamento.
+            </li>
+            <li>
+              È un colloquio di orientamento a partire dal profilo del questionario: non è una consulenza psicologica, non è una terapia e non
+              garantisce risultati di studio o di lavoro.
+            </li>
+            <li>Prenota e paga solo un maggiorenne. Se partecipa un minorenne, un genitore è presente all&apos;inizio della videochiamata.</li>
+            <li>
+              Puoi annullare o spostare la consulenza fino a 48 ore prima rispondendo all&apos;email di conferma: ti rimborsiamo per intero entro 14
+              giorni. Dopo, o se non ti colleghi, il prezzo non si rimborsa. Se annulliamo noi, rimborsiamo sempre per intero.
+            </li>
+            <li>
+              Recesso: hai 14 giorni dal pagamento. Se la consulenza cade entro quei 14 giorni, prima di pagare chiedi che si svolga comunque;
+              una volta svolta, il diritto di recesso non vale più (art. 59, comma 1, lettera a, del Codice del consumo).
+            </li>
+            <li>La videochiamata non viene registrata.</li>
+          </ul>
         </Parte>
       </section>
 

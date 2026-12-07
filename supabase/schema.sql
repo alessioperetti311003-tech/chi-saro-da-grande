@@ -54,3 +54,26 @@ create table if not exists public.recessi (
   creato timestamptz not null default now()
 );
 alter table public.recessi enable row level security;
+
+-- Consulenze individuali di orientamento: un orario alla volta, confermato dopo il pagamento.
+-- Solo il server le legge e le scrive (nessuna policy per gli utenti).
+create table if not exists public.consulenze (
+  id uuid primary key default gen_random_uuid(),
+  risultato_id uuid references public.risultati(id) on delete set null,
+  inizio timestamptz not null,
+  durata int not null default 50,
+  nome text not null,
+  cognome text not null,
+  email text not null,
+  telefono text not null,
+  minorenne boolean not null default false,
+  note text,
+  stato text not null default 'in_attesa',
+  scadenza timestamptz,
+  stripe_sessione text unique,
+  importo int,
+  video text,
+  creato timestamptz not null default now()
+);
+create unique index if not exists consulenze_orario_occupato on public.consulenze (inizio) where stato in ('in_attesa', 'confermata');
+alter table public.consulenze enable row level security;

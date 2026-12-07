@@ -1,27 +1,17 @@
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Risultato } from "@/components/percorso/risultato";
+import { ProfiloBloccato } from "@/components/percorso/bloccato";
+import { reportParti } from "@/lib/report";
 import { Pulsante } from "@/components/ui";
 import { DOMANDE, areeVista, carrierePercorso, primiPassi } from "@/lib/percorso-dati";
-import { calcola, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
+import { calcola } from "@/lib/percorso";
 import { caricaProfilo, sbloccaDaSessione, stripe } from "@/lib/profili";
-import { indirizzoSito, prezzoTesto, stripeAttivo, emailAttive } from "@/lib/servizi";
+import { indirizzoSito, prezzoTesto, stripeAttivo, emailAttive, consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
 import { headers } from "next/headers";
 
 export const metadata: Metadata = { title: "Il tuo profilo — Chi Sarò Da Grande", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
-
-// Solo la parte gratuita: il primo lavoro con il perché, interessi e aree. Il resto non arriva nemmeno al browser.
-function parteGratuita(ris: RisultatoCalcolato): RisultatoCalcolato {
-  const uno = { ...ris.prime[0], perche: ris.prime[0].perche.slice(0, 2), avvisi: [] };
-  return {
-    profilo: { ...ris.profilo, valori: [], classificaValori: [], luoghi: [], modo: {}, evita: [], materie: [], competenze: [] },
-    tutte: [uno],
-    prime: [uno],
-    strade: [],
-    idee: [],
-  };
-}
 
 export default async function PaginaProfilo({
   params,
@@ -92,22 +82,44 @@ export default async function PaginaProfilo({
     );
   }
 
+  const pagato = !!sessione && riga.sbloccato;
+  if (!riga.sbloccato) {
+    return (
+      <>
+        <Intestazione />
+        <main className="px-6 pb-16 pt-8">
+          <ProfiloBloccato
+            risposte={Object.keys(riga.risposte.v).length}
+            lavori={carrierePercorso().length}
+            blocco={{ id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }}
+          />
+        </main>
+        <PieDiPagina />
+      </>
+    );
+  }
+
   const ris = calcola(DOMANDE, riga.risposte, carrierePercorso());
   return (
     <>
       <Intestazione />
       <main className="px-6 pb-16 pt-8">
+        {pagato && (
+          <div className="mx-auto mb-8 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-5" role="status">
+            <p className="text-[19px] font-extrabold">Pagamento ricevuto: il profilo è sbloccato.</p>
+            <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">
+              {emailAttive() ? "Ti abbiamo mandato il link anche via email. " : ""}Puoi riaprirlo quando vuoi da questo link o da «I miei risultati».
+            </p>
+          </div>
+        )}
         <Risultato
           domande={DOMANDE}
           fascia={riga.fascia}
-          ris={riga.sbloccato ? ris : parteGratuita(ris)}
+          ris={ris}
+          report={reportParti(DOMANDE, riga.risposte, ris)}
           primiPassi={primiPassi()}
           aree={areeVista()}
-          blocco={
-            riga.sbloccato
-              ? undefined
-              : { id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }
-          }
+          consulenza={consulenzeAttive() ? { href: `/consulenza?profilo=${riga.id}&k=${riga.chiave}`, prezzo: prezzoConsulenzaTesto() } : undefined}
         />
         <div className="mx-auto mt-8 max-w-3xl">
           <a href="/questionario" className="inline-block rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink">

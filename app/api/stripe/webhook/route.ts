@@ -4,6 +4,7 @@
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { sbloccaDaSessione, stripe } from "@/lib/profili";
+import { confermaDaSessione } from "@/lib/consulenze";
 import { indirizzoSito } from "@/lib/servizi";
 
 export const runtime = "nodejs";
@@ -19,7 +20,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ ok: false }, { status: 400 });
   }
   if (evento.type === "checkout.session.completed" || evento.type === "checkout.session.async_payment_succeeded") {
-    await sbloccaDaSessione(evento.data.object as Stripe.Checkout.Session, indirizzoSito(req));
+    const sessione = evento.data.object as Stripe.Checkout.Session;
+    if (sessione.metadata?.tipo === "consulenza") await confermaDaSessione(sessione, indirizzoSito(req));
+    else await sbloccaDaSessione(sessione, indirizzoSito(req));
   }
   return NextResponse.json({ ok: true });
 }

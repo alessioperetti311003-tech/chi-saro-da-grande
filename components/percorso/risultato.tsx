@@ -2,7 +2,8 @@
 
 import type { Fase } from "@/lib/carriere";
 import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
-import { AzioniRisultato, Sblocca } from "@/components/percorso/azioni";
+import { AzioniRisultato } from "@/components/percorso/azioni";
+import type { ParteReport } from "@/lib/report";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string };
 export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; prova?: boolean; posta?: boolean; annullato?: boolean; email?: string | null };
@@ -105,7 +106,8 @@ export function Risultato({
   ris,
   primiPassi,
   aree,
-  blocco,
+  report,
+  consulenza,
   onRicomincia,
 }: {
   domande: Domande;
@@ -113,7 +115,8 @@ export function Risultato({
   ris: RisultatoCalcolato;
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
   aree: AreaVista[];
-  blocco?: Blocco; // presente quando il profilo completo non è ancora sbloccato
+  report?: ParteReport[];
+  consulenza?: { href: string; prezzo: string };
   onRicomincia?: () => void;
 }) {
   const fase = domande.fasce[fascia].fase;
@@ -171,24 +174,22 @@ export function Risultato({
         Ti piace soprattutto <span className="evidenzia">{minuscola(primoInteresse.nome)}</span>
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-        {blocco
-          ? `Il lavoro più vicino a te è ${uno.carriera.nome}. Qui sotto trovi il perché e i tuoi interessi; nel profilo completo ci sono tutti gli altri lavori in ordine e cosa fare adesso.`
-          : `I lavori più vicini a te: ${ris.prime.map((a) => a.carriera.nome).join(", ")}. È una fotografia di oggi: con il tempo può cambiare, ed è normale.`}
+        {`I lavori più vicini a te: ${ris.prime.map((a) => a.carriera.nome).join(", ")}. È una fotografia di oggi: con il tempo può cambiare, ed è normale.`}
       </p>
-      {p.simili && !blocco && (
+      {p.simili && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
           Alle attività hai dato risposte molto simili tra loro: per distinguere hanno contato soprattutto i duelli.
         </p>
       )}
 
-      {!blocco && <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} />}
+      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} />
 
       <section className="mt-8" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">
-          {blocco ? "Il lavoro più vicino a te" : "I tre lavori più vicini"}
+          I tre lavori più vicini
         </h2>
         <ol className="mt-4 space-y-4">
-          {(blocco ? [uno] : ris.prime).map((a) => {
+          {ris.prime.map((a) => {
             const passo = primiPassi[a.carriera.slug]?.[fase];
             return (
               <li key={a.carriera.slug} className="rounded-md border-2 border-ink bg-surface-raised p-5">
@@ -203,8 +204,8 @@ export function Risultato({
                     </div>
                     <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">{a.carriera.inBreve}</p>
                     <Perche a={a} />
-                    {!blocco && <PartiCarriera a={a} adulto={adulto} />}
-                    {!blocco && passo && (
+                    <PartiCarriera a={a} adulto={adulto} />
+                    {passo && (
                       <div className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4">
                         <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">{PASSO[fase]}</p>
                         <p className="mt-1 text-[16px] font-bold leading-[24px]">{passo.titolo}</p>
@@ -225,14 +226,25 @@ export function Risultato({
         </ol>
       </section>
 
-      {blocco && (
-        <>
-          <Sblocca blocco={blocco} />
-          {interessi}
-        </>
+      {report && report.length > 0 && (
+        <section className="mt-10" aria-labelledby="titolo-report">
+          <h2 id="titolo-report" className="text-[24px] font-extrabold">
+            Il report del questionario
+          </h2>
+          <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">Cosa è emerso in ognuna delle quattro parti, a partire dalle tue risposte.</p>
+          <div className="mt-4 space-y-3">
+            {report.map((r) => (
+              <article key={r.numero} className="rounded-md border-2 border-line bg-surface-raised p-5">
+                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Parte {r.numero}</p>
+                <h3 className="text-[19px] font-extrabold leading-[25px]">{r.titolo}</h3>
+                <p className="mt-2 text-[16px] leading-[25px]">{r.testo}</p>
+              </article>
+            ))}
+          </div>
+        </section>
       )}
 
-      {!blocco && (
+      {(
         <>
           {ris.idee.length > 0 && (
             <section className="mt-10" aria-labelledby="titolo-idea">
@@ -361,6 +373,25 @@ export function Risultato({
               ))}
             </ul>
           </section>
+
+          {consulenza && (
+            <section className="mt-10 rounded-md border-2 border-ink bg-surface-raised p-6" aria-labelledby="titolo-consulenza">
+              <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il passo successivo</p>
+              <h2 id="titolo-consulenza" className="mt-1 text-[24px] font-extrabold leading-[30px]">
+                Una consulenza di orientamento, in videochiamata
+              </h2>
+              <p className="mt-2 text-[16px] leading-[24px]">
+                50 minuti a tu per tu, a partire da questo profilo e dal report: si guardano insieme i lavori più vicini, i dubbi e le scelte da
+                fare adesso, con le strade concrete per arrivarci.
+              </p>
+              <div className="mt-4 flex flex-wrap items-center gap-4">
+                <a href={consulenza.href} className="rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[16px] font-extrabold">
+                  Prenota la consulenza, {consulenza.prezzo}
+                </a>
+                <span className="text-[14px] text-ink-muted">Scegli giorno e ora. Il link alla videochiamata arriva via email.</span>
+              </div>
+            </section>
+          )}
 
           <p className="mt-8 text-[15px] leading-[22px] text-ink-muted">
             Come leggiamo le risposte: ogni parte del questionario pesa su ogni lavoro, gli interessi più di tutto, e i duelli tra lavori

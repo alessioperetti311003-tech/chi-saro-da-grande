@@ -40,8 +40,8 @@ export async function POST(req: Request) {
     titolo: "Il tuo profilo è pronto",
     paragrafi: bloccato
       ? [
-          `Hai finito il questionario. Il lavoro più vicino a te è ${breve.carriere[0].nome}.`,
-          `Dal link qui sotto vedi l'inizio del profilo e puoi sbloccare quello completo (${prezzoTesto()}, una volta sola): le carriere in ordine con il perché, il primo passo da fare e il PDF.`,
+          "Hai finito il questionario: il tuo profilo di orientamento è pronto e salvato.",
+          `Dal link qui sotto lo puoi sbloccare (${prezzoTesto()}, una volta sola, solo da un maggiorenne): i lavori più vicini in ordine con il perché, il report del questionario parte per parte, il primo passo da fare e il PDF.`,
         ]
       : ["Hai finito il questionario. Ecco i lavori più vicini a te, in ordine. Nel profilo trovi il perché di ognuno, il primo passo da fare e il PDF."],
     elenco: bloccato ? undefined : breve.carriere.slice(0, 3).map((c) => c.nome),

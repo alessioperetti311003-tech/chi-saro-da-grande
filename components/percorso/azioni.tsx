@@ -1,5 +1,7 @@
 "use client";
 
+import type { ParteReport } from "@/lib/report";
+
 // Le azioni sul profilo: scaricare il PDF e, se il profilo non è ancora sbloccato, il pagamento.
 import { useState } from "react";
 import type { Domande, Fascia, Risultato } from "@/lib/percorso";
@@ -7,13 +9,13 @@ import type { AreaVista, Blocco } from "@/components/percorso/risultato";
 
 const pulsante = "rounded-pill border-2 px-5 py-3 text-[16px] font-extrabold disabled:opacity-60";
 
-export function AzioniRisultato({ domande, fascia, ris, aree }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[] }) {
+export function AzioniRisultato({ domande, fascia, ris, aree, report }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[]; report?: ParteReport[] }) {
   const [pdf, setPdf] = useState<"pronto" | "lavoro" | "errore">("pronto");
   const scarica = async () => {
     setPdf("lavoro");
     try {
       const { scaricaPdf } = await import("@/components/percorso/pdf");
-      await scaricaPdf({ domande, fascia, ris, aree });
+      await scaricaPdf({ domande, fascia, ris, aree, report });
       setPdf("pronto");
     } catch (e) {
       console.error(e);
@@ -56,13 +58,9 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
       <h2 id="titolo-sblocca" className="text-[24px] font-extrabold leading-[30px]">
         Il profilo completo, <span className="evidenzia">{blocco.prezzo}</span>
       </h2>
-      <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">Una volta sola, niente abbonamenti. Dentro trovi:</p>
-      <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
-        <li>i lavori più vicini a te in ordine, con il perché di ognuno e quanto ti somigliano parte per parte;</li>
-        <li>il primo passo da fare adesso, da dove sei, e le altre strade vicine;</li>
-        <li>dove si trovano i lavori a cui pensavi, cosa conta per te e come vuoi lavorare;</li>
-        <li>il report in PDF da scaricare e tenere.</li>
-      </ul>
+      <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
+        Una volta sola, niente abbonamenti. Dopo il pagamento il profilo si apre subito su questa pagina e ti arriva anche il link via email.
+      </p>
       {blocco.annullato && <p className="mt-3 text-[15px] font-bold">Pagamento annullato: non ti è stato addebitato nulla.</p>}
       {!blocco.pagamentiAttivi ? (
         <p className="mt-4 text-[15px] text-ink-muted">I pagamenti non sono ancora attivi. Riprova più tardi.</p>

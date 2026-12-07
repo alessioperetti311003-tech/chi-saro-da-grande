@@ -29,7 +29,8 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 ## Percorso, servizi e pagine legali
 
 - Il questionario (/questionario, 75 domande in quattro parti) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere.
-- Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo completo è a pagamento solo con `PAGAMENTO_ATTIVO=1`. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
+- Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo è a pagamento solo con `PAGAMENTO_ATTIVO=1`: prima del pagamento non si mostra nessun risultato. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
+- Dopo il profilo si offre la consulenza individuale (49,99 €, videochiamata, prenotazione con orari in `data/consulenze.json`). Non è una consulenza psicologica.
 - Pagine legali: /privacy (con i cookie), /termini (con il recesso), /trasparenza. Se cambia il trattamento dei dati, si aggiornano insieme al codice.
 
 ## Privacy

@@ -42,7 +42,7 @@ export async function caricaProfilo(id: string, chiave?: string | null): Promise
 export async function sbloccaDaSessione(sessione: Stripe.Checkout.Session, sito: string): Promise<boolean> {
   const db = supabaseAmministratore();
   const id = sessione.metadata?.risultatoId;
-  if (!db || !id || sessione.payment_status !== "paid") return false;
+  if (!db || !id || sessione.payment_status !== "paid" || sessione.metadata?.tipo === "consulenza") return false;
   const { data: riga } = await db.from("risultati").select("id, chiave, sbloccato, email").eq("id", id).maybeSingle();
   if (!riga) return false;
   const email = sessione.customer_details?.email ?? sessione.customer_email ?? riga.email ?? "";

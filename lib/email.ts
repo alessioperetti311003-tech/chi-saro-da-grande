@@ -6,7 +6,7 @@ import { smtpAttivo } from "@/lib/servizi";
 
 const mittente = () => process.env.EMAIL_MITTENTE ?? `Chi Sarò Da Grande <${process.env.SMTP_USER ?? ""}>`;
 
-export async function inviaEmail(x: { a: string; oggetto: string; testo: string; html: string; rispondiA?: string }) {
+export async function inviaEmail(x: { a: string; oggetto: string; testo: string; html: string; rispondiA?: string; ics?: string }) {
   try {
     if (smtpAttivo()) {
       const porta = Number(process.env.SMTP_PORT ?? 465);
@@ -16,14 +16,30 @@ export async function inviaEmail(x: { a: string; oggetto: string; testo: string;
         secure: porta === 465,
         auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
       });
-      await posta.sendMail({ from: mittente(), to: x.a, subject: x.oggetto, text: x.testo, html: x.html, replyTo: x.rispondiA });
+      await posta.sendMail({
+        from: mittente(),
+        to: x.a,
+        subject: x.oggetto,
+        text: x.testo,
+        html: x.html,
+        replyTo: x.rispondiA,
+        ...(x.ics ? { icalEvent: { method: "REQUEST", filename: "consulenza.ics", content: x.ics } } : {}),
+      });
       return { ok: true, motivo: "" };
     }
     if (process.env.RESEND_API_KEY) {
       const r = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ from: mittente(), to: [x.a], subject: x.oggetto, text: x.testo, html: x.html, ...(x.rispondiA ? { reply_to: x.rispondiA } : {}) }),
+        body: JSON.stringify({
+          from: mittente(),
+          to: [x.a],
+          subject: x.oggetto,
+          text: x.testo,
+          html: x.html,
+          ...(x.rispondiA ? { reply_to: x.rispondiA } : {}),
+          ...(x.ics ? { attachments: [{ filename: "consulenza.ics", content: Buffer.from(x.ics).toString("base64") }] } : {}),
+        }),
       });
       return { ok: r.ok, motivo: r.ok ? "" : `Resend ${r.status}` };
     }

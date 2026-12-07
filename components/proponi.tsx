@@ -52,7 +52,7 @@ export function ElencoApprofondimenti({ voci, slug }: { voci: Approfondimento[];
 export function BannerProponi({ slug, completa }: { slug: string; completa: boolean }) {
   const titolo = completa ? "Fai questo lavoro, o lo stai studiando?" : "Ti serve questa scheda?";
   const testo = completa
-    ? "Rendi questa scheda più vera. Aggiungi un canale da seguire, correggi un dato, racconta com'è davvero la giornata o proponi di togliere qualcosa. Ogni proposta viene verificata prima di andare online."
+    ? "Hai notato un dato non aggiornato, una piccola imprecisione o qualcosa che manca? Segnalalo: correggi un dato, aggiungi un canale da seguire o racconta com'è davvero la giornata. Ogni proposta viene controllata prima di andare online."
     : "Chiedila: completiamo prima le schede più richieste. E se fai questo lavoro, puoi aiutarci a scriverla con la tua esperienza.";
   return (
     <section aria-labelledby="proponi-titolo" className="mt-8 overflow-hidden rounded-md border-2 border-ink bg-surface-raised">

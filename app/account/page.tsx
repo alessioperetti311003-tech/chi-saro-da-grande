@@ -47,8 +47,7 @@ export default async function PaginaAccount() {
                       <CancellaRisultato id={r.id} />
                     </div>
                     <p className="mt-1 text-[15px] text-ink-muted">
-                      {DOMANDE.fasce[r.fascia as Fascia]?.nome ?? ""} · il più vicino: {(r.sintesi as { carriere: { nome: string }[] }).carriere[0]?.nome}
-                      {r.sbloccato ? "" : " · profilo completo da sbloccare"}
+                      {DOMANDE.fasce[r.fascia as Fascia]?.nome ?? ""} · {r.sbloccato ? `il più vicino: ${(r.sintesi as { carriere: { nome: string }[] }).carriere[0]?.nome}` : "da sbloccare"}
                     </p>
                   </li>
                 ))}

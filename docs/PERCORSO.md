@@ -45,9 +45,15 @@ vittoria, −0,03 per ogni sconfitta («Nessuno dei due» conta come sconfitta p
 2. Le risposte restano nel browser (`csdg-questionario-v4`) fino alla fine.
 3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
    `/profilo/[id]?k=chiave`.
-4. Se `PAGAMENTO_ATTIVO=1` il profilo è bloccato: si vedono il primo lavoro con due ragioni, interessi e aree. Lo sblocca un
-   maggiorenne con Stripe (`/api/checkout`); il ritorno da Stripe e il webhook chiamano `sbloccaDaSessione`.
+4. Se `PAGAMENTO_ATTIVO=1` il profilo è bloccato e non si vede nessun risultato (nemmeno il primo lavoro o gli interessi): la pagina
+   mostra cosa contiene e il pagamento. Lo sblocca un maggiorenne con Stripe (`/api/checkout`); il ritorno da Stripe e il webhook
+   chiamano `sbloccaDaSessione`.
 5. Senza account il risultato si calcola nel browser e si scarica in PDF.
+
+## Report parte per parte
+
+`lib/report.ts` scrive, dalle risposte, un paragrafo per ognuna delle quattro parti (interessi, modo di lavorare e valori, situazione
+di oggi, duelli). Compare nel profilo sbloccato e nel PDF: serve a rileggere il questionario e a discuterne nella consulenza.
 
 ## Risultato e PDF
 

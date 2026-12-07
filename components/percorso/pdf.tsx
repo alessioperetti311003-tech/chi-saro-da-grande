@@ -1,5 +1,6 @@
 // Il report PDF del percorso, con la grafica di Chi Sarò Da Grande.
 // Si crea nel browser solo quando si preme «Scarica il PDF»: la libreria si carica in quel momento.
+import type { ParteReport } from "@/lib/report";
 import { Circle, Document, Ellipse, Font, Line, Page, Path, Rect, Svg, Text, View, StyleSheet, pdf } from "@react-pdf/renderer";
 import {
   DIMENSIONI,
@@ -129,7 +130,7 @@ function Piede({ data }: { data: string }) {
   );
 }
 
-function Report({ domande, fascia, ris, aree }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[] }) {
+function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[]; report?: ParteReport[] }) {
   const adulto = fascia === "universita" || fascia === "lavoro";
   const scala = Object.fromEntries(domande.scale.map((x) => [x.slug, x]));
   const valore = Object.fromEntries(domande.valori.map((v) => [v.slug, v]));
@@ -211,6 +212,22 @@ function Report({ domande, fascia, ris, aree }: { domande: Domande; fascia: Fasc
         ))}
         <Piede data={data} />
       </Page>
+
+      {report && report.length > 0 && (
+        <Page size="A4" style={s.pagina}>
+          <Text style={s.occhiello}>Il report del questionario</Text>
+          <Text style={[s.titolo, { fontSize: 18 }]}>Cosa è emerso, parte per parte</Text>
+          <Text style={s.sotto}>Una sintesi delle tue risposte, da rileggere o da discutere con qualcuno.</Text>
+          {report.map((r) => (
+            <View key={r.numero} style={[s.cartaChiara, { marginTop: 10 }]} wrap={false}>
+              <Text style={s.occhiello}>Parte {r.numero}</Text>
+              <Text style={{ fontSize: 13, fontWeight: 800, marginTop: 2 }}>{r.titolo}</Text>
+              <Text style={{ fontSize: 10.5, lineHeight: 1.45, marginTop: 4 }}>{r.testo}</Text>
+            </View>
+          ))}
+          <Piede data={data} />
+        </Page>
+      )}
 
       <Page size="A4" style={s.pagina}>
         <Text style={[s.h2, { marginTop: 0 }]}>Altre strade vicine</Text>
@@ -320,7 +337,7 @@ function Report({ domande, fascia, ris, aree }: { domande: Domande; fascia: Fasc
   );
 }
 
-export async function scaricaPdf(x: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[] }) {
+export async function scaricaPdf(x: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[]; report?: ParteReport[] }) {
   registraFont();
   const blob = await pdf(<Report {...x} />).toBlob();
   const url = URL.createObjectURL(blob);

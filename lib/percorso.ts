@@ -681,7 +681,7 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
     if (es && es.vinte > 0)
       candidati.unshift({
         chiave: `s${c.slug}`,
-        testo: es.vinte === es.giocate ? `Nei duelli tra lavori l'hai scelto ogni volta (${es.vinte} su ${es.giocate})` : `Nei duelli tra lavori l'hai scelto ${es.vinte} volte su ${es.giocate}`,
+        testo: es.vinte === es.giocate ? `Nei duelli tra lavori l'hai scelto ogni volta (${es.vinte} su ${es.giocate})` : `Nei duelli tra lavori l'hai scelto ${es.vinte} ${es.vinte === 1 ? "volta" : "volte"} su ${es.giocate}`,
       });
     return { carriera: c, totale: totale - penalita + bonusSfide + (c.scheda ? BONUS_SCHEDA : 0), base: totale, parti, perche, avvisi, candidati };
   });

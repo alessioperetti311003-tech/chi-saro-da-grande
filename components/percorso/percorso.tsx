@@ -24,6 +24,7 @@ import {
 } from "@/lib/percorso";
 import { DomandaVista, stileScelta } from "@/components/percorso/domande";
 import { Risultato, type AreaVista } from "@/components/percorso/risultato";
+import { reportParti } from "@/lib/report";
 
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
 export const CHIAVE_PERCORSO = "csdg-questionario-v4";
@@ -204,12 +205,14 @@ export function Percorso({
         </main>
       );
     }
+    const ris = calcola(domande, risposte, carriere);
     return (
       <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-8">
         <Risultato
           domande={domande}
           fascia={risposte.fascia ?? "superiori"}
-          ris={calcola(domande, risposte, carriere)}
+          ris={ris}
+          report={reportParti(domande, risposte, ris)}
           primiPassi={primiPassi}
           aree={aree}
           onRicomincia={ricomincia}
@@ -362,8 +365,8 @@ function SchermataEmail({
       </p>
       {servizi.pagamento && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
-          Il questionario è gratuito. Alla fine vedi il lavoro più vicino a te e i tuoi interessi; il profilo completo costa {servizi.prezzo}, una
-          volta sola.
+          Rispondere è gratuito. Il profilo con i risultati costa {servizi.prezzo}, una volta sola: lo sblocca un maggiorenne alla fine del
+          questionario.
         </p>
       )}
       <form

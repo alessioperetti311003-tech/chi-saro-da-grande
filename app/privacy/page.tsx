@@ -14,7 +14,8 @@ export default function Privacy() {
     >
       <Riquadro titolo="In breve">
         <ul>
-          <li>Ti chiediamo solo l&apos;email, per mandarti il profilo e farti rientrare. Niente nome, foto o posizione.</li>
+          <li>Per il questionario ti chiediamo solo l&apos;email, per mandarti il profilo e farti rientrare. Niente nome, foto o posizione.</li>
+          <li>Nome, cognome e telefono li chiediamo solo a chi prenota una consulenza.</li>
           <li>Mentre rispondi, le risposte restano sul tuo dispositivo. Arrivano a noi solo alla fine, per calcolare e salvare il profilo.</li>
           <li>Niente pubblicità, niente statistiche che ti seguono, niente cookie di profilazione: per questo non c&apos;è il banner.</li>
           <li>Sotto i 14 anni serve che un genitore sia d&apos;accordo. Puoi cancellare tutto quando vuoi.</li>
@@ -36,6 +37,10 @@ export default function Privacy() {
           <li>
             <strong>Pagamento</strong>, se sblocchi il profilo completo: email, importo, data e codice della transazione. I dati della carta li
             tratta Stripe e non passano dal sito. Basi giuridiche: contratto e obblighi fiscali (art. 6.1.b e 6.1.c).
+          </li>
+          <li>
+            <strong>Consulenza individuale</strong>, se la prenoti: nome, cognome, email, telefono, data e ora, eventuali note e il collegamento
+            con il tuo profilo, per organizzarla e svolgerla. Base giuridica: contratto (art. 6.1.b). La videochiamata non viene registrata.
           </li>
           <li>
             <strong>Proposte con «Contribuisci»</strong>: solo quello che scrivi, in un archivio privato che vede il team. Base giuridica:
@@ -67,7 +72,8 @@ export default function Privacy() {
           <li>Supabase Inc., database e accesso con email, con i dati in un centro dati nell&apos;Unione europea;</li>
           <li>Google Ireland Ltd. (Gmail) o Resend, per inviare le email;</li>
           <li>GitHub Inc., archivio privato delle proposte;</li>
-          <li>Stripe Payments Europe Ltd., per i pagamenti, come titolare autonomo dei dati di pagamento.</li>
+          <li>Stripe Payments Europe Ltd., per i pagamenti, come titolare autonomo dei dati di pagamento;</li>
+          <li>Google Ireland Ltd. (Google Meet) o 8x8 (Jitsi Meet), per le videochiamate delle consulenze.</li>
         </ul>
         <p>
           Alcuni fornitori hanno sede negli Stati Uniti: i trasferimenti si basano sull&apos;EU-U.S. Data Privacy Framework o sulle clausole
@@ -79,6 +85,7 @@ export default function Privacy() {
         <ul>
           <li>Profili salvati: finché non li cancelli; se non li apri per 24 mesi, li cancelliamo noi.</li>
           <li>Pagamenti: 10 anni, per gli obblighi fiscali (art. 2220 del Codice civile).</li>
+          <li>Prenotazioni delle consulenze: 24 mesi dopo la consulenza, salvo i dati di pagamento.</li>
           <li>Proposte: finché servono a migliorare le schede. Dati tecnici: pochi giorni, secondo il fornitore di hosting.</li>
         </ul>
       </Parte>

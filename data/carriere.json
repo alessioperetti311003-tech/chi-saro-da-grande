@@ -3762,5 +3762,177 @@
   ],
   "inBreve": "Insegna a sciare a bambini e adulti, curando tecnica e sicurezza in montagna.",
   "scheda": false
+ },
+ {
+  "slug": "podologo",
+  "nome": "Podologo",
+  "altriNomi": [],
+  "settore": "salute-benessere",
+  "codice": "SIR",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Previene e cura i problemi del piede, con visite, trattamenti e plantari su misura.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-ortopedico",
+  "nome": "Tecnico ortopedico",
+  "altriNomi": [],
+  "settore": "salute-benessere",
+  "codice": "RIS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Progetta e costruisce protesi, tutori e plantari su prescrizione del medico.",
+  "scheda": false
+ },
+ {
+  "slug": "infermiere-pediatrico",
+  "nome": "Infermiere pediatrico",
+  "altriNomi": [
+   "infermiera pediatrica"
+  ],
+  "settore": "salute-benessere",
+  "codice": "SIC",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Assiste neonati, bambini e ragazzi in ospedale e sul territorio, insieme alle loro famiglie.",
+  "scheda": false
+ },
+ {
+  "slug": "erborista",
+  "nome": "Erborista",
+  "altriNomi": [],
+  "settore": "salute-benessere",
+  "codice": "IRS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Prepara e consiglia prodotti a base di piante, in erboristeria, in farmacia o nelle aziende del settore.",
+  "scheda": false
+ },
+ {
+  "slug": "commesso",
+  "nome": "Commesso",
+  "altriNomi": [
+   "addetto alle vendite",
+   "commessa",
+   "addetto vendite"
+  ],
+  "settore": "impresa-management",
+  "codice": "ESC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Accoglie i clienti in negozio, li consiglia, sistema la merce e segue la cassa.",
+  "scheda": false
+ },
+ {
+  "slug": "panettiere",
+  "nome": "Panettiere",
+  "altriNomi": [
+   "fornaio",
+   "panificatore"
+  ],
+  "settore": "ristorazione-turismo",
+  "codice": "RC",
+  "formazione": "qualifica",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea",
+   "in-proprio"
+  ],
+  "inBreve": "Prepara pane, focacce e prodotti da forno, spesso di notte o all'alba.",
+  "scheda": false
+ },
+ {
+  "slug": "barman",
+  "nome": "Barman",
+  "altriNomi": [
+   "bartender",
+   "barlady"
+  ],
+  "settore": "ristorazione-turismo",
+  "codice": "SER",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Prepara cocktail e bevande al banco, accoglie i clienti e cura il bar.",
+  "scheda": false
+ },
+ {
+  "slug": "carpentiere",
+  "nome": "Carpentiere",
+  "altriNomi": [],
+  "settore": "mestieri-impianti",
+  "codice": "RC",
+  "formazione": "qualifica",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Costruisce strutture in legno o in metallo per edifici e cantieri, dalle casseforme ai tetti.",
+  "scheda": false
+ },
+ {
+  "slug": "interprete",
+  "nome": "Interprete",
+  "altriNomi": [
+   "interprete di conferenza"
+  ],
+  "settore": "marketing-comunicazione",
+  "codice": "ASE",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Traduce a voce, in tempo reale, conferenze, incontri e trattative tra persone che parlano lingue diverse.",
+  "scheda": false
+ },
+ {
+  "slug": "biologo-marino",
+  "nome": "Biologo marino",
+  "altriNomi": [],
+  "settore": "scienza-ricerca",
+  "codice": "IR",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "green"
+  ],
+  "inBreve": "Studia gli organismi e gli ambienti del mare, in laboratorio, in barca e sott'acqua.",
+  "scheda": false
+ },
+ {
+  "slug": "assistente-studio-odontoiatrico",
+  "nome": "Assistente di studio odontoiatrico",
+  "altriNomi": [
+   "ASO",
+   "assistente alla poltrona"
+  ],
+  "settore": "salute-benessere",
+  "codice": "SCR",
+  "formazione": "qualifica",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Prepara lo studio e gli strumenti, assiste il dentista durante le cure e accoglie i pazienti.",
+  "scheda": false
  }
 ]

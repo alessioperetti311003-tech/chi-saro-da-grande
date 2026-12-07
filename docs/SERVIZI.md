@@ -11,6 +11,7 @@ ci sono le variabili giuste (vedi `lib/servizi.ts`). Nessuna chiave va scritta n
 | Email (Resend, alternativa) | come sopra, con un dominio proprio | `RESEND_API_KEY`, `EMAIL_MITTENTE` | piano Free, dominio a pagamento |
 | GitHub | proposte di modifica come issue nel repository privato | `GITHUB_TOKEN`, `PROPOSTE_REPO` | gratis |
 | Interruttore | profilo completo a pagamento | `PAGAMENTO_ATTIVO=1`, prezzo `PREZZO_CENTESIMI` (predefinito 999) | — |
+| Consulenza | consulenza individuale dopo il profilo | facoltative: `CONSULENZA_CENTESIMI` (predefinito 4999), `CONSULENZA_VIDEO` (link fisso di Google Meet; senza, una stanza Jitsi nuova per ogni consulenza), `CONSULENZA_EMAIL` (dove arrivano le prenotazioni; predefinito `SMTP_USER`), `CONSULENZA_ATTIVA=0` per spegnerla | — |
 
 Finché `PAGAMENTO_ATTIVO` non vale `1`, il profilo completo è gratuito anche con Stripe collegato. Dopo ogni cambio di variabile:
 Redeploy. Lo stato dei collegamenti si vede su `/api/stato` (nessun segreto, solo «collegato» o no).
@@ -64,3 +65,15 @@ variabili `SMTP_*`.
 | + Supabase + email | email prima di iniziare, profilo salvato con link personale, «I miei risultati», recesso registrato |
 | + Stripe | pagina di pagamento pronta (sandbox) |
 | + `PAGAMENTO_ATTIVO=1` | il profilo completo si sblocca a pagamento alla fine del questionario |
+
+## Consulenza individuale (49,99 €)
+
+- Si offre nel profilo sbloccato, con il pulsante «Prenota la consulenza»: pagina `/consulenza?profilo=…&k=…`.
+- Orari disponibili: `data/consulenze.json` (giorni da 1 = lunedì a 7 = domenica, ore di Roma, durata, anticipo minimo, giorni chiusi).
+- Chi prenota sceglie giorno e ora, lascia nome, cognome, email e telefono e paga su Stripe. L'orario resta tenuto 35 minuti.
+- Dopo il pagamento: conferma sulla pagina `/consulenza/fatto`, email con il link alla videochiamata e l'invito per il calendario
+  (`.ics`) sia a chi prenota sia a `CONSULENZA_EMAIL`, con il link al profilo.
+- Videochiamata: con `CONSULENZA_VIDEO` (per esempio la tua stanza fissa di Google Meet, con l'ammissione degli ospiti attiva) si usa
+  sempre quella; senza, si crea una stanza Jitsi Meet diversa per ogni consulenza.
+- Spostamenti e annullamenti: rispondendo all'email di conferma. Fino a 48 ore prima si rimborsa per intero (dal pannello di Stripe).
+- Le prenotazioni sono nella tabella `consulenze` di Supabase.
