@@ -1,0 +1,186 @@
+{
+  "slug": "guida-turistica",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Dalla legge 190 del 2023 per fare la guida turistica serve superare un esame nazionale di abilitazione del Ministero del turismo e iscriversi all'elenco nazionale.",
+  "cosaFa": "La guida turistica accompagna persone e gruppi a scoprire città, musei, monumenti, siti archeologici e paesaggi. Racconta storia, arte e curiosità in modo chiaro e coinvolgente, spesso in più lingue, organizza i tempi della visita e si prende cura del gruppo.",
+  "giornataTipo": "Ci si prepara studiando i luoghi, si incontra il gruppo, si guida la visita, si risponde alle domande. In alta stagione si fanno più visite al giorno; d'inverno si studia e si preparano nuovi percorsi.",
+  "doveLavora": [
+    "In proprio, come libero professionista",
+    "Agenzie di viaggio e tour operator",
+    "Musei e siti culturali",
+    "Associazioni culturali",
+    "Crociere e turismo organizzato"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Storia e storia dell'arte",
+      "Lingue straniere",
+      "Legislazione turistica",
+      "Conduzione di gruppi",
+      "Racconto in pubblico"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Simpatia",
+      "Memoria",
+      "Organizzazione",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Cultura",
+    "Stare con le persone",
+    "Autonomia",
+    "Lavoro internazionale"
+  ],
+  "strade": [
+    {
+      "nome": "Città d'arte",
+      "testo": "Musei, chiese, centri storici."
+    },
+    {
+      "nome": "Archeologia",
+      "testo": "Siti e parchi archeologici."
+    },
+    {
+      "nome": "Lingue",
+      "testo": "Gruppi stranieri."
+    },
+    {
+      "nome": "Temi",
+      "testo": "Cibo, natura, percorsi speciali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Lingue, storia e arte sono le materie che contano.",
+      "azioni": [
+        "Visita musei e racconta cosa hai visto",
+        "Studia l'inglese",
+        "Leggi di storia della tua città"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo linguistico, classico o un tecnico per il turismo sono vicini.",
+      "azioni": [
+        "Fai da guida ai compagni in gita",
+        "Inizia una seconda lingua",
+        "Partecipa alle giornate del patrimonio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Lauree in beni culturali, storia dell'arte, lingue o turismo aiutano a preparare l'esame nazionale.",
+      "azioni": [
+        "Prepara l'esame di abilitazione",
+        "Certifica le lingue",
+        "Fai pratica come accompagnatore"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ti iscrivi all'elenco nazionale e lavori in tutta Italia. Ci si specializza con corsi autorizzati dal Ministero.",
+      "azioni": [
+        "Crea percorsi originali",
+        "Costruisci contatti con agenzie",
+        "Aggiorna lingue e conoscenze"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può preparare l'esame anche da adulti: conta molto la preparazione su storia, arte e lingue.",
+    "azioni": [
+      "Studia i programmi d'esame",
+      "Certifica le lingue",
+      "Fai esperienza come accompagnatore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima visita guidata fatta da te",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Esame nazionale",
+      "cosa": "Ti abilita alla professione."
+    },
+    {
+      "quando": "Prima stagione piena",
+      "cosa": "Costruisce i contatti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per esercitare la professione di guida turistica serve superare l'esame di abilitazione, indetto almeno una volta l'anno dal Ministero del turismo, con prova scritta, orale e tecnico-pratica.",
+      "fonte": 1
+    },
+    {
+      "testo": "Gli iscritti all'elenco nazionale possono lavorare come guida turistica in tutta Italia e ricevono dal Ministero un tesserino personale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Il tempo di prepararsi all'esame; aiutano tre o cinque anni di studi su arte, storia o lingue.",
+  "prospettive": "Il turismo culturale in Italia è forte. Il lavoro è spesso stagionale e autonomo: lingue e specializzazioni fanno la differenza.",
+  "carriereVicine": [
+    "travel-designer",
+    "storico-arte",
+    "archeologo",
+    "interprete",
+    "animatore-turistico",
+    "curatore-museale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Disciplina della professione di guida turistica",
+      "ente": "Camera dei deputati, Servizio Studi",
+      "url": "https://temi.camera.it/leg19/provvedimento/disciplina-della-professione-di-guida-turistica.html"
+    },
+    {
+      "titolo": "Legge 13 dicembre 2023, n. 190, Disciplina della professione di guida turistica",
+      "ente": "Ministero del Turismo",
+      "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2025/08/Legge-13-dicembre-2023-n.190-recante-Disciplina-della-professione-di-guida-turistica.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Ministero del Turismo, la legge sulle guide",
+      "descrizione": "Il testo della legge 190/2023 su esame nazionale ed elenco delle guide turistiche.",
+      "url": "https://www.ministeroturismo.gov.it/wp-content/uploads/2025/08/Legge-13-dicembre-2023-n.190-recante-Disciplina-della-professione-di-guida-turistica.pdf"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora in proprio, a visita o a giornata: il guadagno dipende dalla stagione, dalle lingue e dai contatti."
+    },
+    "costi": {
+      "testo": "L'esame ha costi contenuti; la preparazione e i corsi di specializzazione possono costare."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con cultura e persone",
+      "Molto tempo all'aperto",
+      "Puoi lavorare in tutta Italia"
+    ],
+    "contro": [
+      "Lavoro stagionale",
+      "Entrate variabili",
+      "Tanta preparazione da aggiornare"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene almeno due lingue",
+    "Prepara l'esame con metodo",
+    "Crea percorsi tuoi"
+  ],
+  "ai": "Audioguide e app raccontano i luoghi. Una guida che legge il gruppo e risponde dal vivo resta unica."
+}

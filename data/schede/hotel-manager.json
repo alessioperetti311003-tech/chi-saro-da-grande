@@ -1,0 +1,179 @@
+{
+  "slug": "hotel-manager",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva dall'istituto alberghiero, da un ITS Academy per l'ospitalità o da lauree in turismo ed economia, e si cresce con l'esperienza nei reparti.",
+  "cosaFa": "L'hotel manager dirige un albergo: organizza i reparti (ricevimento, piani, ristorazione), sceglie e guida il personale, decide prezzi e promozioni, controlla costi e qualità, cura il rapporto con gli ospiti e con i proprietari.",
+  "giornataTipo": "Riunioni con i capi reparto, controllo delle prenotazioni e dei prezzi, giri nella struttura, incontri con ospiti e fornitori, bilanci. Nei periodi pieni si lavora molto, anche nei fine settimana.",
+  "doveLavora": [
+    "Hotel e resort",
+    "Catene alberghiere",
+    "Agriturismi e strutture extra-alberghiere",
+    "Villaggi turistici",
+    "Società di gestione alberghiera"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione alberghiera",
+      "Revenue management",
+      "Gestione del personale",
+      "Contabilità di base",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Organizzazione",
+      "Calma",
+      "Cura dei dettagli",
+      "Problem solving"
+    ]
+  },
+  "valori": [
+    "Accoglienza",
+    "Guidare un gruppo",
+    "Lavoro internazionale",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Lusso",
+      "testo": "Hotel e resort di alta gamma."
+    },
+    {
+      "nome": "Catene",
+      "testo": "Strutture con standard comuni e carriere internazionali."
+    },
+    {
+      "nome": "Piccole strutture",
+      "testo": "B&B, agriturismi, boutique hotel."
+    },
+    {
+      "nome": "Reparti",
+      "testo": "Ricevimento, ristorazione, revenue."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "L'istituto alberghiero (enogastronomia e ospitalità) è la strada più diretta; vanno bene anche tecnici del turismo e licei linguistici.",
+      "azioni": [
+        "Studia le lingue",
+        "Visita un open day dell'alberghiero",
+        "Osserva come funziona un hotel quando viaggi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Stage e lavori stagionali ti fanno conoscere i reparti.",
+      "azioni": [
+        "Fai stagioni estive",
+        "Impara bene l'inglese",
+        "Prova più reparti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy per l'ospitalità, lauree in turismo o economia, master in hospitality.",
+      "azioni": [
+        "Scegli percorsi con tirocinio in hotel",
+        "Impara il revenue management",
+        "Valuta un'esperienza all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si cresce da receptionist o assistente a capo reparto, vicedirettore, direttore.",
+      "azioni": [
+        "Cambia reparti per imparare",
+        "Impara a guidare persone",
+        "Lavora anche all'estero"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora già in hotel può crescere con un ITS o un master e l'esperienza nei reparti.",
+    "azioni": [
+      "Chiedi di cambiare reparto",
+      "Segui un corso di revenue",
+      "Valuta un master"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima stagione",
+      "cosa": "Ti fa vivere l'albergo da dentro."
+    },
+    {
+      "quando": "Scelta della formazione",
+      "cosa": "ITS, laurea o master."
+    },
+    {
+      "quando": "Primo ruolo da capo reparto",
+      "cosa": "Il passo verso la direzione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Gli ITS Academy per il turismo offrono il percorso di tecnico superiore per la gestione dei servizi di supporto agli ospiti (hospitality manager), con diploma riconosciuto a livello nazionale ed europeo.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Due anni di ITS o tre di laurea, poi anni di esperienza.",
+  "prospettive": "Il turismo in Italia è forte e cerca manager preparati, soprattutto con le lingue. La carriera richiede anni nei reparti e spesso spostamenti.",
+  "carriereVicine": [
+    "receptionist",
+    "event-planner",
+    "travel-designer",
+    "manager",
+    "addetto-sala",
+    "sommelier"
+  ],
+  "fonti": [
+    {
+      "titolo": "Corsi post diploma di alta formazione: gli ITS Academy",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/formazione-professionale/opportunita-formative/corsi-post-diploma-alta-formazione-gli-its-academy"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del turismo; esperienza, stagione e categoria della struttura cambiano molto il totale. Il ruolo di direttore è pagato molto più dei ruoli d'ingresso."
+    },
+    "costi": {
+      "testo": "Istituto alberghiero e ITS costano poco; i master privati in hospitality possono costare molto."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Ambiente internazionale",
+      "Lavoro vario e dinamico",
+      "Possibilità di lavorare all'estero"
+    ],
+    "contro": [
+      "Orari lunghi e weekend",
+      "Stagionalità in molte zone",
+      "Carriera lunga prima della direzione"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stagioni in reparti diversi",
+    "Studia le lingue",
+    "Impara revenue e gestione del personale"
+  ],
+  "ai": "Software e AI gestiscono prezzi e prenotazioni. L'accoglienza, la guida del personale e le scelte restano del manager."
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "make-up-artist",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Per il trucco nello spettacolo, nella moda e sui set non serve un'abilitazione: contano corsi seri e un portfolio. Per lavorare in un centro estetico serve la qualifica di estetista.",
+  "cosaFa": "Il make-up artist trucca persone per sfilate, servizi fotografici, film, teatro, televisione, matrimoni ed eventi. Studia il viso, la luce, il personaggio o lo stile richiesto, prepara la pelle, applica il trucco e lo ritocca durante il lavoro.",
+  "giornataTipo": "Le giornate cambiano: un set che inizia all'alba, una sposa di mattina, un servizio fotografico di pomeriggio. Si prepara la valigia dei prodotti, si lavora in fretta e si resta fino alla fine per i ritocchi.",
+  "doveLavora": [
+    "Set di cinema e televisione",
+    "Teatri",
+    "Moda e fotografia",
+    "Matrimoni ed eventi",
+    "Negozi di cosmetica",
+    "In proprio, come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Trucco correttivo",
+      "Trucco per foto e video",
+      "Trucco teatrale ed effetti speciali",
+      "Igiene degli strumenti",
+      "Conoscenza dei prodotti"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Creatività",
+      "Velocità",
+      "Gentilezza",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Autonomia",
+    "Far sentire bene le persone",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Sposa ed eventi",
+      "testo": "Lavoro con privati, spesso nel fine settimana."
+    },
+    {
+      "nome": "Moda e foto",
+      "testo": "Sfilate, campagne, servizi."
+    },
+    {
+      "nome": "Cinema e TV",
+      "testo": "Set, trucco di scena, effetti speciali."
+    },
+    {
+      "nome": "Cosmetica",
+      "testo": "Negozi e marchi di prodotti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP o un istituto professionale per l'estetica sono vicini; va bene anche un liceo artistico.",
+      "azioni": [
+        "Prova a disegnare volti",
+        "Studia come cambia un viso con la luce",
+        "Usa solo prodotti sicuri"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Se vuoi lavorare anche in centri estetici, valuta la qualifica di estetista.",
+      "azioni": [
+        "Segui corsi base di trucco",
+        "Fai prove su amici e familiari",
+        "Inizia un portfolio fotografico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademie e corsi di trucco professionale, anche per effetti speciali. Fai l'assistente a un professionista.",
+      "azioni": [
+        "Scegli corsi con tanta pratica",
+        "Fai l'assistente sui set",
+        "Cura il portfolio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso in proprio, costruendo contatti con fotografi, stilisti, produzioni.",
+      "azioni": [
+        "Cura i social con il tuo lavoro",
+        "Impara preventivi e fatture",
+        "Specializzati in un settore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti con corsi professionali. Serve tempo per costruire contatti.",
+    "azioni": [
+      "Segui un corso serio",
+      "Fai l'assistente",
+      "Costruisci un portfolio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo portfolio",
+      "cosa": "Ti presenta ai clienti."
+    },
+    {
+      "quando": "Primo set da assistente",
+      "cosa": "Ti insegna i tempi veri."
+    },
+    {
+      "quando": "Primi clienti fissi",
+      "cosa": "Il lavoro diventa stabile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per il trucco nello spettacolo e nella moda non è richiesta una specifica abilitazione: il mercato chiede di solito una formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il trucco semipermanente e i trattamenti estetici sul corpo rientrano nell'attività di estetista, che richiede la qualifica professionale prevista dalla legge 1 del 1990.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese a due anni di corsi; per la qualifica di estetista servono più anni.",
+  "prospettive": "Il lavoro c'è, ma è molto competitivo e spesso a chiamata. Chi si specializza, per esempio negli effetti speciali o nella sposa, trova più spazio.",
+  "carriereVicine": [
+    "estetista",
+    "acconciatore",
+    "fashion-designer",
+    "fotografo",
+    "attore",
+    "tatuatore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Profilo professionale: truccatore artistico (make up artist)",
+      "ente": "Regione Umbria",
+      "url": "https://regione.umbria.it/documents/18/7952201/sp+truccatore+artistico/bc6ea4ae-c011-4847-a319-a4576d6fa747"
+    },
+    {
+      "titolo": "Estetista: scheda informativa",
+      "ente": "Regione Emilia-Romagna",
+      "url": "https://imprese.regione.emilia-romagna.it/semplificazione-e-sportello-unico/estetista_scheda_informativa.pdf/@@download/file/Estetista_Scheda_informativa.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora in proprio, a giornata o a servizio: il guadagno dipende da clienti, settore e reputazione."
+    },
+    "costi": {
+      "testo": "Prodotti professionali e pennelli costano; i corsi privati vanno confrontati con attenzione."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Ambienti vari: set, moda, eventi",
+      "Fai sentire bene le persone"
+    ],
+    "contro": [
+      "Lavoro a chiamata e incerto",
+      "Orari lunghi e weekend",
+      "Molta concorrenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci un portfolio curato",
+    "Fai l'assistente a professionisti",
+    "Valuta la qualifica di estetista"
+  ],
+  "ai": "Filtri e AI cambiano i volti sullo schermo. Il trucco su persone vere, sotto luci vere, resta un lavoro di mani."
+}

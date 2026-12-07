@@ -1,0 +1,188 @@
+{
+  "slug": "carpentiere",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in un percorso IeFP o alla scuola edile e soprattutto in cantiere; prima di iniziare serve la formazione sulla sicurezza.",
+  "cosaFa": "Il carpentiere realizza le strutture che danno forma agli edifici: casseforme in legno o metallo in cui si getta il calcestruzzo, armature, solai, tetti in legno, ponteggi. Legge i disegni, misura, taglia, monta e smonta, lavorando in squadra.",
+  "giornataTipo": "Si inizia presto in cantiere: si preparano materiali e attrezzi, si montano casseforme o strutture in legno, si controllano misure e livelli. Si lavora all'aperto, spesso in quota, con il capocantiere che coordina.",
+  "doveLavora": [
+    "Imprese edili",
+    "Imprese di infrastrutture",
+    "Aziende di tetti e strutture in legno",
+    "Cantieri di grandi opere",
+    "In proprio, come artigiano"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lettura dei disegni",
+      "Casseforme e armature",
+      "Strutture in legno",
+      "Uso sicuro degli attrezzi",
+      "Lavori in quota"
+    ],
+    "trasversali": [
+      "Senso pratico",
+      "Precisione",
+      "Resistenza fisica",
+      "Lavoro in squadra",
+      "Attenzione alla sicurezza"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Vedere il risultato",
+    "Lavoro all'aperto",
+    "Imparare un mestiere"
+  ],
+  "strade": [
+    {
+      "nome": "Carpenteria edile",
+      "testo": "Casseforme e strutture in calcestruzzo."
+    },
+    {
+      "nome": "Legno",
+      "testo": "Tetti, case e strutture in legno."
+    },
+    {
+      "nome": "Metallo",
+      "testo": "Strutture in acciaio."
+    },
+    {
+      "nome": "Capo squadra",
+      "testo": "Guidare il gruppo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP per l'edilizia o il legno è la strada più diretta; anche un tecnico CAT.",
+      "azioni": [
+        "Prova lavori manuali",
+        "Impara a misurare",
+        "Visita una scuola edile"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "In IeFP fai tanto laboratorio e stage in impresa.",
+      "azioni": [
+        "Fai stage in cantiere",
+        "Impara a leggere i disegni",
+        "Studia la sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuola edile, corsi sulla sicurezza e sull'uso delle attrezzature. Si impara molto affiancando un esperto.",
+      "azioni": [
+        "Segui i corsi di sicurezza",
+        "Affianca un carpentiere esperto",
+        "Impara il lavoro in quota"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da operaio a operaio specializzato, capo squadra, capocantiere o artigiano.",
+      "azioni": [
+        "Aggiorna la formazione",
+        "Specializzati nel legno o nel metallo",
+        "Impara a guidare una squadra"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può entrare in edilizia anche da adulti, partendo dalla scuola edile.",
+    "azioni": [
+      "Contatta la scuola edile vicina",
+      "Fai la formazione sulla sicurezza",
+      "Cerca un'impresa che ti formi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cantiere",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo lavoro in autonomia",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Prima squadra guidata",
+      "cosa": "Il passo verso la responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure corsi brevi e tanta pratica.",
+  "prospettive": "Le imprese edili cercano carpentieri e faticano a trovarli. Chi è preparato e attento alla sicurezza trova lavoro.",
+  "carriereVicine": [
+    "muratore",
+    "capo-cantiere",
+    "falegname",
+    "fabbro",
+    "saldatore",
+    "geometra"
+  ],
+  "fonti": [
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'edilizia: il livello cresce con la specializzazione. Da artigiano dipende dai lavori."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP e molti corsi delle scuole edili sono gratuiti."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Mestiere richiesto",
+      "Vedi il risultato del lavoro",
+      "Si inizia presto a guadagnare"
+    ],
+    "contro": [
+      "Lavoro fisico e all'aperto",
+      "Rischi da gestire con attenzione",
+      "Orari che seguono il cantiere"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene la sicurezza",
+    "Affianca persone esperte",
+    "Specializzati, per esempio nel legno"
+  ],
+  "ai": "Macchine e software aiutano a progettare e tagliare. Montare con precisione e in sicurezza in cantiere resta lavoro di mani."
+}

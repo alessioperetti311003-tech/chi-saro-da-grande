@@ -1,0 +1,182 @@
+{
+  "slug": "osteopata",
+  "verificatoIl": "2026-12-07",
+  "accesso": "L'osteopata è una professione sanitaria. Il corso di laurea in Osteopatia ha l'ordinamento didattico fissato dal Ministero nel 2023: la strada è la laurea universitaria.",
+  "cosaFa": "L'osteopata lavora con le mani per prevenire e trattare disturbi del sistema muscolo-scheletrico non dovuti a malattie: tensioni, rigidità, dolori legati a postura o movimento. Valuta la persona, sceglie le tecniche manuali più adatte e collabora con medici e fisioterapisti.",
+  "giornataTipo": "Sedute individuali in studio: colloquio, valutazione, trattamento manuale, consigli su movimento e abitudini. Tra una seduta e l'altra si aggiornano le schede dei pazienti.",
+  "doveLavora": [
+    "Studi privati",
+    "Poliambulatori",
+    "Centri sportivi",
+    "Studi associati con fisioterapisti e medici",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Anatomia e fisiologia",
+      "Valutazione osteopatica",
+      "Tecniche manuali",
+      "Prevenzione",
+      "Collaborazione con altri professionisti"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Manualità",
+      "Empatia",
+      "Precisione",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Lavoro manuale",
+    "Autonomia",
+    "Contatto umano"
+  ],
+  "strade": [
+    {
+      "nome": "Studio privato",
+      "testo": "Libera professione."
+    },
+    {
+      "nome": "Sport",
+      "testo": "Atleti e squadre."
+    },
+    {
+      "nome": "Pediatria",
+      "testo": "Neonati e bambini, con formazione specifica."
+    },
+    {
+      "nome": "Équipe",
+      "testo": "Studi con fisioterapisti e medici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Le scienze ti aiutano.",
+      "azioni": [
+        "Cura scienze e biologia",
+        "Fai sport e ascolta il tuo corpo",
+        "Informati su cosa fa un osteopata"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia e chimica sono la base. Informati sulle università che attivano il corso di laurea.",
+      "azioni": [
+        "Rafforza biologia e chimica",
+        "Cerca il corso di laurea in Osteopatia",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in Osteopatia, con molta pratica e tirocinio.",
+      "azioni": [
+        "Scegli un corso universitario",
+        "Fai tirocinio con attenzione",
+        "Impara a collaborare con altri professionisti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti lavorano in proprio o in studi associati. Ci si specializza con formazione continua.",
+      "azioni": [
+        "Iscriviti all'albo quando previsto",
+        "Specializzati in un'area",
+        "Costruisci una rete con medici e fisioterapisti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Le regole per chi ha studiato in scuole private prima della legge sono in fase di attuazione: informati bene.",
+    "azioni": [
+      "Controlla le regole sul riconoscimento",
+      "Scegli corsi universitari",
+      "Chiedi all'ordine di riferimento"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta del corso",
+      "cosa": "Deve essere universitario."
+    },
+    {
+      "quando": "Tirocinio",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti prepara alla professione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'osteopata è un professionista sanitario che interviene con il trattamento osteopatico su disfunzioni del sistema muscolo-scheletrico non riconducibili a patologie; il corso di laurea in Osteopatia è stato definito con decreto interministeriale nel 2023.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "La professione è stata riconosciuta da poco e i primi corsi di laurea sono partiti: è un settore in costruzione, con buona domanda.",
+  "carriereVicine": [
+    "fisioterapista",
+    "chinesiologo",
+    "podologo",
+    "medico",
+    "personal-trainer",
+    "preparatore-atletico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Definito l'ordinamento didattico del corso di laurea in Osteopatia",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-05122023/universita-definito-lordinamento-didattico-del-corso-di-laurea-osteopatia"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro manuale e a contatto con le persone",
+      "Libera professione",
+      "Professione nuova da costruire"
+    ],
+    "contro": [
+      "Regole ancora in attuazione",
+      "Concorrenza con altre figure",
+      "Lavoro fisico"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli un corso universitario",
+    "Collabora con medici e fisioterapisti",
+    "Studia bene anatomia"
+  ],
+  "ai": "Software aiutano a registrare e analizzare postura e movimento. Le mani e il giudizio dell'osteopata restano al centro."
+}

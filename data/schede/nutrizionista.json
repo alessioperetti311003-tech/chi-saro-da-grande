@@ -1,0 +1,192 @@
+{
+  "slug": "nutrizionista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Il biologo nutrizionista è un biologo iscritto all'albo: oggi si arriva con una laurea magistrale, per esempio in Biologia o Scienze della nutrizione umana, e l'esame di Stato.",
+  "cosaFa": "Il nutrizionista valuta lo stato di nutrizione delle persone e prepara piani alimentari su misura per chi è in salute, per sportivi, donne in gravidanza, bambini, anziani. Lavora anche sull'alimentazione di mense e collettività e fa educazione alimentare.",
+  "giornataTipo": "Visite in studio: colloquio, misure, valutazione delle abitudini, preparazione del piano alimentare. Poi controlli periodici, aggiornamento, a volte incontri in scuole o aziende.",
+  "doveLavora": [
+    "Studi privati",
+    "Centri sportivi e palestre",
+    "Poliambulatori",
+    "Aziende di ristorazione collettiva",
+    "Industria alimentare",
+    "Scuole e progetti di educazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Biochimica e fisiologia della nutrizione",
+      "Valutazione della composizione corporea",
+      "Piani alimentari",
+      "Educazione alimentare",
+      "Sicurezza degli alimenti"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Capacità di spiegare",
+      "Pazienza",
+      "Precisione",
+      "Motivare gli altri"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Scienza",
+    "Autonomia",
+    "Prevenzione"
+  ],
+  "strade": [
+    {
+      "nome": "Studio privato",
+      "testo": "Libera professione."
+    },
+    {
+      "nome": "Sport",
+      "testo": "Alimentazione degli atleti."
+    },
+    {
+      "nome": "Collettività",
+      "testo": "Mense, scuole, aziende."
+    },
+    {
+      "nome": "Ricerca e industria",
+      "testo": "Prodotti e studi sulla nutrizione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Il liceo scientifico prepara bene alle scienze.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Informati da fonti serie sull'alimentazione",
+        "Diffida delle diete miracolose"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia e chimica sono la base. Valuta anche Dietistica, che è una professione sanitaria diversa.",
+      "azioni": [
+        "Rafforza biologia e chimica",
+        "Confronta Biologia e Dietistica",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in biologia o scienze della nutrizione, poi magistrale (per esempio LM-6 o LM-61), tirocinio e abilitazione.",
+      "azioni": [
+        "Scegli una magistrale sulla nutrizione",
+        "Fai tirocini in ambulatori",
+        "Prepara l'abilitazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti lavorano in proprio. Ci si specializza con master e formazione continua.",
+      "azioni": [
+        "Iscriviti all'albo dei biologi",
+        "Specializzati in un'area",
+        "Collabora con medici e dietisti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea scientifica può specializzarsi con una magistrale sulla nutrizione.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Informati sull'abilitazione",
+      "Fai tirocini"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta tra Biologia e Dietistica",
+      "cosa": "Sono strade diverse."
+    },
+    {
+      "quando": "Magistrale",
+      "cosa": "Ti specializza."
+    },
+    {
+      "quando": "Abilitazione e albo",
+      "cosa": "Ti permettono di esercitare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'esame di Stato da biologo, sezione A, servono lauree magistrali come LM-6 Biologia o LM-61 Scienze della nutrizione umana.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il 16 giugno 2026 il Consiglio dei ministri ha approvato in esame preliminare un regolamento che cambia l'accesso alla professione di biologo: prima di iscriverti controlla le regole in vigore.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'abilitazione.",
+  "prospettive": "L'attenzione per l'alimentazione cresce, ma la concorrenza in libera professione è alta. Chi si specializza e collabora con altri professionisti lavora meglio.",
+  "carriereVicine": [
+    "dietista",
+    "biologo",
+    "medico",
+    "tecnologo-alimentare",
+    "personal-trainer",
+    "farmacista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Biologo e biologo iunior: titoli di accesso e prove dell'esame di Stato",
+      "ente": "Università di Siena",
+      "url": "https://www.unisi.it/sites/default/files/allegatiparagrafo/biologo_programmi_prove_0.pdf"
+    },
+    {
+      "titolo": "Comunicato stampa del Consiglio dei ministri n. 178 del 16 giugno 2026",
+      "ente": "Presidenza del Consiglio dei ministri (testo pubblicato dalla Federazione degli Ordini dei Biologi)",
+      "url": "https://www.fnob.it/wp-content/uploads/2026/06/Cdm-178.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a stare meglio",
+      "Lavoro autonomo",
+      "Tema molto richiesto"
+    ],
+    "contro": [
+      "Molta concorrenza",
+      "Informazione falsa da contrastare",
+      "Regole d'accesso in cambiamento"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura la base scientifica",
+    "Specializzati in un'area",
+    "Collabora con medici e dietisti"
+  ],
+  "ai": "App e AI calcolano calorie e menu. Capire la persona e accompagnarla nel cambiamento resta lavoro umano."
+}

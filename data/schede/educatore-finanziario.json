@@ -1,0 +1,208 @@
+{
+  "slug": "educatore-finanziario",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva da economia, finanza o scienze della formazione, con corsi specifici. Per consigliare investimenti a pagamento serve invece l'iscrizione all'albo dei consulenti finanziari.",
+  "cosaFa": "L'educatore finanziario insegna a gestire il denaro: fare un budget, risparmiare, capire prestiti, assicurazioni, pensione e investimenti, riconoscere le truffe. Lavora con scuole, famiglie, aziende e associazioni, senza vendere prodotti.",
+  "giornataTipo": "Si preparano lezioni e materiali, si tengono incontri in classe o in azienda, si rispondono domande, si creano contenuti online. Una parte del lavoro è aggiornarsi su regole e prodotti.",
+  "doveLavora": [
+    "Scuole, con progetti",
+    "Associazioni di consumatori",
+    "Banche e fondazioni, in programmi educativi",
+    "Aziende, per il benessere dei dipendenti",
+    "In proprio, con corsi e contenuti"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Economia personale",
+      "Prodotti finanziari di base",
+      "Previdenza e assicurazioni",
+      "Didattica per adulti e ragazzi",
+      "Comunicazione semplice"
+    ],
+    "trasversali": [
+      "Capacità di spiegare",
+      "Pazienza",
+      "Indipendenza di giudizio",
+      "Ascolto",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Aiutare le persone",
+    "Indipendenza",
+    "Insegnare",
+    "Impatto"
+  ],
+  "strade": [
+    {
+      "nome": "Scuole",
+      "testo": "Progetti per studenti e insegnanti."
+    },
+    {
+      "nome": "Adulti e famiglie",
+      "testo": "Corsi e sportelli."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Benessere finanziario dei dipendenti."
+    },
+    {
+      "nome": "Contenuti",
+      "testo": "Video, podcast, libri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Inizia a gestire una piccola paghetta con un budget.",
+      "azioni": [
+        "Scrivi entrate e uscite per un mese",
+        "Chiedi in famiglia come si fa un budget",
+        "Diffida di chi promette guadagni facili"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un istituto tecnico economico o un liceo economico-sociale sono vicini.",
+      "azioni": [
+        "Studia economia",
+        "Segui le iniziative del Mese dell'educazione finanziaria",
+        "Allenati a spiegare"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in economia o finanza, oppure in scienze della formazione con corsi di finanza personale.",
+      "azioni": [
+        "Studia finanza personale",
+        "Impara a insegnare",
+        "Valuta associazioni professionali"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora con progetti per scuole, aziende e associazioni, spesso in proprio.",
+      "azioni": [
+        "Resta indipendente dalla vendita",
+        "Aggiornati su regole e prodotti",
+        "Crea materiali tuoi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in banca, nelle assicurazioni o nella scuola può diventare educatore con corsi specifici.",
+    "azioni": [
+      "Segui corsi di finanza personale",
+      "Fai pratica con piccoli gruppi",
+      "Separa bene educazione e vendita"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo budget personale",
+      "cosa": "Ti fa capire il tema."
+    },
+    {
+      "quando": "Primo corso tenuto",
+      "cosa": "Ti mostra come spiegare."
+    },
+    {
+      "quando": "Scelta tra educazione e consulenza",
+      "cosa": "Sono strade diverse."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le iniziative di educazione finanziaria in Italia sono coordinate dal Comitato Edufin, che organizza ogni anno il Mese dell'educazione finanziaria.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per consigliare investimenti serve l'iscrizione all'albo unico dei consulenti finanziari, gestito dall'OCF dal 1° dicembre 2018.",
+      "fonte": 3
+    },
+    {
+      "testo": "La conoscenza necessaria per iscriversi all'albo è accertata con una prova valutativa indetta dall'OCF.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di studi, più corsi specifici.",
+  "prospettive": "L'educazione finanziaria cresce, anche nelle scuole, ma i ruoli dedicati sono ancora pochi. Chi unisce competenze e capacità di insegnare trova spazio.",
+  "carriereVicine": [
+    "consulente-finanziario",
+    "insegnante",
+    "formatore-aziendale",
+    "analista-finanziario",
+    "bancario",
+    "divulgatore-scientifico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Comitato per la programmazione e il coordinamento delle attività di educazione finanziaria",
+      "ente": "CONSOB",
+      "url": "https://www.consob.it/web/investor-education/comitato-edufin"
+    },
+    {
+      "titolo": "Consulenti finanziari",
+      "ente": "CONSOB",
+      "url": "https://www.consob.it/web/area-pubblica/consulenti-finanziari"
+    },
+    {
+      "titolo": "Decreto ministeriale 206/2008 sui requisiti dei consulenti finanziari",
+      "ente": "Ministero dell'Economia e delle Finanze (testo pubblicato dalla CONSOB)",
+      "url": "https://www.consob.it/documents/1912911/1944242/mef_2008_206.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora a progetto o in proprio: il guadagno dipende da incarichi e clienti."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a fare scelte migliori",
+      "Lavoro vario tra scuole e aziende",
+      "Tema sempre più importante"
+    ],
+    "contro": [
+      "Pochi ruoli dedicati",
+      "Serve indipendenza dalla vendita",
+      "Regole da conoscere bene"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia finanza personale",
+    "Impara a spiegare in modo semplice",
+    "Distingui educazione e consulenza"
+  ],
+  "ai": "L'AI risponde a domande sul denaro, a volte sbagliando. Serve chi insegna a ragionare e a verificare."
+}

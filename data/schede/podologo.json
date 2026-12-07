@@ -1,0 +1,199 @@
+{
+  "slug": "podologo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea triennale in Podologia (classe L/SNT2), che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "Il podologo si prende cura dei piedi: previene e tratta calli, unghie incarnite, verruche, problemi della pelle e delle unghie, studia l'appoggio e il passo, prepara plantari su misura. Segue in modo particolare le persone con diabete e gli sportivi.",
+  "giornataTipo": "Visite e trattamenti in ambulatorio, uno dopo l'altro. Si valutano il piede e il passo, si lavora con strumenti di precisione, si preparano plantari, si spiega al paziente come prendersi cura dei piedi.",
+  "doveLavora": [
+    "Studi podologici",
+    "Ambulatori e poliambulatori",
+    "Ospedali e centri per il diabete",
+    "Centri sportivi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione del piede",
+      "Trattamenti ambulatoriali",
+      "Plantari su misura",
+      "Analisi del passo",
+      "Prevenzione nel piede diabetico"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Precisione",
+      "Ascolto",
+      "Pazienza",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Lavoro manuale preciso",
+    "Autonomia",
+    "Contatto umano"
+  ],
+  "strade": [
+    {
+      "nome": "Studio proprio",
+      "testo": "Libera professione."
+    },
+    {
+      "nome": "Diabete",
+      "testo": "Prevenzione e cura del piede diabetico."
+    },
+    {
+      "nome": "Sport",
+      "testo": "Atleti e postura."
+    },
+    {
+      "nome": "Pediatria",
+      "testo": "Piedi dei bambini."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Le scienze ti aiutano per il test.",
+      "azioni": [
+        "Cura scienze e biologia",
+        "Informati su cosa fa un podologo",
+        "Allena la manualità"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Ripassa biologia e chimica",
+        "Fai le simulazioni del test",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio in ambulatorio. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara bene i plantari",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti lavorano in libera professione. Ci si specializza con master.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Collabora con medici e ortopedici",
+        "Aggiornati con la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare Podologia anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Tirocinio",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti abilita; poi l'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Podologia abilita all'esercizio della professione sanitaria di podologo; l'accesso è a numero programmato nazionale, con un test a risposta multipla.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo dei podologi è presso gli Ordini TSRM e PSTRP; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "I posti nei corsi sono pochi e la richiesta è buona, anche per l'aumento di anziani e di persone con diabete. Molti lavorano in proprio.",
+  "carriereVicine": [
+    "fisioterapista",
+    "tecnico-ortopedico",
+    "infermiere",
+    "chinesiologo",
+    "estetista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Podologia (abilitante alla professione sanitaria di podologo)",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/podologia-pod-l/"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro autonomo richiesto",
+      "Vedi subito il risultato",
+      "Pochi laureati ogni anno"
+    ],
+    "contro": [
+      "Test d'ingresso con pochi posti",
+      "Lavoro fisico e di precisione",
+      "Aprire uno studio costa"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Allena la manualità",
+    "Specializzati, per esempio nel piede diabetico"
+  ],
+  "ai": "Scanner e software aiutano a progettare plantari. Le mani e il giudizio del podologo restano al centro."
+}

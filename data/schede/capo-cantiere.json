@@ -1,0 +1,188 @@
+{
+  "slug": "capo-cantiere",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva con il diploma Costruzioni, ambiente e territorio, un ITS Academy o anni di esperienza in cantiere, e la formazione sulla sicurezza per preposti.",
+  "cosaFa": "Il capocantiere organizza e guida il lavoro in cantiere: distribuisce i compiti alle squadre, controlla materiali e mezzi, fa rispettare tempi, progetto e regole di sicurezza, parla con il direttore dei lavori, con i fornitori e con le imprese.",
+  "giornataTipo": "Si arriva presto, si assegnano i lavori, si controllano le consegne, si gira il cantiere per verificare qualità e sicurezza, si risolvono problemi, si aggiorna il giornale dei lavori.",
+  "doveLavora": [
+    "Imprese edili",
+    "Imprese di infrastrutture",
+    "Imprese di impianti",
+    "Società di ristrutturazione",
+    "Grandi opere pubbliche"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lettura dei disegni",
+      "Organizzazione del cantiere",
+      "Sicurezza sul lavoro",
+      "Materiali e tecniche costruttive",
+      "Contabilità di cantiere"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Capacità di decidere",
+      "Organizzazione",
+      "Senso pratico",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Guidare un gruppo",
+    "Sicurezza delle persone",
+    "Vedere un'opera crescere"
+  ],
+  "strade": [
+    {
+      "nome": "Edilizia",
+      "testo": "Case, edifici, ristrutturazioni."
+    },
+    {
+      "nome": "Infrastrutture",
+      "testo": "Strade, ponti, ferrovie."
+    },
+    {
+      "nome": "Impianti",
+      "testo": "Cantieri di impianti tecnici."
+    },
+    {
+      "nome": "Restauro",
+      "testo": "Edifici storici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il tecnico Costruzioni, ambiente e territorio (CAT) è la scelta più vicina; anche un percorso IeFP edile.",
+      "azioni": [
+        "Visita un open day del CAT",
+        "Osserva un cantiere",
+        "Cura matematica e disegno"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Stage in impresa e in cantiere ti mostrano il lavoro vero.",
+      "azioni": [
+        "Fai stage in un'impresa edile",
+        "Impara a leggere i disegni",
+        "Studia la sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy per l'edilizia, oppure esperienza come assistente di cantiere. La formazione sulla sicurezza è obbligatoria.",
+      "azioni": [
+        "Fai l'assistente di cantiere",
+        "Segui i corsi sulla sicurezza",
+        "Impara software di gestione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si cresce da assistente a capocantiere, poi responsabile di più cantieri.",
+      "azioni": [
+        "Impara a guidare le squadre",
+        "Aggiorna la formazione",
+        "Gestisci cantieri sempre più grandi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti capocantiere arrivano dal lavoro di operaio o capo squadra, con anni di esperienza e corsi.",
+    "azioni": [
+      "Chiedi più responsabilità",
+      "Segui la formazione per preposti",
+      "Studia lettura dei disegni"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cantiere",
+      "cosa": "Ti fa capire il ritmo."
+    },
+    {
+      "quando": "Prima squadra guidata",
+      "cosa": "Il passo verso la responsabilità."
+    },
+    {
+      "quando": "Primo cantiere tuo",
+      "cosa": "Rispondi del risultato."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola o due di ITS, più anni di esperienza in cantiere.",
+  "prospettive": "Manutenzione, ristrutturazioni e opere pubbliche tengono alta la richiesta di capocantiere esperti. Il settore segue l'andamento delle costruzioni.",
+  "carriereVicine": [
+    "geometra",
+    "ingegnere-civile",
+    "muratore",
+    "carpentiere",
+    "bim-specialist",
+    "architetto"
+  ],
+  "fonti": [
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'edilizia; il capocantiere ha un livello più alto degli operai e cresce con l'esperienza."
+    },
+    "costi": {
+      "testo": "L'istituto tecnico e gli ITS costano poco; i corsi sulla sicurezza sono spesso pagati dall'impresa."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi un'opera crescere",
+      "Guidi le persone",
+      "Lavoro concreto e vario"
+    ],
+    "contro": [
+      "Responsabilità sulla sicurezza",
+      "Orari che dipendono dal cantiere",
+      "Lavoro all'aperto con ogni tempo"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza in cantiere presto",
+    "Studia bene la sicurezza",
+    "Impara a leggere progetti e computi"
+  ],
+  "ai": "Droni e software controllano tempi e avanzamenti. Guidare le squadre e decidere sul posto resta lavoro umano."
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "animatore-socioeducativo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva con corsi regionali, un diploma dell'area sociale o una laurea in Scienze dell'educazione, che apre anche al lavoro di educatore.",
+  "cosaFa": "L'animatore socioeducativo organizza attività di gruppo che fanno stare bene le persone e le aiutano a crescere: laboratori, giochi, uscite, feste, progetti. Lavora con bambini e ragazzi, anziani, persone con disabilità, comunità. Ascolta il gruppo e adatta le attività a chi ha davanti.",
+  "giornataTipo": "Si preparano i materiali, si accoglie il gruppo, si guida un laboratorio o un gioco, si accompagna un'uscita. Dopo si parla con colleghi ed educatori e si sistema il programma della settimana.",
+  "doveLavora": [
+    "Centri giovani e oratori",
+    "Residenze per anziani",
+    "Centri diurni per persone con disabilità",
+    "Centri estivi",
+    "Cooperative sociali",
+    "Biblioteche e musei, nei laboratori"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Animazione di gruppo",
+      "Laboratori creativi",
+      "Giochi e attività motorie",
+      "Progettazione di attività",
+      "Primo soccorso di base"
+    ],
+    "trasversali": [
+      "Entusiasmo",
+      "Ascolto",
+      "Creatività",
+      "Pazienza",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Stare con le persone",
+    "Creatività",
+    "Aiutare gli altri",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Bambini e ragazzi",
+      "testo": "Centri estivi, ludoteche, centri giovani."
+    },
+    {
+      "nome": "Anziani",
+      "testo": "Residenze e centri diurni."
+    },
+    {
+      "nome": "Disabilità",
+      "testo": "Centri diurni e progetti di inclusione."
+    },
+    {
+      "nome": "Comunità",
+      "testo": "Quartieri, biblioteche, eventi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Prova a fare l'aiuto animatore all'oratorio o ai centri estivi.",
+      "azioni": [
+        "Fai l'aiuto animatore",
+        "Impara giochi di gruppo",
+        "Fai volontariato"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il liceo delle scienze umane o un istituto dell'area sociale sono vicini. Fai esperienza d'estate.",
+      "azioni": [
+        "Lavora nei centri estivi",
+        "Segui un corso di primo soccorso",
+        "Prova laboratori creativi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi regionali per animatore, oppure una laurea in Scienze dell'educazione se vuoi crescere verso il ruolo di educatore.",
+      "azioni": [
+        "Scegli corsi con tirocinio",
+        "Fai il servizio civile",
+        "Raccogli le tue esperienze"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso in cooperativa. Con esperienza e studi puoi coordinare attività o diventare educatore.",
+      "azioni": [
+        "Specializzati in un'età",
+        "Impara a progettare",
+        "Valuta la laurea in Scienze dell'educazione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può diventare animatori anche da adulti, con corsi regionali e un po' di volontariato.",
+    "azioni": [
+      "Cerca corsi regionali",
+      "Fai volontariato",
+      "Parti dai centri estivi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima estate da aiuto animatore",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Scelta della formazione",
+      "cosa": "Corso regionale o laurea."
+    },
+    {
+      "quando": "Primo contratto",
+      "cosa": "Spesso in cooperativa."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per lavorare come educatore professionale socio-pedagogico serve la laurea in Scienze dell'educazione (classe L-19): è il passo naturale per chi vuole crescere.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corso a tre anni di laurea.",
+  "prospettive": "Centri estivi, residenze e servizi per la disabilità cercano animatori, ma spesso con contratti stagionali o part time. Chi studia e si specializza ha più stabilità.",
+  "carriereVicine": [
+    "educatore-professionale",
+    "animatore-turistico",
+    "operatore-terzo-settore",
+    "educatore-infanzia",
+    "operatore-socio-sanitario",
+    "mediatore-culturale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Legge 205/2017, commi 594-601: educatori e pedagogisti",
+      "ente": "Università di Ferrara (testo della legge)",
+      "url": "https://www.unife.it/letterefilosofia/filo.edu/insegnamenti/sociologia_educazione/materiale-didattico/legge-205-commi-594-601_testo-integrale"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si lavora spesso con il contratto delle cooperative sociali, a volte part time o d'estate: il guadagno dipende dalle ore."
+    },
+    "costi": {
+      "testo": "Molti corsi regionali sono gratuiti; per la laurea conta l'ISEE della famiglia."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro allegro e vario",
+      "Vedi subito l'effetto sulle persone",
+      "Si inizia presto, anche d'estate"
+    ],
+    "contro": [
+      "Contratti spesso brevi o part time",
+      "Stipendi bassi",
+      "Serve tanta energia"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza d'estate",
+    "Impara a progettare attività",
+    "Valuta la laurea per crescere"
+  ],
+  "ai": "L'AI può suggerire idee per giochi e laboratori. Stare con il gruppo e capire chi hai davanti resta lavoro umano."
+}

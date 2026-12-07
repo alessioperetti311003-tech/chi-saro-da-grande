@@ -1,0 +1,188 @@
+{
+  "slug": "installatore-fotovoltaico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si parte da un diploma o una qualifica nel settore elettrico, e si lavora in un'impresa abilitata. Per guidare un'impresa servono i requisiti del decreto 37 del 2008 e un aggiornamento periodico sulle rinnovabili.",
+  "cosaFa": "L'installatore fotovoltaico monta impianti che producono energia dal sole: sopralluogo sul tetto, montaggio delle strutture e dei pannelli, collegamento di inverter e batterie, prove, messa in servizio, manutenzione. Lavora spesso con elettricisti e idraulici per pompe di calore.",
+  "giornataTipo": "Si parte con il furgone verso il cantiere, si lavora sui tetti con le protezioni, si fanno i collegamenti elettrici, si controlla che l'impianto funzioni e si spiega al cliente come usarlo.",
+  "doveLavora": [
+    "Imprese di impianti elettrici",
+    "Aziende di energie rinnovabili",
+    "Imprese edili",
+    "Aziende agricole e industrie con grandi impianti",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impianti elettrici",
+      "Montaggio di pannelli e strutture",
+      "Inverter e batterie",
+      "Lavori in quota in sicurezza",
+      "Manutenzione e controlli"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Senso pratico",
+      "Attenzione alla sicurezza",
+      "Lavoro in squadra",
+      "Rapporto con i clienti"
+    ]
+  },
+  "valori": [
+    "Ambiente e sostenibilità",
+    "Lavoro concreto",
+    "Buone prospettive",
+    "Lavoro all'aperto"
+  ],
+  "strade": [
+    {
+      "nome": "Case",
+      "testo": "Impianti per famiglie e condomini."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Impianti su capannoni e terreni."
+    },
+    {
+      "nome": "Accumulo",
+      "testo": "Batterie e gestione dell'energia."
+    },
+    {
+      "nome": "Manutenzione",
+      "testo": "Controlli e riparazioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o professionale elettrico, o un percorso IeFP da elettricista, sono la strada più diretta.",
+      "azioni": [
+        "Cura matematica e scienze",
+        "Prova piccoli lavori elettrici con un adulto",
+        "Informati sulle energie rinnovabili"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in un'impresa di impianti ti danno le basi.",
+      "azioni": [
+        "Fai stage in un'impresa elettrica",
+        "Studia la sicurezza elettrica",
+        "Impara a leggere gli schemi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Dopo il diploma puoi fare un ITS Academy sull'energia o lavorare in un'impresa abilitata. Servono corsi sulla sicurezza e sui lavori in quota.",
+      "azioni": [
+        "Fai i corsi sulla sicurezza",
+        "Impara inverter e batterie",
+        "Valuta un ITS sull'energia"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da installatore a capo squadra, tecnico progettista o responsabile tecnico di un'impresa.",
+      "azioni": [
+        "Raggiungi i requisiti del decreto 37",
+        "Fai l'aggiornamento sulle rinnovabili",
+        "Specializzati nell'accumulo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti elettricisti passano al fotovoltaico con corsi specifici.",
+    "azioni": [
+      "Segui un corso sulle rinnovabili",
+      "Affianca un installatore esperto",
+      "Fai la formazione per i lavori in quota"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in un'impresa",
+      "cosa": "Ti fa vedere il lavoro vero."
+    },
+    {
+      "quando": "Primo impianto completo",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Requisiti da responsabile tecnico",
+      "cosa": "Ti permettono di aprire un'impresa."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Un'impresa che installa impianti deve avere un responsabile tecnico con i requisiti del decreto 37 del 2008: per esempio una laurea tecnica, oppure un diploma del settore seguito da almeno due anni di lavoro in un'impresa del settore.",
+      "fonte": 1
+    },
+    {
+      "testo": "Chi installa impianti a fonti rinnovabili deve seguire un corso regionale di aggiornamento di 16 ore ogni tre anni.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di scuola, più esperienza in impresa.",
+  "prospettive": "La transizione energetica fa crescere la richiesta di installatori di fotovoltaico e accumulo. Il lavoro segue però gli incentivi e il mercato.",
+  "carriereVicine": [
+    "elettricista",
+    "tecnico-domotica",
+    "energy-manager",
+    "frigorista",
+    "tecnico-mobilita-elettrica",
+    "idraulico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida all'attività di impiantistica (D.M. 37/2008)",
+      "ente": "Camera di Commercio di Salerno",
+      "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
+    },
+    {
+      "titolo": "Impiantistica e qualificazione degli installatori di impianti a fonti rinnovabili",
+      "ente": "Camera di Commercio di Napoli",
+      "url": "https://www.na.camcom.gov.it/print/pdf/node/2228"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'impiantistica; da artigiano il guadagno dipende dagli impianti installati."
+    },
+    "costi": {
+      "testo": "Scuole statali e IeFP costano poco; i corsi di aggiornamento e sicurezza si pagano o li paga l'impresa."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro utile per l'ambiente",
+      "Molta richiesta",
+      "Puoi aprire un'impresa tua"
+    ],
+    "contro": [
+      "Lavoro in quota e con ogni tempo",
+      "Mercato legato agli incentivi",
+      "Regole da aggiornare"
+    ]
+  },
+  "stradeMigliori": [
+    "Diventa un buon elettricista",
+    "Studia bene la sicurezza",
+    "Impara batterie e gestione dell'energia"
+  ],
+  "ai": "Software e AI progettano impianti e prevedono la produzione. Montarli bene e in sicurezza resta lavoro di mani."
+}

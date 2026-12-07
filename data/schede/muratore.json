@@ -1,0 +1,188 @@
+{
+  "slug": "muratore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in un percorso IeFP o alla scuola edile e soprattutto in cantiere; prima di iniziare serve la formazione sulla sicurezza.",
+  "cosaFa": "Il muratore costruisce e ripara muri, tramezzi, solai, intonaci, massetti, piccole opere in cemento e in pietra. Legge i disegni, prepara malte e materiali, posa mattoni e blocchi, rifinisce. Lavora in squadra con altri mestieri del cantiere.",
+  "giornataTipo": "Si inizia presto: preparazione dei materiali, posa, controllo di livelli e misure, pulizia del cantiere. Si lavora all'aperto o in edifici da ristrutturare, con attenzione costante alla sicurezza.",
+  "doveLavora": [
+    "Imprese edili",
+    "Imprese di ristrutturazione",
+    "Cantieri di restauro",
+    "Grandi opere",
+    "In proprio, come artigiano"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lettura dei disegni",
+      "Posa di mattoni e blocchi",
+      "Intonaci e massetti",
+      "Uso sicuro degli attrezzi",
+      "Materiali da costruzione"
+    ],
+    "trasversali": [
+      "Senso pratico",
+      "Precisione",
+      "Resistenza fisica",
+      "Lavoro in squadra",
+      "Attenzione alla sicurezza"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Vedere il risultato",
+    "Lavoro all'aperto",
+    "Imparare un mestiere"
+  ],
+  "strade": [
+    {
+      "nome": "Nuove costruzioni",
+      "testo": "Case ed edifici."
+    },
+    {
+      "nome": "Ristrutturazioni",
+      "testo": "Lavori in case abitate."
+    },
+    {
+      "nome": "Restauro",
+      "testo": "Edifici storici e tecniche antiche."
+    },
+    {
+      "nome": "Artigiano",
+      "testo": "Impresa propria."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP per l'edilizia è la strada più diretta; anche un tecnico CAT.",
+      "azioni": [
+        "Prova lavori manuali",
+        "Impara a misurare",
+        "Visita una scuola edile"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "In IeFP fai laboratorio e stage in impresa.",
+      "azioni": [
+        "Fai stage in cantiere",
+        "Impara a leggere i disegni",
+        "Studia la sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuola edile e corsi sulla sicurezza. Si impara affiancando muratori esperti.",
+      "azioni": [
+        "Segui i corsi di sicurezza",
+        "Affianca un muratore esperto",
+        "Impara tecniche diverse"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da operaio a operaio specializzato, capo squadra, capocantiere o artigiano.",
+      "azioni": [
+        "Specializzati, per esempio nel restauro",
+        "Aggiorna la formazione",
+        "Impara a gestire i lavori"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può entrare in edilizia anche da adulti, partendo dalla scuola edile.",
+    "azioni": [
+      "Contatta la scuola edile vicina",
+      "Fai la formazione sulla sicurezza",
+      "Cerca un'impresa che ti formi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cantiere",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo muro fatto da te",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Prima squadra guidata",
+      "cosa": "Il passo verso la responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure corsi brevi e tanta pratica.",
+  "prospettive": "Ristrutturazioni e manutenzione tengono alta la richiesta di muratori esperti, che le imprese faticano a trovare.",
+  "carriereVicine": [
+    "carpentiere",
+    "piastrellista",
+    "pittore-edile",
+    "capo-cantiere",
+    "restauratore",
+    "geometra"
+  ],
+  "fonti": [
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'edilizia: il livello cresce con la specializzazione. Da artigiano dipende dai lavori."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP e molti corsi delle scuole edili sono gratuiti."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Mestiere richiesto",
+      "Vedi il risultato del lavoro",
+      "Puoi aprire un'impresa tua"
+    ],
+    "contro": [
+      "Lavoro fisico e all'aperto",
+      "Rischi da gestire con attenzione",
+      "Lavoro che segue l'edilizia"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene la sicurezza",
+    "Affianca persone esperte",
+    "Specializzati in ristrutturazione o restauro"
+  ],
+  "ai": "Macchine e software aiutano a progettare. Costruire bene e in sicurezza resta lavoro di mani."
+}

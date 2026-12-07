@@ -1,0 +1,183 @@
+{
+  "slug": "tecnico-reti",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio per lavorare da dipendente. Si arriva da un istituto tecnico informatico o elettronico, un ITS Academy o corsi con certificazioni sulle reti.",
+  "cosaFa": "Il tecnico di reti installa, configura e mantiene le reti che collegano computer, telefoni e dispositivi: cablaggi, router, switch, Wi-Fi, firewall, connessioni tra sedi. Controlla che tutto funzioni, risolve guasti e protegge la rete da accessi non autorizzati.",
+  "giornataTipo": "Interventi presso clienti o in azienda, configurazione di apparati, controllo dei sistemi di monitoraggio, risoluzione di problemi segnalati, documentazione della rete.",
+  "doveLavora": [
+    "Aziende informatiche e di telecomunicazioni",
+    "Uffici IT di aziende ed enti",
+    "Imprese di impianti elettronici",
+    "Data center",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Protocolli di rete",
+      "Configurazione di router e switch",
+      "Wi-Fi",
+      "Sicurezza delle reti",
+      "Cablaggio strutturato"
+    ],
+    "trasversali": [
+      "Logica",
+      "Precisione",
+      "Problem solving",
+      "Calma",
+      "Voglia di imparare"
+    ]
+  },
+  "valori": [
+    "Far funzionare le cose",
+    "Tecnologia",
+    "Buone prospettive",
+    "Lavoro concreto"
+  ],
+  "strade": [
+    {
+      "nome": "Aziende",
+      "testo": "Reti di uffici e sedi."
+    },
+    {
+      "nome": "Telecomunicazioni",
+      "testo": "Fibra, operatori, grandi reti."
+    },
+    {
+      "nome": "Sicurezza",
+      "testo": "Firewall e protezione."
+    },
+    {
+      "nome": "Data center",
+      "testo": "Reti ad alte prestazioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico informatico o elettronico è la strada più vicina.",
+      "azioni": [
+        "Smonta e capisci un router di casa",
+        "Cura matematica e inglese",
+        "Impara le basi del computer"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di reti e stage ti danno le basi. Prova a prendere una prima certificazione.",
+      "azioni": [
+        "Monta una piccola rete",
+        "Fai uno stage in un'azienda IT",
+        "Studia l'inglese tecnico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy sull'informatica o le telecomunicazioni, oppure corsi con certificazioni sulle reti.",
+      "azioni": [
+        "Prendi certificazioni riconosciute",
+        "Fai pratica in laboratorio",
+        "Impara la sicurezza delle reti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico junior a sistemista, specialista di sicurezza o responsabile delle infrastrutture.",
+      "azioni": [
+        "Aggiornati di continuo",
+        "Specializzati in sicurezza o cloud",
+        "Valuta i requisiti per un'impresa"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora come elettricista o tecnico può passare alle reti con corsi e certificazioni.",
+    "azioni": [
+      "Segui un corso con laboratorio",
+      "Prendi una certificazione base",
+      "Cerca un ruolo junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima rete montata",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Prima certificazione",
+      "cosa": "Ti apre colloqui."
+    },
+    {
+      "quando": "Primo guasto risolto da solo",
+      "cosa": "Ti dà fiducia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le imprese che installano impianti elettronici e antenne negli edifici rientrano nella lettera B del decreto 37 del 2008 e devono avere un responsabile tecnico con i requisiti richiesti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di istituto tecnico, più certificazioni.",
+  "prospettive": "Ogni azienda ha una rete da gestire e proteggere: i tecnici preparati sono richiesti, soprattutto con competenze di sicurezza.",
+  "carriereVicine": [
+    "tecnico-informatico",
+    "esperto-cybersecurity",
+    "cloud-engineer",
+    "elettricista",
+    "tecnico-domotica",
+    "ingegnere-informatico"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Guida all'attività di impiantistica (D.M. 37/2008), aggiornata al 4 marzo 2026",
+      "ente": "Camera di Commercio di Genova",
+      "url": "https://www.ge.camcom.gov.it/it/avvia/attivita-con-requisiti/copy_of_imprese-di-impiantistica/guida-impiantistica-rev-4-3-2026.pdf/view"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore; certificazioni ed esperienza fanno crescere il guadagno."
+    },
+    "costi": {
+      "testo": "Istituti statali e ITS costano poco; gli esami di certificazione si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto",
+      "Si inizia anche senza laurea",
+      "Ogni giorno un problema diverso"
+    ],
+    "contro": [
+      "Interventi urgenti anche fuori orario",
+      "Tecnologie che cambiano",
+      "Responsabilità sulla sicurezza"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta pratica in laboratorio",
+    "Prendi certificazioni riconosciute",
+    "Impara la sicurezza delle reti"
+  ],
+  "ai": "L'AI controlla le reti e segnala anomalie. Configurare, intervenire sul posto e decidere restano compiti del tecnico."
+}

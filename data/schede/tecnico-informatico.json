@@ -1,0 +1,183 @@
+{
+  "slug": "tecnico-informatico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva da un istituto tecnico informatico, un percorso IeFP, un ITS Academy o corsi con certificazioni.",
+  "cosaFa": "Il tecnico informatico installa e ripara computer, stampanti e dispositivi, configura programmi e account, aiuta colleghi e clienti quando qualcosa non funziona, fa copie di sicurezza e aggiornamenti. È spesso la prima persona a cui si chiede aiuto.",
+  "giornataTipo": "Si rispondono richieste di assistenza, si interviene sui computer, si installano programmi, si preparano postazioni per nuovi colleghi, si aggiorna l'inventario. A volte si va dai clienti.",
+  "doveLavora": [
+    "Uffici IT di aziende ed enti",
+    "Negozi e laboratori di assistenza",
+    "Società di servizi informatici",
+    "Scuole e università",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Hardware e sistemi operativi",
+      "Reti di base",
+      "Assistenza agli utenti",
+      "Sicurezza di base",
+      "Copie di sicurezza"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Problem solving",
+      "Gentilezza",
+      "Organizzazione",
+      "Voglia di imparare"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Tecnologia",
+    "Lavoro concreto",
+    "Buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "Assistenza",
+      "testo": "Help desk e supporto agli utenti."
+    },
+    {
+      "nome": "Sistemi",
+      "testo": "Server e gestione delle postazioni."
+    },
+    {
+      "nome": "Reti",
+      "testo": "Verso il tecnico di reti."
+    },
+    {
+      "nome": "Sicurezza",
+      "testo": "Verso la cybersecurity."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico informatico o un percorso IeFP sono la strada più vicina.",
+      "azioni": [
+        "Aiuta in famiglia con computer e telefoni",
+        "Impara a installare un sistema operativo",
+        "Cura matematica e inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in un'azienda IT ti danno le basi.",
+      "azioni": [
+        "Fai uno stage in un ufficio IT",
+        "Ripara un vecchio computer",
+        "Studia l'inglese tecnico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy, corsi con certificazioni, oppure lavoro come junior in un'assistenza.",
+      "azioni": [
+        "Prendi certificazioni di base",
+        "Impara le reti",
+        "Fai pratica di assistenza"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico di assistenza a sistemista, tecnico di reti o specialista di sicurezza.",
+      "azioni": [
+        "Scegli una specializzazione",
+        "Aggiornati di continuo",
+        "Impara a scrivere piccoli script"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano tecnici informatici da adulti con corsi pratici.",
+    "azioni": [
+      "Segui un corso con laboratorio",
+      "Prendi una certificazione base",
+      "Cerca un ruolo junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo computer riparato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo stage",
+      "cosa": "Ti mostra il lavoro vero."
+    },
+    {
+      "quando": "Prima specializzazione",
+      "cosa": "Ti fa crescere."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a due di ITS dopo il diploma.",
+  "prospettive": "Ogni azienda ha bisogno di assistenza informatica. Chi si specializza in reti, sistemi o sicurezza cresce più in fretta.",
+  "carriereVicine": [
+    "tecnico-reti",
+    "sviluppatore-software",
+    "esperto-cybersecurity",
+    "riparatore-elettronica",
+    "cloud-engineer",
+    "ingegnere-informatico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore; con specializzazioni e certificazioni il guadagno cresce."
+    },
+    "costi": {
+      "testo": "Istituti statali, IeFP e ITS costano poco; gli esami di certificazione si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Si inizia presto",
+      "Lavoro richiesto ovunque",
+      "Aiuti le persone ogni giorno"
+    ],
+    "contro": [
+      "Richieste urgenti e ripetitive",
+      "Utenti a volte impazienti",
+      "Tecnologie che cambiano"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta pratica",
+    "Prendi certificazioni",
+    "Scegli presto una specializzazione"
+  ],
+  "ai": "L'AI risponde alle domande più semplici degli utenti. Restano al tecnico i problemi veri e gli interventi sulle macchine."
+}

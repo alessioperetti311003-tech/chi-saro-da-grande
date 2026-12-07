@@ -1,0 +1,192 @@
+{
+  "slug": "ufficio-stampa",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un titolo unico. Nelle aziende si arriva da comunicazione, lettere o giornalismo; negli uffici stampa degli enti pubblici serve l'iscrizione all'albo dei giornalisti.",
+  "cosaFa": "L'addetto all'ufficio stampa cura i rapporti tra un'organizzazione e i giornalisti: scrive comunicati, organizza conferenze e interviste, risponde alle richieste dei media, prepara materiali, controlla cosa esce sui giornali e online, gestisce i momenti di crisi.",
+  "giornataTipo": "Si leggono le notizie del giorno, si scrive o si corregge un comunicato, si telefona ai giornalisti, si prepara un evento, si raccolgono gli articoli usciti. Quando c'è una notizia importante i ritmi accelerano.",
+  "doveLavora": [
+    "Aziende",
+    "Agenzie di comunicazione",
+    "Comuni, Regioni ed enti pubblici",
+    "Associazioni e fondazioni",
+    "Festival, teatri, squadre sportive",
+    "In proprio, come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura giornalistica",
+      "Comunicati e cartelle stampa",
+      "Rapporti con i media",
+      "Comunicazione di crisi",
+      "Social media"
+    ],
+    "trasversali": [
+      "Capacità di scrivere",
+      "Rapidità",
+      "Relazioni",
+      "Calma",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Comunicare",
+    "Ritmo dinamico",
+    "Relazioni",
+    "Creatività"
+  ],
+  "strade": [
+    {
+      "nome": "Azienda",
+      "testo": "Comunicazione di un marchio."
+    },
+    {
+      "nome": "Agenzia",
+      "testo": "Più clienti insieme."
+    },
+    {
+      "nome": "Pubblica amministrazione",
+      "testo": "Con iscrizione all'albo dei giornalisti."
+    },
+    {
+      "nome": "Cultura e sport",
+      "testo": "Eventi, festival, squadre."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scrivere bene è la prima cosa.",
+      "azioni": [
+        "Scrivi per il giornalino della scuola",
+        "Leggi i giornali ogni giorno",
+        "Cura l'italiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Collabora con giornali locali o con la comunicazione di un'associazione.",
+      "azioni": [
+        "Scrivi articoli veri",
+        "Gestisci la comunicazione di un evento",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Lauree in comunicazione, lettere o scienze politiche; scuole di giornalismo e master in comunicazione. Stage in agenzie e uffici stampa.",
+      "azioni": [
+        "Fai uno stage in un ufficio stampa",
+        "Valuta l'iscrizione all'albo come pubblicista",
+        "Costruisci un portfolio di testi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da addetto a responsabile della comunicazione, in aziende, agenzie o enti pubblici.",
+      "azioni": [
+        "Costruisci una rete di giornalisti",
+        "Impara la comunicazione di crisi",
+        "Aggiornati sul digitale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Giornalisti e comunicatori passano spesso all'ufficio stampa portando contatti ed esperienza.",
+    "azioni": [
+      "Valorizza la tua rete",
+      "Impara il punto di vista dell'azienda",
+      "Segui un corso di comunicazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo articolo pubblicato",
+      "cosa": "Ti fa capire il mondo dei media."
+    },
+    {
+      "quando": "Primo stage",
+      "cosa": "Ti mostra il lavoro dall'altra parte."
+    },
+    {
+      "quando": "Prima crisi gestita",
+      "cosa": "Insegna molto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Negli enti pubblici gli uffici stampa sono formati da personale iscritto all'albo nazionale dei giornalisti (legge 150 del 2000).",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più esperienza.",
+  "prospettive": "Ogni organizzazione deve comunicare, ma i media cambiano in fretta. Chi unisce scrittura, rapporti con i giornalisti e digitale ha più strade.",
+  "carriereVicine": [
+    "giornalista",
+    "copywriter",
+    "social-media-manager",
+    "community-manager",
+    "marketing-manager",
+    "event-planner"
+  ],
+  "fonti": [
+    {
+      "titolo": "Legge 7 giugno 2000, n. 150, informazione e comunicazione delle pubbliche amministrazioni",
+      "ente": "Ministero degli Affari Esteri",
+      "url": "https://www.esteri.it/it/ministero/sportello_info/normativa/legge_150/"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro dinamico",
+      "Scrivi e incontri persone",
+      "Tanti settori possibili"
+    ],
+    "contro": [
+      "Ritmi alti quando ci sono notizie",
+      "Reperibilità anche fuori orario",
+      "Risultati che non dipendono solo da te"
+    ]
+  },
+  "stradeMigliori": [
+    "Scrivi tanto e bene",
+    "Costruisci rapporti con i giornalisti",
+    "Valuta l'albo come pubblicista"
+  ],
+  "ai": "L'AI scrive bozze di comunicati in pochi secondi. Le relazioni con i giornalisti e le scelte nelle crisi restano umane."
+}

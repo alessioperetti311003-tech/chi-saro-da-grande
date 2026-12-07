@@ -1,0 +1,184 @@
+{
+  "slug": "community-manager",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva da comunicazione, marketing o lettere, oppure da un ITS Academy, con tanta pratica su community vere.",
+  "cosaFa": "Il community manager fa crescere e cura una comunità online intorno a un marchio, un'associazione, un videogioco, un creatore. Risponde ai messaggi, modera le discussioni, propone contenuti e iniziative, raccoglie cosa dicono le persone e lo riporta all'azienda.",
+  "giornataTipo": "Si leggono commenti e messaggi, si risponde, si moderano le discussioni, si pubblicano contenuti, si organizzano eventi online. Poi si guardano i numeri e si scrive un resoconto per il gruppo.",
+  "doveLavora": [
+    "Aziende di prodotti e servizi",
+    "Case di videogiochi",
+    "Agenzie di comunicazione",
+    "Associazioni e fondazioni",
+    "Creatori di contenuti",
+    "In proprio, come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione dei social",
+      "Moderazione",
+      "Scrittura per il web",
+      "Analisi dei dati dei social",
+      "Organizzazione di eventi online"
+    ],
+    "trasversali": [
+      "Empatia",
+      "Calma",
+      "Comunicazione",
+      "Senso dell'umorismo",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Stare con le persone",
+    "Creatività",
+    "Lavoro anche da remoto",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Marchi",
+      "testo": "Community di clienti e appassionati."
+    },
+    {
+      "nome": "Videogiochi",
+      "testo": "Server, forum, eventi per i giocatori."
+    },
+    {
+      "nome": "Creatori",
+      "testo": "Community intorno a un canale."
+    },
+    {
+      "nome": "No profit",
+      "testo": "Volontari e sostenitori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Se partecipi a una community online, osserva chi la gestisce.",
+      "azioni": [
+        "Osserva come si moderano i gruppi",
+        "Cura l'italiano scritto",
+        "Rispetta sempre le regole della rete"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prova a gestire la pagina o il gruppo di un'associazione, di una squadra, di un club.",
+      "azioni": [
+        "Gestisci una pagina vera",
+        "Impara a scrivere brevi testi chiari",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Comunicazione, marketing, un ITS Academy o corsi specifici. Conta l'esperienza con community vere.",
+      "azioni": [
+        "Fai uno stage in un'agenzia",
+        "Costruisci un portfolio di risultati",
+        "Impara a leggere i dati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da community manager junior a responsabile della comunicazione o del rapporto con i clienti.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara a gestire crisi online",
+        "Aggiornati sulle piattaforme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha moderato gruppi o gestito associazioni ha già una base. Servono corsi e un portfolio.",
+    "azioni": [
+      "Raccogli le esperienze fatte",
+      "Segui un corso pratico",
+      "Cerca un ruolo junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima community gestita",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo stage",
+      "cosa": "Ti mostra il lavoro in azienda."
+    },
+    {
+      "quando": "Prima crisi online",
+      "cosa": "Insegna più di un corso."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corso a tre anni di università o ITS.",
+  "prospettive": "Marchi e creatori investono nelle community. I ruoli sono spesso uniti al social media management e al servizio clienti.",
+  "carriereVicine": [
+    "social-media-manager",
+    "content-creator",
+    "digital-marketing",
+    "copywriter",
+    "ufficio-stampa",
+    "giocatore-esport"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente il guadagno dipende da azienda ed esperienza; da freelance dai clienti."
+    },
+    "costi": {
+      "testo": "ITS e università statale costano poco; i corsi privati possono costare molto."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con le persone, anche online",
+      "Spesso da remoto",
+      "Ogni giorno è diverso"
+    ],
+    "contro": [
+      "Messaggi anche fuori orario",
+      "Commenti negativi da gestire",
+      "Ruolo a volte poco definito"
+    ]
+  },
+  "stradeMigliori": [
+    "Gestisci una community vera",
+    "Impara a scrivere con calma e chiarezza",
+    "Studia i dati dei social"
+  ],
+  "ai": "L'AI risponde alle domande frequenti e riassume le discussioni. Il tono umano e la gestione dei momenti difficili restano tuoi."
+}

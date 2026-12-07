@@ -1,0 +1,183 @@
+{
+  "slug": "controllo-qualita",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva con un diploma tecnico, un ITS Academy o una laurea in ingegneria, chimica o biologia, e corsi sulle norme come la ISO 9001.",
+  "cosaFa": "Il tecnico del controllo qualità verifica che prodotti e processi rispettino le regole e gli standard: fa controlli e misure, scrive procedure, raccoglie dati sui difetti, propone miglioramenti, segue le verifiche dei clienti e degli enti di certificazione.",
+  "giornataTipo": "Controlli in produzione o in laboratorio, misure con strumenti, registrazione dei dati, riunioni con produzione e acquisti, preparazione di documenti e audit.",
+  "doveLavora": [
+    "Industria meccanica ed elettronica",
+    "Industria alimentare",
+    "Farmaceutica e cosmetica",
+    "Laboratori di prova",
+    "Enti di certificazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Strumenti di misura",
+      "Norme ISO 9001",
+      "Analisi statistica dei dati",
+      "Audit interni",
+      "Gestione delle non conformità"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Rigore",
+      "Comunicazione",
+      "Spirito critico",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Fare le cose bene",
+    "Sicurezza dei prodotti",
+    "Stabilità",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Controllo in produzione",
+      "testo": "Misure e collaudi."
+    },
+    {
+      "nome": "Sistema qualità",
+      "testo": "Procedure, documenti, audit."
+    },
+    {
+      "nome": "Fornitori",
+      "testo": "Controllare chi fornisce i materiali."
+    },
+    {
+      "nome": "Auditor",
+      "testo": "Verifiche per enti di certificazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico (meccanica, chimica, elettronica) o un liceo scientifico vanno bene.",
+      "azioni": [
+        "Cura matematica e scienze",
+        "Prova a misurare con precisione",
+        "Osserva come si fa un oggetto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in azienda ti fanno conoscere i controlli.",
+      "azioni": [
+        "Fai uno stage in produzione",
+        "Impara un foglio di calcolo",
+        "Studia un po' di statistica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy, laurea tecnica o scientifica, corsi su ISO 9001 e audit.",
+      "azioni": [
+        "Segui un corso sulle norme",
+        "Impara gli strumenti di misura",
+        "Fai un tirocinio in qualità"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da addetto ai controlli a responsabile qualità, o auditor per enti di certificazione.",
+      "azioni": [
+        "Certifica le tue competenze",
+        "Impara il miglioramento continuo",
+        "Specializzati in un settore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in produzione può passare alla qualità con corsi sulle norme.",
+    "azioni": [
+      "Segui un corso ISO 9001",
+      "Chiedi di affiancare la qualità",
+      "Impara l'analisi dei dati"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in azienda",
+      "cosa": "Ti mostra i controlli veri."
+    },
+    {
+      "quando": "Corso sulle norme",
+      "cosa": "Ti dà il linguaggio del settore."
+    },
+    {
+      "quando": "Primo audit",
+      "cosa": "Il salto di responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le competenze di un professionista possono essere dichiarate da lui, attestate da un'associazione o certificate da un organismo accreditato, che le valuta con un esame.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di università, più corsi sulle norme.",
+  "prospettive": "Le aziende devono rispettare norme sempre più rigide e cercano tecnici della qualità in molti settori.",
+  "carriereVicine": [
+    "ingegnere-gestionale",
+    "chimico",
+    "tecnologo-alimentare",
+    "tecnico-laboratorio-biomedico",
+    "supply-chain-manager",
+    "operatore-cnc"
+  ],
+  "fonti": [
+    {
+      "titolo": "La certificazione delle persone",
+      "ente": "ACCREDIA, Ente italiano di accreditamento",
+      "url": "https://www.accredia.it/app/uploads/2023/10/Brochure_PRS_bz04_web.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore in cui lavori; con l'esperienza e i ruoli di responsabile il guadagno cresce."
+    },
+    "costi": {
+      "testo": "ITS e università statale costano poco; i corsi sulle norme e le certificazioni si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto in molti settori",
+      "Ruolo di responsabilità",
+      "Stabilità"
+    ],
+    "contro": [
+      "Molti documenti",
+      "A volte sei tu a dire che qualcosa non va",
+      "Scadenze degli audit"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara le norme ISO",
+    "Allenati con la statistica",
+    "Fai esperienza in produzione"
+  ],
+  "ai": "Telecamere e AI trovano difetti sulle linee di produzione. Decidere cosa cambiare e far rispettare le regole resta umano."
+}

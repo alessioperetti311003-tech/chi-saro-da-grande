@@ -185,7 +185,7 @@
    "albo"
   ],
   "inBreve": "Studia l'alimentazione delle persone e propone piani nutrizionali su misura.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "igienista-dentale",
@@ -259,7 +259,7 @@
    "in-proprio"
   ],
   "inBreve": "Controlla la vista, prepara occhiali e lenti a contatto e consiglia i clienti in negozio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "estetista",
@@ -288,7 +288,7 @@
    "in-proprio"
   ],
   "inBreve": "Tratta dolori e problemi di movimento con tecniche manuali, dopo un'attenta valutazione della persona.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "acconciatore",
@@ -711,7 +711,7 @@
    "senza-laurea"
   ],
   "inBreve": "Installa, configura e ripara computer e reti e aiuta chi ha problemi con la tecnologia.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "specialista-automazione",
@@ -783,7 +783,7 @@
    "senza-laurea"
   ],
   "inBreve": "Installa e mantiene reti in fibra, antenne e impianti che ci tengono connessi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-meccanico",
@@ -980,7 +980,7 @@
    "senza-laurea"
   ],
   "inBreve": "Verifica che prodotti e processi rispettino gli standard previsti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-navale",
@@ -1128,7 +1128,7 @@
    "senza-laurea"
   ],
   "inBreve": "Costruisce e ristruttura muri, solai e strutture in cantiere, lavorando in squadra.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "piastrellista",
@@ -1300,7 +1300,7 @@
    "senza-laurea"
   ],
   "inBreve": "Monta e collega pannelli solari e sistemi di accumulo su tetti e terreni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-ambientale",
@@ -1508,7 +1508,7 @@
    "senza-laurea"
   ],
   "inBreve": "Insegna ai cani e ai loro proprietari a vivere bene insieme.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "toelettatore",
@@ -1694,7 +1694,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Dirige un hotel: personale, conti, qualità del servizio e promozione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "guida-turistica",
@@ -1706,7 +1706,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Accompagna i visitatori in città, musei e luoghi d'arte raccontandone la storia.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "event-planner",
@@ -1891,7 +1891,7 @@
    "in-proprio"
   ],
   "inBreve": "Propone e gestisce polizze assicurative per persone e aziende.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "esperto-fintech",
@@ -1931,7 +1931,7 @@
    "in-proprio"
   ],
   "inBreve": "Insegna a ragazzi e adulti a gestire soldi, debiti e risparmi con consapevolezza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "imprenditore",
@@ -2232,7 +2232,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Cura i rapporti con giornalisti e media e prepara comunicati e interviste.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "giornalista",
@@ -2281,7 +2281,7 @@
    "digitale"
   ],
   "inBreve": "Fa crescere e anima una comunità online intorno a un marchio, un progetto o un'idea.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "growth-marketer",
@@ -2344,7 +2344,7 @@
    "in-proprio"
   ],
   "inBreve": "Traduce testi o discorsi da una lingua all'altra rispettandone senso e tono.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "designer",
@@ -2635,7 +2635,7 @@
    "senza-laurea"
   ],
   "inBreve": "Trucca persone per spettacoli, set fotografici, moda ed eventi, adattando il trucco a luci e telecamere.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tatuatore",
@@ -2793,7 +2793,7 @@
    "senza-laurea"
   ],
   "inBreve": "Organizza il lavoro in cantiere: squadre, materiali, tempi e sicurezza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "avvocato",
@@ -2931,7 +2931,7 @@
    "concorso"
   ],
   "inBreve": "Lavora nelle istituzioni europee su leggi, programmi e politiche comuni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "insegnante",
@@ -3042,7 +3042,7 @@
    "in-proprio"
   ],
   "inBreve": "Aiuta ragazzi e adulti a capire i propri interessi e a scegliere studi e lavoro.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "docente-sostegno",
@@ -3086,7 +3086,7 @@
    "senza-laurea"
   ],
   "inBreve": "Organizza giochi, laboratori e attività di gruppo per bambini, ragazzi e anziani.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tutor-apprendimento",
@@ -3603,7 +3603,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia come vivono, si organizzano e cambiano i gruppi e le società.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "consulente-filosofico",
@@ -3726,7 +3726,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Gestisce società, eventi o carriere di atleti, tra contratti, sponsor e organizzazione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "giocatore-esport",
@@ -3775,7 +3775,7 @@
    "albo"
   ],
   "inBreve": "Previene e cura i problemi del piede, con visite, trattamenti e plantari su misura.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-ortopedico",
@@ -3886,7 +3886,7 @@
    "senza-laurea"
   ],
   "inBreve": "Costruisce strutture in legno o in metallo per edifici e cantieri, dalle casseforme ai tetti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "interprete",

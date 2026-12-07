@@ -1,0 +1,192 @@
+{
+  "slug": "traduttore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva con lauree in lingue o in mediazione linguistica e traduzione, e con tanta pratica nelle lingue e nei settori che scegli.",
+  "cosaFa": "Il traduttore trasforma testi scritti da una lingua all'altra: contratti, manuali, siti, libri, sottotitoli, videogiochi. Non traduce parola per parola: cerca il significato e il tono giusti per chi leggerà, controlla la terminologia e rispetta le scadenze.",
+  "giornataTipo": "Molte ore al computer, spesso da casa: traduzione, ricerca dei termini, revisione, contatti con clienti e agenzie. Si usano strumenti di traduzione assistita e glossari.",
+  "doveLavora": [
+    "In proprio, come freelance",
+    "Agenzie di traduzione",
+    "Case editrici",
+    "Aziende internazionali",
+    "Istituzioni europee e internazionali",
+    "Società di sottotitolaggio e localizzazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Due o più lingue a livello alto",
+      "Strumenti di traduzione assistita",
+      "Terminologia di settore",
+      "Revisione dei testi",
+      "Scrittura in italiano"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Curiosità",
+      "Autonomia",
+      "Rispetto delle scadenze",
+      "Capacità di concentrarsi"
+    ]
+  },
+  "valori": [
+    "Lingue e culture",
+    "Autonomia",
+    "Lavoro da remoto",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Tecnica e legale",
+      "testo": "Contratti, manuali, brevetti."
+    },
+    {
+      "nome": "Editoriale",
+      "testo": "Libri e riviste."
+    },
+    {
+      "nome": "Audiovisivo",
+      "testo": "Sottotitoli e doppiaggio."
+    },
+    {
+      "nome": "Localizzazione",
+      "testo": "Siti, app e videogiochi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo linguistico è la scelta più vicina, ma conta soprattutto la passione per le lingue.",
+      "azioni": [
+        "Leggi in lingua originale",
+        "Guarda film con sottotitoli",
+        "Cura l'italiano scritto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scambi all'estero e certificazioni linguistiche aiutano molto.",
+      "azioni": [
+        "Fai uno scambio all'estero",
+        "Prendi certificazioni di lingua",
+        "Traduci per gioco testi che ami"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Lauree in mediazione linguistica (L-12) e magistrali in traduzione. Tirocini in agenzie o case editrici.",
+      "azioni": [
+        "Scegli due lingue e un settore",
+        "Impara gli strumenti di traduzione",
+        "Fai tirocini"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso in proprio. La specializzazione in un settore fa la differenza.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Costruisci rapporti con agenzie",
+        "Aggiornati sugli strumenti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi conosce bene una lingua e un settore, per esempio legale o tecnico, può diventare traduttore con corsi specifici.",
+    "azioni": [
+      "Segui un master in traduzione",
+      "Parti dal tuo settore",
+      "Fai pratica con revisioni"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima esperienza all'estero",
+      "cosa": "Rafforza la lingua."
+    },
+    {
+      "quando": "Scelta della specializzazione",
+      "cosa": "Ti rende riconoscibile."
+    },
+    {
+      "quando": "Primi clienti fissi",
+      "cosa": "Il lavoro diventa stabile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per una traduzione giurata il traduttore presenta la traduzione con un verbale di giuramento, che rende ufficiale il documento in Italia.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università.",
+  "prospettive": "L'AI traduce molto e cambia il mercato: crescono revisione, testi delicati, editoria e localizzazione di qualità. Chi si specializza resta richiesto.",
+  "carriereVicine": [
+    "interprete",
+    "linguista-computazionale",
+    "editor",
+    "copywriter",
+    "funzionario-ue",
+    "mediatore-culturale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Traduzione e asseverazione di documenti (traduzione giurata)",
+      "ente": "Prefettura, Ministero dell'Interno",
+      "url": "https://prefettura.interno.gov.it/sites/default/files/42/2024-01/guida_traduzione_e_asseverazione_documenti.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da freelance il guadagno dipende da settore, lingue e clienti.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con le lingue",
+      "Spesso da casa",
+      "Impari sempre cose nuove"
+    ],
+    "contro": [
+      "Mercato cambiato dall'AI",
+      "Lavoro solitario",
+      "Scadenze strette"
+    ]
+  },
+  "stradeMigliori": [
+    "Specializzati in un settore",
+    "Impara a revisionare testi tradotti dall'AI",
+    "Cura l'italiano quanto le lingue"
+  ],
+  "ai": "L'AI traduce in pochi secondi, con errori. Serve chi sa controllare, adattare il tono e prendersi la responsabilità del testo."
+}

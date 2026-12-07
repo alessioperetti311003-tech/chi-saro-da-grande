@@ -1,0 +1,178 @@
+{
+  "slug": "educatore-cinofilo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo né un titolo obbligatorio. Si impara con corsi di enti ed associazioni del settore, tirocinio con educatori esperti e tanta pratica con i cani.",
+  "cosaFa": "L'educatore cinofilo aiuta proprietari e cani a vivere bene insieme. Insegna al cane le regole di base, al guinzaglio e senza, lavora sulla socializzazione, spiega ai proprietari come comunicare con il cane. Per i problemi di comportamento collabora con veterinari esperti.",
+  "giornataTipo": "Lezioni individuali o di gruppo, spesso all'aperto e nel tardo pomeriggio o nel fine settimana. Tra una lezione e l'altra si preparano gli esercizi e si risponde ai proprietari.",
+  "doveLavora": [
+    "Centri cinofili",
+    "Canili e rifugi",
+    "Asili per cani",
+    "Negozi e servizi per animali",
+    "In proprio, a domicilio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Comportamento del cane",
+      "Metodi di educazione gentili",
+      "Socializzazione",
+      "Lavoro con i gruppi",
+      "Primo soccorso per animali"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Calma",
+      "Capacità di spiegare",
+      "Osservazione",
+      "Costanza"
+    ]
+  },
+  "valori": [
+    "Amore per gli animali",
+    "Stare all'aperto",
+    "Autonomia",
+    "Aiutare le famiglie"
+  ],
+  "strade": [
+    {
+      "nome": "Educazione di base",
+      "testo": "Cuccioli e cani di famiglia."
+    },
+    {
+      "nome": "Rifugi",
+      "testo": "Preparare i cani all'adozione."
+    },
+    {
+      "nome": "Sport cinofili",
+      "testo": "Agility e altre discipline."
+    },
+    {
+      "nome": "Interventi assistiti",
+      "testo": "Con équipe e formazione specifica."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Passa tempo con i cani, in famiglia o in un rifugio.",
+      "azioni": [
+        "Fai volontariato in un canile",
+        "Osserva come comunicano i cani",
+        "Leggi libri seri sul comportamento"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un istituto agrario o un percorso sugli animali sono vicini, ma non obbligatori.",
+      "azioni": [
+        "Segui un corso base con il tuo cane",
+        "Aiuta in un centro cinofilo",
+        "Impara il primo soccorso per animali"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi di formazione per educatori cinofili con tirocinio, presso enti e associazioni del settore. Confronta programmi e docenti.",
+      "azioni": [
+        "Scegli corsi con tirocinio vero",
+        "Fai pratica con molti cani",
+        "Studia etologia"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso in proprio o in un centro. Ci si può specializzare in sport o in interventi assistiti.",
+      "azioni": [
+        "Costruisci una rete con veterinari",
+        "Aggiornati sui metodi",
+        "Valuta un'associazione professionale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano educatori cinofili da adulti, partendo da una passione.",
+    "azioni": [
+      "Fai volontariato in un rifugio",
+      "Segui un corso serio",
+      "Inizia con piccoli gruppi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cane seguito",
+      "cosa": "Ti fa capire il mestiere."
+    },
+    {
+      "quando": "Scelta del corso",
+      "cosa": "Confronta enti e programmi."
+    },
+    {
+      "quando": "Primi clienti",
+      "cosa": "Arrivano dal passaparola."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "I Comuni e le aziende sanitarie organizzano percorsi formativi per i proprietari di cani (il «patentino») e possono avvalersi anche di educatori cinofili di comprovata esperienza.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da alcuni mesi a un anno di corso, più tirocinio.",
+  "prospettive": "Sempre più famiglie hanno un cane e cercano aiuto. Il lavoro è soprattutto autonomo: contano reputazione e passaparola.",
+  "carriereVicine": [
+    "toelettatore",
+    "veterinario",
+    "allevatore",
+    "naturalista",
+    "personal-trainer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Decreto 26 novembre 2009, Percorsi formativi per i proprietari dei cani",
+      "ente": "Ministero della Salute (testo pubblicato dall'Istituto Zooprofilattico di Teramo)",
+      "url": "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_nazionale_animali_affezione/Dec._Min.lav_nov09_19_FORMAZIONE_PROPRIETARI.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Di solito si lavora in proprio, a lezione o a pacchetto: il guadagno dipende dai clienti."
+    },
+    "costi": {
+      "testo": "I corsi di formazione sono a pagamento e vanno confrontati con attenzione."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con gli animali",
+      "Molto tempo all'aperto",
+      "Aiuti famiglie e cani a stare bene"
+    ],
+    "contro": [
+      "Lavoro spesso serale e nel weekend",
+      "Entrate variabili",
+      "Formazione da scegliere con cura"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta pratica con cani diversi",
+    "Scegli metodi gentili e aggiornati",
+    "Collabora con i veterinari"
+  ],
+  "ai": "App e video aiutano i proprietari a ripetere gli esercizi. Leggere il cane e guidare la persona resta lavoro umano."
+}

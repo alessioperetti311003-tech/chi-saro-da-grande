@@ -1,0 +1,197 @@
+{
+  "slug": "funzionario-ue",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si entra nelle istituzioni dell'Unione europea con i concorsi dell'EPSO. Per il ruolo di amministratore (AD5) serve una laurea, in qualsiasi materia, e la conoscenza di due lingue ufficiali dell'Unione.",
+  "cosaFa": "Il funzionario dell'Unione europea lavora nelle istituzioni come Commissione, Parlamento e Consiglio, o nelle agenzie. Prepara proposte di legge, gestisce programmi e finanziamenti, analizza politiche, segue negoziati, comunica con i Paesi membri e con i cittadini.",
+  "giornataTipo": "Riunioni con colleghi di molti Paesi, lettura e scrittura di documenti, analisi di dati, incontri con esperti e rappresentanti nazionali. Si lavora in più lingue.",
+  "doveLavora": [
+    "Commissione europea",
+    "Parlamento europeo",
+    "Consiglio dell'Unione europea",
+    "Agenzie europee",
+    "Rappresentanze e uffici nei Paesi membri"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto e istituzioni dell'Unione",
+      "Analisi delle politiche",
+      "Gestione di progetti",
+      "Scrittura di documenti",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Capacità di negoziare",
+      "Lavoro in squadra multiculturale",
+      "Precisione",
+      "Visione d'insieme",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Bene comune",
+    "Lavoro internazionale",
+    "Stabilità",
+    "Impatto"
+  ],
+  "strade": [
+    {
+      "nome": "Politiche",
+      "testo": "Agricoltura, ambiente, digitale, salute."
+    },
+    {
+      "nome": "Programmi e fondi",
+      "testo": "Gestire i finanziamenti europei."
+    },
+    {
+      "nome": "Relazioni esterne",
+      "testo": "Rapporti con altri Paesi."
+    },
+    {
+      "nome": "Diritto",
+      "testo": "Giuristi e giuristi linguisti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Le lingue sono il tuo strumento principale.",
+      "azioni": [
+        "Studia bene l'inglese",
+        "Inizia una seconda lingua",
+        "Segui le notizie europee"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo con le lingue va bene; scambi e viaggi studio aiutano molto.",
+      "azioni": [
+        "Fai uno scambio all'estero",
+        "Partecipa a simulazioni del Parlamento europeo",
+        "Certifica le lingue"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Qualsiasi laurea va bene per i concorsi da amministratore; scienze politiche, giurisprudenza ed economia sono vicine. Erasmus e tirocini nelle istituzioni sono utili.",
+      "azioni": [
+        "Fai l'Erasmus",
+        "Candidati ai tirocini delle istituzioni",
+        "Allenati ai test EPSO"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Chi supera il concorso entra in un elenco da cui le istituzioni assumono. Si cresce per gradi.",
+      "azioni": [
+        "Preparati con costanza",
+        "Valuta incarichi a tempo determinato",
+        "Continua con le lingue"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può partecipare ai concorsi anche dopo anni di lavoro; per i gradi più alti serve esperienza.",
+    "azioni": [
+      "Controlla i concorsi per esperti",
+      "Allenati ai test",
+      "Cura le lingue"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima esperienza all'estero",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Tirocinio nelle istituzioni",
+      "cosa": "Ti mostra il lavoro da dentro."
+    },
+    {
+      "quando": "Concorso EPSO",
+      "cosa": "Il passaggio decisivo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il concorso EPSO per amministratori laureati (AD5) è aperto a chi possiede una laurea in qualsiasi ambito di studio.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nella domanda scegli due lingue e le prove si svolgono in quelle lingue; la selezione AD5 ha due parti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, poi il concorso.",
+  "prospettive": "I posti sono molti ma i candidati moltissimi: serve una preparazione lunga e costante. Chi entra ha una carriera stabile e internazionale.",
+  "carriereVicine": [
+    "diplomatico",
+    "funzionario-pubblico",
+    "interprete",
+    "traduttore",
+    "avvocato",
+    "consulente-aziendale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Concorso per amministratori laureati (AD5)",
+      "ente": "EPSO, Ufficio europeo di selezione del personale",
+      "url": "https://eu-careers.europa.eu/it/apply-graduate-administrators-competition-ad5?etrans=hr"
+    },
+    {
+      "titolo": "Domande frequenti: laureati amministratori AD5",
+      "ente": "EPSO, Ufficio europeo di selezione del personale",
+      "url": "https://eu-careers.europa.eu/it/help/faq/laureati-amministratori-ad5"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "EU Careers",
+      "descrizione": "Il portale ufficiale dell'EPSO con i concorsi, i tirocini e i consigli per prepararsi.",
+      "url": "https://eu-careers.europa.eu/it/apply-graduate-administrators-competition-ad5?etrans=hr"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Gli stipendi delle istituzioni europee sono fissati dallo statuto dei funzionari e crescono con il grado: per i dettagli guarda il bando di ogni concorso."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro internazionale",
+      "Carriera stabile",
+      "Impatto su molti Paesi"
+    ],
+    "contro": [
+      "Concorsi molto selettivi",
+      "Spesso devi trasferirti all'estero",
+      "Procedure lunghe"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura due lingue fin da giovane",
+    "Fai Erasmus e tirocini europei",
+    "Allenati ai test con costanza"
+  ],
+  "ai": "L'AI traduce e riassume documenti in fretta. Negoziare, scrivere regole e mediare tra Paesi restano lavori umani."
+}

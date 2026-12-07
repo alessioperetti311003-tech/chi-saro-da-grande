@@ -1,0 +1,186 @@
+{
+  "slug": "agente-assicurativo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Per lavorare come agente devi iscriverti al Registro unico degli intermediari, sezione A, dopo la prova di idoneità dell'IVASS. Molti iniziano come collaboratori di un'agenzia.",
+  "cosaFa": "L'agente assicurativo propone e vende polizze per conto di una o più compagnie: auto, casa, salute, vita, aziende. Ascolta i bisogni del cliente, spiega le coperture, prepara i contratti, segue i sinistri e mantiene il rapporto nel tempo. Spesso guida un'agenzia con collaboratori.",
+  "giornataTipo": "Appuntamenti con clienti in agenzia o da loro, telefonate, preventivi, rinnovi, pratiche per i sinistri. C'è anche una parte di gestione: obiettivi, collaboratori, conti dell'agenzia.",
+  "doveLavora": [
+    "Agenzie assicurative",
+    "Compagnie di assicurazione",
+    "Broker",
+    "Banche e reti di consulenti",
+    "In proprio, con un mandato"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Prodotti assicurativi",
+      "Diritto delle assicurazioni",
+      "Tecniche di vendita",
+      "Gestione dei sinistri",
+      "Normativa sulla distribuzione"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Fiducia",
+      "Precisione",
+      "Spirito imprenditoriale",
+      "Costanza"
+    ]
+  },
+  "valori": [
+    "Autonomia",
+    "Proteggere le persone",
+    "Risultati",
+    "Rapporto con i clienti"
+  ],
+  "strade": [
+    {
+      "nome": "Agente",
+      "testo": "Agenzia propria con mandato delle compagnie."
+    },
+    {
+      "nome": "Broker",
+      "testo": "Lavora per il cliente, sezione B del registro."
+    },
+    {
+      "nome": "Collaboratore",
+      "testo": "Inizi in un'agenzia, poi cresci."
+    },
+    {
+      "nome": "Compagnia",
+      "testo": "Ruoli commerciali e tecnici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Un istituto tecnico economico o un liceo ti preparano bene.",
+      "azioni": [
+        "Cura matematica e italiano",
+        "Allenati a parlare in pubblico",
+        "Informati su cosa protegge un'assicurazione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia e diritto aiutano. Prova lavori a contatto con il pubblico.",
+      "azioni": [
+        "Studia economia e diritto",
+        "Fai uno stage in un'agenzia",
+        "Impara a spiegare cose complesse in modo semplice"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Diploma o laurea in economia e giurisprudenza, poi la formazione per collaborare in agenzia e la prova di idoneità IVASS.",
+      "azioni": [
+        "Inizia come collaboratore",
+        "Prepara la prova con la banca dati IVASS",
+        "Studia i prodotti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da collaboratore ad agente con mandato, fino a guidare un'agenzia con più persone.",
+      "azioni": [
+        "Costruisci il tuo portafoglio clienti",
+        "Aggiornati ogni anno, come richiesto",
+        "Impara a gestire un'agenzia"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano da vendite, banche o altri lavori commerciali. Si parte come collaboratori.",
+    "azioni": [
+      "Cerca un'agenzia che ti formi",
+      "Prepara la prova IVASS",
+      "Valorizza i tuoi contatti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo lavoro in agenzia",
+      "cosa": "Ti fa capire il mestiere."
+    },
+    {
+      "quando": "Prova di idoneità IVASS",
+      "cosa": "Ti apre la sezione A."
+    },
+    {
+      "quando": "Primo mandato",
+      "cosa": "Diventi agente."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per iscriverti nelle sezioni A (agenti) o B (broker) del Registro degli intermediari devi superare la prova di idoneità dell'IVASS, un esame scritto con domande a risposta multipla.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2026 la prova si svolge in due sessioni l'anno; l'IVASS pubblica la banca dati delle domande da cui si estraggono quelle d'esame.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Dal diploma o dalla laurea, più qualche anno da collaboratore.",
+  "prospettive": "Le assicurazioni servono a famiglie e imprese, e molti agenti stanno andando in pensione. Il lavoro si sposta anche online: conta la consulenza.",
+  "carriereVicine": [
+    "consulente-finanziario",
+    "bancario",
+    "commerciale",
+    "attuario",
+    "risk-manager",
+    "agente-immobiliare"
+  ],
+  "fonti": [
+    {
+      "titolo": "Prova di idoneità intermediari",
+      "ente": "IVASS, Istituto per la Vigilanza sulle Assicurazioni",
+      "url": "https://www.ivass.it/operatori/intermediari/prova-idoneita/index.html"
+    },
+    {
+      "titolo": "Prova d'idoneità per l'iscrizione nel Registro degli intermediari assicurativi: due sessioni dal 2026",
+      "ente": "IVASS, Istituto per la Vigilanza sulle Assicurazioni",
+      "url": "https://www.ivass.it/media/avviso/prova-rui-2026/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "IVASS, prova di idoneità",
+      "descrizione": "Bando, banca dati delle domande e risultati della prova per diventare agente o broker.",
+      "url": "https://www.ivass.it/operatori/intermediari/prova-idoneita/index.html"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Gli agenti guadagnano soprattutto con le provvigioni: il reddito dipende dal portafoglio clienti e cresce negli anni."
+    },
+    "costi": {
+      "testo": "La prova IVASS ha un contributo di partecipazione; aprire un'agenzia richiede investimenti."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro autonomo",
+      "Il guadagno cresce con i clienti",
+      "Aiuti persone e imprese a proteggersi"
+    ],
+    "contro": [
+      "Primi anni con entrate incerte",
+      "Obiettivi di vendita",
+      "Molte regole da seguire"
+    ]
+  },
+  "stradeMigliori": [
+    "Inizia in un'agenzia seria",
+    "Prepara bene la prova IVASS",
+    "Punta sulla consulenza, non solo sulla vendita"
+  ],
+  "ai": "L'AI prepara preventivi e confronti in pochi secondi. La fiducia del cliente e la consulenza nei momenti difficili restano umane."
+}

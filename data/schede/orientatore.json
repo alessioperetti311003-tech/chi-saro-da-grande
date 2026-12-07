@@ -1,0 +1,201 @@
+{
+  "slug": "orientatore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva da psicologia, scienze dell'educazione, scienze della formazione o sociologia, con corsi e master sull'orientamento.",
+  "cosaFa": "L'orientatore aiuta ragazzi e adulti a scegliere: la scuola, l'università, un corso, un lavoro, un cambiamento. Fa colloqui, propone attività per conoscere interessi e punti di forza, dà informazioni affidabili su percorsi e professioni, accompagna nei passi concreti.",
+  "giornataTipo": "Colloqui individuali, incontri in classe, laboratori di gruppo, ricerca di informazioni su scuole, corsi e lavoro, aggiornamento di materiali e contatti con scuole e aziende.",
+  "doveLavora": [
+    "Scuole e università",
+    "Centri per l'impiego",
+    "Servizi per il lavoro e agenzie",
+    "Enti di formazione",
+    "Informagiovani",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Colloquio di orientamento",
+      "Bilancio di competenze",
+      "Conoscenza di scuole e professioni",
+      "Progettazione di laboratori",
+      "Uso di strumenti di autovalutazione"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Empatia",
+      "Capacità di spiegare",
+      "Imparzialità",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Far crescere le persone",
+    "Informazione corretta",
+    "Impatto"
+  ],
+  "strade": [
+    {
+      "nome": "Scuola",
+      "testo": "Scelta delle superiori e dell'università."
+    },
+    {
+      "nome": "Università",
+      "testo": "Orientamento in entrata e in uscita."
+    },
+    {
+      "nome": "Lavoro",
+      "testo": "Centri per l'impiego e servizi."
+    },
+    {
+      "nome": "Adulti",
+      "testo": "Cambi di carriera."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Osserva come scegli tu e chi ti aiuta.",
+      "azioni": [
+        "Partecipa alle attività di orientamento",
+        "Chiedi a più persone del loro lavoro",
+        "Leggi di professioni diverse"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fai da tutor ai compagni più giovani agli open day.",
+      "azioni": [
+        "Aiuta agli open day",
+        "Fai volontariato con ragazzi",
+        "Allenati ad ascoltare"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Lauree in psicologia, scienze dell'educazione o della formazione, poi master sull'orientamento.",
+      "azioni": [
+        "Fai tirocini in servizi di orientamento",
+        "Studia il mercato del lavoro",
+        "Impara il colloquio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in servizi pubblici, scuole, università o in proprio.",
+      "azioni": [
+        "Aggiornati su corsi e professioni",
+        "Usa solo fonti affidabili",
+        "Specializzati in un'età"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Insegnanti, selezionatori e formatori possono diventare orientatori con un master.",
+    "azioni": [
+      "Valuta un master",
+      "Valorizza l'esperienza",
+      "Fai tirocinio in un servizio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima scelta importante tua",
+      "cosa": "Ti fa capire quanto conta l'aiuto."
+    },
+    {
+      "quando": "Tirocinio in un servizio",
+      "cosa": "Ti mostra il lavoro."
+    },
+    {
+      "quando": "Primo percorso seguito",
+      "cosa": "Vedi l'effetto sulle persone."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2023/2024 le scuole medie e superiori dedicano almeno 30 ore l'anno all'orientamento, come previsto dalle Linee guida del Ministero dell'Istruzione del 2022.",
+      "fonte": 2
+    },
+    {
+      "testo": "Le Linee guida prevedono in ogni scuola un docente orientatore, che raccoglie e mette a disposizione le informazioni utili alle scelte.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più un master.",
+  "prospettive": "Scuole, università e servizi per il lavoro chiedono sempre più orientamento. I contratti sono spesso a progetto.",
+  "carriereVicine": [
+    "psicologo",
+    "pedagogista",
+    "recruiter",
+    "formatore-aziendale",
+    "consulente-lavoro",
+    "tutor-apprendimento"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Online le Linee guida per l'orientamento",
+      "ente": "Centro nazionale di documentazione per l'infanzia e l'adolescenza",
+      "url": "https://www.minori.gov.it/it/print/8334"
+    },
+    {
+      "titolo": "Il tutor scolastico e l'orientatore: prime indicazioni (nota del Ministero dell'Istruzione e del Merito)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://belluno.istruzioneveneto.gov.it/wp-content/uploads/2023/04/m_pi.AOODPPR.REGISTRO-UFFICIALEU.0000958.05-04-2023.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In proprio o a progetto il guadagno dipende dagli incarichi.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone in momenti importanti",
+      "Lavoro vario",
+      "Tema sempre più richiesto"
+    ],
+    "contro": [
+      "Contratti spesso a progetto",
+      "Informazioni da tenere sempre aggiornate",
+      "Le scelte restano delle persone"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene il colloquio",
+    "Usa fonti ufficiali",
+    "Specializzati in un'età"
+  ],
+  "ai": "L'AI dà informazioni su corsi e lavori, non sempre giuste. Serve chi aiuta a scegliere e a verificare."
+}

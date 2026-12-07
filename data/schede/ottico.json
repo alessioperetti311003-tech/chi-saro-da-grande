@@ -1,0 +1,178 @@
+{
+  "slug": "ottico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Per fare l'ottico serve l'abilitazione all'arte ausiliaria sanitaria di ottico: si ottiene con un esame dopo il diploma professionale a indirizzo ottico o un corso riconosciuto dalla Regione.",
+  "cosaFa": "L'ottico prepara e vende occhiali e lenti a contatto: legge la prescrizione, misura la distanza tra le pupille, aiuta a scegliere montatura e lenti, monta le lenti in laboratorio, adatta l'occhiale al viso e consiglia come usarlo.",
+  "giornataTipo": "Si sta in negozio con i clienti, si prendono le misure, si lavora in laboratorio al montaggio, si gestiscono ordini e riparazioni. Il sabato è spesso il giorno più pieno.",
+  "doveLavora": [
+    "Negozi di ottica",
+    "Catene di ottica",
+    "Laboratori di lenti",
+    "Aziende di occhiali e lenti",
+    "In proprio, con un negozio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ottica e lenti",
+      "Misure e centratura",
+      "Montaggio in laboratorio",
+      "Lenti a contatto",
+      "Consulenza al cliente"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Gentilezza",
+      "Pazienza",
+      "Senso estetico",
+      "Spirito commerciale"
+    ]
+  },
+  "valori": [
+    "Aiutare a vedere meglio",
+    "Lavoro manuale preciso",
+    "Contatto umano",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Negozio",
+      "testo": "Vendita e consulenza."
+    },
+    {
+      "nome": "Laboratorio",
+      "testo": "Montaggio e lavorazione lenti."
+    },
+    {
+      "nome": "Lenti a contatto",
+      "testo": "Applicazione e controlli."
+    },
+    {
+      "nome": "Titolare",
+      "testo": "Negozio proprio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "La strada diretta è l'istituto professionale con indirizzo Ottico (arti ausiliarie delle professioni sanitarie).",
+      "azioni": [
+        "Visita un open day dell'indirizzo ottico",
+        "Cura scienze e matematica",
+        "Chiedi a un ottico com'è il lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Tanto laboratorio di ottica e stage nei negozi.",
+      "azioni": [
+        "Fai stage in un negozio",
+        "Impara il montaggio delle lenti",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Abilitazione",
+      "testo": "Dopo la maturità si fa l'esame di abilitazione nell'istituto, con prova scritta, pratica e colloquio. All'università c'è anche la laurea in Ottica e optometria.",
+      "azioni": [
+        "Prepara l'esame di abilitazione",
+        "Valuta la laurea in Ottica e optometria",
+        "Fai esperienza in negozio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in negozio, in catene o in laboratorio. Con l'abilitazione puoi aprire un negozio tuo.",
+      "azioni": [
+        "Specializzati nelle lenti a contatto",
+        "Aggiornati sulle nuove lenti",
+        "Impara la gestione del negozio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare all'abilitazione anche da adulti, con corsi riconosciuti dalla Regione.",
+    "azioni": [
+      "Informati sui corsi regionali",
+      "Fai esperienza in negozio",
+      "Prepara l'esame"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "L'indirizzo ottico è la via diretta."
+    },
+    {
+      "quando": "Esame di abilitazione",
+      "cosa": "Ti permette di esercitare."
+    },
+    {
+      "quando": "Apertura di un negozio",
+      "cosa": "Se vuoi metterti in proprio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di abilitazione da ottico si accede con il diploma a indirizzo ottico oppure con un corso riconosciuto dalla Regione; superarlo permette anche di aprire un negozio da titolare.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'esame di abilitazione si svolge negli istituti professionali con l'indirizzo Ottico e comprende una prova scritta, una pratica e un colloquio.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di istituto professionale più l'esame, o tre di laurea.",
+  "prospettive": "Con l'aumento di persone anziane e dell'uso degli schermi, la richiesta di occhiali e lenti resta alta. Molti ottici vanno in pensione.",
+  "carriereVicine": [
+    "tecnico-ortopedico",
+    "commesso",
+    "orafo",
+    "tecnico-laboratorio-biomedico",
+    "fisico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Ottico",
+      "ente": "Regione del Veneto, rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/ottico"
+    },
+    {
+      "titolo": "Esami di abilitazione all'esercizio delle arti ausiliarie sanitarie di ottico e odontotecnico, 2024",
+      "ente": "Ministero dell'Istruzione e del Merito (nota pubblicata dall'USR Lazio)",
+      "url": "https://usrlazio.it/wp-content/uploads/2024/10/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0040442.04-10-2024.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del commercio o dell'artigianato; da titolare dipende dall'andamento del negozio."
+    },
+    "costi": {
+      "testo": "L'istituto professionale statale costa poco; aprire un negozio richiede investimenti."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a vedere meglio",
+      "Lavoro manuale e con il pubblico",
+      "Puoi aprire un negozio tuo"
+    ],
+    "contro": [
+      "Lavoro il sabato",
+      "Concorrenza delle catene",
+      "Obiettivi di vendita"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli l'indirizzo ottico",
+    "Fai tanta pratica di laboratorio",
+    "Specializzati nelle lenti a contatto"
+  ],
+  "ai": "Strumenti digitali misurano e consigliano montature. La precisione delle misure e la cura del cliente restano dell'ottico."
+}

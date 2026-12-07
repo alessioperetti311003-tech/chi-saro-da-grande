@@ -1,0 +1,192 @@
+{
+  "slug": "manager-sportivo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Di solito si arriva con una laurea in scienze motorie, economia o comunicazione e una magistrale dedicata, la LM-47, oltre a esperienza nelle società.",
+  "cosaFa": "Il manager sportivo organizza e fa crescere società, eventi e impianti sportivi. Gestisce budget e sponsor, cura il rapporto con atleti, tifosi e istituzioni, pianifica la stagione, segue comunicazione e marketing, controlla che tutto rispetti regole e scadenze.",
+  "giornataTipo": "Riunioni con allenatori, dirigenti e sponsor, contratti e budget, organizzazione di eventi e trasferte, rapporti con federazioni e Comuni. Nei giorni di gara si è sul campo.",
+  "doveLavora": [
+    "Società e club sportivi",
+    "Federazioni",
+    "Impianti e palestre",
+    "Agenzie di eventi e marketing sportivo",
+    "Enti di promozione sportiva",
+    "Aziende di articoli sportivi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione di società sportive",
+      "Marketing e sponsorizzazioni",
+      "Organizzazione di eventi",
+      "Bilancio e budget",
+      "Norme dello sport"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Organizzazione",
+      "Capacità di negoziare",
+      "Comunicazione",
+      "Resistenza alla pressione"
+    ]
+  },
+  "valori": [
+    "Passione per lo sport",
+    "Guidare un gruppo",
+    "Risultati",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Club",
+      "testo": "Direzione sportiva, organizzativa o commerciale."
+    },
+    {
+      "nome": "Eventi",
+      "testo": "Gare, tornei, grandi manifestazioni."
+    },
+    {
+      "nome": "Impianti",
+      "testo": "Palestre, piscine, centri sportivi."
+    },
+    {
+      "nome": "Marketing",
+      "testo": "Sponsor, comunicazione, tifosi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Pratica sport e prova a dare una mano nella tua società.",
+      "azioni": [
+        "Aiuta a organizzare un torneo",
+        "Fai sport con costanza",
+        "Cura italiano e matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo scientifico sportivo o un tecnico economico sono vicini.",
+      "azioni": [
+        "Fai volontariato a eventi sportivi",
+        "Impara un foglio di calcolo",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Scienze motorie, economia o comunicazione, poi una magistrale in management dello sport (LM-47). Tirocini in club e federazioni.",
+      "azioni": [
+        "Fai tirocini in club",
+        "Impara marketing e bilancio",
+        "Costruisci contatti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso da ruoli organizzativi o commerciali, poi si cresce verso la direzione.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Impara le norme dello sport",
+        "Lavora anche in eventi grandi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora già nello sport, come atleta o allenatore, può passare alla gestione con un master o una magistrale.",
+    "azioni": [
+      "Valuta un master",
+      "Parti da ruoli organizzativi",
+      "Usa i contatti che hai"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo evento organizzato",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Magistrale o master",
+      "cosa": "Ti specializza."
+    },
+    {
+      "quando": "Primo ruolo in un club",
+      "cosa": "Il passo nel mondo vero."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'università esiste una laurea magistrale dedicata, classe LM-47 Organizzazione e gestione dei servizi per lo sport e le attività motorie; in alcune sedi l'accesso è libero.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più esperienza.",
+  "prospettive": "Lo sport è un settore in crescita, ma molto competitivo per i ruoli nei club principali. Eventi, impianti e sport di base offrono più occasioni.",
+  "carriereVicine": [
+    "allenatore",
+    "match-analyst",
+    "event-planner",
+    "marketing-manager",
+    "preparatore-atletico",
+    "manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Laurea magistrale in Management delle attività motorie e sportive (classe LM-47)",
+      "ente": "Università di Bologna",
+      "url": "https://www.unibo.it/it/studiare/lauree-magistrali/corso/2026/6739"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nello sport professionistico i compensi variano molto.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori nello sport che ami",
+      "Ruoli vari e dinamici",
+      "Eventi emozionanti"
+    ],
+    "contro": [
+      "Orari che seguono le gare",
+      "Molta concorrenza",
+      "Spesso si parte con poco"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai volontariato a eventi",
+    "Studia marketing e bilancio",
+    "Costruisci una rete nel settore"
+  ],
+  "ai": "L'AI analizza dati di tifosi e prestazioni. Le relazioni con atleti, sponsor e istituzioni restano umane."
+}
