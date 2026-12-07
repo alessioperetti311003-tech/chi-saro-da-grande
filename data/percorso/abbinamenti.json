@@ -2018,39 +2018,6 @@
     "lontano"
    ]
   },
-  "tecnico-manifattura-additiva": {
-   "valori": [
-    "varieta",
-    "imparare"
-   ],
-   "materie": [
-    "informatica",
-    "laboratori",
-    "arte"
-   ],
-   "interessi": [
-    "tec",
-    "mec",
-    "art"
-   ],
-   "competenze": [
-    "digitale",
-    "tecnico",
-    "creare"
-   ],
-   "luoghi": [
-    "officina",
-    "laboratorio"
-   ],
-   "modo": {
-    "squadra": -1,
-    "mani": 0,
-    "movimento": 0,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": []
-  },
   "elettricista": {
    "valori": [
     "varieta",
@@ -2762,39 +2729,6 @@
     "fatica"
    ]
   },
-  "tecnico-mobilita-elettrica": {
-   "valori": [
-    "varieta",
-    "imparare"
-   ],
-   "materie": [
-    "laboratori",
-    "fisica",
-    "informatica"
-   ],
-   "interessi": [
-    "mec",
-    "tec",
-    "nat"
-   ],
-   "competenze": [
-    "tecnico",
-    "digitale"
-   ],
-   "luoghi": [
-    "officina"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": -1,
-    "movimento": 0,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "fatica"
-   ]
-  },
   "veterinario": {
    "valori": [
     "aiutare",
@@ -3091,74 +3025,6 @@
     "responsabilita": 0
    },
    "evitare": [
-    "fatica",
-    "vendere"
-   ]
-  },
-  "tecnico-agricoltura-precisione": {
-   "valori": [
-    "imparare",
-    "varieta"
-   ],
-   "materie": [
-    "informatica",
-    "scienze",
-    "laboratori"
-   ],
-   "interessi": [
-    "nat",
-    "tec"
-   ],
-   "competenze": [
-    "tecnico",
-    "digitale"
-   ],
-   "luoghi": [
-    "aperto",
-    "ufficio"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 0,
-    "movimento": 1,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "fatica"
-   ]
-  },
-  "apicoltore": {
-   "valori": [
-    "varieta",
-    "autonomia",
-    "imparare"
-   ],
-   "materie": [
-    "scienze",
-    "laboratori"
-   ],
-   "interessi": [
-    "nat",
-    "imp"
-   ],
-   "competenze": [
-    "tecnico",
-    "negoziare",
-    "organizzare"
-   ],
-   "luoghi": [
-    "aperto"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 0,
-    "movimento": 1,
-    "regole": 1,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "incerto",
     "fatica",
     "vendere"
    ]
@@ -4356,39 +4222,6 @@
     "vendere"
    ]
   },
-  "venture-capital-analyst": {
-   "valori": [
-    "guadagno",
-    "imparare"
-   ],
-   "materie": [
-    "diritto-economia",
-    "matematica"
-   ],
-   "interessi": [
-    "fin",
-    "imp",
-    "sci"
-   ],
-   "competenze": [
-    "numeri",
-    "negoziare",
-    "organizzare"
-   ],
-   "luoghi": [
-    "ufficio"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 1,
-    "movimento": -1,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "scrivania"
-   ]
-  },
   "social-media-manager": {
    "valori": [
     "creativita",
@@ -4496,41 +4329,6 @@
    "evitare": [
     "scrivania",
     "vendere"
-   ]
-  },
-  "seo-specialist": {
-   "valori": [
-    "imparare",
-    "stabilita"
-   ],
-   "materie": [
-    "informatica",
-    "italiano",
-    "matematica"
-   ],
-   "interessi": [
-    "tec",
-    "scr",
-    "sci"
-   ],
-   "competenze": [
-    "digitale",
-    "scrivere",
-    "numeri"
-   ],
-   "luoghi": [
-    "ufficio",
-    "casa"
-   ],
-   "modo": {
-    "squadra": -1,
-    "mani": 1,
-    "movimento": -1,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "scrivania"
    ]
   },
   "copywriter": {
@@ -4705,41 +4503,6 @@
    },
    "evitare": [
     "scrivania"
-   ]
-  },
-  "growth-marketer": {
-   "valori": [
-    "imparare",
-    "guadagno"
-   ],
-   "materie": [
-    "informatica",
-    "matematica"
-   ],
-   "interessi": [
-    "ven",
-    "sci",
-    "tec"
-   ],
-   "competenze": [
-    "negoziare",
-    "numeri",
-    "digitale"
-   ],
-   "luoghi": [
-    "ufficio",
-    "casa"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 1,
-    "movimento": -1,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "scrivania",
-    "vendere"
    ]
   },
   "podcaster": {
@@ -5798,37 +5561,6 @@
     "incerto",
     "vendere"
    ]
-  },
-  "topografo-droni": {
-   "valori": [
-    "imparare",
-    "varieta"
-   ],
-   "materie": [
-    "matematica",
-    "informatica",
-    "storia-geografia"
-   ],
-   "interessi": [
-    "tec",
-    "nat",
-    "cos"
-   ],
-   "competenze": [
-    "digitale",
-    "tecnico"
-   ],
-   "luoghi": [
-    "aperto"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 0,
-    "movimento": 1,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": []
   },
   "capo-cantiere": {
    "valori": [
@@ -6946,40 +6678,6 @@
     "lontano"
    ]
   },
-  "analista-osint": {
-   "valori": [
-    "imparare",
-    "stabilita"
-   ],
-   "materie": [
-    "informatica",
-    "lingue",
-    "storia-geografia"
-   ],
-   "interessi": [
-    "tec",
-    "reg",
-    "pen"
-   ],
-   "competenze": [
-    "digitale",
-    "scrivere"
-   ],
-   "luoghi": [
-    "ufficio",
-    "casa"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 1,
-    "movimento": -1,
-    "regole": -1,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "scrivania"
-   ]
-  },
   "pilota": {
    "valori": [
     "varieta",
@@ -7700,41 +7398,6 @@
    },
    "evitare": []
   },
-  "consulente-filosofico": {
-   "valori": [
-    "aiutare",
-    "autonomia",
-    "creativita"
-   ],
-   "materie": [
-    "scienze-umane",
-    "italiano"
-   ],
-   "interessi": [
-    "pen",
-    "asc"
-   ],
-   "competenze": [
-    "scrivere",
-    "ascoltare"
-   ],
-   "luoghi": [
-    "ufficio"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 1,
-    "movimento": -1,
-    "regole": 0,
-    "responsabilita": 0
-   },
-   "evitare": [
-    "scrivania",
-    "pubblico",
-    "incerto",
-    "vendere"
-   ]
-  },
   "educatore-museale": {
    "valori": [
     "aiutare",
@@ -8139,40 +7802,6 @@
     "turni",
     "fatica",
     "lontano"
-   ]
-  },
-  "giocatore-esport": {
-   "valori": [
-    "varieta",
-    "imparare",
-    "autonomia"
-   ],
-   "materie": [
-    "informatica",
-    "sport"
-   ],
-   "interessi": [
-    "tec",
-    "spo"
-   ],
-   "competenze": [
-    "digitale"
-   ],
-   "luoghi": [
-    "casa"
-   ],
-   "modo": {
-    "squadra": 0,
-    "mani": 0,
-    "movimento": -1,
-    "regole": 0,
-    "responsabilita": -1
-   },
-   "evitare": [
-    "scrivania",
-    "turni",
-    "incerto",
-    "vendere"
    ]
   },
   "maestro-sci": {

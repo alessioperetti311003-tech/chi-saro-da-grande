@@ -997,20 +997,6 @@
   "scheda": false
  },
  {
-  "slug": "tecnico-manifattura-additiva",
-  "nome": "Tecnico di manifattura additiva",
-  "altriNomi": [
-   "esperto di stampa 3D"
-  ],
-  "settore": "ingegneria-industria",
-  "codice": "RIA",
-  "formazione": "its",
-  "tipo": "emergente",
-  "etichette": [],
-  "inBreve": "Progetta e produce pezzi con la stampa 3D, dai prototipi ai componenti finiti.",
-  "scheda": false
- },
- {
   "slug": "elettricista",
   "nome": "Elettricista",
   "altriNomi": [
@@ -1379,23 +1365,6 @@
   "scheda": false
  },
  {
-  "slug": "tecnico-mobilita-elettrica",
-  "nome": "Tecnico della mobilità elettrica",
-  "altriNomi": [
-   "installatore di colonnine di ricarica"
-  ],
-  "settore": "ambiente-energia",
-  "codice": "RIC",
-  "formazione": "its",
-  "tipo": "emergente",
-  "etichette": [
-   "green",
-   "senza-laurea"
-  ],
-  "inBreve": "Installa e mantiene colonnine di ricarica e sistemi per veicoli elettrici.",
-  "scheda": false
- },
- {
   "slug": "veterinario",
   "nome": "Veterinario",
   "altriNomi": [
@@ -1439,7 +1408,8 @@
   "slug": "imprenditore-agricolo",
   "nome": "Imprenditore agricolo",
   "altriNomi": [
-   "agricoltore"
+   "agricoltore",
+   "apicoltore"
   ],
   "settore": "agricoltura-animali-cibo",
   "codice": "REC",
@@ -1541,39 +1511,6 @@
    "in-proprio"
   ],
   "inBreve": "Progetta e cura giardini, parchi e aree verdi in ogni stagione.",
-  "scheda": false
- },
- {
-  "slug": "tecnico-agricoltura-precisione",
-  "nome": "Tecnico di agricoltura di precisione",
-  "altriNomi": [
-   "agritech"
-  ],
-  "settore": "agricoltura-animali-cibo",
-  "codice": "RIC",
-  "formazione": "its",
-  "tipo": "emergente",
-  "etichette": [
-   "green",
-   "digitale"
-  ],
-  "inBreve": "Usa droni, sensori e dati per coltivare meglio con meno acqua e meno prodotti chimici.",
-  "scheda": false
- },
- {
-  "slug": "apicoltore",
-  "nome": "Apicoltore",
-  "altriNomi": [],
-  "settore": "agricoltura-animali-cibo",
-  "codice": "RIE",
-  "formazione": "varia",
-  "tipo": "consolidata",
-  "etichette": [
-   "in-proprio",
-   "green",
-   "senza-laurea"
-  ],
-  "inBreve": "Alleva api, produce miele e aiuta la salute dell'ambiente.",
   "scheda": false
  },
  {
@@ -1824,7 +1761,9 @@
  {
   "slug": "analista-finanziario",
   "nome": "Analista finanziario",
-  "altriNomi": [],
+  "altriNomi": [
+   "venture capital analyst"
+  ],
   "settore": "economia-finanza",
   "codice": "ICE",
   "formazione": "laurea-magistrale",
@@ -2119,20 +2058,6 @@
   "scheda": false
  },
  {
-  "slug": "venture-capital-analyst",
-  "nome": "Analista di venture capital",
-  "altriNomi": [
-   "investment analyst"
-  ],
-  "settore": "impresa-management",
-  "codice": "EIC",
-  "formazione": "laurea-magistrale",
-  "tipo": "emergente",
-  "etichette": [],
-  "inBreve": "Valuta le startup in cerca di investimenti e aiuta a decidere su quali puntare.",
-  "scheda": false
- },
- {
   "slug": "social-media-manager",
   "nome": "Social media manager",
   "altriNomi": [
@@ -2177,7 +2102,9 @@
   "slug": "digital-marketing",
   "nome": "Digital marketing specialist",
   "altriNomi": [
-   "esperto di marketing digitale"
+   "esperto di marketing digitale",
+   "SEO specialist",
+   "growth marketer"
   ],
   "settore": "marketing-comunicazione",
   "codice": "ECA",
@@ -2188,21 +2115,6 @@
   ],
   "inBreve": "Pianifica campagne online e misura i risultati per far conoscere e vendere un prodotto.",
   "scheda": true
- },
- {
-  "slug": "seo-specialist",
-  "nome": "SEO specialist",
-  "altriNomi": [],
-  "settore": "marketing-comunicazione",
-  "codice": "ICE",
-  "formazione": "varia",
-  "tipo": "consolidata",
-  "etichette": [
-   "digitale",
-   "senza-laurea"
-  ],
-  "inBreve": "Fa in modo che un sito compaia tra i primi risultati quando le persone cercano online.",
-  "scheda": false
  },
  {
   "slug": "copywriter",
@@ -2282,23 +2194,6 @@
   ],
   "inBreve": "Fa crescere e anima una comunità online intorno a un marchio, un progetto o un'idea.",
   "scheda": true
- },
- {
-  "slug": "growth-marketer",
-  "nome": "Growth marketer",
-  "altriNomi": [
-   "growth hacker",
-   "performance marketer"
-  ],
-  "settore": "marketing-comunicazione",
-  "codice": "EIC",
-  "formazione": "varia",
-  "tipo": "emergente",
-  "etichette": [
-   "digitale"
-  ],
-  "inBreve": "Prova di continuo nuove idee e usa i dati per far crescere utenti e vendite.",
-  "scheda": false
  },
  {
   "slug": "podcaster",
@@ -2694,7 +2589,9 @@
  {
   "slug": "geometra",
   "nome": "Geometra",
-  "altriNomi": [],
+  "altriNomi": [
+   "topografo"
+  ],
   "settore": "architettura-territorio",
   "codice": "RCE",
   "formazione": "varia",
@@ -2780,22 +2677,6 @@
    "in-proprio"
   ],
   "inBreve": "Aiuta a vendere, comprare e affittare case e locali, seguendo la trattativa.",
-  "scheda": false
- },
- {
-  "slug": "topografo-droni",
-  "nome": "Topografo e rilevatore con droni",
-  "altriNomi": [
-   "rilevatore"
-  ],
-  "settore": "architettura-territorio",
-  "codice": "RIC",
-  "formazione": "its",
-  "tipo": "emergente",
-  "etichette": [
-   "digitale"
-  ],
-  "inBreve": "Misura il territorio con GPS, laser e droni per creare mappe e modelli 3D.",
   "scheda": false
  },
  {
@@ -3313,22 +3194,6 @@
   "scheda": false
  },
  {
-  "slug": "analista-osint",
-  "nome": "Analista OSINT",
-  "altriNomi": [
-   "analista di intelligence"
-  ],
-  "settore": "sicurezza-difesa",
-  "codice": "ICE",
-  "formazione": "laurea",
-  "tipo": "emergente",
-  "etichette": [
-   "digitale"
-  ],
-  "inBreve": "Raccoglie e analizza informazioni pubbliche online per aziende, media e istituzioni.",
-  "scheda": false
- },
- {
   "slug": "pilota",
   "nome": "Pilota di linea",
   "altriNomi": [
@@ -3484,7 +3349,8 @@
   "slug": "filosofo",
   "nome": "Filosofo",
   "altriNomi": [
-   "laureato in filosofia"
+   "laureato in filosofia",
+   "consulente filosofico"
   ],
   "settore": "cultura-pensiero",
   "codice": "AIS",
@@ -3644,22 +3510,6 @@
   "etichette": [],
   "inBreve": "Studia come vivono, si organizzano e cambiano i gruppi e le società.",
   "scheda": true
- },
- {
-  "slug": "consulente-filosofico",
-  "nome": "Consulente filosofico",
-  "altriNomi": [
-   "philosophical counselor"
-  ],
-  "settore": "cultura-pensiero",
-  "codice": "SAI",
-  "formazione": "laurea-magistrale",
-  "tipo": "emergente",
-  "etichette": [
-   "in-proprio"
-  ],
-  "inBreve": "Aiuta persone e organizzazioni a chiarire domande e decisioni con gli strumenti della filosofia.",
-  "scheda": false
  },
  {
   "slug": "educatore-museale",
@@ -3854,25 +3704,6 @@
   "etichette": [],
   "inBreve": "Gestisce società, eventi o carriere di atleti, tra contratti, sponsor e organizzazione.",
   "scheda": true
- },
- {
-  "slug": "giocatore-esport",
-  "nome": "Giocatore professionista di esport",
-  "altriNomi": [
-   "pro player",
-   "gamer professionista"
-  ],
-  "settore": "sport",
-  "codice": "RIE",
-  "formazione": "varia",
-  "tipo": "emergente",
-  "etichette": [
-   "digitale",
-   "in-proprio",
-   "senza-laurea"
-  ],
-  "inBreve": "Gareggia nei videogiochi a livello professionistico, con squadre, allenatori e tornei dal vivo e online.",
-  "scheda": false
  },
  {
   "slug": "maestro-sci",
