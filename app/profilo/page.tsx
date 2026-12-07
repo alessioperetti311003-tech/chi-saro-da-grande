@@ -48,7 +48,7 @@ export default async function PaginaMioProfilo() {
   };
   const righe =
     u.user && sb
-      ? ((await sb.from("risultati").select("id, chiave, creato, fascia, versione, sbloccato, sintesi").order("creato", { ascending: false })).data ?? [])
+      ? ((await sb.from("risultati").select("id, chiave, creato, fascia, versione, sbloccato, risposte").order("creato", { ascending: false })).data ?? [])
       : [];
   const profili = u.user ? await riepiloga(righe, u.user.email) : [];
   const accesso = accountAttivi() && emailAttive();

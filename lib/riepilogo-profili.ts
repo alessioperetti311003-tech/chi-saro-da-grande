@@ -1,8 +1,8 @@
 // Il riepilogo dei profili per «Il mio profilo»: data, fascia, stato, i lavori più vicini (solo se sbloccato)
 // e le consulenze confermate. Il link alla videochiamata si dà solo per le consulenze che devono ancora esserci.
 import { supabaseAmministratore } from "@/lib/supabase/server";
-import { DOMANDE } from "@/lib/percorso-dati";
-import type { Fascia } from "@/lib/percorso";
+import { DOMANDE, carrierePercorso } from "@/lib/percorso-dati";
+import { calcola, type Fascia } from "@/lib/percorso";
 
 export type ConsulenzaRiepilogo = { inizio: string; futura: boolean; video: string | null };
 export type ProfiloRiepilogo = {
@@ -16,7 +16,7 @@ export type ProfiloRiepilogo = {
   consulenze: ConsulenzaRiepilogo[];
 };
 
-type Riga = { id: string; chiave: string; creato: string; fascia: Fascia; versione: string; sbloccato: boolean; sintesi: { carriere: { nome: string }[] } };
+type Riga = { id: string; chiave: string; creato: string; fascia: Fascia; versione: string; sbloccato: boolean; risposte: Parameters<typeof calcola>[1] };
 
 export async function riepiloga(righe: Riga[], email?: string | null): Promise<ProfiloRiepilogo[]> {
   const db = supabaseAmministratore();
@@ -45,9 +45,18 @@ export async function riepiloga(righe: Riga[], email?: string | null): Promise<P
     fascia: DOMANDE.fasce[r.fascia]?.nome ?? "",
     sbloccato: r.sbloccato,
     aggiornato: r.versione === DOMANDE.versione,
-    carriere: r.sbloccato ? (r.sintesi?.carriere ?? []).slice(0, 3).map((c) => c.nome) : [],
+    // Ricalcolati come nella pagina del profilo, così i nomi coincidono sempre.
+    carriere: r.sbloccato ? primiTre(r.risposte) : [],
     consulenze: consulenze[r.id] ?? [],
   }));
+}
+
+function primiTre(risposte: Riga["risposte"]): string[] {
+  try {
+    return calcola(DOMANDE, risposte, carrierePercorso()).tutte.slice(0, 3).map((a) => a.carriera.nome);
+  } catch {
+    return [];
+  }
 }
 
 // Profili chiesti dal dispositivo: valgono solo le coppie id + chiave giuste.
@@ -55,7 +64,7 @@ export async function riepilogoDaChiavi(elenco: { id: string; chiave: string }[]
   const db = supabaseAmministratore();
   const validi = elenco.filter((p) => /^[0-9a-f-]{36}$/.test(p?.id ?? "") && typeof p?.chiave === "string" && p.chiave.length >= 16).slice(0, 10);
   if (!db || !validi.length) return [];
-  const { data } = await db.from("risultati").select("id, chiave, creato, fascia, versione, sbloccato, sintesi").in("id", validi.map((p) => p.id));
+  const { data } = await db.from("risultati").select("id, chiave, creato, fascia, versione, sbloccato, risposte").in("id", validi.map((p) => p.id));
   const giuste = ((data ?? []) as Riga[]).filter((r) => validi.some((p) => p.id === r.id && p.chiave === r.chiave));
   giuste.sort((a, b) => b.creato.localeCompare(a.creato));
   return riepiloga(giuste);
