@@ -1,0 +1,186 @@
+{
+  "slug": "finanziere",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si entra nella Guardia di Finanza con il concorso per allievi finanzieri. Una parte dei posti è per civili con il diploma, una parte per volontari delle Forze Armate.",
+  "cosaFa": "Il finanziere fa parte di una forza di polizia che si occupa soprattutto di economia e finanza: contrasta evasione fiscale, frodi, contrabbando, falsi e criminalità economica, controlla porti e confini, fa soccorso in mare e in montagna.",
+  "giornataTipo": "Dipende dal reparto: controlli su strada o in porto, verifiche presso le aziende, indagini in ufficio, pattugliamenti in mare. Si lavora a turni.",
+  "doveLavora": [
+    "Reparti territoriali",
+    "Nuclei di polizia economico-finanziaria",
+    "Reparti navali e aerei",
+    "Soccorso alpino",
+    "Uffici e comandi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto tributario e penale",
+      "Tecniche di controllo e indagine",
+      "Uso delle armi e difesa",
+      "Informatica per le indagini",
+      "Primo soccorso"
+    ],
+    "trasversali": [
+      "Senso del dovere",
+      "Disciplina",
+      "Riservatezza",
+      "Lavoro in squadra",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Legalità",
+    "Stabilità",
+    "Servire il Paese",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Economico-finanziario",
+      "testo": "Indagini e verifiche."
+    },
+    {
+      "nome": "Mare",
+      "testo": "Reparti navali."
+    },
+    {
+      "nome": "Montagna",
+      "testo": "Soccorso alpino."
+    },
+    {
+      "nome": "Carriera",
+      "testo": "Marescialli e ufficiali, con altri concorsi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il concorso per civili chiede il diploma: scegli una scuola che porti al diploma.",
+      "azioni": [
+        "Fai sport con costanza",
+        "Cura italiano e matematica",
+        "Informati sul lavoro della Guardia di Finanza"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto ed economia aiutano. Allenati per le prove fisiche.",
+      "azioni": [
+        "Prepara le prove di efficienza fisica",
+        "Studia cultura generale",
+        "Segui i bandi sul portale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Concorso e corso",
+      "testo": "Prova scritta, prove fisiche, visite e accertamenti; poi il corso per allievi finanzieri.",
+      "azioni": [
+        "Allenati con i quesiti degli anni passati",
+        "Cura la forma fisica",
+        "Prepara i documenti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Dopo il corso si va nei reparti. Si cresce con i concorsi interni.",
+      "azioni": [
+        "Specializzati",
+        "Partecipa ai concorsi interni",
+        "Continua a studiare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha fatto il volontario nelle Forze Armate ha una quota di posti dedicata, con limiti di età più alti.",
+    "azioni": [
+      "Controlla i limiti del bando",
+      "Allenati per le prove fisiche",
+      "Prepara la prova scritta"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della scuola",
+      "cosa": "Il diploma serve per il concorso civile."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Prova scritta e prove fisiche."
+    },
+    {
+      "quando": "Corso allievi",
+      "cosa": "Ti prepara al servizio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il 30% dei posti da finanziere è per cittadini italiani tra i 18 e i 24 anni con il diploma di scuola superiore; il 70% per volontari delle Forze Armate tra i 18 e i 26 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il concorso per 1.640 allievi finanzieri è stato pubblicato il 3 dicembre 2026; le domande si presentano entro le 12 del 2 gennaio 2027.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Il concorso più il corso di formazione per allievi.",
+  "prospettive": "La Guardia di Finanza bandisce concorsi ogni anno. Il lavoro è stabile, con trasferimenti possibili.",
+  "carriereVicine": [
+    "carabiniere",
+    "poliziotto",
+    "militare",
+    "commercialista",
+    "esperto-cybersecurity",
+    "polizia-locale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Finanzieri: come si accede al ruolo",
+      "ente": "Guardia di Finanza, portale concorsi",
+      "url": "https://concorsi.gdf.gov.it/Portale-Concorsi/Finanzieri.aspx"
+    },
+    {
+      "titolo": "Concorsi pubblici in corso",
+      "ente": "Guardia di Finanza, portale concorsi",
+      "url": "https://concorsi.gdf.gov.it/Portale-Concorsi/Concorsi-Pubblici.aspx"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Guardia di Finanza, portale concorsi",
+      "descrizione": "Bandi, requisiti e calendario dei concorsi per diventare finanziere.",
+      "url": "https://concorsi.gdf.gov.it/Portale-Concorsi/Finanzieri.aspx"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dal contratto delle forze di polizia e cresce con il grado e l'anzianità."
+    },
+    "costi": {
+      "testo": "Per prepararti esistono corsi a pagamento, ma non sono obbligatori."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Difendi la legalità",
+      "Molte specializzazioni"
+    ],
+    "contro": [
+      "Trasferimenti possibili",
+      "Turni",
+      "Disciplina militare"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi il diploma",
+    "Allenati per le prove fisiche",
+    "Prepara la prova scritta per tempo"
+  ],
+  "ai": "L'AI incrocia dati fiscali per trovare anomalie. Indagini, controlli e decisioni restano lavoro dei finanzieri."
+}

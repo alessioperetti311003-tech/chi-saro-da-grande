@@ -1,0 +1,183 @@
+{
+  "slug": "storico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si studia storia all'università: laurea triennale, magistrale in scienze storiche e spesso un dottorato per fare ricerca.",
+  "cosaFa": "Lo storico ricostruisce il passato a partire dalle fonti: documenti d'archivio, giornali, testimonianze, immagini. Fa domande nuove, confronta fonti diverse, scrive saggi e libri, insegna, collabora con musei, media ed enti che vogliono raccontare la propria storia.",
+  "giornataTipo": "Ricerca in archivi e biblioteche, lettura di fonti, scrittura, lezioni o incontri pubblici, confronto con altri studiosi.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Scuole",
+    "Archivi e musei",
+    "Case editrici e media",
+    "Fondazioni e istituti storici",
+    "Aziende, per la storia d'impresa"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Metodo storico",
+      "Ricerca d'archivio",
+      "Analisi delle fonti",
+      "Scrittura",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Spirito critico",
+      "Pazienza",
+      "Curiosità",
+      "Capacità di raccontare",
+      "Rigore"
+    ]
+  },
+  "valori": [
+    "Capire il passato",
+    "Imparare sempre",
+    "Autonomia",
+    "Raccontare"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca",
+      "testo": "Dottorato e università."
+    },
+    {
+      "nome": "Insegnamento",
+      "testo": "Storia nelle scuole."
+    },
+    {
+      "nome": "Divulgazione",
+      "testo": "Libri, podcast, media."
+    },
+    {
+      "nome": "Public history",
+      "testo": "Musei, aziende, comunità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Leggi di storia e chiediti sempre come lo sappiamo.",
+      "azioni": [
+        "Leggi romanzi storici e saggi",
+        "Chiedi ai nonni come vivevano",
+        "Visita musei storici"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Storia, italiano e lingue sono la base. Il latino aiuta per le fonti antiche.",
+      "azioni": [
+        "Partecipa a concorsi di storia",
+        "Fai una ricerca su fonti vere",
+        "Studia una lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in storia o lettere, magistrale in scienze storiche, poi dottorato se vuoi fare ricerca.",
+      "azioni": [
+        "Lavora su fonti originali per la tesi",
+        "Fai tirocini in archivio",
+        "Valuta il dottorato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca, insegnamento, editoria, musei. Spesso si combinano più attività.",
+      "azioni": [
+        "Pubblica i tuoi lavori",
+        "Prepara i concorsi per l'insegnamento",
+        "Impara a divulgare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da altre lauree umanistiche può passare alla storia con una magistrale.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Lavora su fonti vere",
+      "Unisci storia e divulgazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima ricerca su fonti vere",
+      "cosa": "Ti fa capire il metodo."
+    },
+    {
+      "quando": "Tesi magistrale",
+      "cosa": "Può aprire al dottorato."
+    },
+    {
+      "quando": "Primo incarico",
+      "cosa": "Ricerca, scuola o editoria."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, più tre di dottorato per la ricerca.",
+  "prospettive": "I posti da ricercatore sono pochi e competitivi. Molti storici lavorano nell'insegnamento, nell'editoria, nei musei e nella divulgazione.",
+  "carriereVicine": [
+    "archivista",
+    "storico-arte",
+    "insegnante",
+    "ricercatore-universitario",
+    "divulgatore-scientifico",
+    "archeologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Capisci meglio il presente",
+      "Lavoro di ricerca libero",
+      "Tante strade possibili"
+    ],
+    "contro": [
+      "Pochi posti nella ricerca",
+      "Percorso lungo",
+      "Spesso contratti a termine"
+    ]
+  },
+  "stradeMigliori": [
+    "Lavora su fonti originali",
+    "Impara le lingue",
+    "Allenati a raccontare per il pubblico"
+  ],
+  "ai": "L'AI trascrive e cerca nei documenti in fretta. Interpretare le fonti e fare domande nuove resta lavoro dello storico."
+}

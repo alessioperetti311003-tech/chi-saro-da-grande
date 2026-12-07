@@ -1,0 +1,190 @@
+{
+  "slug": "funzionario-beni-culturali",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si entra con un concorso pubblico del Ministero della Cultura o di Regioni e Comuni. Serve una laurea magistrale nel campo richiesto: storia dell'arte, archeologia, archivistica, biblioteconomia.",
+  "cosaFa": "Il funzionario dei beni culturali tutela e valorizza il patrimonio per lo Stato o per un ente pubblico: autorizza e controlla interventi su opere ed edifici, segue scavi e restauri, gestisce collezioni, archivi e biblioteche, organizza mostre e servizi al pubblico.",
+  "giornataTipo": "Pratiche e pareri in ufficio, sopralluoghi in cantieri, chiese o musei, riunioni con restauratori, architetti ed enti, progetti di valorizzazione.",
+  "doveLavora": [
+    "Soprintendenze",
+    "Musei statali",
+    "Archivi di Stato",
+    "Biblioteche statali",
+    "Regioni e Comuni"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Norme sui beni culturali",
+      "Storia dell'arte, archeologia o archivistica",
+      "Gestione di progetti",
+      "Procedure amministrative",
+      "Catalogazione"
+    ],
+    "trasversali": [
+      "Responsabilità",
+      "Precisione",
+      "Capacità di decidere",
+      "Comunicazione",
+      "Visione d'insieme"
+    ]
+  },
+  "valori": [
+    "Proteggere il patrimonio",
+    "Stabilità",
+    "Bene comune",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Storico dell'arte",
+      "testo": "Tutela e musei."
+    },
+    {
+      "nome": "Archeologo",
+      "testo": "Scavi e siti."
+    },
+    {
+      "nome": "Archivista e bibliotecario",
+      "testo": "Documenti e libri."
+    },
+    {
+      "nome": "Direzione",
+      "testo": "Guidare un istituto."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Coltiva l'interesse per arte e storia.",
+      "azioni": [
+        "Visita musei e siti",
+        "Leggi di storia",
+        "Cura l'italiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei classico, scientifico o artistico ti preparano. Il diritto ti servirà nei concorsi.",
+      "azioni": [
+        "Fai PCTO in un museo o in un archivio",
+        "Studia storia e lingue",
+        "Leggi le notizie sul patrimonio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Magistrale nel tuo campo, spesso specializzazione. Prepara i concorsi studiando anche le norme sui beni culturali.",
+      "azioni": [
+        "Scegli un campo",
+        "Studia il Codice dei beni culturali",
+        "Fai tirocini nelle soprintendenze"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si entra con il concorso; si cresce verso la direzione di musei, archivi o uffici.",
+      "azioni": [
+        "Partecipa ai concorsi",
+        "Aggiornati sulle norme",
+        "Specializzati"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha la laurea magistrale giusta può preparare il concorso anche dopo altre esperienze.",
+    "azioni": [
+      "Controlla i requisiti del bando",
+      "Studia le norme",
+      "Allenati con le prove degli anni passati"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Decide il profilo per cui potrai concorrere."
+    },
+    {
+      "quando": "Bando di concorso",
+      "cosa": "Escono a ondate: tienili d'occhio."
+    },
+    {
+      "quando": "Assunzione",
+      "cosa": "Inizia la carriera nel pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Lo Stato assume funzionari per musei, archivi e biblioteche con concorsi pubblici: il 15 dicembre 2025 il Ministero della Cultura ha pubblicato un bando per 577 funzionari, tra cui 300 bibliotecari, 167 archivisti e 10 archeologi.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui archeologi, archivisti, bibliotecari e storici dell'arte.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, più il tempo per preparare il concorso.",
+  "prospettive": "Il Ministero della Cultura ha bandito nuovi concorsi tra il 2025 e il 2026. Sono competitivi e richiedono una preparazione lunga.",
+  "carriereVicine": [
+    "storico-arte",
+    "archeologo",
+    "archivista",
+    "bibliotecario",
+    "curatore-museale",
+    "funzionario-pubblico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dal contratto delle funzioni centrali o degli enti locali e cresce con l'anzianità."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Proteggi il patrimonio di tutti",
+      "Lavoro vario tra ufficio e sopralluoghi"
+    ],
+    "contro": [
+      "Concorsi competitivi",
+      "Molta burocrazia",
+      "Posti spesso lontani da casa"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli bene la magistrale",
+    "Studia le norme sui beni culturali",
+    "Prepara i concorsi con costanza"
+  ],
+  "ai": "L'AI aiuta a catalogare e a monitorare lo stato dei beni. Le decisioni sulla tutela restano responsabilità del funzionario."
+}

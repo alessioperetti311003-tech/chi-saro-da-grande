@@ -1,0 +1,192 @@
+{
+  "slug": "insegnante-italiano-stranieri",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva con una laurea in lettere, lingue o linguistica e un titolo di specializzazione in italiano L2, come una certificazione o un master. Per la scuola statale esiste la classe di concorso A-23.",
+  "cosaFa": "L'insegnante di italiano per stranieri insegna la lingua a chi arriva da altri Paesi: ragazzi a scuola, adulti nei centri per l'istruzione, studenti universitari, lavoratori. Prepara lezioni su misura, usa giochi e materiali reali, aiuta a inserirsi nella vita di tutti i giorni.",
+  "giornataTipo": "Lezioni in classe o online, spesso con gruppi di età e lingue diverse. Prima si preparano materiali, dopo si correggono esercizi e si preparano gli esami di certificazione.",
+  "doveLavora": [
+    "Scuole statali",
+    "Centri provinciali per l'istruzione degli adulti",
+    "Università e scuole di lingua",
+    "Associazioni e cooperative",
+    "Istituti italiani all'estero",
+    "Online"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Didattica dell'italiano L2",
+      "Grammatica e linguistica",
+      "Progettazione di lezioni",
+      "Valutazione delle competenze",
+      "Strumenti digitali per la didattica"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Empatia",
+      "Creatività",
+      "Apertura verso altre culture",
+      "Capacità di spiegare"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Inclusione",
+    "Varietà",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Scuola",
+      "testo": "Classe di concorso A-23."
+    },
+    {
+      "nome": "Adulti",
+      "testo": "Centri per l'istruzione degli adulti."
+    },
+    {
+      "nome": "Università e accademie",
+      "testo": "Studenti internazionali."
+    },
+    {
+      "nome": "Estero",
+      "testo": "Istituti di cultura e scuole italiane."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Coltiva lingue e curiosità per le altre culture.",
+      "azioni": [
+        "Aiuta un compagno appena arrivato in Italia",
+        "Studia le lingue",
+        "Leggi molto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei linguistico, classico e delle scienze umane sono vicini.",
+      "azioni": [
+        "Fai volontariato in una scuola di italiano per stranieri",
+        "Partecipa a scambi",
+        "Cura grammatica e scrittura"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in lettere, lingue o linguistica, poi certificazione o master in didattica dell'italiano L2.",
+      "azioni": [
+        "Prendi una certificazione glottodidattica",
+        "Fai tirocinio in una scuola di italiano",
+        "Impara a usare materiali digitali"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in associazioni, scuole di lingua, università; nella scuola statale con la classe A-23.",
+      "azioni": [
+        "Partecipa ai concorsi",
+        "Fai esperienza all'estero",
+        "Specializzati in un pubblico"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Insegnanti e laureati in lingue possono specializzarsi con una certificazione in italiano L2.",
+    "azioni": [
+      "Scegli una certificazione riconosciuta",
+      "Fai volontariato",
+      "Prepara i concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo volontariato con stranieri",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Certificazione o master L2",
+      "cosa": "Ti qualifica."
+    },
+    {
+      "quando": "Concorso A-23",
+      "cosa": "Per la scuola statale."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla classe di concorso A23 si accede con lauree come LM-14 Filologia moderna o LM-39 Linguistica e un titolo di specializzazione in italiano L2.",
+      "fonte": 1
+    },
+    {
+      "testo": "Tra i titoli di specializzazione in italiano L2 ci sono master di un anno da 60 crediti e alcune certificazioni in didattica dell'italiano a stranieri.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più una certificazione o un master.",
+  "prospettive": "Scuole e centri per adulti hanno molti studenti stranieri. I posti stabili nella scuola sono pochi; molto lavoro passa da associazioni, scuole di lingua e online.",
+  "carriereVicine": [
+    "insegnante",
+    "mediatore-culturale",
+    "traduttore",
+    "interprete",
+    "tutor-apprendimento",
+    "educatore-professionale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Classe di concorso A23, lingua italiana per discenti di lingua straniera: titoli di accesso",
+      "ente": "Università per Stranieri di Siena",
+      "url": "https://unistrasi.it/public/articoli/5562/A23.pdf"
+    },
+    {
+      "titolo": "Classi di concorso e titoli per insegnanti di italiano L2",
+      "ente": "Regione Emilia-Romagna",
+      "url": "https://sociale.regione.emilia-romagna.it/immigrati-e-stranieri/temi/italiano-per-stranieri-1/italiano-l2-1/elenco-classi-di-concorso-per-insegnanti-l2.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nella scuola statale lo stipendio segue il contratto nazionale; altrove si lavora spesso a ore.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Master e certificazioni L2 sono a pagamento.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a inserirsi",
+      "Classi ricche di culture",
+      "Puoi lavorare anche all'estero"
+    ],
+    "contro": [
+      "Molti contratti a ore",
+      "Pochi posti stabili",
+      "Classi molto diverse tra loro"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi una certificazione L2",
+    "Fai volontariato con stranieri",
+    "Impara una lingua non europea"
+  ],
+  "ai": "App e AI aiutano a esercitarsi. Motivare chi impara e accompagnarlo nella vita reale resta lavoro dell'insegnante."
+}

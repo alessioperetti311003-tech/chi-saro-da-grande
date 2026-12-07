@@ -1,0 +1,179 @@
+{
+  "slug": "libraio",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo. Si impara lavorando in libreria; aiutano corsi per librai e una buona cultura generale. Per aprire una libreria servono i requisiti del commercio.",
+  "cosaFa": "Il libraio sceglie i libri da tenere in negozio, li ordina e li espone, consiglia chi entra, cerca titoli particolari, organizza presentazioni, gruppi di lettura e incontri con le scuole. Spesso cura anche vendita online e social.",
+  "giornataTipo": "Si aprono i pacchi delle novità, si sistemano gli scaffali, si consiglia, si fanno ordini e rese, si organizzano eventi. Il sabato e sotto Natale si lavora di più.",
+  "doveLavora": [
+    "Librerie indipendenti",
+    "Catene di librerie",
+    "Librerie specializzate",
+    "Librerie online",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Conoscenza dei libri",
+      "Gestione del magazzino",
+      "Vendita e consiglio",
+      "Organizzazione di eventi",
+      "Vendita online"
+    ],
+    "trasversali": [
+      "Passione per la lettura",
+      "Gentilezza",
+      "Memoria",
+      "Spirito commerciale",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Libri e cultura",
+    "Autonomia",
+    "Stare con le persone",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Libreria indipendente",
+      "testo": "Scelte personali e comunità."
+    },
+    {
+      "nome": "Catena",
+      "testo": "Organizzazione e carriera."
+    },
+    {
+      "nome": "Ragazzi",
+      "testo": "Libri per bambini e scuole."
+    },
+    {
+      "nome": "Specializzata",
+      "testo": "Fumetti, viaggi, antiquariato."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Leggi di tutto e frequenta le librerie.",
+      "azioni": [
+        "Leggi generi diversi",
+        "Consiglia libri agli amici",
+        "Partecipa a presentazioni"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un lavoretto in libreria nei periodi di festa ti fa vedere il mestiere.",
+      "azioni": [
+        "Chiedi uno stage in libreria",
+        "Scrivi brevi recensioni",
+        "Impara le basi della vendita"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualsiasi diploma o laurea; corsi per librai aiutano a imparare gestione e marketing.",
+      "azioni": [
+        "Segui un corso per librai",
+        "Lavora in librerie diverse",
+        "Impara la gestione del magazzino"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da commesso a responsabile di reparto o di negozio, fino ad aprire una libreria tua.",
+      "azioni": [
+        "Specializzati in un genere",
+        "Costruisci una comunità di lettori",
+        "Impara la vendita online"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano librai da adulti, partendo da una passione e da un lavoro in libreria.",
+    "azioni": [
+      "Lavora in una libreria",
+      "Segui un corso per librai",
+      "Valuta bene i conti prima di aprire"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo lavoro in libreria",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo evento organizzato",
+      "cosa": "Ti fa conoscere i lettori."
+    },
+    {
+      "quando": "Apertura di una libreria",
+      "cosa": "Una scelta da pianificare bene."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa: conta la pratica.",
+  "prospettive": "Le librerie indipendenti resistono quando diventano luoghi di incontro. Il lavoro chiede passione, ma anche capacità di gestire i conti.",
+  "carriereVicine": [
+    "commesso",
+    "editor",
+    "bibliotecario",
+    "progettista-culturale",
+    "ecommerce-manager",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del commercio; da titolare il guadagno dipende dalle vendite e dai costi."
+    },
+    "costi": {
+      "testo": "Lavorare in libreria non richiede corsi costosi; aprirne una richiede un investimento."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori tra i libri",
+      "Consigli e fai scoprire letture",
+      "Crei una comunità"
+    ],
+    "contro": [
+      "Margini bassi",
+      "Lavoro il sabato e nelle feste",
+      "Concorrenza delle vendite online"
+    ]
+  },
+  "stradeMigliori": [
+    "Leggi moltissimo",
+    "Impara a gestire il magazzino",
+    "Organizza eventi e gruppi di lettura"
+  ],
+  "ai": "Gli algoritmi suggeriscono libri online. Il consiglio di un libraio che ti conosce resta difficile da sostituire."
+}

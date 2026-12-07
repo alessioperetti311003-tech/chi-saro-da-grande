@@ -1,0 +1,182 @@
+{
+  "slug": "interprete",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva con lauree in mediazione linguistica e una magistrale in interpretazione, con tanta pratica nelle lingue.",
+  "cosaFa": "L'interprete traduce a voce, in tempo reale: in cabina durante conferenze (simultanea), dopo ogni intervento (consecutiva), sottovoce accanto a una persona, in tribunale, in ospedale, nelle trattative tra aziende.",
+  "giornataTipo": "Ci si prepara studiando il tema e il lessico, poi si lavora in cabina con un collega a turni di mezz'ora, oppure accanto alle persone. Molti viaggi e giornate intense.",
+  "doveLavora": [
+    "In proprio, come freelance",
+    "Organismi internazionali",
+    "Istituzioni europee",
+    "Agenzie di interpretariato",
+    "Tribunali e servizi pubblici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Interpretazione simultanea",
+      "Interpretazione consecutiva",
+      "Due o più lingue a livello altissimo",
+      "Preparazione terminologica",
+      "Uso della voce"
+    ],
+    "trasversali": [
+      "Concentrazione",
+      "Prontezza",
+      "Calma",
+      "Memoria",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Lingue e culture",
+    "Varietà",
+    "Autonomia",
+    "Ambiente internazionale"
+  ],
+  "strade": [
+    {
+      "nome": "Conferenze",
+      "testo": "Simultanea in cabina."
+    },
+    {
+      "nome": "Istituzioni",
+      "testo": "Unione europea e organismi internazionali."
+    },
+    {
+      "nome": "Tribunali e servizi",
+      "testo": "Interpretariato per persone."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Trattative e fiere."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo linguistico è la scelta più vicina, ma conta soprattutto la passione per le lingue.",
+      "azioni": [
+        "Ascolta podcast in lingua",
+        "Ripeti a voce alta quello che ascolti",
+        "Cura l'italiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scambi all'estero e certificazioni ti portano al livello che serve.",
+      "azioni": [
+        "Fai uno scambio lungo all'estero",
+        "Prendi certificazioni avanzate",
+        "Allena la memoria"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in mediazione linguistica, poi magistrale in interpretazione di conferenza, con esami di ingresso nelle scuole più selettive.",
+      "azioni": [
+        "Allenati in cabina",
+        "Lavora su lingue rare se puoi",
+        "Fai tirocini in eventi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso come freelance; le istituzioni internazionali hanno test di accreditamento.",
+      "azioni": [
+        "Costruisci una rete con agenzie",
+        "Specializzati in un settore",
+        "Aggiorna le lingue"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi è bilingue o ha vissuto all'estero può prepararsi con una magistrale o un master in interpretazione.",
+    "azioni": [
+      "Controlla gli esami d'ingresso",
+      "Allenati ogni giorno",
+      "Fai pratica in eventi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Esperienza all'estero",
+      "cosa": "Porta le lingue al livello giusto."
+    },
+    {
+      "quando": "Esame d'ingresso alla magistrale",
+      "cosa": "Molto selettivo."
+    },
+    {
+      "quando": "Prima conferenza",
+      "cosa": "Il debutto in cabina."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, con molta pratica.",
+  "prospettive": "L'AI traduce molto, ma nelle situazioni delicate e ufficiali serve ancora l'interprete umano. Chi ha lingue rare o una specializzazione ha più lavoro.",
+  "carriereVicine": [
+    "traduttore",
+    "mediatore-culturale",
+    "funzionario-ue",
+    "diplomatico",
+    "insegnante-italiano-stranieri",
+    "guida-turistica"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da freelance il guadagno dipende da lingue, settore e giornate di lavoro.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Ambiente internazionale",
+      "Lavoro vario",
+      "Sei il ponte tra persone"
+    ],
+    "contro": [
+      "Tanta pressione in cabina",
+      "Lavoro irregolare",
+      "Concorrenza delle traduzioni automatiche"
+    ]
+  },
+  "stradeMigliori": [
+    "Vivi all'estero per un periodo",
+    "Allenati ogni giorno a voce",
+    "Specializzati in un settore"
+  ],
+  "ai": "Gli strumenti automatici traducono in tempo reale, con errori. Nelle situazioni importanti serve chi capisce il contesto e ne risponde."
+}

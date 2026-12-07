@@ -1,0 +1,183 @@
+{
+  "slug": "progettista-culturale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva da beni culturali, comunicazione, economia o scienze politiche, con master in management culturale e tanta pratica in festival ed eventi.",
+  "cosaFa": "Il progettista culturale inventa e fa nascere festival, mostre, rassegne, progetti nelle scuole e nei quartieri. Scrive il progetto, cerca fondi con bandi e sponsor, organizza persone e budget, comunica con il pubblico e misura i risultati.",
+  "giornataTipo": "Scrittura di progetti e bandi, riunioni con artisti, enti e sponsor, preparazione di eventi, gestione di budget e scadenze. Nei giorni degli eventi si lavora sul campo, anche la sera.",
+  "doveLavora": [
+    "Fondazioni e associazioni culturali",
+    "Festival e teatri",
+    "Comuni e Regioni",
+    "Musei e biblioteche",
+    "Agenzie di eventi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione culturale",
+      "Bandi e fundraising",
+      "Gestione del budget",
+      "Organizzazione di eventi",
+      "Comunicazione"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Organizzazione",
+      "Leadership",
+      "Capacità di convincere",
+      "Resistenza allo stress"
+    ]
+  },
+  "valori": [
+    "Cultura",
+    "Creatività",
+    "Varietà",
+    "Impatto sulla comunità"
+  ],
+  "strade": [
+    {
+      "nome": "Festival",
+      "testo": "Letteratura, musica, scienza."
+    },
+    {
+      "nome": "Fundraising",
+      "testo": "Trovare i fondi."
+    },
+    {
+      "nome": "Territorio",
+      "testo": "Progetti nei quartieri e nelle scuole."
+    },
+    {
+      "nome": "Istituzioni",
+      "testo": "Musei e teatri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Aiuta a organizzare eventi a scuola o nel tuo paese.",
+      "azioni": [
+        "Organizza una festa o un torneo",
+        "Fai volontariato a un festival",
+        "Cura l'italiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Partecipa all'organizzazione di eventi e progetti.",
+      "azioni": [
+        "Fai il volontario in un festival",
+        "Gestisci i social di un evento",
+        "Impara un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in beni culturali, comunicazione o economia; master in management culturale o progettazione europea.",
+      "azioni": [
+        "Impara a scrivere un progetto",
+        "Studia i bandi europei",
+        "Fai stage in fondazioni"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da assistente o coordinatore di progetto, poi si dirigono progetti o organizzazioni.",
+      "azioni": [
+        "Costruisci una rete",
+        "Specializzati nel fundraising",
+        "Misura i risultati dei progetti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da comunicazione, eventi o terzo settore può passare alla progettazione culturale con un master.",
+    "azioni": [
+      "Valuta un master",
+      "Scrivi un primo progetto",
+      "Fai volontariato in un festival"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo evento organizzato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo bando vinto",
+      "cosa": "Ti apre nuovi progetti."
+    },
+    {
+      "quando": "Primo progetto tuo",
+      "cosa": "Il salto di autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più master ed esperienza.",
+  "prospettive": "La cultura vive di progetti e fondi da trovare. Chi sa scrivere progetti e cercare finanziamenti è molto richiesto, spesso con contratti a progetto.",
+  "carriereVicine": [
+    "event-planner",
+    "curatore-museale",
+    "operatore-terzo-settore",
+    "ufficio-stampa",
+    "gallerista",
+    "project-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Si lavora spesso a progetto: il guadagno dipende dagli incarichi.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Fai nascere progetti culturali",
+      "Lavoro vario",
+      "Impatto sulla comunità"
+    ],
+    "contro": [
+      "Contratti spesso a progetto",
+      "Scadenze e stress",
+      "Serate e fine settimana di lavoro"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a scrivere progetti e bandi",
+    "Fai volontariato nei festival",
+    "Costruisci una rete"
+  ],
+  "ai": "L'AI aiuta a scrivere bozze di progetti e a cercare bandi. Avere l'idea giusta e mettere insieme le persone resta lavoro umano."
+}

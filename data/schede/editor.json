@@ -1,0 +1,182 @@
+{
+  "slug": "editor",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva da lettere, lingue o comunicazione, spesso con un master in editoria, e si cresce nelle redazioni.",
+  "cosaFa": "L'editor lavora sui testi prima che diventino libri: legge manoscritti e proposte, sceglie cosa pubblicare, aiuta gli autori a migliorare il testo, corregge, coordina traduzioni e bozze, segue il libro fino alla stampa.",
+  "giornataTipo": "Molte ore di lettura e revisione, riunioni con la redazione e con il marketing, scambi con autori e traduttori, controllo delle bozze e delle scadenze.",
+  "doveLavora": [
+    "Case editrici",
+    "Agenzie letterarie",
+    "Redazioni di riviste",
+    "Service editoriali",
+    "In proprio, come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Editing e correzione",
+      "Conoscenza del mercato del libro",
+      "Norme redazionali",
+      "Gestione delle bozze",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Sensibilità per i testi",
+      "Precisione",
+      "Diplomazia",
+      "Rispetto delle scadenze",
+      "Spirito critico"
+    ]
+  },
+  "valori": [
+    "Libri e cultura",
+    "Creatività",
+    "Imparare sempre",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Narrativa",
+      "testo": "Romanzi e racconti."
+    },
+    {
+      "nome": "Saggistica",
+      "testo": "Libri di divulgazione e studio."
+    },
+    {
+      "nome": "Scolastica",
+      "testo": "Libri per la scuola."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Ebook, audiolibri, contenuti online."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Leggi tanto, di tutto.",
+      "azioni": [
+        "Tieni un diario delle letture",
+        "Scrivi brevi recensioni",
+        "Cura l'italiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei classico, linguistico e delle scienze umane sono vicini.",
+      "azioni": [
+        "Collabora al giornalino",
+        "Partecipa a premi di lettura",
+        "Studia una lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Lettere, lingue o comunicazione; poi master in editoria e stage in casa editrice.",
+      "azioni": [
+        "Fai uno stage in casa editrice",
+        "Impara le norme redazionali",
+        "Prova la correzione di bozze"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da redazione e correzione; con l'esperienza si diventa editor o responsabile di collana.",
+      "azioni": [
+        "Costruisci rapporti con autori",
+        "Specializzati in un genere",
+        "Lavora anche come freelance"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da insegnamento, traduzione o giornalismo può passare all'editoria con un master.",
+    "azioni": [
+      "Valuta un master in editoria",
+      "Proponi letture e schede",
+      "Lavora come freelance"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in redazione",
+      "cosa": "Ti mostra il lavoro dietro un libro."
+    },
+    {
+      "quando": "Primo libro curato",
+      "cosa": "Il salto di responsabilità."
+    },
+    {
+      "quando": "Specializzazione in un genere",
+      "cosa": "Ti rende riconoscibile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più master o stage.",
+  "prospettive": "Il mercato del libro è piccolo e competitivo. Chi conosce bene un genere, le lingue e il digitale ha più occasioni.",
+  "carriereVicine": [
+    "scrittore",
+    "traduttore",
+    "copywriter",
+    "giornalista",
+    "libraio",
+    "bibliotecario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da freelance il guadagno dipende dai lavori.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I master in editoria sono spesso a pagamento.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con i libri",
+      "Aiuti gli autori a crescere",
+      "Lavoro creativo"
+    ],
+    "contro": [
+      "Pochi posti fissi",
+      "Molti contratti da freelance",
+      "Scadenze strette"
+    ]
+  },
+  "stradeMigliori": [
+    "Leggi moltissimo",
+    "Fai stage in casa editrice",
+    "Impara bene almeno una lingua straniera"
+  ],
+  "ai": "L'AI corregge errori e riassume testi. Scegliere un libro e aiutare un autore a trovare la sua voce resta lavoro umano."
+}

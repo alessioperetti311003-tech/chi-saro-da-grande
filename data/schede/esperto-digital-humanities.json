@@ -1,0 +1,191 @@
+{
+  "slug": "esperto-digital-humanities",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva con una laurea umanistica e una magistrale in informatica umanistica o digital humanities (classe LM-43), oppure con una laurea informatica e passione per la cultura.",
+  "cosaFa": "L'esperto di digital humanities unisce cultura e tecnologia: digitalizza archivi, libri e opere, costruisce banche dati e siti per musei e biblioteche, analizza grandi raccolte di testi con il computer, crea mostre e percorsi digitali.",
+  "giornataTipo": "Lavoro al computer su dati e metadati, riunioni con archivisti, curatori o ricercatori, scrittura di codice o uso di software specializzati, test di siti e piattaforme.",
+  "doveLavora": [
+    "Musei, archivi e biblioteche",
+    "Università e centri di ricerca",
+    "Case editrici digitali",
+    "Aziende di servizi per la cultura",
+    "Startup"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Codifica dei testi",
+      "Basi di dati",
+      "Metadati e catalogazione",
+      "Programmazione di base",
+      "Strumenti di analisi dei testi"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Precisione",
+      "Lavoro in squadra",
+      "Problem solving",
+      "Capacità di spiegare"
+    ]
+  },
+  "valori": [
+    "Cultura e tecnologia",
+    "Imparare sempre",
+    "Creatività",
+    "Innovazione"
+  ],
+  "strade": [
+    {
+      "nome": "Patrimonio digitale",
+      "testo": "Archivi e collezioni online."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Analisi di testi e dati."
+    },
+    {
+      "nome": "Editoria digitale",
+      "testo": "Libri ed edizioni online."
+    },
+    {
+      "nome": "Musei",
+      "testo": "Mostre e percorsi digitali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Ti servono lettura e computer.",
+      "azioni": [
+        "Prova a programmare",
+        "Leggi molto",
+        "Crea un piccolo sito"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei e istituti tecnici vanno bene. Unisci una materia umanistica e l'informatica.",
+      "azioni": [
+        "Partecipa a progetti di digitalizzazione",
+        "Impara le basi del coding",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in lettere, beni culturali o informatica, poi magistrale in informatica umanistica o digital humanities.",
+      "azioni": [
+        "Fai tirocini in archivi o musei",
+        "Impara banche dati e metadati",
+        "Lavora su un progetto vero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Progetti di digitalizzazione, ricerca, editoria e aziende di servizi culturali.",
+      "azioni": [
+        "Costruisci un portfolio di progetti",
+        "Specializzati in un campo",
+        "Aggiornati sugli strumenti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea umanistica o informatica può passare alle digital humanities con una magistrale.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Impara le basi della programmazione",
+      "Fai un progetto di digitalizzazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto digitale",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Magistrale LM-43",
+      "cosa": "Ti specializza."
+    },
+    {
+      "quando": "Primo incarico",
+      "cosa": "In archivi, musei o aziende."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La magistrale in Informatica umanistica dell'Università di Pisa (classe LM-43) dura due anni e ha l'accesso libero.",
+      "fonte": 1
+    },
+    {
+      "testo": "Esistono anche magistrali tra le classi LM-5 e LM-43, come Patrimonio digitale. Musei, archivi, biblioteche.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale.",
+  "prospettive": "Musei, archivi e biblioteche stanno digitalizzando il patrimonio e cercano chi sa unire cultura e tecnologia. È un campo giovane, spesso a progetto.",
+  "carriereVicine": [
+    "archivista",
+    "bibliotecario",
+    "linguista-computazionale",
+    "data-analyst",
+    "sviluppatore-web",
+    "curatore-museale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Digital humanities (Informatica umanistica), classe LM-43 R",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/en/education/courses/master-degree/digital-humanities-wfur-lm-en"
+    },
+    {
+      "titolo": "Regolamento didattico della laurea magistrale Patrimonio digitale. Musei, archivi, biblioteche (LM-5R / LM-43R)",
+      "ente": "Università di Bari",
+      "url": "https://www.uniba.it/it/corsi/patrimonio-digitale-musei-archivi-biblioteche/corso/regolamento-del-cds/rd_lm5r_lm43r_2026-2027_def-1.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci cultura e tecnologia",
+      "Campo nuovo e in crescita",
+      "Progetti utili per tutti"
+    ],
+    "contro": [
+      "Ruoli poco definiti",
+      "Spesso contratti a progetto",
+      "Bisogna aggiornarsi sempre"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara banche dati e metadati",
+    "Lavora su progetti veri",
+    "Unisci una materia umanistica e il coding"
+  ],
+  "ai": "L'AI legge, trascrive e classifica milioni di pagine. Serve chi sa controllare i risultati e farli diventare conoscenza."
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "curatore-museale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva con una laurea magistrale in storia dell'arte, archeologia o beni culturali, spesso con specializzazione o dottorato. Nei musei statali si entra con un concorso.",
+  "cosaFa": "Il curatore museale si prende cura delle collezioni: le studia, decide come esporle, progetta mostre e percorsi di visita, scrive testi e cataloghi, segue prestiti e restauri, lavora con educatori, restauratori e allestitori.",
+  "giornataTipo": "Riunioni per una mostra, studio delle opere, scrittura di testi, contatti con altri musei per i prestiti, sopralluoghi negli spazi, controllo delle condizioni delle opere.",
+  "doveLavora": [
+    "Musei statali e civici",
+    "Fondazioni",
+    "Gallerie e spazi espositivi",
+    "Collezioni private",
+    "Società che organizzano mostre"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Storia dell'arte o archeologia",
+      "Progettazione di mostre",
+      "Gestione delle collezioni",
+      "Scrittura di testi",
+      "Norme sul patrimonio"
+    ],
+    "trasversali": [
+      "Visione d'insieme",
+      "Precisione",
+      "Comunicazione",
+      "Organizzazione",
+      "Creatività"
+    ]
+  },
+  "valori": [
+    "Cultura",
+    "Creatività",
+    "Raccontare",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Collezioni",
+      "testo": "Studio e cura delle opere."
+    },
+    {
+      "nome": "Mostre",
+      "testo": "Progetti temporanei."
+    },
+    {
+      "nome": "Arte contemporanea",
+      "testo": "Artisti viventi e nuovi linguaggi."
+    },
+    {
+      "nome": "Direzione",
+      "testo": "Guidare un museo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Licei classico, artistico o scientifico ti preparano.",
+      "azioni": [
+        "Visita musei e mostre",
+        "Racconta le opere che ami",
+        "Leggi di storia dell'arte"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Storia dell'arte, storia e lingue sono la base.",
+      "azioni": [
+        "Fai volontariato in un museo",
+        "Studia l'inglese",
+        "Partecipa a progetti PCTO nei musei"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in beni culturali, magistrale in storia dell'arte o archeologia, poi specializzazione, master o dottorato.",
+      "azioni": [
+        "Fai tirocini in musei",
+        "Partecipa all'allestimento di una mostra",
+        "Impara la gestione delle collezioni"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso da incarichi a progetto o da assistente; nei musei statali si entra con concorsi.",
+      "azioni": [
+        "Partecipa ai concorsi",
+        "Costruisci progetti di mostra",
+        "Scrivi e pubblica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da storia dell'arte o archeologia può specializzarsi con master in museologia.",
+    "azioni": [
+      "Valuta un master in museologia",
+      "Fai esperienza in mostre",
+      "Prepara i concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo allestimento",
+      "cosa": "Ti mostra il lavoro dietro una mostra."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Ti dà credibilità."
+    },
+    {
+      "quando": "Prima mostra curata",
+      "cosa": "Il salto di responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui archeologi, archivisti, bibliotecari e storici dell'arte.",
+      "fonte": 1
+    },
+    {
+      "testo": "Lo Stato assume funzionari per musei, archivi e biblioteche con concorsi pubblici: il 15 dicembre 2025 il Ministero della Cultura ha pubblicato un bando per 577 funzionari, tra cui 300 bibliotecari, 167 archivisti e 10 archeologi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, spesso più specializzazione o dottorato.",
+  "prospettive": "I posti da curatore sono pochi e molto ambiti. Si arriva per gradi, spesso passando da educazione, catalogazione e mostre.",
+  "carriereVicine": [
+    "storico-arte",
+    "educatore-museale",
+    "funzionario-beni-culturali",
+    "gallerista",
+    "progettista-culturale",
+    "restauratore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con opere straordinarie",
+      "Progetti creativi",
+      "Racconti il patrimonio al pubblico"
+    ],
+    "contro": [
+      "Pochi posti",
+      "Carriera lunga",
+      "Spesso contratti brevi all'inizio"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tirocini in musei e mostre",
+    "Specializzati in un periodo o un tipo di opere",
+    "Impara a scrivere per il pubblico"
+  ],
+  "ai": "L'AI aiuta a catalogare e a creare visite digitali. Scegliere cosa mostrare e come raccontarlo resta lavoro del curatore."
+}

@@ -1,6 +1,6 @@
 # Schede complete: ordine di lavoro
 
-Al 7 dicembre 2026: 246 carriere, 105 schede complete (lotti 1, 2 e 3 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
+Al 7 dicembre 2026: 246 carriere, 130 schede complete (lotti 1, 2, 3 e 4 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
 questionario, lavori vicini) e l'invito a contribuire.
 
 Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
@@ -26,13 +26,21 @@ funzionario-ue, podologo, manager-sportivo, controllo-qualita, guida-turistica, 
 nutrizionista, carpentiere, installatore-fotovoltaico, ufficio-stampa, traduttore, orientatore, muratore, osteopata,
 tecnico-reti, ottico, tecnico-informatico
 
-## Lotto 4 (prossimo): prima le carriere umanistiche
+## Lotto 4 (completato il 7 dicembre 2026): prima le carriere umanistiche
 
 Su richiesta di Alessio (7 dicembre 2026) il lotto 4 parte dalle carriere di arte, storia e libri, poi segue la simulazione.
 
 storico-arte, bibliotecario, archivista, curatore-museale, editor, storico, archeologo, restauratore, scrittore, educatore-museale,
 libraio, gallerista, funzionario-beni-culturali, progettista-culturale, insegnante-italiano-stranieri, esperto-digital-humanities,
 maestro-sci, magazziniere, specialista-automazione, impiegato-amministrativo, finanziere, interprete, fabbro, saldatore, tutor-apprendimento
+
+## Lotto 5 (prossimo)
+
+Ordine della simulazione del 7 dicembre 2026, dopo il lotto 4:
+
+podcaster, giardiniere, orafo, match-analyst, tecnico-manutenzione, panettiere, frigorista, tecnico-domotica, sarto, diplomatico,
+militare, agente-immobiliare, bancario, sceneggiatore, buyer, allevatore, astronauta, disegnatore-cad, interior-designer,
+divulgatore-scientifico, cloud-engineer, naturalista, tecnico-economia-circolare, antropologo, ufficiale
 
 ## Lotti successivi
 
@@ -45,6 +53,8 @@ Generato da `gen_lotto1.py` (cartella dei generatori). Per carabinieri e vigili 
 Il lotto 2 è generato da `gen_lotto2.py`. Per età e limiti delle scuole di cinema e d'arte drammatica le schede rimandano ai bandi di ogni anno.
 
 Il lotto 3 è generato da `gen_lotto3.py` con i dati in `gen_lotto3_dati.py`. Due regole sono in movimento: l'accesso alla professione di biologo (nutrizionista), con un regolamento approvato in esame preliminare il 16 giugno 2026, e l'osteopata, professione sanitaria con i primi corsi di laurea. Le schede lo dicono e vanno ricontrollate.
+
+Il lotto 4 è generato da `gen_lotto4.py` con i dati in `gen_lotto4_dati.py`. Per i beni culturali le schede citano gli elenchi nazionali del Ministero della Cultura (DM 244/2019) e il bando del 15 dicembre 2025 per 577 funzionari; il restauratore cita la laurea abilitante LMR/02. Il finanziere cita il bando del 3 dicembre 2026 (domande fino al 2 gennaio 2027): a gennaio la frase va aggiornata.
 
 Carriere tolte il 7 dicembre 2026 (scelta di Alessio): analista OSINT, consulente filosofico, giocatore di esport, SEO specialist,
 growth marketer, tecnico della manifattura additiva, tecnico della mobilità elettrica, tecnico dell'agricoltura di precisione,

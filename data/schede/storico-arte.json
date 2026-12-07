@@ -1,0 +1,192 @@
+{
+  "slug": "storico-arte",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si studiano i beni culturali o la storia dell'arte all'università: laurea triennale e magistrale, spesso una specializzazione o un dottorato. Nel pubblico si entra con un concorso.",
+  "cosaFa": "Lo storico dell'arte studia dipinti, sculture, architetture e oggetti d'arte: chi li ha fatti, quando, perché, cosa raccontano. Cataloga le opere, scrive schede e testi, prepara mostre, verifica attribuzioni, lavora alla tutela del patrimonio e lo spiega al pubblico.",
+  "giornataTipo": "Una giornata può essere in archivio o in biblioteca a cercare documenti, in museo davanti alle opere, in ufficio a scrivere schede e relazioni. A volte si va in sopralluogo in chiese, palazzi o depositi.",
+  "doveLavora": [
+    "Musei e soprintendenze",
+    "Università e centri di ricerca",
+    "Case d'asta e gallerie",
+    "Case editrici d'arte",
+    "Scuole",
+    "Enti locali e fondazioni"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Storia dell'arte",
+      "Lettura delle opere",
+      "Catalogazione",
+      "Ricerca in archivio",
+      "Scrittura di testi"
+    ],
+    "trasversali": [
+      "Spirito di osservazione",
+      "Pazienza",
+      "Precisione",
+      "Capacità di raccontare",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Cultura",
+    "Imparare sempre",
+    "Proteggere il patrimonio",
+    "Raccontare"
+  ],
+  "strade": [
+    {
+      "nome": "Musei",
+      "testo": "Collezioni, mostre, servizi al pubblico."
+    },
+    {
+      "nome": "Tutela",
+      "testo": "Soprintendenze e catalogazione."
+    },
+    {
+      "nome": "Mercato",
+      "testo": "Case d'asta, gallerie, perizie."
+    },
+    {
+      "nome": "Ricerca e scuola",
+      "testo": "Università e insegnamento."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Il liceo classico, artistico o delle scienze umane ti avvicinano.",
+      "azioni": [
+        "Visita musei e chiese della tua città",
+        "Tieni un quaderno delle opere che ti colpiscono",
+        "Leggi di storia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Storia dell'arte e storia sono le materie chiave. Una seconda lingua aiuta molto.",
+      "azioni": [
+        "Partecipa alle giornate del patrimonio",
+        "Fai volontariato in un museo",
+        "Studia una lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea triennale in beni culturali o storia dell'arte, poi magistrale. Tirocini in musei e soprintendenze.",
+      "azioni": [
+        "Scegli tirocini in musei",
+        "Impara la catalogazione",
+        "Valuta specializzazione o dottorato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso a progetto all'inizio; nel pubblico si entra con concorsi.",
+      "azioni": [
+        "Partecipa ai concorsi del Ministero",
+        "Costruisci una specializzazione",
+        "Scrivi e pubblica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea umanistica può specializzarsi in storia dell'arte con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai volontariato in un museo",
+      "Studia per i concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima mostra che ti emoziona",
+      "cosa": "Spesso nasce lì."
+    },
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Decide il tuo periodo e il tuo campo."
+    },
+    {
+      "quando": "Concorso o primo incarico",
+      "cosa": "Il passaggio al lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui archeologi, archivisti, bibliotecari e storici dell'arte.",
+      "fonte": 1
+    },
+    {
+      "testo": "Lo Stato assume funzionari per musei, archivi e biblioteche con concorsi pubblici: il 15 dicembre 2025 il Ministero della Cultura ha pubblicato un bando per 577 funzionari, tra cui 300 bibliotecari, 167 archivisti e 10 archeologi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, spesso più specializzazione o dottorato.",
+  "prospettive": "I posti stabili sono pochi e si arriva spesso con concorsi o dopo anni di incarichi. Chi unisce storia dell'arte, lingue e competenze digitali ha più strade.",
+  "carriereVicine": [
+    "curatore-museale",
+    "funzionario-beni-culturali",
+    "educatore-museale",
+    "restauratore",
+    "gallerista",
+    "guida-turistica"
+  ],
+  "fonti": [
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con la bellezza e la storia",
+      "Non smetti mai di imparare",
+      "Proteggi qualcosa che resta"
+    ],
+    "contro": [
+      "Pochi posti stabili",
+      "Strada lunga",
+      "Spesso contratti a progetto all'inizio"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tirocini in musei e soprintendenze",
+    "Impara bene una lingua straniera",
+    "Aggiungi competenze digitali"
+  ],
+  "ai": "L'AI aiuta a confrontare immagini e cercare documenti. Riconoscere un'opera, interpretarla e raccontarla resta lavoro dello storico dell'arte."
+}

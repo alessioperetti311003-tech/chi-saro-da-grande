@@ -1,0 +1,170 @@
+{
+  "slug": "scrittore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo. Si diventa scrittori scrivendo, leggendo tanto e facendosi leggere: scuole di scrittura, concorsi e riviste aiutano.",
+  "cosaFa": "Lo scrittore inventa e scrive storie, saggi, testi per ragazzi, poesie, sceneggiature. Cerca idee, si documenta, scrive e riscrive, lavora con editor ed editori, presenta i suoi libri al pubblico.",
+  "giornataTipo": "Ore di scrittura e revisione, spesso da casa, letture e ricerche, incontri con editor, presentazioni e festival. Molti scrittori affiancano un altro lavoro.",
+  "doveLavora": [
+    "Da casa, in proprio",
+    "Case editrici, come autore",
+    "Scuole di scrittura",
+    "Giornali e riviste",
+    "Agenzie di comunicazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura narrativa",
+      "Revisione dei testi",
+      "Ricerca e documentazione",
+      "Conoscenza del mercato editoriale",
+      "Parlare in pubblico"
+    ],
+    "trasversali": [
+      "Costanza",
+      "Immaginazione",
+      "Spirito critico",
+      "Resistenza ai rifiuti",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Autonomia",
+    "Esprimersi",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Narrativa",
+      "testo": "Romanzi e racconti."
+    },
+    {
+      "nome": "Ragazzi",
+      "testo": "Libri per bambini e adolescenti."
+    },
+    {
+      "nome": "Saggistica",
+      "testo": "Divulgazione e inchieste."
+    },
+    {
+      "nome": "Scrittura su commissione",
+      "testo": "Testi per aziende e progetti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Leggi moltissimo e scrivi ogni giorno.",
+      "azioni": [
+        "Tieni un diario o un blog",
+        "Partecipa a concorsi di scrittura per ragazzi",
+        "Leggi autori diversi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Partecipa a laboratori e concorsi; fatti leggere da persone sincere.",
+      "azioni": [
+        "Scrivi racconti e mandali a riviste",
+        "Partecipa a laboratori di scrittura",
+        "Leggi i classici e i contemporanei"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Lettere, lingue o qualsiasi laurea; scuole di scrittura e corsi aiutano a imparare il mestiere.",
+      "azioni": [
+        "Frequenta un laboratorio serio",
+        "Finisci un primo manoscritto",
+        "Impara come funziona l'editoria"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si propone il manoscritto a editori e agenti. Molti affiancano insegnamento, giornalismo o editoria.",
+      "azioni": [
+        "Proponi i tuoi testi con costanza",
+        "Costruisci un pubblico",
+        "Accetta le revisioni"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare a scrivere a qualsiasi età: conta finire i testi e farsi leggere.",
+    "azioni": [
+      "Scrivi con regolarità",
+      "Frequenta un laboratorio",
+      "Partecipa a concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo testo finito",
+      "cosa": "Il passo più difficile."
+    },
+    {
+      "quando": "Primo racconto pubblicato",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Primo libro",
+      "cosa": "Spesso arriva dopo molti tentativi."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Non c'è una durata: conta la pratica, spesso molti anni.",
+  "prospettive": "Vivere solo di libri è raro. Molti scrittori uniscono la scrittura ad altri lavori con le parole.",
+  "carriereVicine": [
+    "editor",
+    "sceneggiatore",
+    "giornalista",
+    "copywriter",
+    "fumettista",
+    "insegnante"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna con anticipi, diritti d'autore, incontri e lavori di scrittura su commissione: entrate molto variabili."
+    },
+    "costi": {
+      "testo": "Scrivere costa poco; scuole di scrittura e corsi possono costare molto."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Ti esprimi e crei mondi",
+      "Lavori da dove vuoi",
+      "Puoi farlo a qualsiasi età"
+    ],
+    "contro": [
+      "Entrate incerte",
+      "Molti rifiuti",
+      "Lavoro solitario"
+    ]
+  },
+  "stradeMigliori": [
+    "Leggi e scrivi ogni giorno",
+    "Fatti leggere e accetta le critiche",
+    "Affianca un lavoro con le parole"
+  ],
+  "ai": "L'AI genera testi in pochi secondi. Cresce il valore di una voce personale e di storie che nascono dall'esperienza."
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "specialista-automazione",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva con un diploma tecnico in meccatronica, elettronica o automazione, un ITS Academy o una laurea in ingegneria.",
+  "cosaFa": "Lo specialista dell'automazione progetta, programma e mantiene le macchine e le linee automatiche delle fabbriche: robot, PLC, sensori, nastri. Le mette in funzione, le fa dialogare con i software aziendali e interviene quando si fermano.",
+  "giornataTipo": "Programmazione al computer, prove a bordo macchina, interventi sui guasti, riunioni con produzione e manutenzione, a volte trasferte presso i clienti.",
+  "doveLavora": [
+    "Industria manifatturiera",
+    "Costruttori di macchine",
+    "Integratori di sistemi",
+    "Logistica automatizzata",
+    "In proprio, come consulente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmazione PLC",
+      "Robotica industriale",
+      "Elettronica e sensori",
+      "Reti industriali",
+      "Sicurezza delle macchine"
+    ],
+    "trasversali": [
+      "Logica",
+      "Problem solving",
+      "Precisione",
+      "Calma",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Far funzionare le cose",
+    "Tecnologia",
+    "Buone prospettive",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Programmazione",
+      "testo": "PLC e robot."
+    },
+    {
+      "nome": "Messa in servizio",
+      "testo": "Avviare impianti nuovi."
+    },
+    {
+      "nome": "Manutenzione evoluta",
+      "testo": "Prevenire i guasti."
+    },
+    {
+      "nome": "Progettazione",
+      "testo": "Disegnare impianti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico (meccatronica, elettronica) è la strada più diretta.",
+      "azioni": [
+        "Prova kit di robotica",
+        "Cura matematica e tecnologia",
+        "Smonta e capisci un oggetto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in azienda sono fondamentali.",
+      "azioni": [
+        "Partecipa a gare di robotica",
+        "Fai stage in fabbrica",
+        "Impara le basi della programmazione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy sulla meccatronica o laurea in ingegneria. Corsi sui PLC e sui robot.",
+      "azioni": [
+        "Fai un ITS con stage lunghi",
+        "Impara un ambiente PLC diffuso",
+        "Studia la sicurezza delle macchine"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a programmatore esperto, capo progetto o responsabile di stabilimento.",
+      "azioni": [
+        "Specializzati in robotica",
+        "Fai trasferte per crescere",
+        "Aggiornati sulle tecnologie"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Elettricisti e manutentori possono specializzarsi nell'automazione con corsi pratici.",
+    "azioni": [
+      "Segui un corso sui PLC",
+      "Chiedi di affiancare un programmatore",
+      "Valuta un ITS"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo robot programmato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Stage in fabbrica",
+      "cosa": "Ti mostra il lavoro vero."
+    },
+    {
+      "quando": "Prima messa in servizio",
+      "cosa": "Grande responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di istituto tecnico o di ingegneria.",
+  "prospettive": "Le fabbriche si automatizzano e cercano tecnici che sappiano programmare e mantenere robot e linee. È uno dei profili più richiesti.",
+  "carriereVicine": [
+    "tecnico-automazione",
+    "ingegnere-robotico",
+    "elettricista",
+    "tecnico-manutenzione",
+    "operatore-cnc",
+    "ingegnere-elettronico"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto metalmeccanico; con esperienza e trasferte il guadagno cresce."
+    },
+    "costi": {
+      "testo": "Istituti tecnici statali e ITS costano poco; i corsi specialistici si pagano o li paga l'azienda."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Molto richiesto",
+      "Unisci mani e testa",
+      "Tecnologia in evoluzione"
+    ],
+    "contro": [
+      "Fermi macchina sotto pressione",
+      "Trasferte frequenti",
+      "Aggiornamento continuo"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage lunghi in fabbrica",
+    "Impara PLC e robotica",
+    "Allena la calma nei guasti"
+  ],
+  "ai": "L'AI prevede i guasti e ottimizza le linee. Servono tecnici che capiscono le macchine e intervengono sul posto."
+}

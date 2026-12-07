@@ -1,0 +1,182 @@
+{
+  "slug": "educatore-museale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva con una laurea in beni culturali, storia dell'arte, archeologia o scienze dell'educazione, e con corsi sulla didattica museale.",
+  "cosaFa": "L'educatore museale fa scoprire le opere e le collezioni a scuole, famiglie e adulti: progetta visite, laboratori e percorsi, adatta il linguaggio a chi ha davanti, rende il museo accessibile anche a chi ha bisogni particolari.",
+  "giornataTipo": "Si accolgono classi e gruppi, si guidano visite e laboratori, si preparano materiali e nuove attività. Nei fine settimana ci sono spesso le attività per famiglie.",
+  "doveLavora": [
+    "Musei statali e civici",
+    "Fondazioni e mostre",
+    "Parchi archeologici",
+    "Cooperative di servizi culturali",
+    "Biblioteche e archivi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Storia dell'arte o archeologia",
+      "Didattica museale",
+      "Progettazione di laboratori",
+      "Accessibilità",
+      "Parlare in pubblico"
+    ],
+    "trasversali": [
+      "Entusiasmo",
+      "Capacità di spiegare",
+      "Ascolto",
+      "Creatività",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Cultura per tutti",
+    "Aiutare gli altri",
+    "Creatività",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Scuole",
+      "testo": "Visite e laboratori per le classi."
+    },
+    {
+      "nome": "Famiglie",
+      "testo": "Attività nei fine settimana."
+    },
+    {
+      "nome": "Accessibilità",
+      "testo": "Percorsi per persone con disabilità."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Visite e contenuti online."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Musei, laboratori e attività con i bambini ti fanno capire se ti piace.",
+      "azioni": [
+        "Partecipa ai laboratori dei musei",
+        "Fai l'aiuto animatore",
+        "Racconta un'opera ai tuoi amici"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei artistico, classico o delle scienze umane sono vicini.",
+      "azioni": [
+        "Fai PCTO in un museo",
+        "Fai volontariato con bambini",
+        "Studia una lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in beni culturali o scienze dell'educazione, poi master o corsi di didattica museale.",
+      "azioni": [
+        "Fai tirocinio nei servizi educativi di un museo",
+        "Impara l'accessibilità",
+        "Costruisci un portfolio di laboratori"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso con cooperative che gestiscono i servizi dei musei. Con l'esperienza si coordinano i servizi educativi.",
+      "azioni": [
+        "Specializzati in un pubblico",
+        "Impara a progettare",
+        "Aggiornati sui metodi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Insegnanti, guide ed educatori possono passare ai musei con un master in didattica museale.",
+    "azioni": [
+      "Valuta un master",
+      "Fai volontariato in un museo",
+      "Prepara proposte di laboratorio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo laboratorio guidato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Tirocinio in museo",
+      "cosa": "Ti fa conoscere i servizi educativi."
+    },
+    {
+      "quando": "Primo progetto tuo",
+      "cosa": "Il salto di responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più eventuali master.",
+  "prospettive": "I musei investono sempre più in educazione e accessibilità. I contratti sono spesso con cooperative e part time all'inizio.",
+  "carriereVicine": [
+    "curatore-museale",
+    "storico-arte",
+    "guida-turistica",
+    "educatore-professionale",
+    "insegnante",
+    "animatore-socioeducativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Spesso si lavora con il contratto delle cooperative, a volte part time.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Fai scoprire l'arte agli altri",
+      "Lavoro creativo",
+      "Ogni gruppo è diverso"
+    ],
+    "contro": [
+      "Contratti spesso brevi o part time",
+      "Lavoro nei fine settimana",
+      "Stipendi bassi all'inizio"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tirocini nei servizi educativi",
+    "Impara a parlare a età diverse",
+    "Studia l'accessibilità"
+  ],
+  "ai": "App e visite virtuali arricchiscono i musei. Accendere la curiosità di un gruppo dal vivo resta lavoro umano."
+}

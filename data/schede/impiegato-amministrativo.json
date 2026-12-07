@@ -1,0 +1,183 @@
+{
+  "slug": "impiegato-amministrativo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva di solito con un diploma tecnico economico (amministrazione, finanza e marketing), un ITS Academy o una laurea in economia. Nel pubblico si entra con un concorso.",
+  "cosaFa": "L'impiegato amministrativo tiene in ordine i conti e i documenti di un'azienda o di un ente: fatture, pagamenti, registrazioni contabili, contratti, pratiche con fornitori e clienti, scadenze fiscali insieme al commercialista.",
+  "giornataTipo": "Si lavora al computer con software gestionali: si registrano fatture, si controllano pagamenti, si rispondono email e telefonate, si preparano documenti e report.",
+  "doveLavora": [
+    "Aziende di ogni settore",
+    "Studi professionali",
+    "Enti pubblici",
+    "Banche e assicurazioni",
+    "Associazioni e cooperative"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Contabilità",
+      "Fatturazione elettronica",
+      "Software gestionali",
+      "Fogli di calcolo",
+      "Norme fiscali di base"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Ordine",
+      "Affidabilità",
+      "Riservatezza",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Stabilità",
+    "Tempo per te",
+    "Ordine",
+    "Lavoro in squadra"
+  ],
+  "strade": [
+    {
+      "nome": "Contabilità",
+      "testo": "Registrazioni e bilanci."
+    },
+    {
+      "nome": "Clienti e fornitori",
+      "testo": "Ordini e pagamenti."
+    },
+    {
+      "nome": "Personale",
+      "testo": "Presenze e buste paga."
+    },
+    {
+      "nome": "Pubblico",
+      "testo": "Uffici di enti e ministeri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "L'istituto tecnico economico è la scelta più vicina.",
+      "azioni": [
+        "Cura matematica",
+        "Impara un foglio di calcolo",
+        "Allenati a tenere in ordine"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia aziendale e diritto sono la base. Fai stage in ufficio.",
+      "azioni": [
+        "Fai uno stage in un'azienda",
+        "Impara un software gestionale",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Puoi iniziare subito dopo il diploma, oppure fare un ITS o una laurea in economia per crescere.",
+      "azioni": [
+        "Valuta un ITS",
+        "Prendi certificazioni sui fogli di calcolo",
+        "Studia la fatturazione elettronica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da addetto a responsabile amministrativo; nel pubblico con concorsi.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Partecipa ai concorsi pubblici",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da altri lavori può entrare in amministrazione con corsi di contabilità.",
+    "azioni": [
+      "Segui un corso di contabilità",
+      "Impara un gestionale",
+      "Cerca un primo ruolo da addetto"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in ufficio",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo bilancio seguito",
+      "cosa": "Ti fa crescere."
+    },
+    {
+      "quando": "Concorso pubblico",
+      "cosa": "Per lavorare negli enti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di istituto tecnico, più eventuale ITS o laurea.",
+  "prospettive": "Ogni organizzazione ha bisogno di amministrazione. L'automazione toglie compiti ripetitivi: cresce il valore di chi sa controllare e analizzare.",
+  "carriereVicine": [
+    "commercialista",
+    "consulente-lavoro",
+    "funzionario-pubblico",
+    "bancario",
+    "revisore-legale",
+    "magazziniere"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore in cui lavori; nel pubblico quello degli enti."
+    },
+    "costi": {
+      "testo": "Istituti statali e ITS costano poco."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Orari regolari",
+      "Si trova in ogni settore"
+    ],
+    "contro": [
+      "Compiti ripetitivi",
+      "Molte scadenze",
+      "Molte ore alla scrivania"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene contabilità e gestionali",
+    "Diventa esperto di fogli di calcolo",
+    "Specializzati in un'area"
+  ],
+  "ai": "Software e AI registrano fatture e controllano dati. Serve chi verifica, risolve i casi difficili e parla con le persone."
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "saldatore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in un percorso IeFP o con corsi di saldatura; le proprie competenze si possono far certificare da un organismo accreditato.",
+  "cosaFa": "Il saldatore unisce pezzi di metallo con diverse tecniche: elettrodo, filo, TIG. Legge il disegno, prepara i pezzi, sceglie i parametri, salda e controlla che la saldatura sia fatta bene, in officina, in cantiere o in cantiere navale.",
+  "giornataTipo": "Turni in officina o in cantiere, con maschera e protezioni. Si preparano i pezzi, si salda, si controlla, si rifinisce. Nei cantieri si lavora anche in spazi stretti o in quota.",
+  "doveLavora": [
+    "Carpenterie metalliche",
+    "Cantieri navali",
+    "Industria meccanica",
+    "Impianti e tubazioni",
+    "Agenzie per lavori all'estero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di saldatura",
+      "Lettura dei disegni",
+      "Metallurgia di base",
+      "Controllo delle saldature",
+      "Sicurezza"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Concentrazione",
+      "Resistenza",
+      "Affidabilità",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Stabilità",
+    "Varietà",
+    "Buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "Carpenteria",
+      "testo": "Strutture metalliche."
+    },
+    {
+      "nome": "Navale",
+      "testo": "Navi e piattaforme."
+    },
+    {
+      "nome": "Tubazioni",
+      "testo": "Impianti industriali."
+    },
+    {
+      "nome": "Ispezione",
+      "testo": "Controllo delle saldature, con altri corsi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP meccanico o un istituto professionale sono la strada più diretta.",
+      "azioni": [
+        "Prova lavori manuali",
+        "Cura matematica di base",
+        "Visita un'officina"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di saldatura e stage ti danno le basi.",
+      "azioni": [
+        "Fai stage in una carpenteria",
+        "Impara a leggere i disegni",
+        "Studia la sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi di saldatura e qualifica del saldatore per i procedimenti richiesti.",
+      "azioni": [
+        "Qualificati in più procedimenti",
+        "Allena la precisione",
+        "Fai la formazione sulla sicurezza"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da saldatore a saldatore specializzato, capo squadra o ispettore di saldatura.",
+      "azioni": [
+        "Aggiungi procedimenti e materiali",
+        "Valuta lavori all'estero",
+        "Studia per l'ispezione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano saldatori da adulti con corsi intensivi e qualifiche.",
+    "azioni": [
+      "Segui un corso di saldatura",
+      "Prendi una qualifica",
+      "Cerca un'azienda che ti formi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo corso di saldatura",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Prima qualifica",
+      "cosa": "Ti apre i cantieri."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Ti rende molto richiesto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le competenze di un professionista possono essere certificate da organismi accreditati, che le valutano con un esame.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corsi a tre anni di IeFP.",
+  "prospettive": "I saldatori qualificati sono molto richiesti, in Italia e all'estero, soprattutto nel navale e negli impianti.",
+  "carriereVicine": [
+    "fabbro",
+    "carpentiere",
+    "operatore-cnc",
+    "tecnico-manutenzione",
+    "meccanico"
+  ],
+  "fonti": [
+    {
+      "titolo": "La certificazione delle persone",
+      "ente": "ACCREDIA, Ente italiano di accreditamento",
+      "url": "https://www.accredia.it/app/uploads/2023/10/Brochure_PRS_bz04_web.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto metalmeccanico; qualifiche e trasferte fanno crescere molto il guadagno."
+    },
+    "costi": {
+      "testo": "Molti corsi sono finanziati; le qualifiche si pagano o le paga l'azienda."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Molto richiesto",
+      "Lavoro concreto e preciso",
+      "Possibilità all'estero"
+    ],
+    "contro": [
+      "Lavoro fisico e in ambienti caldi",
+      "Rischi da gestire",
+      "Trasferte frequenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Qualificati in più procedimenti",
+    "Allena la precisione",
+    "Rispetta sempre la sicurezza"
+  ],
+  "ai": "Robot di saldatura fanno i pezzi in serie. Le saldature difficili e in cantiere restano lavoro di saldatori esperti."
+}

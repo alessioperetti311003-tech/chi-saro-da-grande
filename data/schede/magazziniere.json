@@ -1,0 +1,187 @@
+{
+  "slug": "magazziniere",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo. Si impara lavorando, con la formazione sulla sicurezza; per guidare il carrello elevatore serve un corso di abilitazione.",
+  "cosaFa": "Il magazziniere riceve, controlla, sistema e spedisce le merci. Usa scanner e software per tenere in ordine le giacenze, prepara gli ordini, carica e scarica i mezzi, spesso con carrelli elevatori.",
+  "giornataTipo": "Turni in magazzino: scarico dei camion, controllo dei documenti, sistemazione sugli scaffali, preparazione degli ordini, inventari. Nei periodi di picco i ritmi aumentano.",
+  "doveLavora": [
+    "Magazzini e centri logistici",
+    "Aziende di produzione",
+    "E-commerce",
+    "Grande distribuzione",
+    "Corrieri e trasporti"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione delle scorte",
+      "Software di magazzino",
+      "Uso del carrello elevatore",
+      "Sicurezza",
+      "Preparazione degli ordini"
+    ],
+    "trasversali": [
+      "Ordine",
+      "Affidabilità",
+      "Resistenza fisica",
+      "Lavoro in squadra",
+      "Precisione"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Stabilità",
+    "Lavoro in squadra",
+    "Movimento"
+  ],
+  "strade": [
+    {
+      "nome": "Logistica",
+      "testo": "Centri di distribuzione."
+    },
+    {
+      "nome": "Produzione",
+      "testo": "Materie prime e prodotti finiti."
+    },
+    {
+      "nome": "Capo magazzino",
+      "testo": "Coordinare persone e spazi."
+    },
+    {
+      "nome": "Pianificazione",
+      "testo": "Gestione delle scorte."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP per la logistica o un istituto tecnico vanno bene.",
+      "azioni": [
+        "Cura matematica di base",
+        "Allenati a tenere in ordine",
+        "Informati sui corsi di logistica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Stage in aziende logistiche ti danno le basi.",
+      "azioni": [
+        "Fai uno stage in magazzino",
+        "Impara un foglio di calcolo",
+        "Fai la formazione sulla sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso di abilitazione per il carrello elevatore, formazione sulla sicurezza, corsi di logistica o un ITS Academy.",
+      "azioni": [
+        "Prendi l'abilitazione per il carrello",
+        "Impara i software di magazzino",
+        "Valuta un ITS sulla logistica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da magazziniere a capo squadra, capo magazzino o responsabile logistica.",
+      "azioni": [
+        "Chiedi più responsabilità",
+        "Impara a pianificare le scorte",
+        "Aggiorna le abilitazioni"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti entrano in magazzino da adulti: si comincia spesso con agenzie per il lavoro.",
+    "azioni": [
+      "Prendi l'abilitazione per il carrello",
+      "Fai la formazione sulla sicurezza",
+      "Cerca contratti che ti formino"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo turno",
+      "cosa": "Ti fa capire i ritmi."
+    },
+    {
+      "quando": "Abilitazione al carrello",
+      "cosa": "Ti rende più richiesto."
+    },
+    {
+      "quando": "Primo ruolo da capo squadra",
+      "cosa": "Il passo verso la gestione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per guidare un carrello elevatore serve un corso di abilitazione previsto dall'articolo 73 del decreto 81 del 2008 e dall'Accordo Stato-Regioni del 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da qualche settimana di corsi a tre anni di IeFP.",
+  "prospettive": "E-commerce e logistica cercano molti magazzinieri. Chi impara software e gestione delle scorte può crescere in fretta.",
+  "carriereVicine": [
+    "supply-chain-manager",
+    "autotrasportatore",
+    "commesso",
+    "impiegato-amministrativo",
+    "buyer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Attestato del corso per addetto alla conduzione di carrelli elevatori (art. 73 d.lgs. 81/2008 e Accordo 59/2025)",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/media/49371/download"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto della logistica o del commercio; turni e straordinari cambiano il totale."
+    },
+    "costi": {
+      "testo": "Formazione sulla sicurezza e abilitazioni spesso sono pagate dall'azienda."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Si trova lavoro presto",
+      "Lavoro concreto",
+      "Si può crescere verso la gestione"
+    ],
+    "contro": [
+      "Lavoro fisico",
+      "Turni, anche di notte",
+      "Ritmi alti nei picchi"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi l'abilitazione per il carrello",
+    "Impara i software di magazzino",
+    "Chiedi formazione e responsabilità"
+  ],
+  "ai": "Robot e software automatizzano parte dei magazzini. Servono persone che sanno controllare i sistemi e risolvere gli imprevisti."
+}

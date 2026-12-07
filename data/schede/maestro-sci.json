@@ -1,0 +1,179 @@
+{
+  "slug": "maestro-sci",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Per insegnare sci serve l'abilitazione regionale: una prova pratica di selezione, un corso di formazione e un esame. Poi ci si iscrive all'albo del Collegio regionale dei maestri di sci.",
+  "cosaFa": "Il maestro di sci insegna a sciare a bambini e adulti, dai primi passi alle tecniche avanzate: alpino, fondo o snowboard. Prepara lezioni individuali e di gruppo, cura la sicurezza in pista, accompagna gite e fuoripista nei limiti consentiti.",
+  "giornataTipo": "Si lavora sulla neve tutto il giorno, con lezioni una dopo l'altra. Ci si adatta al tempo e al livello degli allievi. La stagione è concentrata in inverno.",
+  "doveLavora": [
+    "Scuole di sci",
+    "Località sciistiche",
+    "Club e sci club",
+    "In proprio",
+    "All'estero, nelle stagioni invernali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnica sciistica",
+      "Didattica dello sci",
+      "Sicurezza in pista e neve",
+      "Primo soccorso",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Entusiasmo",
+      "Capacità di spiegare",
+      "Resistenza fisica",
+      "Responsabilità"
+    ]
+  },
+  "valori": [
+    "Sport",
+    "Montagna",
+    "Insegnare",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Sci alpino",
+      "testo": "La disciplina più richiesta."
+    },
+    {
+      "nome": "Fondo",
+      "testo": "Sci nordico."
+    },
+    {
+      "nome": "Snowboard",
+      "testo": "Tavola."
+    },
+    {
+      "nome": "Allenatore",
+      "testo": "Preparare atleti agonisti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Scia il più possibile e con costanza.",
+      "azioni": [
+        "Scia ogni inverno",
+        "Entra in uno sci club",
+        "Cura la preparazione fisica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Gare e allenamenti migliorano la tecnica. Le lingue ti serviranno con i turisti.",
+      "azioni": [
+        "Fai gare giovanili",
+        "Studia inglese e tedesco",
+        "Fai un corso di primo soccorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Prova pratica di selezione, corso di formazione regionale e esame di abilitazione. I corsi si organizzano a cicli.",
+      "azioni": [
+        "Allenati per la prova pratica",
+        "Frequenta il corso regionale",
+        "Prepara l'esame"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Iscrizione all'albo regionale e lavoro nelle scuole di sci. Ci si specializza con altre discipline o con l'allenamento agonistico.",
+      "azioni": [
+        "Aggiungi un'altra disciplina",
+        "Lavora in località diverse",
+        "Valuta un lavoro estivo complementare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi scia molto bene può prepararsi alla prova di selezione anche da adulto.",
+    "azioni": [
+      "Allenati con un maestro",
+      "Informati sui corsi della tua Regione",
+      "Prepara la prova pratica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prova pratica di selezione",
+      "cosa": "Serve un livello tecnico alto."
+    },
+    {
+      "quando": "Corso regionale",
+      "cosa": "Ti insegna a insegnare."
+    },
+    {
+      "quando": "Esame e albo",
+      "cosa": "Ti abilitano alla professione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La professione di maestro di sci è regolata dalla legge 81 del 1991 e, in Lombardia, da una legge e da un regolamento regionali.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il corso di formazione c'è un esame di abilitazione; superato l'esame, per esercitare serve l'iscrizione all'albo del Collegio regionale dei maestri di sci. La Regione organizza corsi ed esami almeno ogni due anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Il percorso richiede di solito più stagioni tra allenamento, corso ed esame.",
+  "prospettive": "Le località sciistiche cercano maestri, soprattutto con le lingue. Il lavoro è stagionale e dipende dalla neve.",
+  "carriereVicine": [
+    "allenatore",
+    "personal-trainer",
+    "guida-turistica",
+    "animatore-turistico",
+    "preparatore-atletico",
+    "chinesiologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Maestro di sci alpino",
+      "ente": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/cultura-turismo-e-sport/professioni-della-montagna/maestri-di-sci-alpino"
+    },
+    {
+      "titolo": "Maestro di sci di fondo",
+      "ente": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/cultura-turismo-e-sport/professioni-della-montagna/maestro-di-sci-di-fondo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna a ore o a stagione: il totale dipende da quante lezioni fai e dalla località."
+    },
+    "costi": {
+      "testo": "Corsi regionali, attrezzatura e skipass per allenarti hanno un costo importante."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori in montagna",
+      "Insegni uno sport che ami",
+      "Ambiente internazionale"
+    ],
+    "contro": [
+      "Lavoro stagionale",
+      "Dipende dalla neve",
+      "Fatica fisica e freddo"
+    ]
+  },
+  "stradeMigliori": [
+    "Scia moltissimo e con un buon allenatore",
+    "Studia le lingue",
+    "Prepara un lavoro per l'estate"
+  ],
+  "ai": "Video e app aiutano a correggere la tecnica. La lezione sulla neve resta un lavoro umano."
+}

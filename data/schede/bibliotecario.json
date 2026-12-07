@@ -1,0 +1,201 @@
+{
+  "slug": "bibliotecario",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva con una laurea in beni culturali, lettere o archivistica e biblioteconomia, poi master o corsi. Nelle biblioteche pubbliche si entra con un concorso.",
+  "cosaFa": "Il bibliotecario organizza e fa vivere una biblioteca: sceglie e cataloga libri e risorse digitali, aiuta le persone a trovare quello che cercano, organizza letture, incontri e laboratori, cura i fondi antichi e i servizi online.",
+  "giornataTipo": "Una parte del tempo è al banco con il pubblico: prestiti, ricerche, consigli. L'altra è dietro le quinte: catalogazione, acquisti, progetti per le scuole e per chi legge poco.",
+  "doveLavora": [
+    "Biblioteche comunali",
+    "Biblioteche universitarie",
+    "Biblioteche statali",
+    "Biblioteche scolastiche",
+    "Aziende e centri di ricerca",
+    "Cooperative di servizi culturali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Catalogazione",
+      "Gestione di cataloghi digitali",
+      "Ricerca bibliografica",
+      "Promozione della lettura",
+      "Conservazione dei libri antichi"
+    ],
+    "trasversali": [
+      "Ordine",
+      "Gentilezza",
+      "Pazienza",
+      "Curiosità",
+      "Capacità di spiegare"
+    ]
+  },
+  "valori": [
+    "Cultura per tutti",
+    "Stabilità",
+    "Imparare sempre",
+    "Aiutare gli altri"
+  ],
+  "strade": [
+    {
+      "nome": "Biblioteca pubblica",
+      "testo": "Servizi, lettura, comunità."
+    },
+    {
+      "nome": "Università e ricerca",
+      "testo": "Banche dati e supporto agli studi."
+    },
+    {
+      "nome": "Fondi antichi",
+      "testo": "Manoscritti e libri rari."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Biblioteche e archivi online."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Leggere tanto e frequentare la biblioteca è il primo passo.",
+      "azioni": [
+        "Iscriviti alla biblioteca della tua città",
+        "Partecipa ai gruppi di lettura",
+        "Cura l'italiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei e istituti tecnici vanno bene. Il volontariato in biblioteca ti fa vedere il lavoro da dentro.",
+      "azioni": [
+        "Fai volontariato o PCTO in biblioteca",
+        "Impara a usare i cataloghi online",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Beni culturali, lettere o archivistica e biblioteconomia; poi magistrale o master. Tirocini in biblioteca.",
+      "azioni": [
+        "Studia catalogazione",
+        "Fai tirocini in biblioteche diverse",
+        "Impara strumenti digitali"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora con concorsi nel pubblico o con cooperative che gestiscono servizi.",
+      "azioni": [
+        "Partecipa ai concorsi",
+        "Specializzati in un tipo di biblioteca",
+        "Aggiornati sul digitale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea umanistica può specializzarsi in biblioteconomia con un master o una magistrale.",
+    "azioni": [
+      "Valuta un master",
+      "Fai volontariato in biblioteca",
+      "Prepara i concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo volontariato in biblioteca",
+      "cosa": "Ti mostra il lavoro vero."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Ti dà le competenze tecniche."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Per i posti nel pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui archeologi, archivisti, bibliotecari e storici dell'arte.",
+      "fonte": 1
+    },
+    {
+      "testo": "Lo Stato assume funzionari per musei, archivi e biblioteche con concorsi pubblici: il 15 dicembre 2025 il Ministero della Cultura ha pubblicato un bando per 577 funzionari, tra cui 300 bibliotecari, 167 archivisti e 10 archeologi.",
+      "fonte": 2
+    },
+    {
+      "testo": "All'università esistono magistrali dedicate, come Patrimonio digitale. Musei, archivi, biblioteche, nelle classi LM-5 e LM-43.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più eventuali master.",
+  "prospettive": "Nel bando del Ministero della Cultura di dicembre 2025 i posti per bibliotecari erano 300. Le biblioteche cambiano: servono anche competenze digitali.",
+  "carriereVicine": [
+    "archivista",
+    "funzionario-beni-culturali",
+    "esperto-digital-humanities",
+    "libraio",
+    "editor",
+    "insegnante"
+  ],
+  "fonti": [
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Regolamento didattico della laurea magistrale Patrimonio digitale. Musei, archivi, biblioteche (LM-5R / LM-43R)",
+      "ente": "Università di Bari",
+      "url": "https://www.uniba.it/it/corsi/patrimonio-digitale-musei-archivi-biblioteche/corso/regolamento-del-cds/rd_lm5r_lm43r_2026-2027_def-1.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nelle biblioteche pubbliche lo stipendio segue i contratti del settore pubblico.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con libri e persone",
+      "Lavoro stabile nel pubblico",
+      "Aiuti chi cerca di capire"
+    ],
+    "contro": [
+      "Si entra con concorsi",
+      "Stipendi nella media",
+      "Alcuni compiti ripetitivi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai volontariato in biblioteca",
+    "Impara catalogazione e strumenti digitali",
+    "Prepara i concorsi con costanza"
+  ],
+  "ai": "L'AI aiuta a cercare e catalogare. Consigliare, guidare le persone e creare comunità intorno ai libri resta lavoro del bibliotecario."
+}

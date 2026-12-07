@@ -1,0 +1,191 @@
+{
+  "slug": "tutor-apprendimento",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva da scienze dell'educazione, psicologia o formazione primaria, con corsi specifici sui disturbi dell'apprendimento e sul metodo di studio.",
+  "cosaFa": "Il tutor dell'apprendimento aiuta ragazzi e ragazze a studiare meglio: costruisce con loro un metodo, insegna a usare mappe e strumenti digitali, sostiene chi ha disturbi specifici dell'apprendimento, collabora con famiglie e insegnanti.",
+  "giornataTipo": "Incontri individuali o in piccolo gruppo, spesso nel pomeriggio. Si preparano materiali, si annotano i progressi, si parla con famiglie e scuole.",
+  "doveLavora": [
+    "Centri per l'apprendimento",
+    "Doposcuola specializzati",
+    "Cooperative educative",
+    "Scuole, in progetti",
+    "In proprio, a domicilio o online"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Metodo di studio",
+      "Strumenti compensativi",
+      "Disturbi specifici dell'apprendimento",
+      "Mappe concettuali",
+      "Tecnologie per lo studio"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Empatia",
+      "Capacità di spiegare",
+      "Costanza",
+      "Ascolto"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Far crescere",
+    "Autonomia",
+    "Insegnare"
+  ],
+  "strade": [
+    {
+      "nome": "DSA",
+      "testo": "Ragazzi con disturbi specifici dell'apprendimento."
+    },
+    {
+      "nome": "Metodo di studio",
+      "testo": "Per tutti gli studenti."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Strumenti e software per lo studio."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Gestire un centro."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Aiutare i compagni a studiare è un buon inizio.",
+      "azioni": [
+        "Spiega le cose ai compagni",
+        "Prova a fare mappe",
+        "Leggi di metodo di studio"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei delle scienze umane e altri licei vanno bene. Fai ripetizioni.",
+      "azioni": [
+        "Dai ripetizioni",
+        "Fai volontariato in un doposcuola",
+        "Impara strumenti digitali per lo studio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scienze dell'educazione, psicologia o formazione primaria, poi corsi sui disturbi dell'apprendimento.",
+      "azioni": [
+        "Segui un corso serio sui DSA",
+        "Fai tirocinio in un centro",
+        "Impara i software compensativi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in centri, cooperative o in proprio. Con esperienza si coordina un servizio.",
+      "azioni": [
+        "Collabora con scuole e famiglie",
+        "Aggiornati",
+        "Specializzati in un'età"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Insegnanti, educatori e laureati in psicologia possono specializzarsi con corsi sui DSA.",
+    "azioni": [
+      "Scegli un corso riconosciuto",
+      "Fai pratica in un centro",
+      "Costruisci una rete con le scuole"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prime ripetizioni",
+      "cosa": "Ti fanno capire se ti piace."
+    },
+    {
+      "quando": "Corso sui DSA",
+      "cosa": "Ti dà strumenti specifici."
+    },
+    {
+      "quando": "Primo ragazzo che diventa autonomo",
+      "cosa": "Il risultato che conta."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "La legge 170 del 2010 riconosce dislessia, disortografia, disgrafia e discalculia come disturbi specifici di apprendimento (DSA) e chiede a scuole e università di usare forme didattiche adatte.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più corsi specifici.",
+  "prospettive": "Famiglie e scuole cercano sempre più sostegno per il metodo di studio e per i DSA. Si lavora spesso in proprio o con cooperative.",
+  "carriereVicine": [
+    "insegnante",
+    "docente-sostegno",
+    "logopedista",
+    "pedagogista",
+    "educatore-professionale",
+    "insegnante-italiano-stranieri"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Normativa sui disturbi specifici dell'apprendimento (DSA)",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/istruzione-formazione-lavoro/istruzione/inclusione-scolastica/normativa-disturbi-specifici-dellapprendimento-dsa"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Molti tutor lavorano a ore, in proprio o con cooperative.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I corsi sui DSA sono spesso a pagamento.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi i ragazzi diventare autonomi",
+      "Lavoro richiesto",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Lavoro spesso a ore",
+      "Orari pomeridiani",
+      "Molto coordinamento con famiglie e scuole"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica con le ripetizioni",
+    "Segui un corso serio sui DSA",
+    "Impara gli strumenti digitali"
+  ],
+  "ai": "Sintesi vocale, mappe automatiche e AI aiutano molto chi studia. Serve chi insegna a usarli e sostiene la motivazione."
+}

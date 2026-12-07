@@ -1,0 +1,188 @@
+{
+  "slug": "fabbro",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in un percorso IeFP o in bottega; prima di lavorare servono la formazione sulla sicurezza e l'età minima per il lavoro.",
+  "cosaFa": "Il fabbro lavora il ferro e gli altri metalli: costruisce e ripara cancelli, ringhiere, scale, serramenti, strutture, apre serrature e porte blindate. Taglia, piega, salda, monta e rifinisce, in officina e dai clienti.",
+  "giornataTipo": "Una parte del tempo è in officina a costruire pezzi, l'altra presso clienti e cantieri per misure e montaggi. Ci sono anche interventi urgenti per porte bloccate.",
+  "doveLavora": [
+    "Officine artigiane",
+    "Carpenterie metalliche",
+    "Imprese edili",
+    "Aziende di serramenti",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lavorazione dei metalli",
+      "Saldatura",
+      "Lettura dei disegni",
+      "Montaggio in cantiere",
+      "Serrature e sicurezza"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Precisione",
+      "Forza e resistenza",
+      "Senso pratico",
+      "Rapporto con i clienti"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Autonomia",
+    "Creatività",
+    "Vedere il risultato"
+  ],
+  "strade": [
+    {
+      "nome": "Carpenteria",
+      "testo": "Strutture e scale."
+    },
+    {
+      "nome": "Artistico",
+      "testo": "Ferro battuto e arredi."
+    },
+    {
+      "nome": "Serrature",
+      "testo": "Porte blindate e sicurezza."
+    },
+    {
+      "nome": "Impresa",
+      "testo": "Bottega propria."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP meccanico o un istituto professionale sono la strada più diretta.",
+      "azioni": [
+        "Prova lavori manuali",
+        "Impara a misurare",
+        "Visita una bottega"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di saldatura e stage in officina ti danno le basi.",
+      "azioni": [
+        "Fai stage in una carpenteria",
+        "Impara a leggere i disegni",
+        "Studia la sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Si impara affiancando un fabbro esperto, con corsi di saldatura e sicurezza.",
+      "azioni": [
+        "Prendi un patentino di saldatura",
+        "Fai la formazione per i lavori in quota",
+        "Costruisci pezzi tuoi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da operaio a fabbro esperto, poi bottega propria.",
+      "azioni": [
+        "Specializzati in un tipo di lavoro",
+        "Impara preventivi e conti",
+        "Costruisci clienti fissi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può imparare il mestiere anche da adulti, partendo da corsi di saldatura e dall'affiancamento.",
+    "azioni": [
+      "Segui un corso di saldatura",
+      "Cerca una bottega che ti formi",
+      "Fai la formazione sulla sicurezza"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo pezzo saldato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo montaggio in cantiere",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Apertura della bottega",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure anni di bottega.",
+  "prospettive": "I fabbri esperti sono pochi e richiesti, anche per ristrutturazioni e sicurezza delle case.",
+  "carriereVicine": [
+    "saldatore",
+    "carpentiere",
+    "falegname",
+    "elettricista",
+    "operatore-cnc",
+    "orafo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dei metalmeccanici o dell'artigianato; in proprio il guadagno dipende dai lavori."
+    },
+    "costi": {
+      "testo": "IeFP e molti corsi sono gratuiti; aprire una bottega richiede attrezzature."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Mestiere richiesto",
+      "Lavoro creativo con le mani",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Lavoro fisico",
+      "Rischi da gestire",
+      "Interventi urgenti a orari scomodi"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene la saldatura",
+    "Affianca un fabbro esperto",
+    "Specializzati"
+  ],
+  "ai": "Macchine a controllo numerico tagliano e piegano con precisione. Misure, montaggi e soluzioni su misura restano lavoro del fabbro."
+}

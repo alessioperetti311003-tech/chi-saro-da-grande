@@ -1,0 +1,181 @@
+{
+  "slug": "gallerista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Si arriva da storia dell'arte, economia o comunicazione, lavorando come assistente in una galleria o in una casa d'asta.",
+  "cosaFa": "Il gallerista scopre e sostiene artisti, organizza mostre in galleria, partecipa alle fiere d'arte, cura i rapporti con collezionisti, musei e critici, vende le opere e gestisce contratti, prezzi e trasporti.",
+  "giornataTipo": "Allestimenti, incontri con artisti e collezionisti, preparazione di fiere, contatti con la stampa, gestione di vendite e documenti. Ci sono viaggi e inaugurazioni la sera.",
+  "doveLavora": [
+    "Gallerie d'arte",
+    "Case d'asta",
+    "Fiere d'arte",
+    "Consulenza per collezionisti",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Storia dell'arte",
+      "Mercato dell'arte",
+      "Vendita e trattativa",
+      "Organizzazione di mostre",
+      "Contratti e logistica delle opere"
+    ],
+    "trasversali": [
+      "Fiuto",
+      "Relazioni",
+      "Capacità di convincere",
+      "Organizzazione",
+      "Spirito imprenditoriale"
+    ]
+  },
+  "valori": [
+    "Arte",
+    "Autonomia",
+    "Creatività",
+    "Guadagno"
+  ],
+  "strade": [
+    {
+      "nome": "Arte contemporanea",
+      "testo": "Artisti viventi."
+    },
+    {
+      "nome": "Arte moderna e antica",
+      "testo": "Opere storiche."
+    },
+    {
+      "nome": "Case d'asta",
+      "testo": "Esperti di settore."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Art advisor per collezionisti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Visita gallerie e mostre di arte contemporanea.",
+      "azioni": [
+        "Visita gallerie della tua città",
+        "Segui artisti che ti piacciono",
+        "Disegna o fotografa"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Storia dell'arte, lingue ed economia sono utili.",
+      "azioni": [
+        "Fai volontariato alle inaugurazioni",
+        "Studia l'inglese",
+        "Visita una fiera d'arte"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Storia dell'arte, beni culturali o economia; master sul mercato dell'arte. Stage in gallerie e case d'asta.",
+      "azioni": [
+        "Fai stage in galleria",
+        "Impara come si fissa un prezzo",
+        "Costruisci contatti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a direttore di galleria, fino ad aprirne una tua.",
+      "azioni": [
+        "Scegli una linea chiara",
+        "Partecipa alle fiere",
+        "Costruisci rapporti con collezionisti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da vendite, moda o comunicazione può passare al mercato dell'arte con un master e uno stage.",
+    "azioni": [
+      "Valuta un master sul mercato dell'arte",
+      "Fai uno stage in galleria",
+      "Studia storia dell'arte"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima fiera d'arte",
+      "cosa": "Ti mostra il mercato."
+    },
+    {
+      "quando": "Primo stage in galleria",
+      "cosa": "Ti insegna il lavoro."
+    },
+    {
+      "quando": "Prima mostra tua",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più anni da assistente.",
+  "prospettive": "Il mercato dell'arte è piccolo e internazionale. Chi ha una linea riconoscibile e buoni rapporti con i collezionisti riesce a crescere.",
+  "carriereVicine": [
+    "curatore-museale",
+    "storico-arte",
+    "commerciale",
+    "progettista-culturale",
+    "event-planner",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "I galleristi guadagnano soprattutto con le percentuali sulle vendite: entrate molto variabili."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Aprire una galleria e andare alle fiere costa molto.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con artisti e opere",
+      "Ambiente internazionale",
+      "Lavoro autonomo"
+    ],
+    "contro": [
+      "Entrate incerte",
+      "Mercato molto competitivo",
+      "Molti viaggi e serate"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in gallerie e case d'asta",
+    "Studia il mercato dell'arte",
+    "Costruisci rapporti nel tempo"
+  ],
+  "ai": "L'AI aiuta a stimare prezzi e trovare collezionisti online. Scoprire artisti e conquistare fiducia restano compiti del gallerista."
+}

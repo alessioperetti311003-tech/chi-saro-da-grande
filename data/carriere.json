@@ -729,7 +729,7 @@
    "senza-laurea"
   ],
   "inBreve": "Collega strumenti digitali e AI per automatizzare il lavoro ripetitivo di uffici e aziende.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-informatico",
@@ -931,7 +931,7 @@
    "senza-laurea"
   ],
   "inBreve": "Unisce parti metalliche con diverse tecniche di saldatura, in officina o in cantiere.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "disegnatore-cad",
@@ -1166,7 +1166,7 @@
    "in-proprio"
   ],
   "inBreve": "Lavora il ferro per realizzare cancelli, ringhiere e strutture metalliche.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "frigorista",
@@ -1786,7 +1786,7 @@
    "senza-laurea"
   ],
   "inBreve": "Registra fatture, pagamenti e documenti e tiene in ordine i conti di un ufficio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "bancario",
@@ -2423,7 +2423,7 @@
    "in-proprio"
   ],
   "inBreve": "Scrive romanzi, racconti o saggi e lavora con editori e lettori.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "fumettista",
@@ -2513,7 +2513,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Ripara e conserva opere d'arte e oggetti storici con tecniche scientifiche.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "make-up-artist",
@@ -2562,7 +2562,7 @@
    "in-proprio"
   ],
   "inBreve": "Scopre artisti, organizza mostre in galleria e vende opere d'arte a collezionisti, aziende e musei.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "architetto",
@@ -3002,7 +3002,7 @@
    "in-proprio"
   ],
   "inBreve": "Aiuta gli studenti a trovare un metodo di studio adatto a loro.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "instructional-designer",
@@ -3048,7 +3048,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Insegna l'italiano a chi arriva da altri Paesi: a scuola, nei centri per adulti, nelle università o online.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "poliziotto",
@@ -3157,7 +3157,7 @@
    "concorso"
   ],
   "inBreve": "Contrasta evasione fiscale, frodi e traffici illeciti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "esperto-scienze-forensi",
@@ -3296,7 +3296,7 @@
    "senza-laurea"
   ],
   "inBreve": "Riceve, controlla e spedisce le merci in magazzini e centri logistici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ufficiale-marina-mercantile",
@@ -3389,7 +3389,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Scava, studia e interpreta i resti del passato per ricostruire come vivevano le persone.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "storico",
@@ -3401,7 +3401,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Ricerca e interpreta documenti e fonti per capire e raccontare il passato.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "bibliotecario",
@@ -3415,7 +3415,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Organizza libri e risorse e aiuta le persone a trovare ciò che cercano.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "archivista",
@@ -3427,7 +3427,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Conserva e ordina documenti storici e moderni perché restino consultabili.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "curatore-museale",
@@ -3441,7 +3441,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia le collezioni di un museo e progetta mostre e percorsi di visita.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "storico-arte",
@@ -3456,7 +3456,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia le opere d'arte e il loro contesto e lo racconta in musei, scuole e media.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "linguista-computazionale",
@@ -3485,7 +3485,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Sceglie, legge e migliora i testi prima che diventino libri o articoli.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "antropologo",
@@ -3525,7 +3525,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta visite e laboratori nei musei per scuole, famiglie e adulti, e fa scoprire le opere in modo vivo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "libraio",
@@ -3543,7 +3543,7 @@
    "in-proprio"
   ],
   "inBreve": "Sceglie i libri da tenere in negozio, consiglia chi legge e organizza presentazioni e incontri con gli autori.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "funzionario-beni-culturali",
@@ -3563,7 +3563,7 @@
    "concorso"
   ],
   "inBreve": "Tutela e valorizza musei, archivi, biblioteche e siti archeologici per lo Stato o per un ente pubblico.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "progettista-culturale",
@@ -3579,7 +3579,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Inventa e organizza festival, mostre e progetti culturali, e trova i fondi per realizzarli.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "esperto-digital-humanities",
@@ -3596,7 +3596,7 @@
    "digitale"
   ],
   "inBreve": "Usa strumenti digitali per catalogare, studiare e far conoscere testi, archivi e opere d'arte.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "personal-trainer",
@@ -3719,7 +3719,7 @@
    "in-proprio"
   ],
   "inBreve": "Insegna a sciare a bambini e adulti, curando tecnica e sicurezza in montagna.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "podologo",
@@ -3860,7 +3860,7 @@
    "in-proprio"
   ],
   "inBreve": "Traduce a voce, in tempo reale, conferenze, incontri e trattative tra persone che parlano lingue diverse.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "biologo-marino",

@@ -1,0 +1,201 @@
+{
+  "slug": "archivista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si arriva con una laurea in beni culturali, storia o archivistica, poi una specializzazione. Gli Archivi di Stato hanno scuole di archivistica, paleografia e diplomatica.",
+  "cosaFa": "L'archivista conserva, ordina e rende consultabili i documenti: carte antiche, registri, fotografie, file digitali. Ricostruisce come è nato un archivio, lo descrive, aiuta chi fa ricerca e cura la gestione dei documenti di enti e aziende.",
+  "giornataTipo": "Si lavora tra depositi e scrivania: si riordinano documenti, si scrivono inventari, si leggono scritture antiche, si risponde alle richieste di studiosi e cittadini, si gestiscono archivi digitali.",
+  "doveLavora": [
+    "Archivi di Stato",
+    "Archivi comunali e regionali",
+    "Università",
+    "Aziende e banche",
+    "Enti religiosi",
+    "Società di servizi archivistici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Archivistica",
+      "Paleografia",
+      "Gestione documentale",
+      "Archivi digitali",
+      "Descrizione e inventari"
+    ],
+    "trasversali": [
+      "Ordine",
+      "Precisione",
+      "Pazienza",
+      "Riservatezza",
+      "Spirito di ricerca"
+    ]
+  },
+  "valori": [
+    "Memoria",
+    "Stabilità",
+    "Precisione",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Archivi storici",
+      "testo": "Documenti antichi e ricerca."
+    },
+    {
+      "nome": "Enti pubblici",
+      "testo": "Gestione dei documenti di oggi."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Archivi d'impresa."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Conservazione dei file nel tempo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Storia e italiano contano molto.",
+      "azioni": [
+        "Leggi di storia",
+        "Visita l'archivio della tua città",
+        "Allenati a mettere in ordine informazioni"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei classico, scientifico o delle scienze umane vanno bene. Il latino aiuta per i documenti antichi.",
+      "azioni": [
+        "Partecipa a progetti con archivi",
+        "Studia latino e storia",
+        "Impara un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in beni culturali o storia, poi magistrale e scuola di archivistica, paleografia e diplomatica presso un Archivio di Stato.",
+      "azioni": [
+        "Prepara l'esame della scuola APD",
+        "Fai tirocini in archivio",
+        "Impara la gestione documentale digitale"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Concorsi nel pubblico, incarichi per enti e aziende, società di servizi.",
+      "azioni": [
+        "Partecipa ai concorsi",
+        "Specializzati nel digitale",
+        "Costruisci una rete con enti e aziende"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea magistrale umanistica può accedere alla scuola di archivistica dopo un esame.",
+    "azioni": [
+      "Controlla il bando della scuola vicina",
+      "Fai volontariato in archivio",
+      "Prepara i concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo documento antico letto",
+      "cosa": "Ti fa capire se ti appassiona."
+    },
+    {
+      "quando": "Scuola di archivistica",
+      "cosa": "Ti specializza."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Per i posti nel pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di specializzazione per archivisti delle scuole degli Archivi di Stato dura due anni, ha posti limitati e si accede con una laurea magistrale e un esame.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui archeologi, archivisti, bibliotecari e storici dell'arte.",
+      "fonte": 2
+    },
+    {
+      "testo": "Lo Stato assume funzionari per musei, archivi e biblioteche con concorsi pubblici: il 15 dicembre 2025 il Ministero della Cultura ha pubblicato un bando per 577 funzionari, tra cui 300 bibliotecari, 167 archivisti e 10 archeologi.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di università più due anni di scuola di archivistica.",
+  "prospettive": "Archivi pubblici e privati cercano archivisti, anche per gestire i documenti digitali. Nel 2025 il Ministero ha bandito posti per funzionari archivisti.",
+  "carriereVicine": [
+    "bibliotecario",
+    "storico",
+    "funzionario-beni-culturali",
+    "esperto-digital-humanities",
+    "impiegato-amministrativo",
+    "consulente-privacy"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando per il corso biennale di specializzazione per archivisti, biennio 2026-2028",
+      "ente": "Archivio di Stato di Genova, Scuola di archivistica, paleografia e diplomatica",
+      "url": "https://archiviodistatogenova.cultura.gov.it/fileadmin/risorse/Scuola_APD/Bando_APD_studenti_2026-2028-signed.pdf"
+    },
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. La scuola di archivistica dell'Archivio di Stato ha un costo contenuto.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con la memoria",
+      "Richiesto anche per il digitale",
+      "Lavoro stabile nel pubblico"
+    ],
+    "contro": [
+      "Percorso lungo",
+      "Lavoro spesso solitario",
+      "Molti compiti di precisione"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia latino e paleografia",
+    "Impara la conservazione digitale",
+    "Fai tirocini in archivi diversi"
+  ],
+  "ai": "L'AI aiuta a leggere e indicizzare documenti. Decidere cosa conservare e come descriverlo resta lavoro dell'archivista."
+}

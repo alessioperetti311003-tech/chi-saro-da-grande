@@ -1,0 +1,200 @@
+{
+  "slug": "archeologo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si studia archeologia o beni culturali: laurea triennale, magistrale e spesso specializzazione o dottorato. Il Ministero della Cultura tiene un elenco nazionale degli archeologi.",
+  "cosaFa": "L'archeologo scopre e studia le tracce del passato: scava, documenta strati e reperti, li data e li interpreta, segue i cantieri dove si scava per costruire strade e edifici, pubblica i risultati e contribuisce a musei e parchi archeologici.",
+  "giornataTipo": "In cantiere si lavora all'aperto con ogni tempo: scavo, rilievi, foto, schede. In laboratorio si lavano, classificano e studiano i reperti. In ufficio si scrivono relazioni.",
+  "doveLavora": [
+    "Società di archeologia",
+    "Cantieri pubblici e privati",
+    "Soprintendenze",
+    "Musei e parchi archeologici",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di scavo",
+      "Documentazione e rilievo",
+      "Studio dei reperti",
+      "Cartografia e GIS",
+      "Norme sulla tutela"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Resistenza fisica",
+      "Lavoro in squadra",
+      "Precisione",
+      "Spirito di adattamento"
+    ]
+  },
+  "valori": [
+    "Scoprire",
+    "Imparare sempre",
+    "Lavoro all'aperto",
+    "Proteggere il patrimonio"
+  ],
+  "strade": [
+    {
+      "nome": "Archeologia preventiva",
+      "testo": "Scavi prima di opere pubbliche."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Scavi universitari e dottorato."
+    },
+    {
+      "nome": "Musei e parchi",
+      "testo": "Valorizzazione e racconto."
+    },
+    {
+      "nome": "Specializzazioni",
+      "testo": "Subacquea, medievale, preistorica."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Storia, scienze e geografia aiutano.",
+      "azioni": [
+        "Visita siti archeologici",
+        "Leggi di storia antica",
+        "Fai attività all'aperto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il liceo classico aiuta, ma non è obbligatorio. Partecipa a campi scuola di scavo.",
+      "azioni": [
+        "Partecipa a un campo scuola",
+        "Studia latino e storia",
+        "Impara le basi del disegno tecnico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Beni culturali o archeologia, magistrale, scavi didattici, poi specializzazione o dottorato.",
+      "azioni": [
+        "Fai più scavi possibile",
+        "Impara GIS e rilievo",
+        "Valuta la specializzazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso a progetto nei cantieri; si cresce verso la direzione di scavo o la ricerca.",
+      "azioni": [
+        "Iscriviti all'elenco nazionale quando hai i requisiti",
+        "Specializzati",
+        "Partecipa ai concorsi pubblici"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea umanistica o scientifica può avvicinarsi all'archeologia con una magistrale e tanta esperienza di scavo.",
+    "azioni": [
+      "Partecipa a scavi da volontario",
+      "Controlla i requisiti della magistrale",
+      "Impara le tecniche di documentazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo scavo",
+      "cosa": "Ti fa capire se fa per te."
+    },
+    {
+      "quando": "Scelta della specializzazione",
+      "cosa": "Decide il periodo o il campo."
+    },
+    {
+      "quando": "Iscrizione all'elenco nazionale",
+      "cosa": "Rende visibili formazione ed esperienza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Ministero della Cultura tiene un elenco nazionale degli archeologi, con un bando permanente per l'iscrizione e requisiti di formazione ed esperienza.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui archeologi, archivisti, bibliotecari e storici dell'arte.",
+      "fonte": 2
+    },
+    {
+      "testo": "Lo Stato assume funzionari per musei, archivi e biblioteche con concorsi pubblici: il 15 dicembre 2025 il Ministero della Cultura ha pubblicato un bando per 577 funzionari, tra cui 300 bibliotecari, 167 archivisti e 10 archeologi.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, spesso più specializzazione o dottorato.",
+  "prospettive": "I cantieri pubblici danno lavoro agli archeologi, spesso a progetto. I posti stabili nel pubblico sono pochi e si ottengono con concorsi.",
+  "carriereVicine": [
+    "storico",
+    "funzionario-beni-culturali",
+    "restauratore",
+    "storico-arte",
+    "geologo",
+    "guida-turistica"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando pubblico permanente per l'iscrizione agli elenchi di archeologo",
+      "ente": "Ministero della Cultura",
+      "url": "https://dgeric.cultura.gov.it/wp-content/uploads/2019/09/2.-bando-profilo-archeologo.pdf"
+    },
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nei cantieri si lavora spesso a giornata o a progetto.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Scopri cose che nessuno ha visto",
+      "Lavoro all'aperto",
+      "Lavoro di squadra"
+    ],
+    "contro": [
+      "Lavoro spesso precario",
+      "Fatica fisica",
+      "Spesso lontano da casa"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanti scavi",
+    "Impara rilievo e GIS",
+    "Specializzati in un campo"
+  ],
+  "ai": "Droni, scanner e AI aiutano a trovare e documentare i siti. Scavare con cura e interpretare cosa si trova resta lavoro dell'archeologo."
+}

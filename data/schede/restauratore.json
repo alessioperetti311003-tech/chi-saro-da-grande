@@ -1,0 +1,200 @@
+{
+  "slug": "restauratore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Restauratore di beni culturali è una professione regolata: si diventa con una laurea magistrale a ciclo unico di cinque anni (classe LMR/02) che abilita, a numero programmato.",
+  "cosaFa": "Il restauratore conserva e restaura opere d'arte e beni culturali: dipinti, affreschi, sculture, carta, tessuti, legno, metalli. Studia i materiali e lo stato dell'opera, decide l'intervento, lo esegue a mano con tecniche precise e documenta tutto.",
+  "giornataTipo": "Si lavora in laboratorio o in cantiere, spesso su ponteggi in chiese e palazzi. Si fanno analisi e prove, si pulisce, si consolida, si integra, si fotografa e si scrive la relazione.",
+  "doveLavora": [
+    "Laboratori di restauro",
+    "Cantieri in chiese e palazzi",
+    "Musei",
+    "Soprintendenze e istituti centrali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di restauro",
+      "Chimica dei materiali",
+      "Storia delle tecniche artistiche",
+      "Documentazione",
+      "Sicurezza in laboratorio e in cantiere"
+    ],
+    "trasversali": [
+      "Manualità fine",
+      "Pazienza",
+      "Precisione",
+      "Rispetto per l'opera",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Proteggere il patrimonio",
+    "Lavoro manuale",
+    "Creatività",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Dipinti",
+      "testo": "Tele e tavole."
+    },
+    {
+      "nome": "Affreschi e superfici",
+      "testo": "Pareti decorate e stucchi."
+    },
+    {
+      "nome": "Materiali",
+      "testo": "Carta, tessili, legno, metalli, ceramica."
+    },
+    {
+      "nome": "Contemporaneo",
+      "testo": "Opere di arte moderna."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo artistico ti avvicina, ma vanno bene anche altri licei. Coltiva il disegno e la manualità.",
+      "azioni": [
+        "Disegna e dipingi",
+        "Visita laboratori di restauro aperti al pubblico",
+        "Cura scienze e storia dell'arte"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica e storia dell'arte sono importanti. Prepara le prove d'ingresso, che sono anche pratiche.",
+      "azioni": [
+        "Allena la manualità",
+        "Studia chimica",
+        "Informati sui corsi abilitanti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il corso abilitante",
+      "testo": "Laurea magistrale a ciclo unico di cinque anni, con molte ore di laboratorio e cantiere. Abilita alla professione.",
+      "azioni": [
+        "Scegli il percorso professionalizzante",
+        "Sfrutta laboratori e cantieri",
+        "Costruisci un portfolio di interventi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in laboratori e cantieri, spesso in proprio o con imprese specializzate.",
+      "azioni": [
+        "Specializzati in un materiale",
+        "Lavora con le soprintendenze",
+        "Aggiornati sulle tecniche"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare il corso abilitante anche dopo altri studi, passando le prove d'ingresso.",
+    "azioni": [
+      "Controlla le prove d'ingresso",
+      "Allena la manualità",
+      "Fai esperienza da assistente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prove d'ingresso",
+      "cosa": "Posti pochi e prove pratiche."
+    },
+    {
+      "quando": "Primi cantieri",
+      "cosa": "Ti mostrano il lavoro vero."
+    },
+    {
+      "quando": "Laurea abilitante",
+      "cosa": "Ti permette di firmare gli interventi."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il restauratore di beni culturali è una delle professioni regolamentate dei beni culturali.",
+      "fonte": 1
+    },
+    {
+      "testo": "La laurea magistrale a ciclo unico in Conservazione e restauro dei beni culturali (LMR/02) dura cinque anni, è abilitante e ha l'accesso a numero programmato.",
+      "fonte": 2
+    },
+    {
+      "testo": "La laurea abilita alla professione di restauratore di beni culturali senza un ulteriore esame.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di laurea magistrale a ciclo unico.",
+  "prospettive": "L'Italia ha un patrimonio enorme da conservare e i restauratori abilitati sono pochi. Il lavoro dipende molto dai finanziamenti pubblici.",
+  "carriereVicine": [
+    "storico-arte",
+    "curatore-museale",
+    "archeologo",
+    "chimico",
+    "falegname",
+    "orafo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida alle professioni dei beni culturali",
+      "ente": "Ministero della Cultura, Direzione generale Educazione, ricerca e istituti culturali",
+      "url": "https://dgeric.cultura.gov.it/wp-content/uploads/2021/08/Guida-alle-professioni-dei-beni-culturali_4.8.2021.pdf"
+    },
+    {
+      "titolo": "Laurea magistrale a ciclo unico in Conservazione e restauro dei beni culturali (abilitante ai sensi del d.lgs. 42/2004)",
+      "ente": "Università di Bologna",
+      "url": "https://www.unibo.it/it/studiare/lauree-e-lauree-magistrali-a-ciclo-unico/corso/2026/8616"
+    },
+    {
+      "titolo": "Conservazione e restauro dei beni culturali (abilitante ai sensi del d.lgs. 42/2004)",
+      "ente": "Università di Bari",
+      "url": "https://www.uniba.it/it/corsi/conservazione-e-restauro-dei-beni-culturali?set_language=it"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Molti restauratori lavorano in proprio: il guadagno dipende dai cantieri.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori a mano su opere uniche",
+      "Professione riconosciuta",
+      "Ogni intervento è diverso"
+    ],
+    "contro": [
+      "Pochi posti nei corsi",
+      "Lavoro spesso a progetto",
+      "Posture faticose sui ponteggi"
+    ]
+  },
+  "stradeMigliori": [
+    "Allena manualità e disegno",
+    "Studia chimica",
+    "Scegli un materiale in cui specializzarti"
+  ],
+  "ai": "Analisi e imaging digitali aiutano a capire un'opera. L'intervento resta un lavoro di mani esperte e di giudizio."
+}
