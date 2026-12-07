@@ -23,12 +23,12 @@ export function AzioniRisultato({ domande, fascia, ris, aree, report }: { domand
     }
   };
   return (
-    <div className="mt-6 flex flex-wrap items-center gap-3">
+    <div id="pdf" className="mt-6 flex scroll-mt-24 flex-wrap items-center gap-3">
       <button type="button" onClick={scarica} disabled={pdf === "lavoro"} className={`${pulsante} border-ink bg-highlight text-ink`}>
         {pdf === "lavoro" ? "Preparo il PDF…" : "Scarica il PDF"}
       </button>
-      <a href="/account" className={`${pulsante} border-line bg-surface-raised hover:border-ink`}>
-        I miei risultati
+      <a href="/profilo" className={`${pulsante} border-line bg-surface-raised hover:border-ink`}>
+        Tutti i miei profili
       </a>
       {pdf === "errore" && <p className="w-full text-[15px] text-ink-muted">Il PDF non è partito. Riprova tra un attimo.</p>}
     </div>

@@ -51,7 +51,7 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
                 La consulenza parte dal tuo profilo completo: apri questa pagina dal pulsante «Prenota la consulenza» che trovi nel profilo.
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
-                <Pulsante href="/account">I miei risultati</Pulsante>
+                <Pulsante href="/profilo">Il mio profilo</Pulsante>
                 <Pulsante href="/questionario" variante="secondario">
                   Inizia il questionario
                 </Pulsante>

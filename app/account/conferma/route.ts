@@ -5,8 +5,8 @@ import { supabaseSessione } from "@/lib/supabase/server";
 
 export async function GET(req: Request) {
   const u = new URL(req.url);
-  const prossima = u.searchParams.get("prossima") ?? "/account";
-  const sicura = prossima.startsWith("/") && !prossima.startsWith("//") ? prossima : "/account";
+  const prossima = u.searchParams.get("prossima") ?? "/profilo";
+  const sicura = prossima.startsWith("/") && !prossima.startsWith("//") ? prossima : "/profilo";
   const sb = await supabaseSessione();
   const tokenHash = u.searchParams.get("token_hash");
   const codice = u.searchParams.get("code");

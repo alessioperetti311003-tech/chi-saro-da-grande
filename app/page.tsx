@@ -33,6 +33,9 @@ const PASSI = [
   },
 ];
 
+// Tinte chiare a rotazione per icone e tappe: un po' di colore, sempre con testo ink.
+const TINTE = ["bg-area-sociale-soft", "bg-area-investigativa-soft", "bg-area-intraprendente-soft", "bg-area-realistica-soft"];
+
 const MISURA = [
   { icona: "cuore", titolo: "Cosa ti piace fare", testo: "Le attività che ti attirano: aggiustare un motore, risolvere un problema di logica, disegnare, ascoltare qualcuno." },
   { icona: "cursori", titolo: "Come vuoi lavorare", testo: "In ufficio o all'aperto, in squadra o da solo, con le mani o al computer, e quanta responsabilità vuoi." },
@@ -137,7 +140,7 @@ export default function Home() {
           <ol className="grid gap-4 md:grid-cols-3">
             {PASSI.map((p, i) => (
               <li key={p.titolo} className="flex flex-col overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
-                <div className="flex h-36 items-end justify-center gap-1 border-b-2 border-line bg-surface px-4 pt-4">
+                <div className={`flex h-36 items-end justify-center gap-1 border-b-2 border-line px-4 pt-4 ${["bg-area-investigativa-soft", "bg-area-sociale-soft", "bg-highlight-soft"][i]}`}>
                   {p.omini.length ? (
                     p.omini.map((o) => <Omino key={o} nome={o} alt="" className={p.omini.length > 1 ? "h-24 w-auto" : "h-32 w-auto"} />)
                   ) : (
@@ -161,9 +164,9 @@ export default function Home() {
         <Fascia chiara id="cosa-guarda">
           <Testata occhiello="Cosa guarda il questionario" titolo="Quattro cose su di te" />
           <div className="grid gap-4 sm:grid-cols-2">
-            {MISURA.map((m) => (
+            {MISURA.map((m, i) => (
               <div key={m.titolo} className="flex gap-4 rounded-md border-2 border-line bg-surface p-5">
-                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-ink">
+                <span className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-pill border-2 border-ink text-ink ${TINTE[i % TINTE.length]}`}>
                   <Icona nome={m.icona} className="h-8 w-8" />
                 </span>
                 <div>
@@ -184,11 +187,11 @@ export default function Home() {
           />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {AREE.map((a) => (
-              <article key={a.slug} className="overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
+              <article key={a.slug} className="flex flex-col overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
                 <div className={`${a.sfondo} ${a.testo} px-5 py-3`}>
                   <h3 className="text-[22px] font-extrabold leading-[28px]">{a.nome}</h3>
                 </div>
-                <div className="p-5">
+                <div className={`flex-1 p-5 ${a.tinta}`}>
                   <p className="text-[16px] leading-[24px]">{a.descrizione}</p>
                   <p className="mt-3 text-[14px] font-semibold text-ink-muted">Per esempio: {a.esempi.join(", ")}</p>
                 </div>
@@ -213,7 +216,7 @@ export default function Home() {
                     {i === PARTI.length - 1 ? (
                       <Bandierina className="h-8 w-8" />
                     ) : (
-                      <span className="h-5 w-5 rounded-pill border-[3px] border-ink bg-surface-raised" />
+                      <span className={`h-5 w-5 rounded-pill border-[3px] border-ink ${TINTE[i % TINTE.length]}`} />
                     )}
                   </span>
                 </div>
@@ -225,7 +228,7 @@ export default function Home() {
               </li>
             ))}
           </ol>
-          <div className="mt-10 flex items-center gap-5 rounded-md border-2 border-dashed border-ink-muted bg-surface p-5">
+          <div className="mt-10 flex items-center gap-5 rounded-md bg-highlight-soft p-5">
             <Omino nome="omino-guida" alt="L'omino guida con la bandierina" className="h-24 w-auto shrink-0" />
             <p className="text-[17px] leading-[26px]">
               Alla fine di ogni parte compare l&apos;omino guida: ti dice a che punto sei e cosa ti aspetta dopo.
@@ -269,14 +272,14 @@ export default function Home() {
         </Fascia>
 
         {/* Quanto costa: prima il profilo, poi, se serve, la consulenza */}
-        <Fascia chiara id="prezzi">
+        <Fascia tinta="bg-highlight-soft" id="prezzi">
           <Testata
             occhiello="Quanto costa"
             titolo="Prima il profilo. Poi, se vuoi, una consulenza"
             testo="Rispondere al questionario è gratuito. Si paga per vedere i risultati; la consulenza è un passo in più, del tutto facoltativo."
           />
           <div className="grid items-stretch gap-4 md:grid-cols-[1fr_auto_1fr]">
-            <div className="flex flex-col rounded-md border-2 border-ink bg-surface p-6">
+            <div className="flex flex-col rounded-md border-2 border-ink bg-surface-raised p-6">
               <div className="flex items-center gap-2">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-highlight text-[18px] font-extrabold">1</span>
                 <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il punto di partenza</p>
@@ -304,7 +307,7 @@ export default function Home() {
                   </svg>
                 </div>
 
-                <div className="flex flex-col rounded-md border-2 border-dashed border-ink bg-surface p-6">
+                <div className="flex flex-col rounded-md border-2 border-dashed border-ink bg-surface-raised p-6">
                   <div className="flex items-center gap-2">
                     <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-[18px] font-extrabold">2</span>
                     <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Facoltativa</p>
@@ -334,9 +337,9 @@ export default function Home() {
         <Fascia id="da-sapere">
           <Testata occhiello="Anche per i genitori" titolo="Da sapere prima di iniziare" />
           <div className="grid gap-4 md:grid-cols-3">
-            {DA_SAPERE.map((d) => (
+            {DA_SAPERE.map((d, i) => (
               <div key={d.titolo} className="rounded-md border-2 border-line bg-surface-raised p-6">
-                <span className="flex h-14 w-14 items-center justify-center rounded-pill border-2 border-ink bg-surface text-ink">
+                <span className={`flex h-14 w-14 items-center justify-center rounded-pill border-2 border-ink text-ink ${TINTE[(i + 1) % TINTE.length]}`}>
                   <Icona nome={d.icona} className="h-8 w-8" />
                 </span>
                 <h3 className="mt-4 text-[19px] font-extrabold leading-[25px]">{d.titolo}</h3>

@@ -8,6 +8,7 @@
   --color-ink-muted: #5e5850;
   --color-line: #e6dfd3;
   --color-highlight: #ffd23f;
+  --color-highlight-soft: #fff3c4;
   --color-on-dark: #ffffff;
 
   --color-area-realistica: #2e7d4f;
@@ -16,6 +17,14 @@
   --color-area-sociale: #d9622b;
   --color-area-intraprendente: #6a3fa0;
   --color-area-convenzionale: #b8860b;
+
+  /* Tinte chiare: sfondi di riquadri e tessere, sempre con testo ink */
+  --color-area-realistica-soft: #e3f2e8;
+  --color-area-investigativa-soft: #e2ecf8;
+  --color-area-artistica-soft: #f8e4ef;
+  --color-area-sociale-soft: #fcebe1;
+  --color-area-intraprendente-soft: #ede6f7;
+  --color-area-convenzionale-soft: #f6eed7;
 
   --font-sans: "Nunito", ui-rounded, system-ui, sans-serif;
 

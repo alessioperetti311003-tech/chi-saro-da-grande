@@ -10,6 +10,7 @@ export type Area = {
   sfondo: string;
   testo: string;
   bordo: string;
+  tinta: string;
 };
 
 export const AREE: Area[] = [
@@ -22,6 +23,7 @@ export const AREE: Area[] = [
     sfondo: "bg-area-realistica",
     testo: "text-on-dark",
     bordo: "border-area-realistica",
+    tinta: "bg-area-realistica-soft",
   },
   {
     slug: "investigativa",
@@ -32,6 +34,7 @@ export const AREE: Area[] = [
     sfondo: "bg-area-investigativa",
     testo: "text-on-dark",
     bordo: "border-area-investigativa",
+    tinta: "bg-area-investigativa-soft",
   },
   {
     slug: "artistica",
@@ -42,6 +45,7 @@ export const AREE: Area[] = [
     sfondo: "bg-area-artistica",
     testo: "text-on-dark",
     bordo: "border-area-artistica",
+    tinta: "bg-area-artistica-soft",
   },
   {
     slug: "sociale",
@@ -52,6 +56,7 @@ export const AREE: Area[] = [
     sfondo: "bg-area-sociale",
     testo: "text-ink",
     bordo: "border-area-sociale",
+    tinta: "bg-area-sociale-soft",
   },
   {
     slug: "intraprendente",
@@ -62,6 +67,7 @@ export const AREE: Area[] = [
     sfondo: "bg-area-intraprendente",
     testo: "text-on-dark",
     bordo: "border-area-intraprendente",
+    tinta: "bg-area-intraprendente-soft",
   },
   {
     slug: "convenzionale",
@@ -72,8 +78,12 @@ export const AREE: Area[] = [
     sfondo: "bg-area-convenzionale",
     testo: "text-ink",
     bordo: "border-area-convenzionale",
+    tinta: "bg-area-convenzionale-soft",
   },
 ];
+
+// Dalla lettera del codice di interesse (RIASEC) all'area.
+export const LETTERA_AREA: Record<string, string> = { R: "realistica", I: "investigativa", A: "artistica", S: "sociale", E: "intraprendente", C: "convenzionale" };
 
 export const areaDaSlug = (slug: string) => AREE.find((a) => a.slug === slug)!;
 

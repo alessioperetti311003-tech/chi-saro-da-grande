@@ -20,7 +20,7 @@ export default async function PaginaAccedi({ searchParams }: { searchParams: Pro
           </p>
           {errore && <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px]">Il link è scaduto o è già stato usato. Chiedine uno nuovo.</p>}
           {accountAttivi() && emailAttive() ? (
-            <ModuloAccesso prossima={prossima?.startsWith("/") ? prossima : "/account"} />
+            <ModuloAccesso prossima={prossima?.startsWith("/") ? prossima : "/profilo"} />
           ) : (
             <p className="mt-6 rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
               L&apos;accesso con email sarà attivo a breve. Intanto puoi riaprire il profilo dal link che trovi nell&apos;email.

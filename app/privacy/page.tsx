@@ -93,7 +93,7 @@ export default function Privacy() {
       <Parte titolo="I tuoi diritti">
         <p>
           Puoi vedere, correggere, cancellare, limitare, portare con te i tuoi dati, opporti e revocare un consenso (artt. 15-22 GDPR). Scrivi a{" "}
-          {mail}: rispondiamo entro un mese. I profili li puoi cancellare anche da solo in <a href="/account">I miei risultati</a>. Puoi fare
+          {mail}: rispondiamo entro un mese. I profili li puoi cancellare anche da solo in <a href="/profilo">Il mio profilo</a>. Puoi fare
           reclamo al Garante per la protezione dei dati personali: <a href="https://www.garanteprivacy.it">garanteprivacy.it</a>.
         </p>
       </Parte>
@@ -104,6 +104,10 @@ export default function Privacy() {
             <li>
               <strong>Risposte in corso</strong>, nella memoria locale del browser, per fermarti e riprendere. Si cancellano con «Ricomincia da
               capo» o dalle impostazioni del browser.
+            </li>
+            <li>
+              <strong>Profili aperti</strong>, nella memoria locale del browser: il link ai profili che apri (al massimo dieci), per ritrovarli in
+              «Il mio profilo». Restano solo su questo dispositivo; li togli con «Togli da questo dispositivo» o dalle impostazioni del browser.
             </li>
             <li>
               <strong>Accesso</strong>: cookie tecnici di sessione, se entri con la tua email, finché non esci.

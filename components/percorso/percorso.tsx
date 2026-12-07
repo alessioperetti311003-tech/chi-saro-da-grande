@@ -25,6 +25,7 @@ import {
 import { DomandaVista, stileScelta } from "@/components/percorso/domande";
 import { Risultato, type AreaVista } from "@/components/percorso/risultato";
 import { reportParti } from "@/lib/report";
+import { ricordaProfilo } from "@/lib/dispositivo";
 
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
 export const CHIAVE_PERCORSO = "csdg-questionario-v4";
@@ -122,6 +123,7 @@ export function Percorso({
         const x = await r.json().catch(() => ({}));
         if (!r.ok || !x.id) throw new Error(x.errore);
         scrivi(CHIAVE_ULTIMO, { id: x.id, chiave: x.chiave });
+        ricordaProfilo(x.id, x.chiave);
         scrivi(CHIAVE_PERCORSO, null);
         window.location.href = `/profilo/${x.id}?k=${x.chiave}&nuovo=1`;
       })
@@ -414,8 +416,8 @@ function SchermataEmail({
             Riapri il tuo ultimo profilo
           </a>
         ) : (
-          <a href="/accedi?prossima=/account" className="font-bold text-ink underline">
-            Entra con la tua email
+          <a href="/profilo" className="font-bold text-ink underline">
+            Vai al tuo profilo
           </a>
         )}
         .

@@ -20,15 +20,17 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 
 ## Stile
 
-- Usa solo i token in `app/globals.css`: `surface`, `surface-raised`, `ink`, `ink-muted`, `line`, `highlight`, `on-dark` e i sei `area-*`.
+- Usa solo i token in `app/globals.css`: `surface`, `surface-raised`, `ink`, `ink-muted`, `line`, `highlight`, `highlight-soft`, `on-dark`, i sei `area-*` e le loro tinte `area-*-soft`.
 - `highlight` è l'unico colore del brand: evidenziatore (`.evidenzia`) su 1–3 parole per schermata, pulsante principale, la meta. Testo sopra sempre `ink`.
-- I colori delle aree compaiono solo quando si parla di quell'area. Testo sopra: `on-dark` per realistica, investigativa, artistica, intraprendente; `ink` per sociale e convenzionale.
+- I colori pieni delle aree compaiono solo quando si parla di quell'area. Testo sopra: `on-dark` per realistica, investigativa, artistica, intraprendente; `ink` per sociale e convenzionale.
+- Le tinte chiare (`highlight-soft` e `area-*-soft`) danno colore a fondi di riquadri, tessere e fasce, sempre con testo `ink`: dove si parla di aree seguono l'area giusta (report, risultati, schede), altrove si usano a rotazione. Il pubblico è giovane: un po' di colore sì, mai più di tre tinte vicine.
 - Card `rounded-md`, pulsanti e badge `rounded-pill`, niente ombre forti né gradienti.
 - Omini: tavola 120 × 160, tratto `ink` spesso 6, testa senza volto, maglia dritta (mai sagome a vestito), scarpe, sentiero tratteggiato sotto i piedi, un solo colore di area (il giallo solo per la meta), niente armi né stereotipi di genere. Generatore `gen_omini.py`, file in `public/brand/omini/`.
 
 ## Percorso, servizi e pagine legali
 
 - Il questionario (/questionario, 75 domande in quattro parti) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere.
+- «Il mio profilo» (/profilo, voce fissa nel menu) raccoglie profili, report, PDF e consulenze: con l'email da ogni dispositivo, senza accesso i profili aperti su questo browser.
 - Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo è a pagamento solo con `PAGAMENTO_ATTIVO=1`: prima del pagamento non si mostra nessun risultato. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
 - Dopo il profilo si offre, facoltativa, la consulenza individuale (29,99 €, 45 minuti su Google Meet, orari in `data/consulenze.json`). Non è una consulenza psicologica. In home i due servizi si presentano in ordine: prima il profilo (9,99 €), poi, se non basta, la consulenza.
 - Pagine legali: /privacy (con i cookie), /termini (con il recesso), /trasparenza. Se cambia il trattamento dei dati, si aggiornano insieme al codice.

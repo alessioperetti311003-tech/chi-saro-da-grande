@@ -34,7 +34,7 @@ export function primiPassi(): Record<string, Partial<Record<Fase, PrimoPasso>>> 
   return out;
 }
 
-export const areeVista = () => AREE.map(({ slug, nome, descrizione, sfondo, testo, bordo }) => ({ slug, nome, descrizione, sfondo, testo, bordo }));
+export const areeVista = () => AREE.map(({ slug, nome, descrizione, sfondo, testo, bordo, tinta }) => ({ slug, nome, descrizione, sfondo, testo, bordo, tinta }));
 
 // Controllo di forma delle risposte che arrivano dal browser, prima di salvarle.
 export function risposteValide(x: unknown): x is Risposte {

@@ -7,6 +7,69 @@ import type { Giorno } from "@/lib/consulenze";
 const campo = "mt-1 w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none";
 const etichetta = "block text-[15px] font-bold";
 
+// Calendario compatto: tutte le settimane prenotabili in una griglia, i giorni liberi si premono.
+const GIORNI_SETTIMANA = ["lun", "mar", "mer", "gio", "ven", "sab", "dom"];
+const giornoUTC = (data: string) => new Date(`${data}T12:00:00Z`);
+const comeData = (d: Date) => d.toISOString().slice(0, 10);
+const nomeMese = (d: Date) => d.toLocaleDateString("it-IT", { month: "long", year: "numeric", timeZone: "UTC" });
+
+function Calendario({ giorni, scelto, onScegli }: { giorni: Giorno[]; scelto: string; onScegli: (data: string) => void }) {
+  const liberi = new Map(giorni.map((g) => [g.data, g]));
+  const primo = giornoUTC(giorni[0].data);
+  const ultimo = giornoUTC(giorni[giorni.length - 1].data);
+  const inizio = new Date(primo.getTime() - ((primo.getUTCDay() + 6) % 7) * 86400_000);
+  const fine = new Date(ultimo.getTime() + (6 - ((ultimo.getUTCDay() + 6) % 7)) * 86400_000);
+  const celle: Date[] = [];
+  for (let d = inizio; d <= fine; d = new Date(d.getTime() + 86400_000)) celle.push(d);
+  const mesi = [nomeMese(primo), nomeMese(ultimo)].filter((m, i, a) => a.indexOf(m) === i).join(" – ");
+  return (
+    <div className="mt-3 max-w-md rounded-md border-2 border-line bg-surface-raised p-4">
+      <p className="text-[16px] font-extrabold first-letter:uppercase">{mesi}</p>
+      <div className="mt-3 grid grid-cols-7 gap-1.5 text-center" role="group" aria-label="Giorni disponibili">
+        {GIORNI_SETTIMANA.map((g) => (
+          <span key={g} className="pb-1 text-[12px] font-bold uppercase tracking-wider text-ink-muted" aria-hidden>
+            {g}
+          </span>
+        ))}
+        {celle.map((d) => {
+          const data = comeData(d);
+          const g = liberi.get(data);
+          const numero = d.getUTCDate();
+          const etichettaMese = numero === 1 ? d.toLocaleDateString("it-IT", { month: "short", timeZone: "UTC" }) : null;
+          if (!g)
+            return (
+              <span key={data} className="flex h-11 flex-col items-center justify-center rounded-sm text-[15px] text-ink-muted/50" aria-hidden>
+                {numero}
+                {etichettaMese && <span className="text-[10px] leading-none">{etichettaMese}</span>}
+              </span>
+            );
+          const attivo = data === scelto;
+          return (
+            <button
+              key={data}
+              type="button"
+              onClick={() => onScegli(data)}
+              aria-pressed={attivo}
+              aria-label={`${g.etichetta}, ${g.orari.length} ${g.orari.length === 1 ? "orario libero" : "orari liberi"}`}
+              className={`flex h-11 flex-col items-center justify-center rounded-sm border-2 text-[15px] font-extrabold ${attivo ? "border-ink bg-highlight" : "border-line bg-surface hover:border-ink"}`}
+            >
+              {numero}
+              {etichettaMese ? (
+                <span className="text-[10px] font-bold leading-none">{etichettaMese}</span>
+              ) : (
+                <span className={`mt-0.5 h-1.5 w-1.5 rounded-pill bg-ink`} aria-hidden />
+              )}
+            </button>
+          );
+        })}
+      </div>
+      <p className="mt-3 flex items-center gap-2 text-[13px] text-ink-muted">
+        <span className="h-1.5 w-1.5 rounded-pill bg-ink" aria-hidden /> Giorni con orari liberi. Domenica e festivi chiuso.
+      </p>
+    </div>
+  );
+}
+
 export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { giorni: Giorno[]; profilo: string; chiave: string; prezzo: string; prova: boolean }) {
   const [giorno, setGiorno] = useState(giorni[0]?.data ?? "");
   const [inizio, setInizio] = useState("");
@@ -41,23 +104,17 @@ export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { g
     <form onSubmit={invia} className="mt-6 space-y-8">
       <fieldset>
         <legend className="text-[20px] font-extrabold">1. Scegli il giorno</legend>
-        <div className="mt-3 flex gap-2 overflow-x-auto pb-2">
-          {giorni.map((g) => (
-            <button
-              key={g.data}
-              type="button"
-              onClick={() => {
-                setGiorno(g.data);
-                setInizio("");
-              }}
-              aria-pressed={giorno === g.data}
-              className={`shrink-0 rounded-md border-2 px-4 py-2 text-left text-[15px] font-bold ${giorno === g.data ? "border-ink bg-highlight" : "border-line bg-surface-raised hover:border-ink"}`}
-            >
-              {g.etichetta}
-            </button>
-          ))}
-        </div>
-        <p className="mt-4 text-[20px] font-extrabold">2. Scegli l&apos;ora</p>
+        <Calendario
+          giorni={giorni}
+          scelto={giorno}
+          onScegli={(d) => {
+            setGiorno(d);
+            setInizio("");
+          }}
+        />
+        <p className="mt-6 text-[20px] font-extrabold">
+          2. Scegli l&apos;ora {scelto && <span className="font-bold text-ink-muted">· {scelto.etichetta}</span>}
+        </p>
         <div className="mt-3 flex flex-wrap gap-2">
           {scelto?.orari.map((o) => (
             <button

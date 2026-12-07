@@ -3,9 +3,10 @@ import type { ReactNode } from "react";
 
 // Ogni sezione è una fascia a tutta larghezza con lo stesso spazio sopra e sotto.
 // Le fasce si alternano tra fondo chiaro e bianco, così lo stacco è sempre uguale e si vede.
-export function Fascia({ id, chiara = false, children }: { id?: string; chiara?: boolean; children: ReactNode }) {
+// Con «tinta» la fascia prende un fondo colorato chiaro (per esempio bg-highlight-soft).
+export function Fascia({ id, chiara = false, tinta, children }: { id?: string; chiara?: boolean; tinta?: string; children: ReactNode }) {
   return (
-    <section id={id} className={`scroll-mt-16 border-t border-line px-6 py-14 md:py-20 ${chiara ? "bg-surface-raised" : "bg-surface"}`}>
+    <section id={id} className={`scroll-mt-16 border-t border-line px-6 py-14 md:py-20 ${tinta ?? (chiara ? "bg-surface-raised" : "bg-surface")}`}>
       <div className="mx-auto max-w-5xl">{children}</div>
     </section>
   );

@@ -9,10 +9,19 @@ export function Intestazione() {
           <Logo />
         </a>
         <nav className="flex items-center gap-3 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
-          <a href="/carriere" className="hidden hover:underline min-[420px]:inline">Carriere</a>
-          <a href="/contribuisci" className="hidden hover:underline md:inline">Contribuisci</a>
+          <a href="/carriere" className="hidden hover:underline min-[480px]:inline">Carriere</a>
+          <a href="/contribuisci" className="hidden hover:underline lg:inline">Contribuisci</a>
+          <a href="/profilo" className="flex items-center gap-1.5 whitespace-nowrap rounded-pill bg-highlight-soft px-3 py-2 hover:underline" aria-label="Il mio profilo">
+            <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" aria-hidden>
+              <circle cx="12" cy="7" r="3.5" />
+              <path d="M5 21 C5 15.5 8 13 12 13 C16 13 19 15.5 19 21" />
+            </svg>
+            <span className="hidden md:inline">Il mio profilo</span>
+            <span className="md:hidden">Profilo</span>
+          </a>
           <a href="/questionario" className="whitespace-nowrap rounded-pill border-2 border-ink bg-highlight px-4 py-2 text-[14px] font-extrabold sm:px-5 sm:text-[15px]">
-            Inizia il questionario
+            <span className="sm:hidden">Inizia</span>
+            <span className="hidden sm:inline">Inizia il questionario</span>
           </a>
         </nav>
       </div>
@@ -21,7 +30,7 @@ export function Intestazione() {
 }
 
 const LINK = [
-  { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["I miei risultati", "/account"]] },
+  { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["Il mio profilo", "/profilo"]] },
   { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni di vendita e recesso", "/termini"], ["Trasparenza e AI", "/trasparenza"]] },
 ] as const;
 

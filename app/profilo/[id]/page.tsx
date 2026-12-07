@@ -9,6 +9,7 @@ import { calcola } from "@/lib/percorso";
 import { caricaProfilo, sbloccaDaSessione, stripe } from "@/lib/profili";
 import { indirizzoSito, prezzoTesto, stripeAttivo, emailAttive, consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
 import { headers } from "next/headers";
+import { RicordaProfilo } from "@/components/profilo";
 
 export const metadata: Metadata = { title: "Il tuo profilo — Chi Sarò Da Grande", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -88,6 +89,7 @@ export default async function PaginaProfilo({
       <>
         <Intestazione />
         <main className="px-6 pb-16 pt-8">
+          <RicordaProfilo id={riga.id} chiave={riga.chiave} />
           <ProfiloBloccato
             lavori={carrierePercorso().length}
             blocco={{ id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }}
@@ -103,11 +105,12 @@ export default async function PaginaProfilo({
     <>
       <Intestazione />
       <main className="px-6 pb-16 pt-8">
+        <RicordaProfilo id={riga.id} chiave={riga.chiave} />
         {pagato && (
           <div className="mx-auto mb-8 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-5" role="status">
             <p className="text-[19px] font-extrabold">Pagamento ricevuto: il profilo è sbloccato.</p>
             <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">
-              {emailAttive() ? "Ti abbiamo mandato il link anche via email. " : ""}Puoi riaprirlo quando vuoi da questo link o da «I miei risultati».
+              {emailAttive() ? "Ti abbiamo mandato il link anche via email. " : ""}Puoi riaprirlo quando vuoi da questo link o da «Il mio profilo», in alto nel sito.
             </p>
           </div>
         )}
