@@ -1,0 +1,182 @@
+{
+  "slug": "formatore-aziendale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Di solito si arriva con una laurea in ambito umanistico, psicologico, economico o tecnico, più esperienza nella materia che insegni e nella formazione degli adulti.",
+  "cosaFa": "Il formatore aziendale progetta e conduce corsi per chi lavora: comunicazione, leadership, vendita, sicurezza, strumenti digitali. Parte dai bisogni dell'azienda, prepara materiali e attività, conduce aule in presenza o online, verifica che le persone abbiano davvero imparato qualcosa di utile.",
+  "giornataTipo": "Ci sono giorni in aula, a parlare e far lavorare gruppi di adulti, e giorni di progettazione: interviste con i responsabili, preparazione di slide ed esercitazioni, valutazioni. Molti formatori lavorano per più clienti e si spostano.",
+  "doveLavora": [
+    "Società di formazione",
+    "Uffici risorse umane delle aziende",
+    "Enti di formazione professionale",
+    "Associazioni di categoria",
+    "In proprio, come consulente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione di corsi",
+      "Conduzione d'aula",
+      "Formazione online",
+      "Valutazione dell'apprendimento",
+      "Conoscenza della materia insegnata"
+    ],
+    "trasversali": [
+      "Parlare in pubblico",
+      "Ascolto",
+      "Capacità di coinvolgere",
+      "Organizzazione",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Far crescere gli altri",
+    "Imparare sempre",
+    "Autonomia",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Competenze trasversali",
+      "testo": "Comunicazione, leadership, lavoro in squadra."
+    },
+    {
+      "nome": "Competenze tecniche",
+      "testo": "Digitale, vendita, sicurezza, qualità."
+    },
+    {
+      "nome": "Formazione digitale",
+      "testo": "Corsi online e microlearning."
+    },
+    {
+      "nome": "Risorse umane",
+      "testo": "Gestire lo sviluppo delle persone in azienda."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma di scuola superiore. Qualsiasi indirizzo va bene.",
+      "azioni": [
+        "Allenati a spiegare cose ai compagni",
+        "Prova a parlare in pubblico",
+        "Coltiva una materia che ti appassiona"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fare da tutor, organizzare attività o parlare in pubblico ti prepara.",
+      "azioni": [
+        "Fai il tutor per i più piccoli",
+        "Partecipa a dibattiti o assemblee",
+        "Valuta lauree in formazione, psicologia o economia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Lauree in scienze della formazione, psicologia, economia o comunicazione; master in risorse umane o formazione degli adulti.",
+      "azioni": [
+        "Fai tirocini in società di formazione o uffici HR",
+        "Impara gli strumenti per la formazione online",
+        "Valuta un master in gestione delle risorse umane"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso come assistente o come esperto di una materia che inizia a insegnarla. Con l'esperienza progetti percorsi interi.",
+      "azioni": [
+        "Costruisci una materia in cui sei riconosciuto",
+        "Raccogli i risultati dei tuoi corsi",
+        "Valuta di aderire a un'associazione professionale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano formatori dopo anni di lavoro in un campo: insegnano agli altri ciò che sanno fare bene.",
+    "azioni": [
+      "Parti dalla materia che conosci meglio",
+      "Segui un corso sulla formazione degli adulti",
+      "Proponiti per formare i colleghi nella tua azienda"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prime esperienze da tutor",
+      "cosa": "Ti fanno capire se ti piace insegnare."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Una materia in cui sei credibile."
+    },
+    {
+      "quando": "Prima aula da solo",
+      "cosa": "Il passo che conta di più."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il formatore è una professione non organizzata in ordini o collegi: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione di qualità.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più esperienza in un campo.",
+  "prospettive": "Le aziende investono nella formazione, anche per le competenze digitali. Molti formatori lavorano come consulenti con più clienti: all'inizio il lavoro va costruito.",
+  "carriereVicine": [
+    "risorse-umane",
+    "instructional-designer",
+    "orientatore",
+    "recruiter",
+    "consulente-aziendale",
+    "insegnante"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da consulente il guadagno dipende dalle giornate d'aula e dai clienti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a crescere",
+      "Lavoro vario, con aziende diverse",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Molti spostamenti",
+      "Lavoro irregolare all'inizio",
+      "Aule a volte poco motivate"
+    ]
+  },
+  "stradeMigliori": [
+    "Diventa esperto in una materia precisa",
+    "Impara a progettare, non solo a parlare",
+    "Raccogli feedback e risultati dei tuoi corsi"
+  ],
+  "ai": "L'AI prepara contenuti e quiz in pochi minuti. Restano tuoi la scelta di cosa serve, la conduzione del gruppo e l'aiuto a cambiare davvero."
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "addetto-sala",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio, ma serve la formazione sull'igiene degli alimenti prevista dalla tua Regione. La scuola alberghiera o la qualifica regionale di sala sono le strade più comuni.",
+  "cosaFa": "L'addetto di sala accoglie i clienti al ristorante, li accompagna al tavolo, presenta il menu, prende le ordinazioni e serve piatti e bevande. Prepara la sala prima del servizio, consiglia i vini, gestisce i tempi con la cucina, saluta e chiude il conto. Nei ristoranti grandi lavora in una brigata di sala.",
+  "giornataTipo": "Prima del servizio si prepara la sala: tavoli, tovaglie, bicchieri, posate. Poi il servizio, con tanti tavoli da seguire e tempi da coordinare con la cucina. Dopo si riordina. Si lavora soprattutto a pranzo, la sera e nel fine settimana.",
+  "doveLavora": [
+    "Ristoranti e trattorie",
+    "Hotel",
+    "Navi da crociera",
+    "Catering ed eventi",
+    "Villaggi turistici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di servizio al tavolo",
+      "Conoscenza di menu e vini",
+      "Igiene degli alimenti",
+      "Uso dei palmari e della cassa",
+      "Allergeni e richieste speciali"
+    ],
+    "trasversali": [
+      "Cortesia",
+      "Velocità",
+      "Memoria",
+      "Lavoro in squadra",
+      "Calma nei momenti di picco"
+    ]
+  },
+  "valori": [
+    "Far stare bene le persone",
+    "Lavoro dinamico",
+    "Lavoro in squadra",
+    "Possibilità di viaggiare"
+  ],
+  "strade": [
+    {
+      "nome": "Ristorazione",
+      "testo": "Da commis di sala a chef de rang e maître."
+    },
+    {
+      "nome": "Hotel",
+      "testo": "Ristorante, colazioni, banchetti."
+    },
+    {
+      "nome": "Crociere ed estero",
+      "testo": "Contratti lunghi, lingue, viaggi."
+    },
+    {
+      "nome": "Sommelier",
+      "testo": "Specializzarsi sui vini."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Le strade più dirette sono l'istituto professionale alberghiero e la qualifica regionale di operatore della ristorazione, indirizzo sala.",
+      "azioni": [
+        "Visita gli open day degli istituti alberghieri",
+        "Guarda come lavorano i camerieri quando vai al ristorante",
+        "Inizia a studiare bene l'inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impari servizio, vini, igiene e organizzazione. Gli stage estivi in ristoranti e hotel contano molto.",
+      "azioni": [
+        "Fai stage in locali diversi",
+        "Lavora una stagione estiva",
+        "Studia una seconda lingua"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Entri in una brigata e impari sul campo. Corsi di sommelier o di caffetteria aggiungono competenze.",
+      "azioni": [
+        "Scegli locali dove ti insegnano",
+        "Valuta un corso da sommelier",
+        "Prova una stagione all'estero o in crociera"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Crescere in sala",
+      "testo": "Da commis a chef de rang, poi maître o direttore di sala. Puoi anche aprire un locale tuo.",
+      "azioni": [
+        "Impara a gestire la sala e il personale",
+        "Cura le lingue",
+        "Se apri un locale, informati sui requisiti professionali"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare in sala a ogni età, partendo dalle stagioni. La formazione sull'igiene è obbligatoria.",
+    "azioni": [
+      "Fai il corso sull'igiene alimentare",
+      "Inizia con una stagione",
+      "Impara le basi del servizio con un corso breve"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Alberghiero o formazione professionale regionale."
+    },
+    {
+      "quando": "16 anni",
+      "cosa": "Puoi essere assunto, se hai finito l'obbligo di istruzione."
+    },
+    {
+      "quando": "Prime stagioni",
+      "cosa": "Ti fanno capire se ti piacciono ritmi e contatto con il pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi lavora con gli alimenti deve essere formato sull'igiene, come chiede il Regolamento europeo 852/2004: ogni Regione decide come si svolge il corso.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il repertorio nazionale della formazione professionale prevede la qualifica di operatore della ristorazione con indirizzo allestimento sala e somministrazione di piatti e bevande, e il diploma di tecnico dei servizi di sala-bar.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola o formazione professionale, poi esperienza.",
+  "prospettive": "Ristoranti e hotel cercano personale di sala con continuità, soprattutto in stagione. Chi parla le lingue e conosce i vini cresce più in fretta.",
+  "carriereVicine": [
+    "barista",
+    "barman",
+    "sommelier",
+    "cuoco",
+    "hotel-manager",
+    "receptionist"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per la formazione igienico-sanitaria degli addetti del settore alimentare",
+      "ente": "Regione Autonoma Valle d'Aosta",
+      "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=112927"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del turismo e dei pubblici esercizi; mance e stagioni cambiano molto il totale."
+    },
+    "costi": {
+      "testo": "L'istituto alberghiero statale e i corsi regionali costano poco; i corsi da sommelier si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con le persone",
+      "Si trova lavoro in fretta, anche all'estero",
+      "Puoi crescere fino a guidare una sala"
+    ],
+    "contro": [
+      "Sere, festivi e fine settimana occupati",
+      "Si sta molto in piedi",
+      "Clienti a volte difficili"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stagioni in locali diversi",
+    "Studia bene l'inglese e un'altra lingua",
+    "Impara i vini e gli allergeni"
+  ],
+  "ai": "Ordini su tablet e prenotazioni online sono già diffusi. Accoglienza, consiglio e attenzione al cliente restano lavoro umano."
+}

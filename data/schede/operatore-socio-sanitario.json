@@ -1,0 +1,173 @@
+{
+  "slug": "operatore-socio-sanitario",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la qualifica di operatore socio-sanitario: un corso regionale di 1.000 ore tra teoria, esercitazioni e tirocinio, con esame finale. Non serve la laurea.",
+  "cosaFa": "L'operatore socio-sanitario, OSS, aiuta le persone che non riescono a fare da sole le attività di ogni giorno: lavarsi, vestirsi, mangiare, muoversi. Lavora accanto a infermieri e altri professionisti, cura l'igiene degli ambienti e tiene compagnia. Nota i cambiamenti nella persona e li riferisce all'équipe.",
+  "giornataTipo": "In reparto o in una residenza per anziani si lavora a turni, anche di notte e nei festivi. Il turno comincia con il passaggio di consegne, poi le cure del mattino, i pasti, gli spostamenti, il riordino. A domicilio invece si va da una casa all'altra, con orari concordati.",
+  "doveLavora": [
+    "Ospedali e cliniche",
+    "Residenze per anziani (RSA)",
+    "Assistenza a domicilio",
+    "Centri per persone con disabilità",
+    "Cooperative sociali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Igiene e cura della persona",
+      "Movimentazione sicura dei pazienti",
+      "Pulizia e sanificazione degli ambienti",
+      "Aiuto nell'alimentazione",
+      "Osservazione e segnalazione dei cambiamenti"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Empatia",
+      "Resistenza fisica",
+      "Lavoro in squadra",
+      "Discrezione"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Lavoro utile ogni giorno",
+    "Contatto umano",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Ospedale",
+      "testo": "Lavori in reparto accanto agli infermieri, a turni."
+    },
+    {
+      "nome": "Residenze per anziani",
+      "testo": "Segui le stesse persone nel tempo e ne conosci le abitudini."
+    },
+    {
+      "nome": "Domicilio",
+      "testo": "Vai a casa delle persone, con più autonomia negli spostamenti."
+    },
+    {
+      "nome": "Disabilità",
+      "testo": "Centri diurni e comunità per persone con disabilità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per il corso OSS serve il diploma di terza media. Molti scelgono un indirizzo dei servizi sociosanitari alle superiori.",
+      "azioni": [
+        "Guarda gli istituti professionali dei servizi per la sanità e l'assistenza sociale",
+        "Fai volontariato con anziani o persone con disabilità",
+        "Chiedi a chi fa questo lavoro com'è un turno"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un diploma dei servizi sociosanitari ti dà basi utili. Il volontariato ti fa capire se il contatto con la fragilità fa per te.",
+      "azioni": [
+        "Fai esperienze di volontariato in una RSA o in un'associazione",
+        "Segui un corso di primo soccorso",
+        "Informati sui corsi OSS della tua Regione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il corso OSS",
+      "testo": "Il corso dura 1.000 ore: teoria, esercitazioni e 450 ore di tirocinio nelle strutture. Alla fine c'è un esame con prova scritta, orale e pratica.",
+      "azioni": [
+        "Scegli un ente autorizzato dalla Regione",
+        "Prendi sul serio il tirocinio: spesso porta al primo lavoro",
+        "Prepara l'esame con le prove pratiche"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori in ospedale, in RSA o a domicilio. Con l'esperienza puoi coordinare altri operatori o proseguire gli studi, per esempio verso infermieristica.",
+      "azioni": [
+        "Partecipa ai concorsi delle aziende sanitarie",
+        "Aggiornati su movimentazione e sicurezza",
+        "Valuta se proseguire verso una laurea delle professioni sanitarie"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Il corso OSS è frequentato da molti adulti che cambiano lavoro. Una parte del tirocinio può svolgersi dove già lavori, se operi nel sociale o nella sanità.",
+    "azioni": [
+      "Cerca i corsi autorizzati dalla tua Regione",
+      "Chiedi se puoi farti riconoscere crediti",
+      "Organizza il tirocinio con il tuo datore di lavoro"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Serve il diploma di terza media per accedere poi al corso."
+    },
+    {
+      "quando": "Iscrizione al corso",
+      "cosa": "In Sicilia, con le regole del 2026, si accede da maggiorenni."
+    },
+    {
+      "quando": "Tirocinio",
+      "cosa": "Ti fa capire se reggi turni e fatica, e ti fa conoscere le strutture."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La qualifica si ottiene con un corso di 1.000 ore: 200 di teoria di base, 350 di modulo professionale e 450 di tirocinio, poi un esame con prova scritta, orale e pratica.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nelle linee guida della Regione Siciliana per il 2026-2027 il corso è aperto ai maggiorenni con il diploma del primo ciclo; il profilo è stato rivisto con l'accordo Stato-Regioni del 2024, recepito nel 2025.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il corso dura da 9 a 18 mesi, per 1.000 ore in tutto.",
+  "prospettive": "Ospedali, residenze e servizi a domicilio cercano OSS con continuità, anche perché la popolazione invecchia. È un lavoro faticoso ma stabile, e può essere il primo passo verso altre professioni della cura.",
+  "carriereVicine": [
+    "infermiere",
+    "educatore-professionale",
+    "assistente-sociale",
+    "fisioterapista",
+    "animatore-socioeducativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per i corsi di qualifica di operatore socio-sanitario, anni 2026-2027",
+      "ente": "Regione Siciliana, Assessorato della Salute",
+      "url": "https://www.regione.sicilia.it/sites/default/files/2026-07/allegato%201_1.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto collettivo del settore: sanità pubblica, sanità privata o cooperative sociali. Turni di notte e festivi aggiungono indennità."
+    },
+    "costi": {
+      "testo": "Alcuni corsi OSS sono finanziati dalla Regione e gratuiti; altri, svolti da enti privati autorizzati, si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Il tuo lavoro cambia davvero la giornata delle persone",
+      "Si trova lavoro in tutta Italia",
+      "Puoi crescere verso altre professioni della cura"
+    ],
+    "contro": [
+      "Turni di notte e nei festivi",
+      "Fatica fisica, soprattutto per la schiena",
+      "Situazioni emotivamente pesanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai volontariato prima di iscriverti al corso",
+    "Scegli un tirocinio in una struttura dove ti piacerebbe lavorare",
+    "Impara bene le tecniche per spostare le persone senza farti male"
+  ],
+  "ai": "Sensori e programmi aiutano a pianificare i turni e a segnalare cadute. Lavare, sollevare, rassicurare una persona resta lavoro umano."
+}

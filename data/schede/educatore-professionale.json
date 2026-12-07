@@ -1,0 +1,215 @@
+{
+  "slug": "educatore-professionale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Ci sono due strade: educatore socio-pedagogico, con la laurea in Scienze dell'educazione (L-19), ed educatore socio-sanitario, con la laurea delle professioni sanitarie in Educazione professionale. Per entrambe è previsto un albo.",
+  "cosaFa": "L'educatore professionale accompagna persone e gruppi in un percorso di crescita, di autonomia o di recupero: bambini e ragazzi, persone con disabilità, con dipendenze o con problemi di salute mentale, anziani, detenuti. Progetta attività educative, le conduce e ne verifica i risultati, insieme a famiglie e servizi.",
+  "giornataTipo": "Dipende dal servizio. In una comunità per ragazzi passi la giornata con loro: scuola, compiti, attività, regole della casa. In un centro diurno conduci laboratori e gruppi. Ci sono riunioni di équipe, colloqui con le famiglie e relazioni da scrivere. Spesso si lavora a turni.",
+  "doveLavora": [
+    "Comunità per minori",
+    "Centri diurni e residenze per persone con disabilità",
+    "Servizi per le dipendenze e la salute mentale",
+    "Servizi educativi dei Comuni",
+    "Carceri e servizi per la giustizia",
+    "Cooperative sociali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione educativa",
+      "Conduzione di gruppi e laboratori",
+      "Osservazione e documentazione",
+      "Gestione dei conflitti",
+      "Conoscenza dei servizi"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Coerenza",
+      "Ascolto",
+      "Creatività",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Crescita delle persone",
+    "Lavoro con le persone",
+    "Giustizia sociale"
+  ],
+  "strade": [
+    {
+      "nome": "Minori",
+      "testo": "Comunità, centri educativi, servizi a domicilio."
+    },
+    {
+      "nome": "Disabilità",
+      "testo": "Centri diurni e residenze, progetti di autonomia."
+    },
+    {
+      "nome": "Salute mentale e dipendenze",
+      "testo": "Nei servizi sanitari, con la laurea socio-sanitaria."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Con esperienza e studi magistrali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per la laurea serve un diploma di scuola superiore. Il liceo delle scienze umane è vicino a questo lavoro.",
+      "azioni": [
+        "Fai volontariato con bambini o persone con disabilità",
+        "Fai l'animatore in un oratorio o un centro estivo",
+        "Chiedi a un educatore com'è il suo lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scegli quale strada vuoi: Scienze dell'educazione per il sociale ed educativo, Educazione professionale se vuoi lavorare anche nei servizi sanitari.",
+      "azioni": [
+        "Confronta le due lauree e i loro sbocchi",
+        "Fai esperienze di animazione e volontariato",
+        "Se scegli la via sanitaria, prepara il test di settembre"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con pedagogia, psicologia, sociologia e tirocini nei servizi. La laurea in Educazione professionale è abilitante.",
+      "azioni": [
+        "Scegli tirocini in servizi diversi",
+        "Impara a progettare e documentare",
+        "Informati sull'albo della tua strada"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori in cooperative, comunità, servizi pubblici e sanitari. Con la laurea magistrale puoi coordinare servizi o diventare pedagogista.",
+      "azioni": [
+        "Specializzati in un'area: minori, disabilità, salute mentale",
+        "Partecipa ai concorsi pubblici",
+        "Valuta la magistrale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano al lavoro educativo dopo esperienze di volontariato o in cooperativa. Le regole sulle qualifiche sono cambiate negli ultimi anni: controlla quella che ti serve.",
+    "azioni": [
+      "Verifica quale laurea serve per il servizio che ti interessa",
+      "Chiedi se puoi farti riconoscere l'esperienza",
+      "Informati sull'iscrizione all'albo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della laurea",
+      "cosa": "L-19 per il socio-pedagogico, Educazione professionale per il socio-sanitario."
+    },
+    {
+      "quando": "Tirocini",
+      "cosa": "Ti fanno capire con chi vuoi lavorare."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Con la laurea, per esercitare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La legge di bilancio 2018 distingue l'educatore professionale socio-pedagogico, con laurea L-19, dall'educatore professionale socio-sanitario, con laurea abilitante della classe L/SNT2.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'educatore professionale socio-sanitario deve iscriversi all'albo presso gli Ordini TSRM e PSTRP, anche se lavora nel pubblico.",
+      "fonte": 2
+    },
+    {
+      "testo": "La legge 55 del 2024 ha istituito l'albo degli educatori professionali socio-pedagogici, all'interno dell'Ordine delle professioni pedagogiche ed educative.",
+      "fonte": 3
+    },
+    {
+      "testo": "Nel 2026 il Parlamento discute modifiche a questa legge: prima di iscriverti controlla le regole in vigore.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea; due in più per la magistrale.",
+  "prospettive": "Cooperative, comunità e servizi cercano educatori con continuità. Gli stipendi d'ingresso non sono alti e i turni possono pesare, ma il lavoro c'è e si può crescere verso il coordinamento.",
+  "carriereVicine": [
+    "assistente-sociale",
+    "pedagogista",
+    "educatore-infanzia",
+    "animatore-socioeducativo",
+    "docente-sostegno",
+    "operatore-socio-sanitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Legge 205/2017, commi 594-601: educatori e pedagogisti",
+      "ente": "Università di Ferrara (testo della legge)",
+      "url": "https://www.unife.it/letterefilosofia/filo.edu/insegnamenti/sociologia_educazione/materiale-didattico/legge-205-commi-594-601_testo-integrale"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Legge 15 aprile 2024, n. 55, sulle professioni pedagogiche ed educative",
+      "ente": "Normattiva",
+      "url": "https://www.normattiva.it/eli/id/2024/04/23/24G00072/CONSOLIDATED/"
+    },
+    {
+      "titolo": "Dossier sul disegno di legge A.S. 1712, modifiche alla legge 55/2024",
+      "ente": "Senato della Repubblica, Servizio Studi",
+      "url": "https://documenti.camera.it/leg19/dossier/pdf/CU0183.pdf"
+    },
+    {
+      "titolo": "Bando di ammissione ai corsi di laurea delle professioni sanitarie, a.a. 2026/2027",
+      "ente": "Università di Parma",
+      "url": "https://www.unipr.it/sites/default/files/2026-08/BANDO%20PROF.SAN_.%202026_rev1.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nelle cooperative lo stipendio segue il contratto delle cooperative sociali; nel pubblico quelli della sanità o degli enti locali.",
+      "fonte": 6
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 7
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi le persone crescere grazie al tuo lavoro",
+      "Tanti ambiti diversi",
+      "Si trova lavoro con continuità"
+    ],
+    "contro": [
+      "Stipendi d'ingresso bassi",
+      "Turni, anche nei festivi",
+      "Situazioni emotivamente pesanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli presto tra via sociale e via sanitaria",
+    "Accumula esperienze di volontariato e animazione",
+    "Impara a documentare il tuo lavoro"
+  ],
+  "ai": "L'AI può aiutare a scrivere progetti e relazioni. Stare con le persone, capire cosa serve e costruire fiducia resta un lavoro umano."
+}

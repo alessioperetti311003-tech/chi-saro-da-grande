@@ -1,0 +1,189 @@
+{
+  "slug": "barista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio per lavorare al bar, ma serve la formazione sull'igiene degli alimenti. Per aprire un bar tuo servono requisiti professionali.",
+  "cosaFa": "Il barista prepara caffè, cappuccini, bevande e piccoli piatti al banco o ai tavoli. Accoglie i clienti, prende le ordinazioni, fa cassa, tiene pulito il banco e controlla le scorte. In molti bar conosce i clienti abituali per nome.",
+  "giornataTipo": "Il bar apre presto: si accendono le macchine, si preparano brioche e banco. La mattina c'è il picco delle colazioni, poi il pranzo, l'aperitivo. Ci sono pause di calma e momenti con la fila al banco. A fine turno si pulisce tutto.",
+  "doveLavora": [
+    "Bar e caffetterie",
+    "Pasticcerie",
+    "Hotel",
+    "Stazioni e aeroporti",
+    "Stabilimenti balneari",
+    "In proprio, con un bar tuo"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Preparazione del caffè espresso",
+      "Latte montato e bevande calde",
+      "Uso e pulizia della macchina",
+      "Igiene degli alimenti",
+      "Cassa e gestione delle scorte"
+    ],
+    "trasversali": [
+      "Velocità",
+      "Cortesia",
+      "Memoria",
+      "Ordine",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Far stare bene le persone",
+    "Lavoro dinamico",
+    "Contatto umano",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Caffetteria specializzata",
+      "testo": "Caffè di qualità, metodi di estrazione diversi."
+    },
+    {
+      "nome": "Hotel",
+      "testo": "Bar e colazioni in albergo."
+    },
+    {
+      "nome": "Bar tuo",
+      "testo": "Gestisci locale, personale e conti."
+    },
+    {
+      "nome": "Barman",
+      "testo": "Dal caffè ai cocktail."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Le strade più dirette sono l'alberghiero e la qualifica regionale di operatore della ristorazione, indirizzo sala e bar.",
+      "azioni": [
+        "Visita gli open day degli istituti alberghieri",
+        "Prova a fare un buon caffè a casa",
+        "Osserva i ritmi di un bar"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Gli stage e i lavori estivi al bar ti danno pratica vera.",
+      "azioni": [
+        "Fai una stagione estiva in un bar",
+        "Impara a usare una macchina professionale",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Si impara soprattutto al banco. Corsi sul caffè e sulla caffetteria aggiungono competenze.",
+      "azioni": [
+        "Segui un corso di caffetteria",
+        "Lavora in un bar che cura la qualità",
+        "Fai il corso sull'igiene alimentare"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Crescere al bar",
+      "testo": "Puoi diventare responsabile del bar, specializzarti nel caffè o aprire un locale tuo.",
+      "azioni": [
+        "Impara costi, fornitori e cassa",
+        "Informati sui requisiti per la somministrazione",
+        "Specializzati: caffè, cocktail, pasticceria"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare al bar a ogni età. Per aprirne uno servono requisiti professionali: titolo adatto, esperienza o corso abilitante.",
+    "azioni": [
+      "Fai il corso sull'igiene alimentare",
+      "Lavora qualche anno prima di aprire",
+      "Valuta il corso abilitante alla somministrazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "16 anni",
+      "cosa": "Puoi essere assunto, se hai finito l'obbligo di istruzione."
+    },
+    {
+      "quando": "Prime stagioni",
+      "cosa": "Ti fanno capire se ti piacciono ritmi e orari."
+    },
+    {
+      "quando": "Aprire un bar",
+      "cosa": "Servono i requisiti professionali."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi lavora con gli alimenti deve essere formato sull'igiene, come chiede il Regolamento europeo 852/2004: ogni Regione decide come si svolge il corso.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per aprire un bar o un locale tuo servono requisiti professionali: un titolo di studio adatto, due anni di lavoro nel settore negli ultimi cinque, oppure un corso abilitante con esame.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da qualche settimana di pratica a 3-5 anni di scuola o formazione.",
+  "prospettive": "I bar sono ovunque e cercano personale, soprattutto in stagione. Chi conosce bene il caffè o vuole gestire un locale ha più strade.",
+  "carriereVicine": [
+    "barman",
+    "addetto-sala",
+    "pasticcere",
+    "commesso",
+    "sommelier",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per la formazione igienico-sanitaria degli addetti del settore alimentare",
+      "ente": "Regione Autonoma Valle d'Aosta",
+      "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=112927"
+    },
+    {
+      "titolo": "Somministrazione e vendita di alimenti e bevande: requisiti soggettivi",
+      "ente": "Regione del Veneto, rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/somm-bevande-alimenti-requisiti"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del turismo e dei pubblici esercizi; mance e stagioni cambiano molto il totale. Con un bar tuo dipende da clienti, zona e costi."
+    },
+    "costi": {
+      "testo": "I corsi sull'igiene e sul caffè costano poco. Aprire un bar richiede invece un investimento importante."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori subito, anche senza titolo",
+      "Contatto con tante persone",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Si inizia molto presto la mattina",
+      "Si sta sempre in piedi",
+      "Fine settimana e festivi occupati"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene il caffè: fa la differenza",
+    "Fai pratica in bar che curano la qualità",
+    "Prima di aprire un bar, lavora qualche anno da dipendente"
+  ],
+  "ai": "Casse e app per ordinare sono sempre più diffuse. Un buon caffè e un banco accogliente restano lavoro umano."
+}

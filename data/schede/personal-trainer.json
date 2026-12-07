@@ -1,0 +1,170 @@
+{
+  "slug": "personal-trainer",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un unico titolo obbligatorio per legge. La laurea in Scienze motorie (L-22) ti dà il titolo di chinesiologo di base; molti affiancano corsi di federazioni o enti sportivi.",
+  "cosaFa": "Il personal trainer allena una persona alla volta, o piccoli gruppi, con un programma costruito su misura. Parte da una valutazione, fissa obiettivi realistici, insegna gli esercizi e li corregge, segue i progressi nel tempo. Spesso aiuta anche a cambiare abitudini.",
+  "giornataTipo": "Le sedute si concentrano la mattina presto, a pranzo e la sera. Tra una seduta e l'altra prepari i programmi, rispondi ai clienti, curi la comunicazione. Molti lavorano in più palestre o anche online.",
+  "doveLavora": [
+    "Palestre e centri fitness",
+    "Studi di personal training",
+    "A domicilio o all'aperto",
+    "Online",
+    "Hotel e strutture turistiche"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione della forma fisica",
+      "Programmazione dell'allenamento",
+      "Tecnica degli esercizi",
+      "Basi di alimentazione per lo sport",
+      "Prevenzione degli infortuni"
+    ],
+    "trasversali": [
+      "Capacità di motivare",
+      "Puntualità",
+      "Comunicazione",
+      "Empatia",
+      "Spirito imprenditoriale"
+    ]
+  },
+  "valori": [
+    "Movimento",
+    "Aiutare gli altri",
+    "Autonomia",
+    "Benessere"
+  ],
+  "strade": [
+    {
+      "nome": "Palestra",
+      "testo": "Segui i clienti della struttura, spesso con un compenso a seduta."
+    },
+    {
+      "nome": "Studio tuo",
+      "testo": "Gestisci clienti, prezzi e spazi."
+    },
+    {
+      "nome": "Online",
+      "testo": "Programmi e coaching a distanza."
+    },
+    {
+      "nome": "Specializzazione",
+      "testo": "Anziani, gravidanza, sport specifici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Pratica sport e scegli una scuola che ti porti a un diploma. Il liceo scientifico sportivo è vicino a questo mondo.",
+      "azioni": [
+        "Allenati con costanza",
+        "Impara come funziona il corpo",
+        "Osserva come lavora un buon istruttore"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Puoi prendere qualifiche di base da istruttore e fare le prime esperienze. Pensa se fare l'università.",
+      "azioni": [
+        "Prendi un brevetto da istruttore nel tuo sport",
+        "Fai esperienza come aiuto istruttore",
+        "Valuta Scienze motorie"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "La laurea in Scienze motorie ti dà basi solide e il titolo di chinesiologo di base. Corsi brevi aiutano su tecniche specifiche.",
+      "azioni": [
+        "Scegli corsi di enti riconosciuti",
+        "Fai tirocini in palestra",
+        "Studia le basi di alimentazione con fonti affidabili"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Costruisci la tua clientela, spesso partendo da una palestra. Con il tempo puoi aprire uno studio o lavorare online.",
+      "azioni": [
+        "Cura la comunicazione e i social",
+        "Lavora in rete con dietisti e fisioterapisti",
+        "Specializzati in un pubblico preciso"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano personal trainer da adulti, dopo anni di sport. Un corso serio e un tirocinio ti fanno partire con le basi giuste.",
+    "azioni": [
+      "Scegli corsi di enti riconosciuti",
+      "Valuta Scienze motorie anche part-time",
+      "Inizia in una palestra per imparare"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prime qualifiche",
+      "cosa": "Brevetti da istruttore già alle superiori."
+    },
+    {
+      "quando": "Scelta della formazione",
+      "cosa": "Laurea in Scienze motorie o corsi di enti sportivi."
+    },
+    {
+      "quando": "Primi clienti",
+      "cosa": "Il passaparola conta molto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La riforma dello sport del 2021 riconosce il chinesiologo di base a chi ha la laurea triennale in Scienze delle attività motorie e sportive (L-22); il chinesiologo delle attività motorie preventive e adattate ha la laurea magistrale LM-67.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corsi a tre anni di laurea.",
+  "prospettive": "Il fitness e l'allenamento personalizzato sono molto diffusi. La concorrenza è alta: chi ha una formazione solida e una specializzazione si distingue.",
+  "carriereVicine": [
+    "chinesiologo",
+    "preparatore-atletico",
+    "allenatore",
+    "dietista",
+    "fisioterapista",
+    "atleta"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il chinesiologo: figura professionale e formazione (d.lgs. 36/2021)",
+      "ente": "Dipartimento per le politiche della famiglia, intervento dell'Università di Torino",
+      "url": "https://famiglia.governo.it/media/kmybidge/alberto-rainoldi-universita-di-torino.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora con compensi a seduta o con partita IVA: il guadagno dipende dai clienti e dalle ore. In palestra possono esserci collaborazioni sportive."
+    },
+    "costi": {
+      "testo": "I corsi brevi si pagano e costano molto diversi tra loro. Per l'università statale conta l'ISEE della famiglia."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori in movimento",
+      "Vedi i progressi delle persone",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Orari la mattina presto e la sera",
+      "Guadagno irregolare all'inizio",
+      "Molta concorrenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Unisci laurea o corsi seri e tanta pratica",
+    "Scegli un pubblico preciso",
+    "Costruisci rapporti con dietisti e fisioterapisti"
+  ],
+  "ai": "App e video propongono allenamenti a tutti. Restano tuoi la correzione del movimento, la motivazione e il programma su misura."
+}

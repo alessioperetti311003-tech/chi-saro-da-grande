@@ -1,0 +1,191 @@
+{
+  "slug": "estetista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la qualificazione professionale di estetista: un corso regionale con esame teorico-pratico. Per aprire un centro tuo serve anche la segnalazione al Comune.",
+  "cosaFa": "L'estetista si prende cura dell'aspetto e del benessere della pelle: trattamenti per viso e corpo, depilazione, manicure e pedicure estetiche, trucco, massaggi estetici. Consiglia i clienti, usa apparecchi e prodotti cosmetici, rispetta le regole di igiene. Non fa trattamenti curativi: quelli spettano ai medici.",
+  "giornataTipo": "Le giornate seguono gli appuntamenti: un trattamento dopo l'altro, con il tempo per pulire e preparare la cabina. Tra un cliente e l'altro rispondi al telefono, gestisci prenotazioni e prodotti. Il sabato è spesso un giorno di lavoro.",
+  "doveLavora": [
+    "Centri estetici",
+    "Spa e centri benessere",
+    "Hotel e terme",
+    "Profumerie",
+    "In proprio, con un centro tuo"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Trattamenti viso e corpo",
+      "Depilazione",
+      "Manicure e pedicure estetiche",
+      "Trucco",
+      "Uso di apparecchi estetici e igiene"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Gentilezza",
+      "Ascolto",
+      "Discrezione",
+      "Spirito imprenditoriale"
+    ]
+  },
+  "valori": [
+    "Far stare bene le persone",
+    "Creare con le mani",
+    "Autonomia",
+    "Benessere"
+  ],
+  "strade": [
+    {
+      "nome": "Centro estetico",
+      "testo": "Trattamenti per una clientela fissa."
+    },
+    {
+      "nome": "Spa e hotel",
+      "testo": "Benessere e massaggi in strutture turistiche."
+    },
+    {
+      "nome": "Trucco",
+      "testo": "Eventi, foto, spettacolo."
+    },
+    {
+      "nome": "Centro tuo",
+      "testo": "Gestisci clienti, personale e conti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "La strada più diretta è la formazione professionale regionale nel benessere, indirizzo estetica.",
+      "azioni": [
+        "Visita i centri di formazione professionale",
+        "Informati su cosa fa un'estetista in un centro",
+        "Cura la precisione nei lavori manuali"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Il corso regionale",
+      "testo": "Il corso di qualificazione dura due anni, con almeno 900 ore l'anno. Dopo serve un anno di specializzazione o un anno di lavoro in un centro, poi l'esame teorico-pratico.",
+      "azioni": [
+        "Scegli un ente accreditato dalla Regione",
+        "Fai pratica in un centro durante il corso",
+        "Prepara l'esame"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo la qualifica",
+      "testo": "Lavori in un centro e impari dai colleghi più esperti. Corsi brevi su nuove tecniche ti aggiornano.",
+      "azioni": [
+        "Specializzati: viso, corpo, trucco",
+        "Impara i prodotti e gli apparecchi",
+        "Costruisci una clientela"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con la qualificazione puoi aprire un centro tuo, presentando la segnalazione al Comune.",
+      "azioni": [
+        "Impara gestione, prezzi e marketing",
+        "Lavora qualche anno da dipendente prima di aprire",
+        "Aggiornati sulle regole per gli apparecchi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ci sono percorsi anche per adulti: chi ha già lavorato in un centro può accedere a corsi teorici più brevi prima dell'esame.",
+    "azioni": [
+      "Chiedi alla tua Regione quali percorsi valgono per te",
+      "Fai valere gli anni di lavoro in un centro",
+      "Scegli un ente accreditato"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Formazione professionale nel benessere."
+    },
+    {
+      "quando": "Esame teorico-pratico",
+      "cosa": "Ti dà la qualificazione."
+    },
+    {
+      "quando": "Aprire un centro",
+      "cosa": "Serve la segnalazione al Comune."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La qualificazione di estetista si ottiene con un esame teorico-pratico, dopo un corso regionale di due anni con almeno 900 ore annue seguito da un anno di specializzazione o da un anno di lavoro in un'impresa di estetista.",
+      "fonte": 1
+    },
+    {
+      "testo": "Sono previsti anche percorsi per chi ha lavorato come dipendente qualificato in un centro, con corsi di formazione teorica di 300 ore prima dell'esame.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per aprire un'attività di estetista si presenta la segnalazione certificata di inizio attività al Comune, tramite lo sportello unico per le attività produttive.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni tra corso biennale e anno di specializzazione o di lavoro.",
+  "prospettive": "Centri estetici e spa cercano personale qualificato e molte estetiste aprono un'attività propria. Concorrenza e aggiornamento continuo fanno parte del lavoro.",
+  "carriereVicine": [
+    "acconciatore",
+    "make-up-artist",
+    "tatuatore",
+    "podologo",
+    "fisioterapista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Legge 4 gennaio 1990, n. 1, Disciplina dell'attività di estetista",
+      "ente": "Regione Emilia-Romagna",
+      "url": "https://formazionelavoro.regione.emilia-romagna.it/formazione-regolamentata/allegati/L1_1990.pdf/@@download/file/L.1_1990%20Estetista.pdf"
+    },
+    {
+      "titolo": "Estetista: scheda informativa",
+      "ente": "Regione Emilia-Romagna",
+      "url": "https://imprese.regione.emilia-romagna.it/semplificazione-e-sportello-unico/estetista_scheda_informativa.pdf/@@download/file/Estetista_Scheda_informativa.pdf"
+    },
+    {
+      "titolo": "Bollettino Excelsior di maggio 2025",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/pn-giovani-donne-lavoro/comunicazione/notizie/bollettino-excelsior-528mila-assunzioni-maggio"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto del settore; con un centro tuo il guadagno dipende da clienti, prezzi e costi."
+    },
+    "costi": {
+      "testo": "I corsi regionali possono essere gratuiti se finanziati dalla Regione; quelli privati si pagano. Aprire un centro richiede apparecchi e locale."
+    },
+    "lavoro": {
+      "testo": "A maggio 2025 le imprese hanno detto di faticare a trovare il 69,3% degli operatori della cura estetica che cercavano.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Fai stare bene le persone",
+      "Puoi aprire un'attività tua",
+      "Lavoro manuale e creativo"
+    ],
+    "contro": [
+      "Si sta molto in piedi",
+      "Sabato e orari serali",
+      "Molta concorrenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli un corso con molta pratica",
+    "Specializzati in un tipo di trattamento",
+    "Prima di aprire, lavora qualche anno da dipendente"
+  ],
+  "ai": "App e specchi digitali simulano trucchi e risultati. Le mani, la cura e la fiducia del cliente restano umane."
+}

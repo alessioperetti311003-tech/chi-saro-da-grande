@@ -1,0 +1,188 @@
+{
+  "slug": "barman",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio, ma serve la formazione sull'igiene degli alimenti. Molti barman fanno corsi di miscelazione; per aprire un locale servono requisiti professionali.",
+  "cosaFa": "Il barman prepara cocktail e bevande al banco, conosce distillati, liquori e ricette, inventa drink nuovi. Accoglie i clienti, consiglia, tiene in ordine il banco e le scorte, cura il ritmo del servizio. In un cocktail bar è spesso il volto del locale.",
+  "giornataTipo": "Si lavora soprattutto la sera e la notte. Prima del servizio prepari il banco: ghiaccio, frutta, sciroppi, bicchieri. Durante il servizio prepari drink in sequenza, parli con i clienti, gestisci la cassa. A fine serata pulisci e fai l'inventario.",
+  "doveLavora": [
+    "Cocktail bar",
+    "Hotel",
+    "Ristoranti",
+    "Locali notturni",
+    "Navi da crociera",
+    "Eventi e catering"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di miscelazione",
+      "Conoscenza di distillati e liquori",
+      "Creazione di ricette",
+      "Igiene degli alimenti",
+      "Gestione di scorte e costi"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Velocità",
+      "Capacità di relazione",
+      "Resistenza",
+      "Ordine"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Contatto umano",
+    "Lavoro dinamico",
+    "Possibilità di viaggiare"
+  ],
+  "strade": [
+    {
+      "nome": "Cocktail bar",
+      "testo": "Ricette proprie e clientela affezionata."
+    },
+    {
+      "nome": "Hotel",
+      "testo": "Bar d'albergo, spesso internazionale."
+    },
+    {
+      "nome": "Estero e crociere",
+      "testo": "Lingue, viaggi, contratti stagionali."
+    },
+    {
+      "nome": "Bar manager",
+      "testo": "Gestire carta, personale e conti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Le strade più dirette sono l'alberghiero e la qualifica regionale di operatore della ristorazione, indirizzo sala e bar.",
+      "azioni": [
+        "Visita gli open day degli istituti alberghieri",
+        "Prova a creare bevande analcoliche a casa",
+        "Studia bene l'inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impari le basi del bar e del servizio. Le stagioni estive ti danno pratica.",
+      "azioni": [
+        "Fai una stagione in un bar o in un hotel",
+        "Impara le basi della caffetteria",
+        "Studia una seconda lingua"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi di miscelazione e tanta pratica dietro al banco. Molti barman crescono lavorando accanto a colleghi esperti.",
+      "azioni": [
+        "Segui un corso di miscelazione serio",
+        "Fai il corso sull'igiene alimentare",
+        "Lavora in un cocktail bar per imparare"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da barback a barman, poi capo barman o bar manager. Puoi aprire un locale tuo o lavorare all'estero.",
+      "azioni": [
+        "Crea ricette tue",
+        "Partecipa a concorsi di miscelazione",
+        "Impara costi, carta e gestione del personale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano barman da adulti, dopo il lavoro in sala o al banco. Un corso di miscelazione e una stagione bastano per partire.",
+    "azioni": [
+      "Fai il corso sull'igiene alimentare",
+      "Segui un corso di miscelazione",
+      "Inizia come aiuto barman"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "16 anni",
+      "cosa": "Puoi essere assunto, se hai finito l'obbligo di istruzione."
+    },
+    {
+      "quando": "Primo cocktail bar",
+      "cosa": "Dove impari conta molto."
+    },
+    {
+      "quando": "Aprire un locale",
+      "cosa": "Servono i requisiti professionali."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi lavora con gli alimenti deve essere formato sull'igiene, come chiede il Regolamento europeo 852/2004: ogni Regione decide come si svolge il corso.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per aprire un bar o un locale tuo servono requisiti professionali: un titolo di studio adatto, due anni di lavoro nel settore negli ultimi cinque, oppure un corso abilitante con esame.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corsi e pratica a 3-5 anni di scuola o formazione.",
+  "prospettive": "I cocktail bar e gli hotel cercano barman preparati, in Italia e all'estero. Orari notturni e stagionalità pesano, ma chi cresce può gestire o aprire un locale.",
+  "carriereVicine": [
+    "barista",
+    "addetto-sala",
+    "sommelier",
+    "hotel-manager",
+    "event-planner"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per la formazione igienico-sanitaria degli addetti del settore alimentare",
+      "ente": "Regione Autonoma Valle d'Aosta",
+      "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=112927"
+    },
+    {
+      "titolo": "Somministrazione e vendita di alimenti e bevande: requisiti soggettivi",
+      "ente": "Regione del Veneto, rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/somm-bevande-alimenti-requisiti"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del turismo e dei pubblici esercizi; mance e stagioni cambiano molto il totale. Nei locali di livello e all'estero il guadagno può crescere."
+    },
+    "costi": {
+      "testo": "I corsi di miscelazione si pagano e variano molto. L'alberghiero statale costa poco."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Si trova lavoro anche all'estero",
+      "Contatto con le persone"
+    ],
+    "contro": [
+      "Orari notturni",
+      "Stagionalità",
+      "Si sta molto in piedi"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene le basi prima delle ricette complicate",
+    "Lavora accanto a barman esperti",
+    "Studia le lingue per lavorare all'estero"
+  ],
+  "ai": "L'AI può suggerire abbinamenti e gestire scorte. Il gusto, l'ospitalità e il ritmo del banco restano umani."
+}

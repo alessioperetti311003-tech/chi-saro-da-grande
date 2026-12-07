@@ -1,0 +1,179 @@
+{
+  "slug": "receptionist",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio, ma di solito si chiede un diploma, spesso turistico, e la conoscenza di almeno una lingua straniera.",
+  "cosaFa": "Il receptionist d'albergo accoglie gli ospiti, fa check-in e check-out, gestisce prenotazioni e pagamenti, dà informazioni sulla città e risolve i problemi durante il soggiorno. Coordina le richieste con camere, ristorante e manutenzione. È il primo e l'ultimo contatto dell'ospite con l'hotel.",
+  "giornataTipo": "Si lavora a turni: mattina, pomeriggio, notte. Al mattino ci sono le partenze e i conti, nel pomeriggio gli arrivi. Tra un ospite e l'altro rispondi a telefono ed email, aggiorni le prenotazioni, prepari le informazioni per il turno dopo.",
+  "doveLavora": [
+    "Hotel e resort",
+    "Villaggi turistici",
+    "Bed and breakfast e case vacanza",
+    "Navi da crociera",
+    "Centri congressi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmi di gestione delle prenotazioni",
+      "Check-in, check-out e pagamenti",
+      "Lingue straniere",
+      "Informazioni turistiche",
+      "Gestione dei reclami"
+    ],
+    "trasversali": [
+      "Cortesia",
+      "Calma",
+      "Problem solving",
+      "Organizzazione",
+      "Multitasking"
+    ]
+  },
+  "valori": [
+    "Far stare bene le persone",
+    "Contatto con culture diverse",
+    "Lavoro in squadra",
+    "Possibilità di viaggiare"
+  ],
+  "strade": [
+    {
+      "nome": "Front office",
+      "testo": "Da receptionist a capo ricevimento."
+    },
+    {
+      "nome": "Prenotazioni e revenue",
+      "testo": "Gestire prezzi e disponibilità delle camere."
+    },
+    {
+      "nome": "Concierge",
+      "testo": "Servizi personalizzati per gli ospiti."
+    },
+    {
+      "nome": "Direzione",
+      "testo": "Verso la gestione dell'hotel."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Le strade più dirette sono l'istituto tecnico per il turismo, l'alberghiero con indirizzo accoglienza turistica e la formazione professionale.",
+      "azioni": [
+        "Visita istituti per il turismo e alberghieri",
+        "Inizia a studiare bene l'inglese",
+        "Allenati a parlare con gli sconosciuti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Studi lingue, accoglienza e programmi gestionali. Gli stage in hotel contano molto.",
+      "azioni": [
+        "Fai stage alla reception di hotel diversi",
+        "Prendi una certificazione di lingua",
+        "Lavora una stagione estiva"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Si impara sul campo; un ITS Academy sul turismo o una laurea in scienze turistiche aprono ruoli di gestione.",
+      "azioni": [
+        "Valuta un ITS Academy sul turismo",
+        "Impara i programmi di prenotazione più usati",
+        "Fai esperienza all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da receptionist a capo ricevimento, poi front office manager. Puoi spostarti verso prenotazioni, vendite o direzione.",
+      "azioni": [
+        "Studia una terza lingua",
+        "Impara le basi del revenue management",
+        "Punta su hotel dove si cresce"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare alla reception da altri lavori di contatto con il pubblico. Le lingue sono il requisito che conta di più.",
+    "azioni": [
+      "Rinforza l'inglese",
+      "Fai un corso breve sui programmi alberghieri",
+      "Inizia con una stagione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta delle superiori",
+      "cosa": "Turismo o alberghiero ti preparano direttamente."
+    },
+    {
+      "quando": "Prime stagioni",
+      "cosa": "Ti fanno capire se ti piacciono turni e ospiti."
+    },
+    {
+      "quando": "Lingue",
+      "cosa": "Una certificazione ti apre più porte."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il repertorio nazionale della formazione professionale prevede la qualifica di operatore ai servizi di promozione e accoglienza e il diploma di tecnico, con indirizzo ricettività turistica.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola; poi esperienza.",
+  "prospettive": "Il turismo cerca personale di accoglienza, soprattutto chi parla più lingue. Il lavoro è spesso stagionale all'inizio, più stabile negli hotel aperti tutto l'anno.",
+  "carriereVicine": [
+    "hotel-manager",
+    "addetto-sala",
+    "travel-designer",
+    "guida-turistica",
+    "animatore-turistico",
+    "event-planner"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del turismo; il guadagno cresce con il ruolo e con gli hotel di categoria più alta."
+    },
+    "costi": {
+      "testo": "La scuola superiore statale costa poco; le certificazioni di lingua e i corsi privati si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Usi le lingue ogni giorno",
+      "Conosci persone da tutto il mondo",
+      "Si può crescere verso la gestione"
+    ],
+    "contro": [
+      "Turni, anche di notte",
+      "Ospiti a volte arrabbiati",
+      "Molto lavoro stagionale"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene almeno due lingue",
+    "Fai stagioni in hotel diversi",
+    "Impara i programmi di prenotazione"
+  ],
+  "ai": "Check-in online e chatbot gestiscono le richieste semplici. Resta umana l'accoglienza, e la soluzione dei problemi quando qualcosa va storto."
+}

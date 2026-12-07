@@ -1,0 +1,188 @@
+{
+  "slug": "commesso",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Contano gentilezza, ordine e voglia di imparare i prodotti. Esiste anche una qualifica regionale di operatore ai servizi di vendita.",
+  "cosaFa": "Il commesso accoglie i clienti in negozio, li ascolta e li consiglia, mostra i prodotti, fa cassa. Sistema la merce sugli scaffali e in vetrina, controlla prezzi e scorte, riceve le consegne. Nei negozi specializzati conosce bene ciò che vende: abiti, elettronica, libri, sport.",
+  "giornataTipo": "Prima dell'apertura si riordina e si sistema la merce. Durante il giorno si alternano clienti, cassa, scaffali e magazzino. Ci sono ore tranquille e ore di punta, il sabato e nei periodi di saldi e feste. Spesso si lavora a turni.",
+  "doveLavora": [
+    "Negozi di abbigliamento e calzature",
+    "Supermercati e grande distribuzione",
+    "Negozi di elettronica, libri, sport",
+    "Centri commerciali",
+    "Negozi di alimentari"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di vendita",
+      "Cassa e pagamenti",
+      "Allestimento di scaffali e vetrine",
+      "Gestione del magazzino",
+      "Conoscenza dei prodotti"
+    ],
+    "trasversali": [
+      "Cortesia",
+      "Ascolto",
+      "Pazienza",
+      "Ordine",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Contatto umano",
+    "Lavoro dinamico",
+    "Stabilità",
+    "Aiutare gli altri a scegliere"
+  ],
+  "strade": [
+    {
+      "nome": "Vendita specializzata",
+      "testo": "Diventi esperto di un tipo di prodotto."
+    },
+    {
+      "nome": "Responsabile di negozio",
+      "testo": "Gestisci personale, turni e risultati."
+    },
+    {
+      "nome": "Visual merchandising",
+      "testo": "Curi vetrine ed esposizione."
+    },
+    {
+      "nome": "Negozio tuo",
+      "testo": "Apri un'attività commerciale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Esistono istituti professionali e una qualifica regionale per i servizi di vendita.",
+      "azioni": [
+        "Guarda come lavorano i commessi nei negozi che preferisci",
+        "Allenati a parlare con persone nuove",
+        "Cura ordine e precisione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Dai 16 anni, finito l'obbligo di istruzione, puoi lavorare. I lavori nel fine settimana o d'estate ti danno esperienza.",
+      "azioni": [
+        "Prova un lavoro estivo in un negozio",
+        "Studia un po' di inglese per i turisti",
+        "Impara a usare una cassa"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Si impara soprattutto in negozio. Le catene fanno formazione interna su prodotti e vendita.",
+      "azioni": [
+        "Scegli negozi che formano il personale",
+        "Impara bene i prodotti che vendi",
+        "Segui corsi su vendita e vetrine"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Puoi diventare responsabile di reparto o di negozio, oppure aprire un'attività tua.",
+      "azioni": [
+        "Chiedi di seguire inventari e ordini",
+        "Impara a leggere i dati di vendita",
+        "Se vendi alimenti in proprio, informati sui requisiti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può diventare commessi a ogni età. Le catene assumono spesso anche senza esperienza.",
+    "azioni": [
+      "Candidati nelle catene che formano",
+      "Punta su un settore che conosci",
+      "Fai valere l'esperienza con il pubblico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "16 anni",
+      "cosa": "Puoi essere assunto, se hai finito l'obbligo di istruzione."
+    },
+    {
+      "quando": "Primo lavoro",
+      "cosa": "Ti fa capire se ti piace il contatto con i clienti."
+    },
+    {
+      "quando": "Responsabilità",
+      "cosa": "Inventari, ordini, turni: il passo verso la gestione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il repertorio nazionale della formazione professionale prevede la qualifica di operatore ai servizi di vendita e il diploma di tecnico commerciale delle vendite.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per vendere alimenti in un negozio tuo servono requisiti professionali: titolo di studio adatto, esperienza nel settore o un corso abilitante.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Nessuna formazione obbligatoria; la qualifica regionale dura tre anni.",
+  "prospettive": "Il commercio assume molte persone, anche giovani e senza esperienza. Il lavoro è spesso part-time o a turni; chi impara a gestire un reparto o un negozio cresce.",
+  "carriereVicine": [
+    "barista",
+    "magazziniere",
+    "commerciale",
+    "buyer",
+    "ecommerce-manager",
+    "receptionist"
+  ],
+  "fonti": [
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Somministrazione e vendita di alimenti e bevande: requisiti soggettivi",
+      "ente": "Regione del Veneto, rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/somm-bevande-alimenti-requisiti"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del commercio; spesso si lavora part-time. Cresce con il ruolo."
+    },
+    "costi": {
+      "testo": "Si può iniziare senza spese. Corsi su vendita e vetrine sono facoltativi."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Si trova lavoro in fretta",
+      "Contatto con tante persone",
+      "Puoi crescere verso la gestione"
+    ],
+    "contro": [
+      "Fine settimana e festivi occupati",
+      "Si sta molto in piedi",
+      "Periodi di grande fatica, come i saldi"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a conoscere davvero i prodotti",
+    "Chiedi responsabilità su ordini e inventari",
+    "Studia un po' di inglese"
+  ],
+  "ai": "Casse automatiche e vendite online cambiano i negozi. Consigliare, ascoltare e far vivere un negozio restano lavori umani."
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "animatore-turistico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Contano le lingue, lo sport, la musica o il teatro, e la capacità di stare con le persone. Le agenzie fanno selezioni e una formazione prima della stagione.",
+  "cosaFa": "L'animatore turistico organizza le attività per gli ospiti di villaggi, hotel e campeggi: giochi, tornei, lezioni di sport, balli, spettacoli serali, il miniclub per i bambini. Fa sentire le persone accolte e coinvolte. Lavora in un'équipe con ruoli diversi: sport, bambini, spettacolo, coreografie.",
+  "giornataTipo": "La giornata è lunga: la mattina attività in spiaggia o in piscina, poi i tornei, il pomeriggio il miniclub o lo sport, la sera le prove e lo spettacolo. Si vive spesso nella struttura, per tutta la stagione, con un giorno libero a settimana.",
+  "doveLavora": [
+    "Villaggi turistici",
+    "Hotel e resort",
+    "Campeggi",
+    "Navi da crociera",
+    "Località all'estero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Animazione di gruppo",
+      "Sport e giochi",
+      "Spettacolo, ballo, musica",
+      "Attività per bambini",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Energia",
+      "Simpatia",
+      "Capacità di adattarsi",
+      "Lavoro in squadra",
+      "Sicurezza davanti al pubblico"
+    ]
+  },
+  "valori": [
+    "Far divertire le persone",
+    "Lavoro dinamico",
+    "Possibilità di viaggiare",
+    "Creatività"
+  ],
+  "strade": [
+    {
+      "nome": "Miniclub",
+      "testo": "Attività per bambini e ragazzi."
+    },
+    {
+      "nome": "Sport",
+      "testo": "Lezioni e tornei: tennis, vela, fitness."
+    },
+    {
+      "nome": "Spettacolo",
+      "testo": "Coreografie, scenografie, palco."
+    },
+    {
+      "nome": "Capo animazione",
+      "testo": "Coordinare l'équipe di un villaggio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Coltiva quello che ti piace fare davanti agli altri: sport, teatro, musica, ballo.",
+      "azioni": [
+        "Fai l'animatore all'oratorio o al centro estivo",
+        "Pratica uno sport o un'arte",
+        "Studia bene l'inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Le esperienze con i bambini e i gruppi contano. Dai 16 anni, finito l'obbligo di istruzione, puoi lavorare; molte agenzie chiedono i 18 anni.",
+      "azioni": [
+        "Fai esperienza nei centri estivi",
+        "Prendi brevetti sportivi o di primo soccorso",
+        "Prepara una presentazione di te per le selezioni"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Selezione e formazione",
+      "testo": "Le agenzie di animazione fanno colloqui e prove pratiche, poi una formazione prima della stagione.",
+      "azioni": [
+        "Partecipa alle selezioni di più agenzie",
+        "Prepara un numero da mostrare",
+        "Chiedi bene contratto, vitto e alloggio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In stagione e dopo",
+      "testo": "Dopo qualche stagione puoi diventare capo animazione o passare a eventi, turismo o spettacolo.",
+      "azioni": [
+        "Accumula stagioni in Italia e all'estero",
+        "Specializzati: miniclub, sport, spettacolo",
+        "Pensa al dopo: eventi, turismo, insegnamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "L'animazione è spesso un lavoro di qualche stagione tra studio e altro. Può diventare una carriera nel turismo e negli eventi.",
+    "azioni": [
+      "Valuta un ITS Academy sul turismo",
+      "Usa l'esperienza per lavori negli eventi",
+      "Studia lingue e organizzazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "16 anni",
+      "cosa": "Puoi lavorare, se hai finito l'obbligo di istruzione."
+    },
+    {
+      "quando": "Prima stagione",
+      "cosa": "Ti fa capire se reggi ritmi e vita in villaggio."
+    },
+    {
+      "quando": "Dopo qualche stagione",
+      "cosa": "Decidi se farne una carriera."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Qualche settimana di formazione dell'agenzia; poi si impara in stagione.",
+  "prospettive": "Villaggi e hotel cercano animatori ogni stagione, in Italia e all'estero. È un lavoro spesso temporaneo, che apre strade nel turismo, negli eventi e nell'educazione.",
+  "carriereVicine": [
+    "event-planner",
+    "receptionist",
+    "guida-turistica",
+    "animatore-socioeducativo",
+    "personal-trainer",
+    "attore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Di solito si lavora con contratti stagionali; spesso vitto e alloggio sono compresi. Il compenso cresce con il ruolo."
+    },
+    "costi": {
+      "testo": "Si parte con poco. Brevetti sportivi o corsi di ballo e teatro si pagano a parte."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori divertendo le persone",
+      "Viaggi e conosci posti nuovi",
+      "Impari a parlare in pubblico"
+    ],
+    "contro": [
+      "Giornate lunghe e un solo giorno libero",
+      "Lavoro stagionale",
+      "Poca vita privata durante la stagione"
+    ]
+  },
+  "stradeMigliori": [
+    "Coltiva un talento da portare in scena",
+    "Fai esperienza con i bambini",
+    "Studia le lingue"
+  ],
+  "ai": "L'AI può aiutare a preparare programmi e musiche. L'energia davanti a un pubblico vero resta tua."
+}

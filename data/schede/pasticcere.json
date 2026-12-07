@@ -1,0 +1,187 @@
+{
+  "slug": "pasticcere",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio, ma serve la formazione sull'igiene degli alimenti. La scuola alberghiera o la qualifica regionale di pasticceria sono le strade più comuni.",
+  "cosaFa": "Il pasticcere prepara dolci, torte, biscotti, brioche, gelati e decorazioni. Pesa e lavora gli ingredienti con precisione, controlla impasti, lievitazioni e cotture, cura l'aspetto finale. In un laboratorio lavora con altri; con una pasticceria propria gestisce anche vendita, costi e fornitori.",
+  "giornataTipo": "In molte pasticcerie si comincia all'alba per avere tutto pronto all'apertura: impasti, cotture, farciture, decorazioni. Poi si preparano gli ordini e le torte per le feste. Nei periodi di Natale e Pasqua il lavoro aumenta molto.",
+  "doveLavora": [
+    "Pasticcerie artigianali",
+    "Ristoranti e hotel",
+    "Laboratori e industria dolciaria",
+    "Bar e caffetterie",
+    "In proprio, con un laboratorio tuo"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impasti e lievitazioni",
+      "Creme e farciture",
+      "Lavorazione del cioccolato",
+      "Decorazione",
+      "Igiene e sicurezza alimentare"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Creatività",
+      "Resistenza",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Creare con le mani",
+    "Far stare bene le persone",
+    "Precisione",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Pasticceria artigianale",
+      "testo": "Dolci del giorno, torte, ordini su misura."
+    },
+    {
+      "nome": "Ristorazione",
+      "testo": "Dessert per ristoranti e hotel."
+    },
+    {
+      "nome": "Cioccolato e gelato",
+      "testo": "Specializzazioni con tecniche proprie."
+    },
+    {
+      "nome": "Laboratorio tuo",
+      "testo": "Gestisci produzione e vendita."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Le strade più dirette sono l'istituto alberghiero e la qualifica regionale di operatore delle produzioni alimentari, indirizzo pasticceria.",
+      "azioni": [
+        "Visita gli open day",
+        "Prepara dolci a casa, seguendo le dosi",
+        "Chiedi di vedere un laboratorio di pasticceria"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impari tecniche, igiene e organizzazione. Gli stage in pasticceria contano molto.",
+      "azioni": [
+        "Fai stage in laboratori diversi",
+        "Partecipa a concorsi per giovani pasticceri",
+        "Impara a calcolare dosi e costi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Dopo il diploma",
+      "testo": "Si cresce in laboratorio. Corsi di specializzazione su cioccolato, lievitati o gelato aggiungono competenze.",
+      "azioni": [
+        "Scegli il primo laboratorio per quello che ti insegna",
+        "Segui corsi di specializzazione",
+        "Prova un'esperienza all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Puoi diventare capo pasticcere o aprire un laboratorio tuo.",
+      "azioni": [
+        "Impara costi, fornitori e vendita",
+        "Costruisci uno stile riconoscibile",
+        "Informati sui requisiti per aprire"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano pasticceri da adulti con corsi professionali e tanta pratica.",
+    "azioni": [
+      "Cerca corsi riconosciuti dalla tua Regione",
+      "Fai la formazione sull'igiene alimentare",
+      "Inizia come aiuto in un laboratorio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Alberghiero o formazione professionale regionale."
+    },
+    {
+      "quando": "Primi stage",
+      "cosa": "Ti fanno capire se ti piacciono orari e precisione."
+    },
+    {
+      "quando": "Primo laboratorio",
+      "cosa": "Dove impari conta più del titolo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi lavora con gli alimenti deve essere formato sull'igiene, come chiede il Regolamento europeo 852/2004: ogni Regione decide come si svolge il corso.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il repertorio nazionale della formazione professionale prevede la qualifica di operatore delle produzioni alimentari con indirizzo lavorazione e produzione di pasticceria, pasta e prodotti da forno.",
+      "fonte": 2
+    },
+    {
+      "testo": "Ogni Regione stabilisce come si svolge la formazione degli alimentaristi: in Toscana, per esempio, la disciplina una delibera della Giunta regionale.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da 3 a 5 anni di scuola o formazione, poi anni di esperienza in laboratorio.",
+  "prospettive": "Pasticcerie, hotel e ristoranti cercano pasticceri preparati. Gli orari sono impegnativi, ma chi è bravo può aprire un'attività propria.",
+  "carriereVicine": [
+    "cuoco",
+    "panettiere",
+    "barista",
+    "pizzaiolo",
+    "tecnologo-alimentare"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per la formazione igienico-sanitaria degli addetti del settore alimentare",
+      "ente": "Regione Autonoma Valle d'Aosta",
+      "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=112927"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "La formazione degli alimentaristi in Regione Toscana",
+      "ente": "Regione Toscana",
+      "url": "https://www.regione.toscana.it/documents/10180/70181/indirizzidelibera559-2008/6d574833-fc8b-481c-a344-0abe70eee2a2"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente parti dai minimi del contratto collettivo del settore, che sia artigianato alimentare o turismo; con un laboratorio tuo il guadagno dipende da clienti e costi."
+    },
+    "costi": {
+      "testo": "L'alberghiero statale e i corsi regionali costano poco; le accademie e i corsi di specializzazione si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e manuale",
+      "Fai felici le persone",
+      "Puoi aprire un laboratorio tuo"
+    ],
+    "contro": [
+      "Si comincia molto presto la mattina",
+      "Periodi di feste molto pesanti",
+      "Si sta molto in piedi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in laboratori diversi",
+    "Impara la precisione su dosi e tempi",
+    "Specializzati in una tecnica"
+  ],
+  "ai": "Macchine e software aiutano a pesare, programmare la produzione e calcolare i costi. Il gusto e la mano del pasticcere restano umani."
+}

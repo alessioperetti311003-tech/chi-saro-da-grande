@@ -1,0 +1,186 @@
+{
+  "slug": "assistente-sociale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea triennale in Servizio sociale (classe L-39), poi l'esame di Stato e l'iscrizione all'albo. Con la laurea magistrale puoi diventare assistente sociale specialista.",
+  "cosaFa": "L'assistente sociale aiuta persone e famiglie in difficoltà: povertà, disabilità, dipendenze, anziani soli, minori a rischio. Ascolta, valuta la situazione, costruisce un progetto con la persona e attiva i servizi giusti: aiuti economici, assistenza, comunità. Collabora con scuole, tribunali, sanità e terzo settore.",
+  "giornataTipo": "Una parte del tempo è in ufficio: colloqui, telefonate, relazioni scritte, riunioni con altri servizi. L'altra è fuori: visite a domicilio, incontri a scuola o in ospedale, udienze in tribunale per i minori. Ogni caso richiede tempo e documentazione.",
+  "doveLavora": [
+    "Servizi sociali dei Comuni",
+    "Aziende sanitarie e ospedali",
+    "Tribunali e servizi per la giustizia",
+    "Cooperative e associazioni",
+    "Residenze e centri per anziani o disabili"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Colloquio professionale",
+      "Valutazione dei bisogni",
+      "Progettazione degli interventi",
+      "Leggi sui servizi sociali",
+      "Scrittura di relazioni"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Equilibrio",
+      "Capacità di mediare",
+      "Riservatezza",
+      "Resistenza allo stress"
+    ]
+  },
+  "valori": [
+    "Giustizia sociale",
+    "Aiutare gli altri",
+    "Responsabilità",
+    "Lavoro con le persone"
+  ],
+  "strade": [
+    {
+      "nome": "Minori e famiglie",
+      "testo": "Tutela dei bambini, affidi, sostegno ai genitori."
+    },
+    {
+      "nome": "Anziani e disabilità",
+      "testo": "Assistenza a domicilio e servizi di cura."
+    },
+    {
+      "nome": "Sanità",
+      "testo": "Ospedali, salute mentale, dipendenze."
+    },
+    {
+      "nome": "Giustizia",
+      "testo": "Servizi per adulti e minori sottoposti a provvedimenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per la laurea serve un diploma di scuola superiore. Il liceo delle scienze umane è una scelta vicina, ma non obbligatoria.",
+      "azioni": [
+        "Leggi e informati su temi sociali",
+        "Fai volontariato in associazioni",
+        "Allenati a scrivere in modo chiaro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il volontariato ti fa capire se reggi il contatto con situazioni difficili. Molte università hanno un test d'ingresso o di verifica.",
+      "azioni": [
+        "Fai volontariato in centri per minori o anziani",
+        "Informati sui corsi di Servizio sociale",
+        "Studia un po' di diritto e di sociologia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con sociologia, psicologia, diritto e molte ore di tirocinio nei servizi. Poi puoi proseguire con la magistrale LM-87.",
+      "azioni": [
+        "Scegli tirocini in ambiti diversi",
+        "Prepara l'esame di Stato",
+        "Valuta la magistrale per ruoli di coordinamento"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo l'esame di Stato e l'iscrizione all'albo lavori nei servizi pubblici o nel privato sociale. Nei Comuni si entra di solito con un concorso.",
+      "azioni": [
+        "Partecipa ai concorsi degli enti locali e delle aziende sanitarie",
+        "Segui la supervisione e la formazione continua",
+        "Scegli un ambito in cui specializzarti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano a Servizio sociale dopo altri studi o lavori nel sociale. L'esperienza nel volontariato o nelle cooperative aiuta.",
+    "azioni": [
+      "Controlla i requisiti di accesso del corso",
+      "Organizza i tirocini se lavori",
+      "Informati sulle sessioni dell'esame di Stato"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta dell'università",
+      "cosa": "Serve la laurea L-39 in Servizio sociale."
+    },
+    {
+      "quando": "Tirocinio",
+      "cosa": "Ti mostra il lavoro vero nei servizi."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Due sessioni l'anno; poi l'iscrizione all'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per la sezione B dell'albo, assistente sociale, all'esame di Stato si accede con la laurea della classe L-39 in Servizio sociale; per la sezione A, assistente sociale specialista, con la laurea magistrale LM-87.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel 2026 l'esame di Stato per la sezione B si è svolto in due sessioni, da fine luglio e da fine novembre, con domande da presentare a giugno e a ottobre.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea, più l'esame di Stato; cinque anni per la magistrale.",
+  "prospettive": "Comuni e aziende sanitarie cercano assistenti sociali e i servizi crescono con l'invecchiamento della popolazione. Il lavoro è impegnativo, e il carico di casi può essere alto.",
+  "carriereVicine": [
+    "educatore-professionale",
+    "psicologo",
+    "mediatore-culturale",
+    "operatore-terzo-settore",
+    "sociologo",
+    "operatore-socio-sanitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di Stato per assistente sociale e assistente sociale specialista",
+      "ente": "Università Ca' Foscari Venezia",
+      "url": "https://www.unive.it/pag/9508/"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nei Comuni e nella sanità lo stipendio segue i contratti pubblici.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Puoi cambiare la vita di persone in difficoltà",
+      "Lavoro richiesto nel pubblico",
+      "Ogni caso è diverso"
+    ],
+    "contro": [
+      "Situazioni pesanti da portarsi a casa",
+      "Molta burocrazia e scrittura",
+      "A volte decisioni difficili e contestate"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tirocini in servizi diversi",
+    "Impara a scrivere relazioni chiare",
+    "Cerca la supervisione: aiuta a reggere il carico"
+  ],
+  "ai": "L'AI può aiutare a scrivere relazioni e a trovare i servizi giusti. La valutazione di una situazione e il rapporto di fiducia restano umani."
+}

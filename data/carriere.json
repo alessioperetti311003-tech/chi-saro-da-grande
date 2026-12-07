@@ -169,7 +169,7 @@
    "albo"
   ],
   "inBreve": "Costruisce piani alimentari per persone sane e malate, insieme a medici e altri professionisti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "nutrizionista",
@@ -199,7 +199,7 @@
    "albo"
   ],
   "inBreve": "Si occupa di pulizia e prevenzione per denti e gengive e insegna come prendersene cura.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-laboratorio-biomedico",
@@ -243,7 +243,7 @@
    "senza-laurea"
   ],
   "inBreve": "Aiuta nella cura quotidiana di persone non autosufficienti, in ospedale, nelle residenze o a casa.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ottico",
@@ -274,7 +274,7 @@
    "in-proprio"
   ],
   "inBreve": "Si prende cura della pelle e del benessere del corpo con trattamenti estetici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "osteopata",
@@ -1605,7 +1605,7 @@
    "in-proprio"
   ],
   "inBreve": "Prepara dolci, torte e pane con tecnica e precisione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "pizzaiolo",
@@ -1636,7 +1636,7 @@
    "senza-laurea"
   ],
   "inBreve": "Prepara caffè, bevande e cocktail e cura l'accoglienza al bancone.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "addetto-sala",
@@ -1652,7 +1652,7 @@
    "senza-laurea"
   ],
   "inBreve": "Accoglie i clienti al ristorante, serve ai tavoli e coordina il servizio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sommelier",
@@ -1680,7 +1680,7 @@
    "senza-laurea"
   ],
   "inBreve": "Accoglie gli ospiti di un hotel, gestisce le prenotazioni e risolve i loro problemi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "hotel-manager",
@@ -1739,7 +1739,7 @@
    "senza-laurea"
   ],
   "inBreve": "Organizza giochi, sport e spettacoli per gli ospiti di villaggi, hotel e campeggi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "travel-designer",
@@ -2055,7 +2055,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta e conduce percorsi di formazione per far crescere le competenze dei lavoratori.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "consulente-aziendale",
@@ -2999,7 +2999,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta attività educative con ragazzi, persone fragili o con disabilità.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "assistente-sociale",
@@ -3013,7 +3013,7 @@
    "albo"
   ],
   "inBreve": "Aiuta persone e famiglie in difficoltà a trovare servizi, sostegno e soluzioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "pedagogista",
@@ -3070,7 +3070,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Facilita il dialogo tra persone di culture e lingue diverse, in scuole, ospedali e uffici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "animatore-socioeducativo",
@@ -3133,7 +3133,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta e gestisce iniziative sociali per associazioni, cooperative e ONG.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "poliziotto",
@@ -3163,7 +3163,7 @@
    "concorso"
   ],
   "inBreve": "Protegge cittadini e territorio come forza di polizia a ordinamento militare.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "vigile-del-fuoco",
@@ -3179,7 +3179,7 @@
    "concorso"
   ],
   "inBreve": "Interviene in incendi, incidenti e calamità per salvare persone e mettere in sicurezza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "militare",
@@ -3226,7 +3226,7 @@
    "concorso"
   ],
   "inBreve": "Controlla traffico, commercio ed edilizia nel Comune e aiuta i cittadini.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "finanziere",
@@ -3322,7 +3322,7 @@
    "senza-laurea"
   ],
   "inBreve": "Cura la sicurezza e il comfort dei passeggeri a bordo degli aerei.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "controllore-volo",
@@ -3636,7 +3636,7 @@
    "senza-laurea"
   ],
   "inBreve": "Allena le persone una a una con programmi su misura per salute e prestazioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "chinesiologo",
@@ -3650,7 +3650,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta attività fisica adatta a ogni età, per la salute, la scuola o lo sport.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "allenatore",
@@ -3664,7 +3664,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Prepara squadre e atleti, sceglie la tattica e li fa crescere tecnicamente.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "atleta",
@@ -3695,7 +3695,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Cura forza, resistenza e prevenzione degli infortuni di atleti e squadre.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "match-analyst",
@@ -3837,7 +3837,7 @@
    "senza-laurea"
   ],
   "inBreve": "Accoglie i clienti in negozio, li consiglia, sistema la merce e segue la cassa.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "panettiere",
@@ -3872,7 +3872,7 @@
    "senza-laurea"
   ],
   "inBreve": "Prepara cocktail e bevande al banco, accoglie i clienti e cura il bar.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "carpentiere",
@@ -3933,6 +3933,6 @@
    "senza-laurea"
   ],
   "inBreve": "Prepara lo studio e gli strumenti, assiste il dentista durante le cure e accoglie i pazienti.",
-  "scheda": false
+  "scheda": true
  }
 ]

@@ -1,0 +1,180 @@
+{
+  "slug": "mediatore-culturale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è una legge nazionale unica: le Regioni hanno qualifiche e corsi per il mediatore interculturale. Contano la conoscenza di almeno due lingue e culture.",
+  "cosaFa": "Il mediatore interculturale aiuta persone di lingue e culture diverse a capirsi. Accompagna i cittadini stranieri nei servizi: scuola, ospedale, uffici pubblici, tribunale, accoglienza. Traduce, ma soprattutto spiega usi, regole e aspettative da una parte e dall'altra, e aiuta a prevenire i conflitti.",
+  "giornataTipo": "Spesso lavori su chiamata, in più servizi. Una mattina puoi essere a scuola per un colloquio con una famiglia, il pomeriggio in ospedale accanto a un medico, poi in un centro di accoglienza. Prima di ogni incontro ti informi sul caso; dopo, a volte, scrivi una breve relazione.",
+  "doveLavora": [
+    "Scuole",
+    "Ospedali e servizi sanitari",
+    "Centri di accoglienza",
+    "Comuni e uffici pubblici",
+    "Tribunali e questure",
+    "Cooperative e associazioni"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lingue straniere",
+      "Tecniche di mediazione",
+      "Interpretariato di base",
+      "Conoscenza dei servizi pubblici",
+      "Norme sull'immigrazione"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Neutralità",
+      "Empatia",
+      "Riservatezza",
+      "Capacità di adattarsi"
+    ]
+  },
+  "valori": [
+    "Giustizia sociale",
+    "Incontro tra culture",
+    "Aiutare gli altri",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Sanità",
+      "testo": "Accanto a medici e infermieri."
+    },
+    {
+      "nome": "Scuola",
+      "testo": "Rapporti con famiglie e studenti."
+    },
+    {
+      "nome": "Accoglienza",
+      "testo": "Centri e progetti per i migranti."
+    },
+    {
+      "nome": "Giustizia",
+      "testo": "Tribunali, carceri, questure."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Coltiva le lingue che conosci, anche quelle di famiglia, e la curiosità per altre culture.",
+      "azioni": [
+        "Studia bene l'italiano e almeno una lingua straniera",
+        "Aiuta compagni o vicini arrivati da poco",
+        "Leggi notizie da altri Paesi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei linguistici o delle scienze umane sono vicini, ma conta soprattutto la pratica con le lingue.",
+      "azioni": [
+        "Prendi una certificazione di lingua",
+        "Fai volontariato con persone straniere",
+        "Informati sui corsi regionali di mediazione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi regionali per mediatore interculturale o lauree in mediazione linguistica e culturale.",
+      "azioni": [
+        "Scegli un corso riconosciuto dalla Regione",
+        "Fai tirocini in servizi diversi",
+        "Valuta una laurea in mediazione linguistica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori con cooperative o servizi pubblici, spesso su più incarichi. Con l'esperienza puoi coordinare servizi di mediazione.",
+      "azioni": [
+        "Iscriviti agli elenchi regionali, dove ci sono",
+        "Specializzati in un ambito",
+        "Aggiorna le competenze di interpretariato"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti mediatori hanno vissuto la migrazione e conoscono bene due lingue e due culture. Un corso regionale trasforma questa esperienza in una qualifica.",
+    "azioni": [
+      "Cerca corsi riconosciuti nella tua Regione",
+      "Fai riconoscere i tuoi titoli di studio",
+      "Rafforza l'italiano scritto"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Certificazione di lingua",
+      "cosa": "Dimostra le tue competenze."
+    },
+    {
+      "quando": "Corso regionale",
+      "cosa": "Ti dà la qualifica."
+    },
+    {
+      "quando": "Elenco regionale",
+      "cosa": "In alcune Regioni serve per lavorare con i servizi."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Sicilia, per l'iscrizione all'elenco regionale dei mediatori serve un corso riconosciuto in almeno una Regione di almeno 600 ore, o 300 per chi già lavora.",
+      "fonte": 1
+    },
+    {
+      "testo": "La Regione Lazio ha uno standard minimo di percorso formativo per la qualifica di mediatore interculturale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche centinaio di ore di corso regionale a tre anni di laurea.",
+  "prospettive": "Scuole, sanità e accoglienza hanno bisogno di mediatori, ma il lavoro dipende spesso da progetti e appalti. Chi conosce lingue meno diffuse è più richiesto.",
+  "carriereVicine": [
+    "interprete",
+    "traduttore",
+    "assistente-sociale",
+    "educatore-professionale",
+    "operatore-terzo-settore",
+    "insegnante"
+  ],
+  "fonti": [
+    {
+      "titolo": "Regolamento dell'elenco regionale dei mediatori interculturali",
+      "ente": "Regione Siciliana",
+      "url": "https://www.regione.sicilia.it/system/files/2022-09/Regolamento%20Elenco%20Mediatori_0.pdf"
+    },
+    {
+      "titolo": "Standard minimo di percorso formativo del mediatore interculturale",
+      "ente": "Regione Lazio",
+      "url": "https://regione.lazio.it/sites/default/files/profili-professionali/FOR_DD_G09492_11_07_2019_Allegato8_1_.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si lavora spesso con cooperative o come collaboratore, con compensi a ore: il guadagno dipende dagli incarichi."
+    },
+    "costi": {
+      "testo": "I corsi regionali possono essere gratuiti se finanziati; le lauree in mediazione linguistica seguono le tasse universitarie."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a capirsi",
+      "Usi le lingue e la tua storia",
+      "Ogni giorno è diverso"
+    ],
+    "contro": [
+      "Lavoro spesso a ore e precario",
+      "Situazioni emotivamente pesanti",
+      "Regole diverse da Regione a Regione"
+    ]
+  },
+  "stradeMigliori": [
+    "Certifica le lingue che conosci",
+    "Fai un corso riconosciuto dalla tua Regione",
+    "Specializzati in sanità o scuola"
+  ],
+  "ai": "I traduttori automatici rendono le parole. La mediazione serve a far capire significati, regole e fiducia: resta un lavoro umano."
+}

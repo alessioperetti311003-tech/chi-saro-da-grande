@@ -1,0 +1,186 @@
+{
+  "slug": "carabiniere",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si entra con il concorso per allievi carabinieri, di solito ogni anno. Il bando 2026 chiedeva il diploma di scuola superiore e, per i civili, un'età tra 17 e 24 anni.",
+  "cosaFa": "Il carabiniere è un militare con compiti di polizia. Controlla il territorio, risponde alle chiamate di emergenza, raccoglie denunce, indaga sui reati, aiuta i cittadini. Lavora nelle stazioni, nelle pattuglie, nei reparti specializzati: tutela dell'ambiente, del patrimonio culturale, della salute, del lavoro.",
+  "giornataTipo": "Si lavora a turni, anche di notte e nei festivi. In stazione ricevi le persone e prepari gli atti; in pattuglia controlli strade e quartieri e intervieni quando arriva una chiamata. I primi anni si passa spesso da una sede all'altra.",
+  "doveLavora": [
+    "Stazioni sul territorio",
+    "Pattuglie e nuclei radiomobili",
+    "Reparti investigativi",
+    "Reparti specializzati",
+    "Missioni all'estero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto e procedura penale di base",
+      "Tecniche di intervento",
+      "Uso sicuro dei mezzi e delle dotazioni",
+      "Redazione di atti",
+      "Primo soccorso"
+    ],
+    "trasversali": [
+      "Senso del dovere",
+      "Calma sotto pressione",
+      "Disciplina",
+      "Capacità di ascoltare",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Sicurezza delle persone",
+    "Legalità",
+    "Servire lo Stato",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Territorio",
+      "testo": "Stazioni e pattuglie, vicino ai cittadini."
+    },
+    {
+      "nome": "Specialità",
+      "testo": "Ambiente, patrimonio culturale, salute, lavoro."
+    },
+    {
+      "nome": "Investigazioni",
+      "testo": "Nuclei investigativi, con esperienza."
+    },
+    {
+      "nome": "Carriera",
+      "testo": "Concorsi interni per brigadiere e maresciallo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per il concorso ti servirà il diploma di scuola superiore. Qualsiasi indirizzo va bene.",
+      "azioni": [
+        "Scegli una scuola che ti porti al diploma",
+        "Fai sport con costanza",
+        "Informati sul lavoro nelle stazioni"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Puoi fare domanda dai 17 anni, con il consenso dei genitori, anche se il diploma lo prendi nell'anno. Le prove comprendono un test scritto, prove fisiche e visite.",
+      "azioni": [
+        "Prepara la prova fisica con anticipo",
+        "Allenati con il simulatore ufficiale del concorso",
+        "Tieni la fedina penale pulita: conta"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il corso",
+      "testo": "Chi vince frequenta il corso di formazione nelle scuole dell'Arma, poi viene assegnato a un reparto.",
+      "azioni": [
+        "Studia le materie del corso",
+        "Indica le specialità che ti interessano",
+        "Preparati a trasferirti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Con l'esperienza e i concorsi interni puoi crescere di grado o entrare in un reparto specializzato.",
+      "azioni": [
+        "Partecipa ai concorsi interni",
+        "Aggiornati con i corsi di specializzazione",
+        "Valuta il concorso per maresciallo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "I limiti di età sono bassi. Chi ha fatto il volontario in ferma prefissata ha un limite un po' più alto e posti riservati.",
+    "azioni": [
+      "Controlla subito l'età massima nel bando",
+      "Valuta la ferma prefissata nelle Forze armate",
+      "Con una laurea guarda anche i concorsi per marescialli e ufficiali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "17 anni",
+      "cosa": "Puoi già partecipare al concorso, con il consenso dei genitori."
+    },
+    {
+      "quando": "Bando di primavera",
+      "cosa": "Nel 2026 le domande erano aperte dal 7 marzo al 7 aprile."
+    },
+    {
+      "quando": "Prove fisiche",
+      "cosa": "Vanno preparate per tempo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al concorso per allievi carabinieri si partecipa con domanda online sul portale inPA: nel 2026 il bando del 146° corso era aperto dal 7 marzo al 7 aprile.",
+      "fonte": 1
+    },
+    {
+      "testo": "I posti del concorso 2026 sono stati ampliati da 3.081 a 4.069; l'Arma pubblica bandi e avvisi nella sezione concorsi del suo sito.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Il corso di formazione dura alcuni mesi; poi la crescita avviene con concorsi interni.",
+  "prospettive": "L'Arma recluta migliaia di allievi ogni anno. È un lavoro stabile, con trasferimenti frequenti nei primi anni e la possibilità di specializzarsi.",
+  "carriereVicine": [
+    "poliziotto",
+    "polizia-locale",
+    "militare",
+    "vigile-del-fuoco",
+    "finanziere",
+    "criminologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Concorso per 3.081 allievi carabinieri in ferma quadriennale (146° corso), anno 2026",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=de0edd118c534570bb7185248bec5fce"
+    },
+    {
+      "titolo": "Concorsi pubblici dell'Arma dei Carabinieri",
+      "ente": "Arma dei Carabinieri",
+      "url": "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Concorsi dell'Arma dei Carabinieri",
+      "descrizione": "La pagina ufficiale con bandi, avvisi e simulatore dei concorsi.",
+      "url": "https://www.carabinieri.it/concorsi/area-concorsi/concorsi-pubblici"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato per legge e dai contratti del comparto sicurezza e difesa; cresce con il grado e l'anzianità, con indennità per turni e servizi."
+    },
+    "costi": {
+      "testo": "Partecipare al concorso è gratuito. Durante il corso di formazione sei già retribuito."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile fin dall'inizio",
+      "Puoi specializzarti in tanti campi",
+      "Aiuti le persone in modo concreto"
+    ],
+    "contro": [
+      "Turni di notte e festivi",
+      "Trasferimenti, anche lontano da casa",
+      "Situazioni rischiose e stressanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara la prova fisica mesi prima",
+    "Usa il simulatore ufficiale del test",
+    "Informati sulle specialità prima del corso"
+  ],
+  "ai": "Telecamere e banche dati aiutano le indagini. Il contatto con le persone, il giudizio e l'intervento sul posto restano umani."
+}

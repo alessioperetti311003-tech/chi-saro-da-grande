@@ -1,0 +1,195 @@
+{
+  "slug": "operatore-terzo-settore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un albo. Di solito si arriva con una laurea in ambito sociale, educativo, economico o politico, più esperienza in associazioni, cooperative o servizio civile.",
+  "cosaFa": "Il progettista del terzo settore trasforma un bisogno sociale in un progetto: legge i bandi, scrive le proposte, costruisce partenariati, calcola il budget, segue le attività e i risultati. Lavora per associazioni, cooperative, fondazioni e organizzazioni non governative, in Italia e all'estero.",
+  "giornataTipo": "Buona parte del tempo è al computer: leggere bandi, scrivere, fare budget, rendicontare. Il resto è fatto di riunioni con i partner, incontri sul territorio, visite ai progetti. Nei periodi di scadenza dei bandi il lavoro si intensifica.",
+  "doveLavora": [
+    "Associazioni e cooperative sociali",
+    "Fondazioni",
+    "Organizzazioni non governative",
+    "Enti locali, uffici progetti",
+    "Società di consulenza per il sociale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura di progetti",
+      "Budget e rendicontazione",
+      "Bandi europei, nazionali e delle fondazioni",
+      "Valutazione dell'impatto",
+      "Raccolta fondi"
+    ],
+    "trasversali": [
+      "Scrittura chiara",
+      "Organizzazione",
+      "Lavoro in rete",
+      "Capacità di negoziare",
+      "Precisione"
+    ]
+  },
+  "valori": [
+    "Giustizia sociale",
+    "Impatto sul territorio",
+    "Lavoro in rete",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Progettazione sociale",
+      "testo": "Bandi per servizi e comunità locali."
+    },
+    {
+      "nome": "Cooperazione internazionale",
+      "testo": "Progetti all'estero con le ONG."
+    },
+    {
+      "nome": "Raccolta fondi",
+      "testo": "Donatori, campagne, aziende."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Gestire progetti e persone."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma di scuola superiore. Qualsiasi indirizzo va bene; scrivere bene aiuta.",
+      "azioni": [
+        "Fai volontariato in un'associazione",
+        "Partecipa a progetti a scuola",
+        "Allenati a scrivere testi chiari"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il volontariato ti fa vedere come funziona un'associazione dall'interno.",
+      "azioni": [
+        "Fai volontariato con continuità",
+        "Studia l'inglese: serve per i bandi europei",
+        "Partecipa a scambi giovanili o progetti europei"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Università e servizio civile",
+      "testo": "Lauree in scienze sociali, politiche, economiche o dell'educazione. Il servizio civile, dai 18 ai 28 anni, è un ottimo primo passo.",
+      "azioni": [
+        "Valuta il servizio civile in un ente del terzo settore",
+        "Fai tirocini in uffici progetti",
+        "Segui corsi di progettazione europea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso come assistente ai progetti. Con l'esperienza scrivi e coordini progetti tuoi.",
+      "azioni": [
+        "Costruisci un portfolio di progetti vinti",
+        "Impara la rendicontazione",
+        "Specializzati in un ambito o in un tipo di fondi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano alla progettazione dopo anni di lavoro o volontariato nel sociale. Corsi di progettazione e rendicontazione aiutano a fare il passo.",
+    "azioni": [
+      "Segui un corso di europrogettazione",
+      "Proponiti per scrivere un progetto nella tua associazione",
+      "Impara a usare i fogli di calcolo per i budget"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Volontariato",
+      "cosa": "Ti fa conoscere il terzo settore da dentro."
+    },
+    {
+      "quando": "Servizio civile",
+      "cosa": "Un anno pagato in un ente, dai 18 ai 28 anni."
+    },
+    {
+      "quando": "Primo progetto vinto",
+      "cosa": "Il passo che conta di più nel curriculum."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il servizio civile universale è aperto ai giovani dai 18 ai 28 anni, con progetti da 8 a 12 mesi in Italia e all'estero.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le professioni non organizzate in ordini o collegi seguono la legge 4/2013: chi le esercita può aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più esperienza.",
+  "prospettive": "Il terzo settore dipende molto da bandi e finanziamenti, che portano lavoro ma anche contratti a termine. Chi sa vincere e gestire progetti è richiesto.",
+  "carriereVicine": [
+    "assistente-sociale",
+    "educatore-professionale",
+    "mediatore-culturale",
+    "project-manager",
+    "sociologo",
+    "funzionario-ue"
+  ],
+  "fonti": [
+    {
+      "titolo": "Servizio Civile Universale",
+      "ente": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/politiche-sociali-e-abitative/terzo-settore-e-solidarieta-sociale/cittadinanza-attiva/servizio-civile-universale"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nel terzo settore i contratti seguono spesso quelli delle cooperative sociali o del commercio; sono frequenti i contratti a progetto.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "lavoro": {
+      "testo": "Durante il servizio civile ricevi un assegno di 519,47 € al mese, secondo il bando 2026.",
+      "fonte": 1
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro con un impatto sociale",
+      "Tanti temi e territori diversi",
+      "Possibilità di lavorare all'estero"
+    ],
+    "contro": [
+      "Contratti legati ai finanziamenti",
+      "Scadenze strette",
+      "Molta burocrazia"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai il servizio civile in un ente che progetta",
+    "Impara budget e rendicontazione",
+    "Studia bene l'inglese per i bandi europei"
+  ],
+  "ai": "L'AI aiuta a leggere bandi e preparare bozze. Capire un territorio, costruire alleanze e far funzionare un progetto restano lavoro umano."
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "assistente-volo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve l'attestato di equipaggio di cabina, CCA: lo rilascia l'ENAC dopo un corso iniziale con esame e una visita medica. Bisogna avere almeno 18 anni.",
+  "cosaFa": "L'assistente di volo si occupa della sicurezza dei passeggeri a bordo, prima ancora del servizio. Controlla le dotazioni di emergenza, spiega le procedure, interviene in caso di malori, incendi o evacuazioni. Accoglie i passeggeri, serve pasti e bevande, vende prodotti e gestisce le richieste durante il volo.",
+  "giornataTipo": "Ci si presenta in aeroporto prima del volo per il briefing con il comandante e l'equipaggio. A bordo controlli la cabina, accogli i passeggeri, fai le dimostrazioni di sicurezza, poi il servizio. Si possono fare più voli brevi in un giorno o un volo lungo con una notte fuori casa.",
+  "doveLavora": [
+    "Compagnie aeree di linea",
+    "Compagnie low cost",
+    "Compagnie charter",
+    "Voli privati e aerotaxi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Procedure di sicurezza ed emergenza",
+      "Primo soccorso",
+      "Lingua inglese",
+      "Servizio a bordo",
+      "Gestione dei passeggeri difficili"
+    ],
+    "trasversali": [
+      "Calma",
+      "Cortesia",
+      "Capacità di adattarsi",
+      "Lavoro in squadra",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Possibilità di viaggiare",
+    "Sicurezza delle persone",
+    "Contatto con culture diverse",
+    "Lavoro dinamico"
+  ],
+  "strade": [
+    {
+      "nome": "Corto raggio",
+      "testo": "Più voli al giorno, rientro frequente a casa."
+    },
+    {
+      "nome": "Lungo raggio",
+      "testo": "Voli intercontinentali, notti all'estero."
+    },
+    {
+      "nome": "Capo cabina",
+      "testo": "Coordini l'equipaggio di cabina."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Istruttore per i nuovi assistenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene, ma le lingue sono decisive. Molte compagnie chiedono il diploma di scuola superiore.",
+      "azioni": [
+        "Studia bene l'inglese",
+        "Impara a nuotare bene",
+        "Allenati a mantenere la calma"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, turismo e un buon inglese parlato ti preparano. Molte compagnie chiedono di saper nuotare e la conoscenza di altre lingue.",
+      "azioni": [
+        "Prendi una certificazione di inglese",
+        "Studia una seconda lingua",
+        "Segui un corso di primo soccorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il corso CCA",
+      "testo": "Dopo i 18 anni frequenti il corso iniziale presso un'organizzazione autorizzata o una compagnia aerea, con esame finale. Serve anche la certificazione medica aeronautica.",
+      "azioni": [
+        "Scegli un ente autorizzato dall'ENAC",
+        "Fai la visita medica per l'equipaggio di cabina",
+        "Partecipa alle selezioni delle compagnie: alcune fanno il corso dopo l'assunzione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In volo",
+      "testo": "Lavori per una compagnia, spesso con contratti stagionali all'inizio. Con l'esperienza puoi diventare capo cabina o istruttore.",
+      "azioni": [
+        "Mantieni valido l'attestato volando con regolarità",
+        "Fai i corsi annuali richiesti",
+        "Valuta compagnie con basi diverse"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può diventare assistenti di volo anche dopo altri lavori, soprattutto nel turismo e nell'accoglienza. Contano lingue e capacità di stare con il pubblico.",
+    "azioni": [
+      "Rinforza l'inglese parlato",
+      "Partecipa ai giorni di selezione delle compagnie",
+      "Valuta il corso CCA"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "18 anni",
+      "cosa": "L'età minima per l'attestato."
+    },
+    {
+      "quando": "Selezioni delle compagnie",
+      "cosa": "Colloqui e prove di inglese."
+    },
+    {
+      "quando": "Corso ed esame",
+      "cosa": "Poi l'ENAC rilascia l'attestato."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per lavorare come assistente di volo serve l'attestato di equipaggio di cabina (CCA): almeno 18 anni, il corso iniziale teorico e pratico con esame e una certificazione medica secondo le regole europee di medicina aeronautica.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il corso iniziale dura alcune settimane; poi corsi di aggiornamento ogni anno.",
+  "prospettive": "Il traffico aereo è cresciuto e le compagnie selezionano assistenti con regolarità, spesso con contratti stagionali all'inizio. Le basi possono essere lontane da casa.",
+  "carriereVicine": [
+    "pilota",
+    "receptionist",
+    "controllore-volo",
+    "guida-turistica",
+    "hotel-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Equipaggio di cabina: attestato CCA",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/equipaggio-di-cabina/"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "ENAC, equipaggio di cabina",
+      "descrizione": "La pagina ufficiale dell'ENAC su attestato, requisiti e modulistica per l'equipaggio di cabina.",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/equipaggio-di-cabina/"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio dipende dalla compagnia e dal contratto: c'è una parte fissa e una legata alle ore di volo e alle indennità."
+    },
+    "costi": {
+      "testo": "Il corso CCA presso enti privati si paga; alcune compagnie lo organizzano dopo la selezione."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Viaggi e conosci posti nuovi",
+      "Usi le lingue ogni giorno",
+      "Lavori in squadra"
+    ],
+    "contro": [
+      "Orari irregolari e notti fuori casa",
+      "Contratti spesso stagionali all'inizio",
+      "Stanchezza per fusi e turni"
+    ]
+  },
+  "stradeMigliori": [
+    "Punta su inglese e una seconda lingua",
+    "Fai esperienza di contatto con il pubblico",
+    "Informati sulle basi delle compagnie prima di firmare"
+  ],
+  "ai": "Check-in automatici e app gestiscono molte operazioni. La sicurezza in cabina e la gestione delle persone restano compiti umani."
+}

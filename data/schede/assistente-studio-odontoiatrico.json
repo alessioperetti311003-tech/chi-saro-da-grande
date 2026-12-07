@@ -1,0 +1,167 @@
+{
+  "slug": "assistente-studio-odontoiatrico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve l'attestato di assistente di studio odontoiatrico, ASO: un corso regionale di 700 ore con esame finale, valido in tutta Italia. Non serve la laurea.",
+  "cosaFa": "L'assistente di studio odontoiatrico aiuta il dentista durante le cure: prepara gli strumenti, passa ciò che serve, aspira, tiene in ordine la postazione. Sterilizza gli strumenti, accoglie i pazienti, gestisce appuntamenti e materiali. Non interviene direttamente sul paziente: lo assiste.",
+  "giornataTipo": "La giornata segue l'agenda dello studio: prima di ogni paziente prepari la postazione e gli strumenti sterili, durante la cura assisti il dentista, dopo pulisci e sterilizzi. Tra un paziente e l'altro rispondi al telefono, fissi appuntamenti e controlli le scorte.",
+  "doveLavora": [
+    "Studi dentistici privati",
+    "Centri e cliniche odontoiatriche",
+    "Ambulatori pubblici di odontoiatria"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Preparazione e sterilizzazione degli strumenti",
+      "Assistenza alla poltrona",
+      "Igiene e prevenzione delle infezioni",
+      "Gestione di appuntamenti e cartelle",
+      "Gestione dei materiali"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Calma",
+      "Gentilezza con i pazienti",
+      "Organizzazione",
+      "Lavoro di coppia"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Ordine e precisione",
+    "Stabilità",
+    "Lavoro in squadra"
+  ],
+  "strade": [
+    {
+      "nome": "Studio dentistico",
+      "testo": "Lavori con uno o pochi dentisti, con molta varietà di compiti."
+    },
+    {
+      "nome": "Clinica odontoiatrica",
+      "testo": "Più specialisti e ruoli divisi."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Con l'esperienza puoi organizzare il lavoro degli altri assistenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il corso ASO si fa dopo aver finito l'obbligo di istruzione. Un indirizzo sociosanitario alle superiori ti dà basi utili.",
+      "azioni": [
+        "Guarda gli indirizzi dei servizi per la sanità",
+        "Chiedi al tuo dentista di raccontarti com'è lo studio",
+        "Cura la precisione anche nei lavori manuali"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Puoi continuare la scuola e iscriverti al corso dopo, oppure entrare prima se hai assolto l'obbligo. Per il tirocinio servono 18 anni.",
+      "azioni": [
+        "Informati sui corsi ASO della tua Regione",
+        "Fai qualche giornata di osservazione in uno studio",
+        "Impara le basi di igiene e sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il corso ASO",
+      "testo": "Il corso dura 700 ore: 300 di teoria ed esercitazioni e 400 di tirocinio negli studi. L'esame ha una prova teorica e una pratica.",
+      "azioni": [
+        "Scegli un ente autorizzato dalla Regione",
+        "Usa il tirocinio per farti conoscere",
+        "Prepara bene la prova pratica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori in studio, poi puoi diventare riferimento per l'organizzazione. Chi vuole fare di più sul paziente può studiare igiene dentale all'università.",
+      "azioni": [
+        "Fai le 10 ore di aggiornamento annuale",
+        "Impara i programmi gestionali dello studio",
+        "Valuta la laurea in igiene dentale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti adulti diventano ASO con il corso regionale. Chi ha già lavorato almeno 36 mesi negli ultimi 10 anni come assistente alla poltrona è esentato da corso ed esame.",
+    "azioni": [
+      "Controlla se rientri nell'esenzione",
+      "Cerca un corso autorizzato vicino a te",
+      "Chiedi a uno studio la disponibilità per il tirocinio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine dell'obbligo di istruzione",
+      "cosa": "Da qui puoi iscriverti al corso."
+    },
+    {
+      "quando": "18 anni",
+      "cosa": "L'età richiesta per il tirocinio."
+    },
+    {
+      "quando": "Esame finale",
+      "cosa": "Dà l'attestato valido in tutta Italia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per lavorare come ASO serve l'attestato rilasciato dopo un corso autorizzato da una Regione o Provincia autonoma: 700 ore, di cui 300 di teoria ed esercitazioni e 400 di tirocinio, con esame teorico e pratico.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al corso si accede dopo aver assolto l'obbligo di istruzione, oppure da maggiorenni con la licenza media; per il tirocinio bisogna avere 18 anni. Ogni anno servono almeno 10 ore di aggiornamento.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il corso dura al massimo 12 mesi, per 700 ore.",
+  "prospettive": "Gli studi dentistici cercano assistenti qualificati, anche perché senza attestato non si può più lavorare in questo ruolo. È un lavoro stabile, con orari di solito diurni.",
+  "carriereVicine": [
+    "igienista-dentale",
+    "odontoiatra",
+    "operatore-socio-sanitario",
+    "receptionist",
+    "tecnico-laboratorio-biomedico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Assistente di studio odontoiatrico (ASO)",
+      "ente": "Regione del Veneto",
+      "url": "https://www.regione.veneto.it/web/sanita/dettaglio-news?articleId=3166047"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto collettivo degli studi professionali. Cresce con l'esperienza e le responsabilità."
+    },
+    "costi": {
+      "testo": "Molti corsi ASO sono a pagamento presso enti privati autorizzati; alcune Regioni ne finanziano una parte."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Orari di solito diurni e regolari",
+      "Si entra con un corso breve",
+      "Lavori in un ambiente ordinato e pulito"
+    ],
+    "contro": [
+      "Compiti ripetitivi",
+      "Poche possibilità di carriera senza altri studi",
+      "Contatto con pazienti tesi o spaventati"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli un corso con un buon tirocinio",
+    "Impara bene sterilizzazione e programmi dello studio",
+    "Se ti piace la clinica, valuta la laurea in igiene dentale"
+  ],
+  "ai": "I programmi gestionali e le immagini digitali cambiano lo studio: prenotazioni, cartelle e scorte diventano più automatici. L'assistenza alla poltrona resta manuale."
+}

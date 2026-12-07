@@ -1,0 +1,197 @@
+{
+  "slug": "preparatore-atletico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Di solito serve la laurea in Scienze motorie, meglio con la magistrale in Scienze e tecniche dello sport, più le qualifiche della federazione del tuo sport.",
+  "cosaFa": "Il preparatore atletico cura la condizione fisica di atleti e squadre: forza, velocità, resistenza, mobilità. Pianifica i carichi della stagione, conduce gli allenamenti atletici, lavora per prevenire gli infortuni e per il rientro dopo un infortunio, insieme a medico e fisioterapista.",
+  "giornataTipo": "La giornata segue il calendario di allenamenti e partite. Prepari le sedute, le conduci in campo o in palestra, raccogli i dati con test e sensori, ne parli con allenatore e staff medico. Nei fine settimana ci sono le gare.",
+  "doveLavora": [
+    "Società sportive professionistiche e dilettantistiche",
+    "Federazioni e nazionali giovanili",
+    "Centri di preparazione atletica",
+    "Atleti individuali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Metodologia dell'allenamento",
+      "Test e valutazioni fisiche",
+      "Analisi dei dati di allenamento",
+      "Prevenzione degli infortuni",
+      "Ricondizionamento dopo un infortunio"
+    ],
+    "trasversali": [
+      "Lavoro in squadra",
+      "Organizzazione",
+      "Capacità di motivare",
+      "Rigore",
+      "Gestione della pressione"
+    ]
+  },
+  "valori": [
+    "Sport",
+    "Prestazione",
+    "Basarsi sui dati",
+    "Lavoro in squadra"
+  ],
+  "strade": [
+    {
+      "nome": "Sport di squadra",
+      "testo": "Calcio, pallavolo, basket e altri, in uno staff tecnico."
+    },
+    {
+      "nome": "Sport individuali",
+      "testo": "Atletica, nuoto, tennis, con un atleta o un gruppo."
+    },
+    {
+      "nome": "Settore giovanile",
+      "testo": "Far crescere i ragazzi senza bruciarli."
+    },
+    {
+      "nome": "Recupero infortuni",
+      "testo": "Ponte tra fisioterapia e campo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Pratica sport e scegli una scuola che ti porti a un diploma. Le scienze aiutano.",
+      "azioni": [
+        "Pratica uno sport e osserva come ti alleni",
+        "Chiedi al tuo allenatore come prepara la stagione",
+        "Cura la tua forma fisica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Pensa a Scienze motorie. Puoi prendere i primi livelli di qualifica della tua federazione.",
+      "azioni": [
+        "Prendi un brevetto federale di base",
+        "Aiuta con i gruppi giovanili",
+        "Prepara il test di Scienze motorie"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in Scienze motorie e poi magistrale in Scienze e tecniche dello sport. Tirocini nelle società fanno la differenza.",
+      "azioni": [
+        "Fai tirocini in società di livello diverso",
+        "Impara a usare test e strumenti di misura",
+        "Segui i corsi federali per la preparazione fisica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso nei settori giovanili o in categorie minori. Con risultati e rete puoi salire di livello.",
+      "azioni": [
+        "Costruisci rapporti con allenatori e medici",
+        "Documenta il tuo metodo con i dati",
+        "Aggiornati con convegni e corsi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ex atleti e allenatori arrivano spesso a questo ruolo. La laurea in Scienze motorie si può affrontare anche da adulti.",
+    "azioni": [
+      "Valuta Scienze motorie anche part-time",
+      "Prendi le qualifiche federali",
+      "Fai esperienza in uno staff"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Laurea",
+      "cosa": "Scienze motorie è la base."
+    },
+    {
+      "quando": "Magistrale in sport",
+      "cosa": "Ti specializza nella prestazione."
+    },
+    {
+      "quando": "Primo staff",
+      "cosa": "Spesso nel settore giovanile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La riforma dello sport del 2021 riconosce il chinesiologo di base a chi ha la laurea triennale in Scienze delle attività motorie e sportive (L-22); il chinesiologo delle attività motorie preventive e adattate ha la laurea magistrale LM-67.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le qualifiche di tecnico sportivo seguono il Sistema nazionale di qualifiche del CONI su quattro livelli: aiuto allenatore, allenatore, allenatore capo, tecnico. È previsto anche un percorso per l'esperto di preparazione fisica.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra laurea e magistrale, più i corsi federali.",
+  "prospettive": "Ogni società strutturata ha bisogno di preparazione fisica, ma i posti pagati bene sono pochi e molto contesi. Si cresce un passo alla volta, con collaborazioni.",
+  "carriereVicine": [
+    "allenatore",
+    "chinesiologo",
+    "personal-trainer",
+    "fisioterapista",
+    "match-analyst",
+    "atleta"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il chinesiologo: figura professionale e formazione (d.lgs. 36/2021)",
+      "ente": "Dipartimento per le politiche della famiglia, intervento dell'Università di Torino",
+      "url": "https://famiglia.governo.it/media/kmybidge/alberto-rainoldi-universita-di-torino.pdf"
+    },
+    {
+      "titolo": "Sistema nazionale di qualifiche dei tecnici sportivi (SNaQ)",
+      "ente": "Sport e Salute, Scuola dello Sport",
+      "url": "https://scuoladellosport.sportesalute.eu/images/sds/documenti/SNAQ.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Scuola dello Sport",
+      "descrizione": "La scuola di Sport e Salute per la formazione dei tecnici sportivi: corsi, convegni, sistema delle qualifiche.",
+      "url": "https://scuoladellosport.sportesalute.eu"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nello sport molti lavorano con collaborazioni sportive; ai livelli alti i compensi crescono molto.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori nello sport ogni giorno",
+      "Vedi l'effetto del tuo lavoro sulle prestazioni",
+      "Ambiente di squadra"
+    ],
+    "contro": [
+      "Posti stabili pochi e contesi",
+      "Fine settimana occupati dalle gare",
+      "Contratti spesso stagionali"
+    ]
+  },
+  "stradeMigliori": [
+    "Unisci laurea, magistrale e corsi federali",
+    "Impara a raccogliere e leggere i dati",
+    "Inizia dai settori giovanili e costruisci la rete"
+  ],
+  "ai": "GPS, sensori e AI misurano carichi e rischio di infortunio. Serve chi sa leggere quei dati e trasformarli in allenamento."
+}

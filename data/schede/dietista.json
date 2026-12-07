@@ -1,0 +1,207 @@
+{
+  "slug": "dietista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea triennale in Dietistica, che abilita alla professione, e l'iscrizione all'albo. Si entra all'università con un test nazionale.",
+  "cosaFa": "Il dietista si occupa di alimentazione per la salute. Prepara piani alimentari per persone sane o con malattie, su indicazione del medico quando serve. Organizza i menu di mense e ospedali, controlla la qualità dei pasti, fa educazione alimentare in scuole e servizi.",
+  "giornataTipo": "In ospedale visiti i pazienti in reparto, prepari diete e parli con medici e cucina. In ambulatorio incontri le persone su appuntamento, ascolti le loro abitudini e costruisci un piano. Nella ristorazione collettiva controlli menu, ricette e grammature.",
+  "doveLavora": [
+    "Ospedali e servizi sanitari",
+    "Ambulatori e studi privati",
+    "Mense scolastiche e aziendali",
+    "Residenze per anziani",
+    "Industria alimentare",
+    "Progetti di educazione alimentare"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione dello stato nutrizionale",
+      "Piani alimentari",
+      "Dietetica per le malattie",
+      "Organizzazione dei menu",
+      "Igiene e sicurezza degli alimenti"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Capacità di spiegare",
+      "Pazienza",
+      "Rigore",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Salute e prevenzione",
+    "Aiutare gli altri",
+    "Basarsi sui dati",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Clinica",
+      "testo": "In ospedale, accanto a medici e infermieri."
+    },
+    {
+      "nome": "Libera professione",
+      "testo": "Segui le persone nel tuo studio."
+    },
+    {
+      "nome": "Ristorazione collettiva",
+      "testo": "Menu per scuole, aziende e ospedali."
+    },
+    {
+      "nome": "Industria e ricerca",
+      "testo": "Prodotti alimentari, qualità, studi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università ti serve un diploma di scuola superiore. Biologia e chimica saranno importanti.",
+      "azioni": [
+        "Scegli una scuola dove studi bene le scienze",
+        "Cucina e leggi le etichette degli alimenti",
+        "Chiedi a un dietista com'è il suo lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Ripassa biologia e chimica",
+        "Fai le simulazioni del test",
+        "Diffida delle diete trovate sui social: impara a controllare le fonti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con biochimica, fisiologia, dietetica e molte ore di tirocinio in ospedale e nei servizi. La prova finale ti abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara a leggere gli studi scientifici",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori in sanità pubblica o privata, in mense o in studio. Puoi proseguire con master o laurea magistrale.",
+      "azioni": [
+        "Specializzati: sport, pediatria, disturbi metabolici",
+        "Partecipa ai concorsi delle aziende sanitarie",
+        "Aggiornati con i corsi obbligatori"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può entrare all'università anche da adulti, passando il test. Chi viene dalla ristorazione o dalle scienze parte con basi utili.",
+    "azioni": [
+      "Prepara il test con calma",
+      "Organizza lavoro e frequenza obbligatoria",
+      "Chiedi se puoi farti riconoscere crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta delle superiori",
+      "cosa": "Serve un diploma; le scienze aiutano per il test."
+    },
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso al corso."
+    },
+    {
+      "quando": "Prova finale",
+      "cosa": "Ti abilita; poi ti iscrivi all'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Dietistica è nella classe delle professioni sanitarie tecniche (L/SNT3) ed è ad accesso programmato nazionale: il test è preparato dal Ministero ed è uguale in tutte le sedi.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo l'esame abilitante l'iscrizione all'albo è obbligatoria per lavorare come dietista.",
+      "fonte": 2
+    },
+    {
+      "testo": "L'albo dei dietisti è presso gli Ordini TSRM e PSTRP; l'iscrizione vale anche per chi lavora nel pubblico.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea; poi formazione continua.",
+  "prospettive": "L'attenzione all'alimentazione e alle malattie legate allo stile di vita cresce. Il lavoro c'è in sanità, ristorazione collettiva e libera professione, dove all'inizio si costruisce la clientela.",
+  "carriereVicine": [
+    "nutrizionista",
+    "tecnologo-alimentare",
+    "infermiere",
+    "personal-trainer",
+    "chinesiologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Corso di laurea in Dietistica",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/dietistica-die-l"
+    },
+    {
+      "titolo": "Laurea in Dietistica: prospettive",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/laurea/Dietistica/prospettive"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Federazione nazionale Ordini TSRM e PSTRP",
+      "descrizione": "La federazione degli ordini che tengono gli albi di molte professioni sanitarie, tra cui il dietista.",
+      "url": "https://www.tsrm-pstrp.org"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti che segui.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro utile per la salute delle persone",
+      "Tanti ambiti diversi",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Test d'ingresso con pochi posti",
+      "Concorrenza di chi dà consigli senza titolo",
+      "Cambiare le abitudini delle persone richiede tempo"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati con i quiz del test",
+    "Fai tirocini in ambiti diversi",
+    "Impara a comunicare in modo semplice e basato sulle prove"
+  ],
+  "ai": "Le app contano calorie e propongono menu. Serve chi sa leggere la situazione di una persona, adattare il piano e accompagnarla nel cambiamento."
+}

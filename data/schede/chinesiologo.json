@@ -1,0 +1,183 @@
+{
+  "slug": "chinesiologo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea triennale in Scienze delle attività motorie e sportive (L-22). Con una laurea magistrale ti specializzi in attività adattata alla salute, sport o gestione.",
+  "cosaFa": "Il chinesiologo progetta e conduce attività fisica per persone di ogni età: bambini, adulti, anziani, persone con malattie croniche stabili. Valuta forma e capacità motorie, costruisce programmi di esercizio e li segue nel tempo. Lavora per la salute, per lo sport e per la scuola.",
+  "giornataTipo": "La giornata è fatta di sessioni con singoli o gruppi: valuti, spieghi gli esercizi, correggi i movimenti, annoti i progressi. Molte attività si concentrano la mattina presto e la sera, quando le persone sono libere. Una parte del tempo serve a preparare i programmi.",
+  "doveLavora": [
+    "Palestre e centri sportivi",
+    "Società sportive",
+    "Palestre della salute e centri di attività fisica adattata",
+    "Scuole e progetti per ragazzi",
+    "Residenze per anziani",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione funzionale",
+      "Programmazione dell'allenamento",
+      "Attività fisica adattata",
+      "Anatomia e fisiologia dell'esercizio",
+      "Didattica del movimento"
+    ],
+    "trasversali": [
+      "Capacità di motivare",
+      "Comunicazione",
+      "Osservazione",
+      "Pazienza",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Salute e benessere",
+    "Movimento",
+    "Aiutare gli altri",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Salute",
+      "testo": "Attività adattata per anziani e persone con malattie croniche stabili."
+    },
+    {
+      "nome": "Sport",
+      "testo": "Preparazione e allenamento nelle società sportive."
+    },
+    {
+      "nome": "Fitness",
+      "testo": "Palestre, personal training, corsi."
+    },
+    {
+      "nome": "Gestione",
+      "testo": "Organizzare impianti ed eventi sportivi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma di scuola superiore. Il liceo scientifico a indirizzo sportivo è vicino, ma non obbligatorio.",
+      "azioni": [
+        "Pratica uno sport con costanza",
+        "Aiuta un allenatore con i più piccoli",
+        "Informati sul corpo umano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Molti corsi di Scienze motorie hanno un test d'ingresso. Biologia e un po' di fisica aiutano.",
+      "azioni": [
+        "Prendi un brevetto da istruttore di base nel tuo sport",
+        "Fai le simulazioni del test",
+        "Visita i corsi negli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con anatomia, fisiologia, metodologia dell'allenamento e tirocini. Dopo scegli la magistrale: attività adattata, sport o gestione.",
+      "azioni": [
+        "Fai tirocini in palestra, società e strutture per anziani",
+        "Scegli la magistrale in base al pubblico che preferisci",
+        "Prendi anche qualifiche federali"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori spesso con più collaborazioni insieme. Con l'esperienza puoi aprire uno studio o coordinare programmi.",
+      "azioni": [
+        "Costruisci una rete con medici e fisioterapisti",
+        "Aggiornati sulle evidenze scientifiche",
+        "Valuta l'apertura di una tua attività"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare Scienze motorie anche da adulti, soprattutto se già alleni o pratichi sport.",
+    "azioni": [
+      "Controlla il test d'ingresso",
+      "Valuta la frequenza se lavori",
+      "Fai valere l'esperienza sportiva nei tirocini"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta dell'università",
+      "cosa": "Serve la laurea L-22."
+    },
+    {
+      "quando": "Magistrale",
+      "cosa": "Decide il tuo campo: salute, sport o gestione."
+    },
+    {
+      "quando": "Primi lavori",
+      "cosa": "Spesso collaborazioni in più posti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La riforma dello sport del 2021 riconosce il chinesiologo di base a chi ha la laurea triennale in Scienze delle attività motorie e sportive (L-22); il chinesiologo delle attività motorie preventive e adattate ha la laurea magistrale LM-67.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea, cinque con la magistrale.",
+  "prospettive": "L'attività fisica è sempre più usata per la salute e la prevenzione. Il lavoro c'è, ma spesso con collaborazioni sportive e orari spezzati; chi si specializza trova più stabilità.",
+  "carriereVicine": [
+    "personal-trainer",
+    "preparatore-atletico",
+    "allenatore",
+    "fisioterapista",
+    "manager-sportivo",
+    "dietista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il chinesiologo: figura professionale e formazione (d.lgs. 36/2021)",
+      "ente": "Dipartimento per le politiche della famiglia, intervento dell'Università di Torino",
+      "url": "https://famiglia.governo.it/media/kmybidge/alberto-rainoldi-universita-di-torino.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nello sport molti lavorano con collaborazioni e compensi sportivi, a volte in più posti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori in movimento, non a una scrivania",
+      "Aiuti le persone a stare meglio",
+      "Tanti ambiti diversi"
+    ],
+    "contro": [
+      "Orari spezzati, la sera e nel fine settimana",
+      "Spesso più lavori insieme all'inizio",
+      "Confine da rispettare con le professioni sanitarie"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli presto un pubblico: bambini, anziani, atleti",
+    "Unisci laurea e qualifiche federali",
+    "Costruisci rapporti con medici e fisioterapisti"
+  ],
+  "ai": "App e sensori misurano passi, battito e carichi. Serve chi sa interpretare i dati, correggere un movimento e tenere motivata una persona."
+}

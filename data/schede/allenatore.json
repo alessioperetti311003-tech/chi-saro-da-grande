@@ -1,0 +1,186 @@
+{
+  "slug": "allenatore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Servono le qualifiche da tecnico della federazione del tuo sport, che si prendono per livelli. Scienze motorie è utile ma non sempre obbligatoria.",
+  "cosaFa": "L'allenatore guida un atleta o una squadra: pianifica gli allenamenti, insegna tecnica e tattica, prepara le gare e le dirige dalla panchina. Con i ragazzi è anche un educatore: insegna regole, impegno, rispetto. Lavora con dirigenti, preparatori e famiglie.",
+  "giornataTipo": "Gli allenamenti sono di solito nel tardo pomeriggio e la sera, le gare nel fine settimana. Prima prepari la seduta, poi la conduci, dopo ne valuti l'andamento. A tutto questo si aggiungono video, riunioni e rapporti con i genitori.",
+  "doveLavora": [
+    "Società sportive dilettantistiche",
+    "Settori giovanili",
+    "Società professionistiche",
+    "Federazioni e nazionali",
+    "Scuole e centri estivi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnica e tattica del tuo sport",
+      "Programmazione dell'allenamento",
+      "Analisi delle partite",
+      "Didattica per i giovani",
+      "Regolamenti"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Comunicazione",
+      "Pazienza",
+      "Capacità di decidere",
+      "Equilibrio"
+    ]
+  },
+  "valori": [
+    "Sport",
+    "Far crescere gli altri",
+    "Lavoro in squadra",
+    "Passione"
+  ],
+  "strade": [
+    {
+      "nome": "Settore giovanile",
+      "testo": "Insegnare le basi e far crescere i ragazzi."
+    },
+    {
+      "nome": "Prima squadra",
+      "testo": "Risultati e gestione del gruppo."
+    },
+    {
+      "nome": "Sport individuali",
+      "testo": "Seguire uno o pochi atleti."
+    },
+    {
+      "nome": "Formazione tecnici",
+      "testo": "Insegnare ad altri allenatori, ai livelli alti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Gioca, impara il tuo sport e guarda come lavorano i tuoi allenatori.",
+      "azioni": [
+        "Pratica il tuo sport con costanza",
+        "Aiuta con i più piccoli della società",
+        "Impara i regolamenti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Molte federazioni hanno corsi di primo livello aperti ai giovani. È il primo passo.",
+      "azioni": [
+        "Prendi la prima qualifica federale",
+        "Fai l'aiuto allenatore",
+        "Valuta Scienze motorie per dopo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Sali di livello con i corsi federali, che alternano teoria, tirocinio ed esami. La laurea in Scienze motorie dà basi utili.",
+      "azioni": [
+        "Segui i corsi di secondo e terzo livello",
+        "Fai tirocini con allenatori esperti",
+        "Studia metodologia e psicologia dello sport"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte con i giovani o con le categorie minori. Risultati, metodo e rete aprono le porte a livelli più alti.",
+      "azioni": [
+        "Documenta il tuo lavoro con video e dati",
+        "Aggiornati con i corsi federali",
+        "Costruisci rapporti con dirigenti e colleghi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti ex atleti diventano allenatori dopo la carriera. I corsi federali sono pensati anche per adulti.",
+    "azioni": [
+      "Informati sui corsi della tua federazione",
+      "Inizia dal settore giovanile",
+      "Valuta Scienze motorie"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo corso federale",
+      "cosa": "Spesso possibile già da giovane."
+    },
+    {
+      "quando": "Primi gruppi",
+      "cosa": "Allenare i più piccoli ti forma."
+    },
+    {
+      "quando": "Livelli superiori",
+      "cosa": "Aprono le categorie più alte."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le qualifiche di tecnico sportivo seguono il Sistema nazionale di qualifiche del CONI su quattro livelli: aiuto allenatore, allenatore, allenatore capo, tecnico. È previsto anche un percorso per l'esperto di preparazione fisica.",
+      "fonte": 1
+    },
+    {
+      "testo": "I primi tre livelli sono qualifiche rilasciate dalle Federazioni sportive; il quarto è organizzato direttamente dal CONI.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese per il primo livello ad anni per arrivare al massimo livello.",
+  "prospettive": "Le società sportive hanno sempre bisogno di allenatori, soprattutto per i giovani. Vivere solo di questo è possibile ai livelli alti o mettendo insieme più incarichi.",
+  "carriereVicine": [
+    "preparatore-atletico",
+    "chinesiologo",
+    "personal-trainer",
+    "atleta",
+    "match-analyst",
+    "manager-sportivo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Sistema nazionale di qualifiche dei tecnici sportivi (SNaQ)",
+      "ente": "Sport e Salute, Scuola dello Sport",
+      "url": "https://scuoladellosport.sportesalute.eu/images/sds/documenti/SNAQ.pdf"
+    },
+    {
+      "titolo": "Corso SNaQ di 1° livello: presentazione",
+      "ente": "CONI, Scuola di formazione olimpica",
+      "url": "https://www.coni.it/images/scuola_formazione_olimpica/sezioni-interne/corsi/2025/snaq/presentazione-corso-1-livello.pdf"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Scuola dello Sport",
+      "descrizione": "La scuola di Sport e Salute per la formazione dei tecnici sportivi: corsi, convegni, sistema delle qualifiche.",
+      "url": "https://scuoladellosport.sportesalute.eu"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Nello sport dilettantistico si lavora spesso con collaborazioni sportive e compensi limitati; ai livelli professionistici i contratti sono diversi. Molti allenano accanto a un altro lavoro."
+    },
+    "costi": {
+      "testo": "I corsi federali si pagano, con costi che variano molto tra sport e livelli."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Trasformi una passione in lavoro",
+      "Fai crescere i ragazzi",
+      "Ogni stagione è diversa"
+    ],
+    "contro": [
+      "Sere e fine settimana occupati",
+      "Pochi posti stabili",
+      "Risultati che dipendono anche da altri"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi presto la prima qualifica federale",
+    "Allena i più piccoli per imparare a insegnare",
+    "Studia metodo e comunicazione, non solo tattica"
+  ],
+  "ai": "Video e AI analizzano partite e avversari in pochi minuti. Leggere un gruppo e motivarlo resta il cuore del lavoro."
+}

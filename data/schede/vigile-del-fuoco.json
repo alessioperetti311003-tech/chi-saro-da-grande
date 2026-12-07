@@ -1,0 +1,179 @@
+{
+  "slug": "vigile-del-fuoco",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si entra con il concorso pubblico per vigile del fuoco del Corpo nazionale. Il bando 2026 chiedeva il diploma di scuola superiore e fissava un'età massima bassa.",
+  "cosaFa": "Il vigile del fuoco interviene quando c'è un pericolo per le persone o per le cose: incendi, incidenti stradali, crolli, alluvioni, terremoti, fughe di gas, persone bloccate. Spegne, soccorre, mette in sicurezza. Fa anche prevenzione: controlli antincendio e formazione.",
+  "giornataTipo": "Si lavora a turni in caserma, di giorno e di notte. Quando non ci sono interventi ti alleni, controlli mezzi e attrezzature, studi le procedure. Quando suona l'allarme si parte in pochi secondi. Ogni intervento è diverso.",
+  "doveLavora": [
+    "Comandi provinciali e distaccamenti",
+    "Reparti specializzati: sommozzatori, elicotteristi, cinofili",
+    "Aeroporti e porti",
+    "Uffici di prevenzione incendi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di spegnimento",
+      "Soccorso tecnico urgente",
+      "Uso di mezzi e attrezzature",
+      "Primo soccorso",
+      "Prevenzione incendi"
+    ],
+    "trasversali": [
+      "Coraggio",
+      "Calma sotto pressione",
+      "Lavoro in squadra",
+      "Resistenza fisica",
+      "Disciplina"
+    ]
+  },
+  "valori": [
+    "Salvare vite",
+    "Servire la comunità",
+    "Squadra",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Squadra operativa",
+      "testo": "Interventi di soccorso, a turni."
+    },
+    {
+      "nome": "Specialità",
+      "testo": "Sommozzatori, elicotteristi, soccorso alpino e fluviale."
+    },
+    {
+      "nome": "Prevenzione",
+      "testo": "Controlli e formazione antincendio."
+    },
+    {
+      "nome": "Carriera",
+      "testo": "Concorsi interni per capo squadra e oltre."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per il concorso ti servirà il diploma di scuola superiore. Qualsiasi indirizzo va bene.",
+      "azioni": [
+        "Fai sport con costanza",
+        "Segui un corso di primo soccorso",
+        "Visita un distaccamento negli open day"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il limite di età per il concorso è basso: informati presto. Fare il volontario nei vigili del fuoco o il servizio civile dà diritto a posti riservati.",
+      "azioni": [
+        "Informati sui distaccamenti volontari vicino a te",
+        "Valuta il servizio civile",
+        "Allenati per le prove fisiche"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il concorso e il corso",
+      "testo": "Il concorso ha una prova a quiz, prove motorie e visite mediche. Chi vince frequenta il corso di formazione.",
+      "azioni": [
+        "Prepara la prova preselettiva",
+        "Allenati con regolarità",
+        "Studia procedure e materiali del corso"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Lavori in un comando provinciale. Con l'esperienza puoi entrare in una specialità o crescere di qualifica.",
+      "azioni": [
+        "Partecipa ai corsi di specializzazione",
+        "Tieni alta la forma fisica",
+        "Valuta i concorsi interni"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Il limite di età rende difficile entrare tardi da civile. Per i volontari del Corpo il limite è più alto e ci sono posti riservati.",
+    "azioni": [
+      "Controlla subito l'età nel bando",
+      "Valuta il volontariato nei vigili del fuoco",
+      "Considera ruoli tecnici con altri concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Diploma",
+      "cosa": "Serve per il concorso."
+    },
+    {
+      "quando": "Volontariato o servizio civile",
+      "cosa": "Danno accesso a posti riservati."
+    },
+    {
+      "quando": "Bando",
+      "cosa": "Nel 2026 le domande erano aperte dal 3 luglio al 3 agosto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il concorso del 2026 per 400 posti è stato pubblicato il 2 luglio sul portale inPA; la domanda si presentava online sul sito dei vigili del fuoco dal 3 luglio al 3 agosto.",
+      "fonte": 1
+    },
+    {
+      "testo": "Una parte dei posti è riservata, tra gli altri, ai volontari del Corpo e a chi ha concluso il servizio civile universale.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il corso di formazione dura alcuni mesi; poi l'addestramento continua per tutta la carriera.",
+  "prospettive": "I concorsi ci sono, ma i posti liberi per chi non ha riserve sono pochi. È un lavoro molto stabile e rispettato, con la possibilità di specializzarsi.",
+  "carriereVicine": [
+    "carabiniere",
+    "poliziotto",
+    "polizia-locale",
+    "militare",
+    "infermiere"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di concorso a 400 posti nella qualifica di vigile del fuoco, 2 luglio 2026",
+      "ente": "Corpo nazionale dei Vigili del Fuoco",
+      "url": "https://www.vigilfuoco.it/servizi-ai-cittadini/concorsi-pubblici/bando-di-concorso-pubblico-titoli-ed-esami-400-posti-nella-qualifica-di-vigile-del-fuoco-del-corpo"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Vigili del Fuoco",
+      "descrizione": "Il sito ufficiale del Corpo nazionale: concorsi, attività, consigli di sicurezza.",
+      "url": "https://www.vigilfuoco.it"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dal contratto del comparto vigili del fuoco; cresce con l'anzianità, con indennità per turni e rischio."
+    },
+    "costi": {
+      "testo": "Partecipare al concorso è gratuito. Durante il corso di formazione sei già retribuito."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Salvi vite e aiuti la comunità",
+      "Lavoro stabile",
+      "Forte spirito di squadra"
+    ],
+    "contro": [
+      "Interventi pericolosi",
+      "Turni di notte e festivi",
+      "Pochi posti liberi nei concorsi"
+    ]
+  },
+  "stradeMigliori": [
+    "Informati presto sul limite di età",
+    "Valuta volontariato o servizio civile per le riserve",
+    "Allenati con costanza per le prove motorie"
+  ],
+  "ai": "Droni, sensori e mappe aiutano a capire dove intervenire. Entrare in un edificio e soccorrere una persona resta un lavoro umano."
+}

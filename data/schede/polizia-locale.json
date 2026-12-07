@@ -1,0 +1,172 @@
+{
+  "slug": "polizia-locale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si entra con un concorso del Comune o dell'unione di Comuni. Di solito servono il diploma di scuola superiore e la patente; ogni bando stabilisce i requisiti.",
+  "cosaFa": "L'agente di polizia locale controlla il territorio del Comune: traffico e incidenti, commercio, edilizia, ambiente, rispetto dei regolamenti. Aiuta i cittadini, è presente davanti alle scuole e agli eventi, collabora con le altre forze di polizia. Ha anche funzioni di polizia giudiziaria.",
+  "giornataTipo": "Si lavora a turni, di solito di giorno e la sera, a volte la notte e nei festivi. Una giornata può comprendere pattuglia in strada, rilievo di un incidente, controlli in un mercato, atti in ufficio. Si lavora sempre in contatto con il pubblico.",
+  "doveLavora": [
+    "Comandi di polizia locale dei Comuni",
+    "Unioni di Comuni",
+    "Città metropolitane",
+    "Nuclei specializzati: traffico, edilizia, ambiente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Codice della strada",
+      "Regolamenti comunali",
+      "Rilievo degli incidenti",
+      "Redazione di verbali e atti",
+      "Tecniche di intervento"
+    ],
+    "trasversali": [
+      "Equilibrio",
+      "Comunicazione",
+      "Senso civico",
+      "Fermezza gentile",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Sicurezza delle persone",
+    "Legalità",
+    "Servire la comunità",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Pattuglia",
+      "testo": "Traffico, quartieri, eventi."
+    },
+    {
+      "nome": "Nuclei specializzati",
+      "testo": "Edilizia, ambiente, commercio, infortunistica stradale."
+    },
+    {
+      "nome": "Prossimità",
+      "testo": "Agenti di quartiere e scuole."
+    },
+    {
+      "nome": "Carriera",
+      "testo": "Concorsi per ufficiale e comandante, con la laurea."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per i concorsi ti servirà quasi sempre il diploma di scuola superiore.",
+      "azioni": [
+        "Scegli una scuola che ti porti al diploma",
+        "Fai educazione civica sul serio",
+        "Informati su cosa fa la polizia locale del tuo Comune"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prendi la patente appena puoi: molti bandi la chiedono. Studia un po' di diritto.",
+      "azioni": [
+        "Prendi la patente B",
+        "Leggi il codice della strada",
+        "Fai sport con costanza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Concorso e formazione",
+      "testo": "I Comuni pubblicano concorsi con prove scritte, orali e a volte fisiche. Dopo l'assunzione c'è la formazione regionale.",
+      "azioni": [
+        "Segui i bandi sul portale inPA e sui siti dei Comuni",
+        "Studia diritto amministrativo e codice della strada",
+        "Preparati alle prove fisiche se previste"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Lavori nel tuo Comando; con esperienza e studi puoi passare a nuclei specializzati o a ruoli di ufficiale.",
+      "azioni": [
+        "Segui i corsi di aggiornamento",
+        "Valuta la laurea per i ruoli di ufficiale",
+        "Specializzati in un'area"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "I concorsi comunali hanno spesso limiti di età più alti delle forze di polizia statali: molti entrano dopo altri lavori.",
+    "azioni": [
+      "Controlla i requisiti nei bandi",
+      "Prepara diritto e codice della strada",
+      "Valuta anche i contratti a tempo determinato per l'estate"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Diploma e patente",
+      "cosa": "Servono quasi sempre."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Ogni Comune ha il suo bando."
+    },
+    {
+      "quando": "Formazione regionale",
+      "cosa": "Dopo l'assunzione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La legge quadro del 1986 affida ai Comuni il servizio di polizia municipale; gli agenti svolgono anche funzioni di polizia giudiziaria e stradale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per avere la qualifica di agente di pubblica sicurezza servono, tra l'altro, il godimento dei diritti civili e politici e nessuna condanna a pena detentiva per delitto non colposo.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il diploma, poi la formazione regionale dopo l'assunzione.",
+  "prospettive": "I Comuni assumono con concorsi regolari, anche per sostituire chi va in pensione. È un lavoro stabile, vicino a casa, con molto contatto con il pubblico.",
+  "carriereVicine": [
+    "poliziotto",
+    "carabiniere",
+    "vigile-del-fuoco",
+    "funzionario-pubblico",
+    "criminologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Legge 7 marzo 1986, n. 65, legge quadro sulla polizia municipale",
+      "ente": "Prefettura, Ministero dell'Interno",
+      "url": "https://prefettura.interno.gov.it/sites/default/files/48/2023-12/legge_7_marzo_1986_n65.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio segue il contratto nazionale delle funzioni locali, con indennità per turni e servizi esterni."
+    },
+    "costi": {
+      "testo": "Partecipare ai concorsi è di solito gratuito o con un piccolo contributo. Prepararsi con libri o corsi è facoltativo."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile e vicino a casa",
+      "Molto contatto con le persone",
+      "Attività varia"
+    ],
+    "contro": [
+      "Turni e servizi nei festivi",
+      "Situazioni tese con chi riceve una multa",
+      "Molto lavoro di ufficio e verbali"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi la patente presto",
+    "Segui i bandi di più Comuni",
+    "Studia codice della strada e diritto amministrativo"
+  ],
+  "ai": "Telecamere e sistemi automatici rilevano molte infrazioni. Restano umani il presidio del territorio, l'aiuto alle persone e la gestione dei conflitti."
+}

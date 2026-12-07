@@ -1,0 +1,211 @@
+{
+  "slug": "igienista-dentale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea triennale in Igiene dentale, che abilita alla professione, e l'iscrizione all'albo. Si entra all'università con un test nazionale.",
+  "cosaFa": "L'igienista dentale si occupa della prevenzione delle malattie di denti e gengive. Fa le sedute di igiene professionale, rimuove tartaro e placca, insegna ai pazienti come lavarsi i denti e cosa mangiare per proteggerli. Lavora su indicazione del dentista e collabora con lui.",
+  "giornataTipo": "Le sedute sono su appuntamento, di solito da 45 minuti a un'ora. Per ogni paziente controlli la situazione, fai la pulizia con strumenti manuali e a ultrasuoni, spieghi cosa fare a casa. Tra una seduta e l'altra sistemi la postazione e aggiorni la cartella.",
+  "doveLavora": [
+    "Studi dentistici",
+    "Cliniche odontoiatriche",
+    "Ospedali e ambulatori pubblici",
+    "Scuole e progetti di prevenzione",
+    "In libera professione, in più studi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ablazione del tartaro",
+      "Igiene orale professionale",
+      "Uso degli strumenti a ultrasuoni",
+      "Educazione alla salute orale",
+      "Prevenzione e sterilizzazione"
+    ],
+    "trasversali": [
+      "Manualità fine",
+      "Pazienza",
+      "Capacità di spiegare",
+      "Precisione",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Prevenzione e salute",
+    "Aiutare gli altri",
+    "Autonomia",
+    "Lavoro preciso"
+  ],
+  "strade": [
+    {
+      "nome": "Libera professione",
+      "testo": "Collabori con più studi e gestisci la tua agenda."
+    },
+    {
+      "nome": "Clinica",
+      "testo": "Lavori in squadra con dentisti e altri igienisti."
+    },
+    {
+      "nome": "Prevenzione pubblica",
+      "testo": "Progetti nelle scuole e nei servizi sanitari."
+    },
+    {
+      "nome": "Ricerca e insegnamento",
+      "testo": "Dopo la laurea magistrale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università ti serve un diploma di scuola superiore. Il liceo scientifico o un indirizzo con biologia e chimica aiutano per il test.",
+      "azioni": [
+        "Scegli una scuola dove studi bene le scienze",
+        "Cura la manualità: modellismo, disegno, strumenti",
+        "Chiedi al tuo dentista cosa fa l'igienista"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia. Puoi scegliere al massimo due corsi.",
+      "azioni": [
+        "Ripassa biologia e chimica nell'ultimo anno",
+        "Fai le simulazioni del test",
+        "Visita i corsi negli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "La laurea dura tre anni ed è molto pratica: dal secondo anno passi molte ore in tirocinio clinico. L'esame finale ti abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara a spiegare ai pazienti in modo semplice",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori in studio o in libera professione con più dentisti. Puoi proseguire con master o con la laurea magistrale.",
+      "azioni": [
+        "Costruisci rapporti con più studi",
+        "Segui corsi di aggiornamento",
+        "Valuta master su prevenzione o pazienti fragili"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare all'università anche da adulti, passando il test. Chi lavora già come assistente di studio parte con un vantaggio pratico.",
+    "azioni": [
+      "Prepara il test con calma",
+      "Organizza lavoro e frequenza obbligatoria",
+      "Chiedi se puoi farti riconoscere qualche credito"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta delle superiori",
+      "cosa": "Serve un diploma; le scienze aiutano per il test."
+    },
+    {
+      "quando": "Test di settembre",
+      "cosa": "Il test delle professioni sanitarie decide l'ingresso."
+    },
+    {
+      "quando": "Esame di laurea",
+      "cosa": "Ti abilita; poi ti iscrivi all'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Igiene dentale è nella classe delle professioni sanitarie tecniche (L/SNT3) ed è ad accesso programmato nazionale: si entra con un test unico per le professioni sanitarie.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per esercitare una professione sanitaria serve l'iscrizione all'albo; per l'igienista dentale l'albo è presso gli Ordini TSRM e PSTRP.",
+      "fonte": 3
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi in italiano si è svolta il 16 settembre.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea; poi corsi di aggiornamento per tutta la carriera.",
+  "prospettive": "La prevenzione dentale è sempre più richiesta e molti igienisti lavorano in libera professione con più studi. All'inizio si costruisce l'agenda un paziente alla volta.",
+  "carriereVicine": [
+    "odontoiatra",
+    "assistente-studio-odontoiatrico",
+    "dietista",
+    "infermiere",
+    "podologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Corso di laurea in Igiene dentale",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/igiene-dentale-igd-l/"
+    },
+    {
+      "titolo": "Laurea in Igiene dentale: tirocini curriculari",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/laurea/IgieneDentale/tirocini-curriculari"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Federazione nazionale Ordini TSRM e PSTRP",
+      "descrizione": "La federazione degli ordini che tengono gli albi di molte professioni sanitarie, tra cui l'igienista dentale.",
+      "url": "https://www.tsrm-pstrp.org"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti e dagli studi con cui collabori.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro autonomo possibile fin da subito",
+      "Ti occupi di prevenzione, non solo di cure",
+      "Orari di solito diurni"
+    ],
+    "contro": [
+      "Posture faticose per schiena e collo",
+      "Test d'ingresso con pochi posti",
+      "All'inizio l'agenda va costruita"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati presto con i quiz del test",
+    "Fai il tirocinio in studi diversi",
+    "Impara a spiegare in modo semplice cosa fare a casa"
+  ],
+  "ai": "Telecamere intraorali e programmi aiutano a vedere e documentare meglio. La pulizia e il rapporto con il paziente restano in mano tua."
+}
