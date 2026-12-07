@@ -89,7 +89,6 @@ export default async function PaginaProfilo({
         <Intestazione />
         <main className="px-6 pb-16 pt-8">
           <ProfiloBloccato
-            risposte={Object.keys(riga.risposte.v).length}
             lavori={carrierePercorso().length}
             blocco={{ id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }}
           />

@@ -47,7 +47,7 @@ function Anteprima() {
   );
 }
 
-export function ProfiloBloccato({ blocco, risposte, lavori }: { blocco: Blocco; risposte: number; lavori: number }) {
+export function ProfiloBloccato({ blocco, lavori }: { blocco: Blocco; lavori: number }) {
   return (
     <div className="mx-auto max-w-3xl">
       <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il tuo profilo di orientamento</p>
@@ -55,8 +55,8 @@ export function ProfiloBloccato({ blocco, risposte, lavori }: { blocco: Blocco; 
         Il tuo profilo è <span className="evidenzia">pronto</span>
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-        Abbiamo confrontato le tue {risposte} risposte con i {lavori} lavori del catalogo. Il risultato è salvato e resta tuo: lo riapri
-        quando vuoi da questo link.
+        Abbiamo confrontato le tue risposte con i {lavori} lavori del catalogo. Il risultato è salvato e resta tuo: lo riapri quando vuoi da
+        questo link.
       </p>
 
       <div className="mt-8">
