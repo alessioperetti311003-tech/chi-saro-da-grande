@@ -1,0 +1,194 @@
+{
+  "slug": "sviluppatore-software",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Le strade più comuni sono la laurea in informatica o ingegneria, un ITS Academy sull'informatica, oppure corsi e tanta pratica con progetti propri.",
+  "cosaFa": "Lo sviluppatore software scrive, prova e migliora i programmi che usiamo ogni giorno: app, gestionali, servizi online, videogiochi. Traduce le richieste in codice, corregge gli errori, lavora con designer e colleghi per far funzionare bene un prodotto.",
+  "giornataTipo": "La giornata comincia spesso con una breve riunione del gruppo. Poi si scrive codice, si leggono e si commentano le modifiche dei colleghi, si provano le funzioni, si sistemano gli errori segnalati. Molti lavorano in parte da casa.",
+  "doveLavora": [
+    "Software house",
+    "Aziende di ogni settore con un reparto IT",
+    "Startup",
+    "Agenzie digitali",
+    "In proprio, come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Linguaggi di programmazione",
+      "Strumenti di versionamento del codice",
+      "Test e correzione degli errori",
+      "Basi di dati",
+      "Sviluppo web o mobile"
+    ],
+    "trasversali": [
+      "Logica",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Curiosità",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Creare cose utili",
+    "Risolvere problemi",
+    "Lavoro anche da remoto",
+    "Buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "Web",
+      "testo": "Siti e servizi online, lato utente o lato server."
+    },
+    {
+      "nome": "App",
+      "testo": "Applicazioni per telefoni e tablet."
+    },
+    {
+      "nome": "Videogiochi",
+      "testo": "Motori di gioco e gameplay."
+    },
+    {
+      "nome": "Sistemi aziendali",
+      "testo": "Gestionali, pagamenti, dati."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene, ma un istituto tecnico informatico o un liceo scientifico ti avvicinano. Inizia a programmare per gioco.",
+      "azioni": [
+        "Prova un corso di coding gratuito",
+        "Crea un piccolo gioco",
+        "Cura la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fai progetti tuoi e pubblicali: valgono quanto un voto.",
+      "azioni": [
+        "Pubblica i tuoi progetti online",
+        "Partecipa a hackathon per studenti",
+        "Impara l'inglese tecnico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in informatica o ingegneria, oppure un ITS Academy con stage in azienda. Anche corsi intensivi possono funzionare, se accompagnati da pratica.",
+      "azioni": [
+        "Scegli un percorso con molti progetti",
+        "Fai uno stage",
+        "Costruisci un portfolio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da sviluppatore junior a senior, poi capo tecnico o architetto. Puoi anche lavorare come freelance.",
+      "azioni": [
+        "Impara bene un linguaggio e il suo ecosistema",
+        "Fatti rivedere il codice dai più esperti",
+        "Aggiornati con continuità"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano sviluppatori da adulti, con corsi intensivi o ITS Academy. Serve tempo per fare pratica.",
+    "azioni": [
+      "Scegli corsi con progetti veri",
+      "Costruisci un portfolio",
+      "Cerca un primo lavoro come junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo programma",
+      "cosa": "Spesso nasce per gioco."
+    },
+    {
+      "quando": "Scelta della formazione",
+      "cosa": "Università, ITS o corsi."
+    },
+    {
+      "quando": "Primo lavoro da junior",
+      "cosa": "Ti insegna come si lavora in gruppo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a tre o cinque di università; poi aggiornamento continuo.",
+  "prospettive": "Gli sviluppatori sono richiesti in tutti i settori. L'AI cambia il modo di lavorare: chi capisce bene i problemi e il codice resta molto richiesto.",
+  "carriereVicine": [
+    "ingegnere-informatico",
+    "sviluppatore-web",
+    "sviluppatore-app",
+    "game-developer",
+    "tecnico-informatico",
+    "esperto-cybersecurity"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati. Senza laurea il guadagno dipende molto dall'esperienza e dall'azienda.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "Un ITS Academy costa poco o nulla; l'università statale dipende dall'ISEE; i corsi intensivi privati si pagano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Si trova lavoro anche senza laurea",
+      "Puoi lavorare da remoto",
+      "Vedi subito il risultato del tuo lavoro"
+    ],
+    "contro": [
+      "Tante ore al computer",
+      "Bisogna aggiornarsi sempre",
+      "Scadenze strette nei progetti"
+    ]
+  },
+  "stradeMigliori": [
+    "Programma tanto e pubblica i progetti",
+    "Impara a lavorare con altri sul codice",
+    "Scegli formazione con stage in azienda"
+  ],
+  "ai": "L'AI scrive pezzi di codice in pochi secondi. Serve chi sa capire il problema, controllare il codice e far funzionare un sistema intero."
+}

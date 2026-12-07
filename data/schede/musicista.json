@@ -1,0 +1,187 @@
+{
+  "slug": "musicista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio per suonare, ma la strada più solida è il Conservatorio: diploma accademico di primo livello, con esame di ammissione.",
+  "cosaFa": "Il musicista suona o canta da solo o in gruppo: concerti, orchestre, band, registrazioni in studio, colonne sonore, eventi. Studia ogni giorno, prepara repertori, prova con altri musicisti. Molti insegnano, compongono o lavorano anche come produttori.",
+  "giornataTipo": "Ore di studio sullo strumento, prove con il gruppo o l'orchestra, a volte lezioni da dare. Concerti la sera e nei fine settimana, con viaggi. Chi lavora in proprio cura anche contatti, social e organizzazione.",
+  "doveLavora": [
+    "Orchestre e teatri",
+    "Band e gruppi",
+    "Studi di registrazione",
+    "Scuole di musica e scuole statali",
+    "Eventi e locali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnica dello strumento o della voce",
+      "Lettura musicale",
+      "Teoria e armonia",
+      "Registrazione di base",
+      "Repertorio"
+    ],
+    "trasversali": [
+      "Disciplina",
+      "Costanza",
+      "Ascolto",
+      "Lavoro in squadra",
+      "Gestione dell'ansia sul palco"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Passione",
+    "Esprimersi",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Orchestra",
+      "testo": "Si entra con audizioni."
+    },
+    {
+      "nome": "Musica leggera",
+      "testo": "Band, turnista, solista."
+    },
+    {
+      "nome": "Insegnamento",
+      "testo": "Scuole di musica e scuola statale, con i requisiti."
+    },
+    {
+      "nome": "Composizione e produzione",
+      "testo": "Brani, colonne sonore, arrangiamenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo musicale prepara bene; altrimenti continua lo strumento con un buon insegnante.",
+      "azioni": [
+        "Studia lo strumento con costanza",
+        "Suona con altri",
+        "Ascolta tanta musica diversa"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Puoi frequentare i corsi propedeutici del Conservatorio, che preparano all'ammissione.",
+      "azioni": [
+        "Prepara il programma di ammissione",
+        "Partecipa a orchestre giovanili e concorsi",
+        "Suona dal vivo quando puoi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Conservatorio",
+      "testo": "Triennio di primo livello e biennio di secondo livello. L'ammissione ha prove pratiche e un colloquio.",
+      "azioni": [
+        "Scegli un buon insegnante di strumento",
+        "Suona in formazioni diverse",
+        "Impara anche registrazione e produzione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si mettono insieme concerti, insegnamento, registrazioni. Le audizioni aprono le orchestre.",
+      "azioni": [
+        "Prepara le audizioni",
+        "Cura la tua presenza online",
+        "Impara contratti e diritti d'autore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può riprendere la musica anche da adulti; per i titoli accademici servono l'ammissione e il diploma di scuola superiore.",
+    "azioni": [
+      "Riprendi lo studio con un insegnante",
+      "Valuta i corsi del Conservatorio",
+      "Suona in gruppi amatoriali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Inizio dello strumento",
+      "cosa": "Prima si inizia, meglio è."
+    },
+    {
+      "quando": "Ammissione al Conservatorio",
+      "cosa": "Prove pratiche e colloquio."
+    },
+    {
+      "quando": "Prime audizioni",
+      "cosa": "Aprono orchestre e gruppi."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per il diploma accademico di primo livello serve il diploma di scuola superiore; il titolo vale 180 crediti e dà accesso al secondo livello e ai concorsi pubblici.",
+      "fonte": 1
+    },
+    {
+      "testo": "Tutti i corsi delle istituzioni AFAM, come i Conservatori, prevedono un esame di ammissione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di diploma di primo livello e due di secondo, dopo anni di studio dello strumento.",
+  "prospettive": "Vivere di sola musica è difficile: molti uniscono concerti, insegnamento e lavori in studio. Chi è versatile e ben preparato ha più strade.",
+  "carriereVicine": [
+    "producer-musicale",
+    "tecnico-audio",
+    "insegnante",
+    "attore",
+    "ballerino",
+    "podcaster"
+  ],
+  "fonti": [
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    },
+    {
+      "titolo": "URP Orienta: i corsi AFAM",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/urp/urp-orienta"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "AFAM, il primo ciclo",
+      "descrizione": "La pagina del Ministero sui diplomi accademici di primo livello di Conservatori e accademie.",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Molto variabile: compensi per concerti, insegnamento, registrazioni. Nelle orchestre stabili c'è uno stipendio; molti mettono insieme più entrate."
+    },
+    "costi": {
+      "testo": "I Conservatori statali hanno contributi legati all'ISEE; strumenti e lezioni private costano."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Trasformi una passione in lavoro",
+      "Ti esprimi ogni giorno",
+      "Viaggi e conosci persone"
+    ],
+    "contro": [
+      "Entrate irregolari",
+      "Molta concorrenza",
+      "Serate e fine settimana occupati"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia con costanza fin da giovane",
+    "Suona con altri il più possibile",
+    "Impara anche insegnamento e produzione"
+  ],
+  "ai": "L'AI genera musica e accompagnamenti. Cresce il valore dell'esecuzione dal vivo, dello stile personale e della presenza sul palco."
+}

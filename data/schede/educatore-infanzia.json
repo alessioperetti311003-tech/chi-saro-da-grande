@@ -1,0 +1,190 @@
+{
+  "slug": "educatore-infanzia",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Per lavorare nei nidi serve la laurea triennale in Scienze dell'educazione (L-19) con indirizzo specifico per l'infanzia, oppure la laurea in Scienze della formazione primaria con un corso di 60 crediti.",
+  "cosaFa": "L'educatore dei servizi per l'infanzia lavora con bambini da 0 a 3 anni: nido, sezioni primavera, servizi integrativi. Cura la routine della giornata, propone giochi ed esperienze, osserva lo sviluppo di ogni bambino, parla con le famiglie e lavora in gruppo con le colleghe e i colleghi.",
+  "giornataTipo": "La giornata segue i ritmi dei bambini: accoglienza, gioco, pranzo, riposo, uscita. In mezzo ci sono attività, cambi, cura degli spazi. Dopo, riunioni di gruppo, documentazione e incontri con i genitori.",
+  "doveLavora": [
+    "Nidi comunali",
+    "Nidi privati e aziendali",
+    "Sezioni primavera",
+    "Servizi integrativi e spazi gioco",
+    "Cooperative educative"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pedagogia della prima infanzia",
+      "Osservazione e documentazione",
+      "Progettazione di attività",
+      "Cura della routine",
+      "Relazione con le famiglie"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Calma",
+      "Creatività",
+      "Lavoro in squadra",
+      "Attenzione"
+    ]
+  },
+  "valori": [
+    "Far crescere gli altri",
+    "Aiutare le famiglie",
+    "Lavoro con le persone",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Nido comunale",
+      "testo": "Si entra con concorso."
+    },
+    {
+      "nome": "Nido privato o aziendale",
+      "testo": "Spesso tramite cooperative."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Con esperienza e studi magistrali."
+    },
+    {
+      "nome": "Servizi integrativi",
+      "testo": "Spazi gioco, centri per famiglie."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Il liceo delle scienze umane è vicino a questo lavoro.",
+      "azioni": [
+        "Fai il baby-sitter o l'animatore",
+        "Leggi libri sull'infanzia",
+        "Fai volontariato con bambini"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Esperienze con bambini piccoli ti fanno capire se è la tua strada.",
+      "azioni": [
+        "Fai stage in un nido, se la scuola lo permette",
+        "Scegli un corso L-19 con indirizzo infanzia",
+        "Informati sui tirocini"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea L-19 con indirizzo per l'infanzia, con tirocinio nei servizi. In alternativa, Scienze della formazione primaria più il corso di 60 crediti.",
+      "azioni": [
+        "Controlla che il corso abbia l'indirizzo specifico",
+        "Fai il tirocinio in un nido",
+        "Impara a documentare"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Lavori in nidi pubblici o privati. Con la magistrale puoi coordinare servizi.",
+      "azioni": [
+        "Partecipa ai concorsi dei Comuni",
+        "Aggiornati con la formazione in servizio",
+        "Valuta la magistrale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea L-19 senza indirizzo specifico, presa dopo il 2019/2020, deve integrare i crediti richiesti. Informati con l'università.",
+    "azioni": [
+      "Controlla quali crediti ti mancano",
+      "Chiedi alle università i percorsi integrativi",
+      "Fai esperienza in un servizio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della laurea",
+      "cosa": "Serve l'indirizzo specifico per l'infanzia."
+    },
+    {
+      "quando": "Tirocinio al nido",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Per i nidi comunali."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Secondo il decreto legislativo 65 del 2017 l'educatore dei servizi per l'infanzia deve avere la laurea L-19 a indirizzo specifico per la prima infanzia, oppure la laurea in Scienze della formazione primaria con un corso di specializzazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il corso di specializzazione per i laureati in Scienze della formazione primaria vale complessivamente 60 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea; cinque per la via di Scienze della formazione primaria.",
+  "prospettive": "I posti nei nidi stanno crescendo con i nuovi investimenti pubblici. Gli stipendi d'ingresso non sono alti, ma il lavoro è stabile.",
+  "carriereVicine": [
+    "maestro-primaria",
+    "educatore-professionale",
+    "pedagogista",
+    "insegnante",
+    "animatore-socioeducativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professionalità dell'educatore nei servizi per l'infanzia (d.lgs. 65/2017)",
+      "ente": "Centro nazionale di documentazione per l'infanzia e l'adolescenza",
+      "url": "https://www.minori.gov.it/sites/default/files/dgr_153-2018_professionalita_educatore.pdf"
+    },
+    {
+      "titolo": "Formazione iniziale degli insegnanti dell'educazione dell'infanzia, Italia",
+      "ente": "Commissione europea, Eurydice",
+      "url": "https://eurydice.eacea.ec.europa.eu/it/eurypedia/italy/formazione-iniziale-degli-insegnanti-delleducazione-dellinfanzia-e-dellistruzione"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nei nidi comunali lo stipendio segue i contratti degli enti locali; nel privato quelli delle cooperative.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Accompagni i primi anni di vita",
+      "Lavoro creativo e vario",
+      "Domanda in crescita"
+    ],
+    "contro": [
+      "Stipendi d'ingresso bassi",
+      "Fatica fisica",
+      "Molta responsabilità"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli la laurea con l'indirizzo giusto",
+    "Fai esperienze con bambini piccoli",
+    "Impara a osservare e documentare"
+  ],
+  "ai": "L'AI può aiutare a documentare e preparare materiali. La cura, il gioco e la relazione con i bambini restano lavoro umano."
+}

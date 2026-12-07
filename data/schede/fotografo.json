@@ -1,0 +1,179 @@
+{
+  "slug": "fotografo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si impara con scuole di fotografia, corsi in accademie di belle arti o istituti di design, e tanta pratica.",
+  "cosaFa": "Il fotografo racconta con le immagini: matrimoni ed eventi, ritratti, prodotti per la pubblicità, moda, architettura, notizie, natura. Organizza lo scatto, sceglie luce e inquadratura, scatta, seleziona e ritocca le foto, le consegna al cliente.",
+  "giornataTipo": "Le giornate cambiano: un servizio in studio, un evento, un sopralluogo, tante ore al computer per selezionare e ritoccare. Chi lavora in proprio passa tempo anche a cercare clienti e a curare i social.",
+  "doveLavora": [
+    "In proprio, come libero professionista",
+    "Studi fotografici",
+    "Agenzie di comunicazione",
+    "Redazioni e agenzie di stampa",
+    "E-commerce e aziende di moda"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Uso della fotocamera",
+      "Gestione della luce",
+      "Post-produzione",
+      "Composizione",
+      "Basi di video"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Occhio per i dettagli",
+      "Rapporto con i clienti",
+      "Pazienza",
+      "Spirito imprenditoriale"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Autonomia",
+    "Raccontare storie",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Eventi e matrimoni",
+      "testo": "Lavoro richiesto, spesso nel fine settimana."
+    },
+    {
+      "nome": "Pubblicità e prodotto",
+      "testo": "Studio, luce, precisione."
+    },
+    {
+      "nome": "Fotogiornalismo",
+      "testo": "Notizie e reportage."
+    },
+    {
+      "nome": "Moda e ritratto",
+      "testo": "Persone e stile."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo artistico o un istituto con grafica e fotografia sono vicini. Inizia a fotografare con il telefono.",
+      "azioni": [
+        "Fotografa ogni giorno, anche col telefono",
+        "Guarda il lavoro di grandi fotografi",
+        "Impara a osservare la luce"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Costruisci un primo portfolio e impara la post-produzione.",
+      "azioni": [
+        "Fotografa eventi della scuola",
+        "Impara un programma di ritocco",
+        "Partecipa a concorsi per giovani"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademie di belle arti, scuole di fotografia, istituti di design. Assistere un fotografo professionista insegna molto.",
+      "azioni": [
+        "Fai l'assistente a un professionista",
+        "Scegli un genere e approfondiscilo",
+        "Impara anche il video"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si costruiscono clientela e reputazione un lavoro alla volta.",
+      "azioni": [
+        "Cura un portfolio online",
+        "Impara contratti, preventivi e fatture",
+        "Valuta l'attestato da pilota di drone"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano fotografi da adulti, partendo da una passione. Serve tempo per costruire clienti.",
+    "azioni": [
+      "Segui un corso serio",
+      "Inizia con piccoli lavori",
+      "Specializzati in un genere"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo portfolio",
+      "cosa": "Ti presenta ai clienti."
+    },
+    {
+      "quando": "Prima esperienza da assistente",
+      "cosa": "Ti insegna il lavoro vero."
+    },
+    {
+      "quando": "Primi clienti fissi",
+      "cosa": "Il passo verso la stabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per far volare un drone da 250 grammi in su serve l'attestato di pilota rilasciato dopo un esame online dell'ENAC; a 16 e 17 anni serve il consenso di un genitore.",
+      "fonte": 1
+    },
+    {
+      "testo": "Chi usa un drone deve registrarsi come operatore sul portale d-flight e controllare le zone in cui il volo è vietato o limitato.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da corsi brevi a tre anni di accademia; poi esperienza.",
+  "prospettive": "Le immagini servono ovunque, ma la concorrenza è forte e i prezzi sono scesi. Chi si specializza e sa anche fare video ha più opportunità.",
+  "carriereVicine": [
+    "videomaker",
+    "graphic-designer",
+    "content-creator",
+    "giornalista",
+    "pilota-droni",
+    "fashion-designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Come si diventa pilota di drone, categoria aperta A1-A3",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/?p=47597"
+    },
+    {
+      "titolo": "Categoria aperta: requisiti generali per operare",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella/"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora in proprio: il guadagno dipende da clienti, genere e reputazione. All'inizio è irregolare."
+    },
+    "costi": {
+      "testo": "Fotocamera, obiettivi, luci e computer costano. Accademie statali costano meno delle scuole private."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Puoi scegliere il tuo genere",
+      "Ogni servizio è diverso"
+    ],
+    "contro": [
+      "Molta concorrenza",
+      "Guadagno irregolare all'inizio",
+      "Attrezzatura costosa"
+    ]
+  },
+  "stradeMigliori": [
+    "Fotografa tanto e scegli un genere",
+    "Fai l'assistente a un professionista",
+    "Impara anche a gestire clienti e preventivi"
+  ],
+  "ai": "L'AI genera e ritocca immagini in pochi secondi. Cresce il valore di chi racconta momenti veri e persone reali."
+}

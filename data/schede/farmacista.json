@@ -1,0 +1,191 @@
+{
+  "slug": "farmacista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea magistrale a ciclo unico in Farmacia (LM-13), cinque anni. Dall'a.a. 2023/2024 la laurea è abilitante: comprende un tirocinio di sei mesi e una prova pratica.",
+  "cosaFa": "Il farmacista è l'esperto dei medicinali. Li consegna con la ricetta e spiega come prenderli, consiglia sui farmaci da banco, controlla interazioni e dosaggi, prepara medicinali in laboratorio, offre servizi come misure e prenotazioni. Lavora anche in ospedale e nell'industria.",
+  "giornataTipo": "In farmacia si sta al banco con il pubblico: ricette, consigli, prodotti. Poi ci sono ordini, magazzino, preparazioni, servizi. Si lavora a turni, anche il sabato e a volte di notte o nei festivi.",
+  "doveLavora": [
+    "Farmacie aperte al pubblico",
+    "Farmacie ospedaliere",
+    "Industria farmaceutica",
+    "Distribuzione del farmaco",
+    "Enti di controllo e ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Farmacologia",
+      "Chimica farmaceutica",
+      "Preparazioni galeniche",
+      "Normativa sul farmaco",
+      "Consiglio al paziente"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Ascolto",
+      "Responsabilità",
+      "Capacità di spiegare",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Responsabilità",
+    "Stabilità",
+    "Contatto umano"
+  ],
+  "strade": [
+    {
+      "nome": "Farmacia",
+      "testo": "Al banco e nella gestione, fino a titolare."
+    },
+    {
+      "nome": "Ospedale",
+      "testo": "Farmacia ospedaliera, con specializzazione."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Produzione, qualità, ricerca, informazione scientifica."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Dottorato e laboratori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Il liceo scientifico ti prepara bene alle scienze.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Chiedi al tuo farmacista com'è il suo lavoro",
+        "Allenati a studiare con metodo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica e biologia sono la base. Molte università hanno un test d'ingresso.",
+      "azioni": [
+        "Rafforza chimica e biologia",
+        "Fai le simulazioni del test",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Cinque anni con chimica, biologia, farmacologia. Il tirocinio di sei mesi in farmacia o in ospedale è parte del corso e la laurea abilita.",
+      "azioni": [
+        "Scegli bene la farmacia del tirocinio",
+        "Prepara la prova pratica valutativa",
+        "Iscriviti all'Ordine dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso come collaboratore in farmacia. Con l'esperienza si diventa direttore o titolare, oppure si va in ospedale o in industria.",
+      "azioni": [
+        "Aggiornati con i corsi di formazione",
+        "Valuta una specializzazione ospedaliera",
+        "Impara la gestione della farmacia"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare Farmacia anche da adulti; il percorso resta di cinque anni.",
+    "azioni": [
+      "Controlla il test d'ingresso",
+      "Valuta la frequenza se lavori",
+      "Chiedi il riconoscimento di esami già fatti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta delle superiori",
+      "cosa": "Chimica e biologia contano."
+    },
+    {
+      "quando": "Tirocinio di sei mesi",
+      "cosa": "Ti fa vivere la farmacia vera."
+    },
+    {
+      "quando": "Laurea abilitante",
+      "cosa": "Poi l'iscrizione all'Ordine."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dall'anno accademico 2023/2024 l'esame finale della laurea magistrale in Farmacia (LM-13) abilita alla professione: comprende una prova pratica valutativa prima della tesi.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il tirocinio pratico-valutativo dura sei mesi, anche non continuativi, in una farmacia aperta al pubblico o in ospedale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di laurea magistrale a ciclo unico.",
+  "prospettive": "Farmacie e ospedali cercano farmacisti, e la farmacia offre sempre più servizi di salute. È un lavoro stabile, con turni.",
+  "carriereVicine": [
+    "medico",
+    "chimico",
+    "biotecnologo",
+    "infermiere",
+    "tecnico-laboratorio-biomedico",
+    "nutrizionista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Laurea abilitante in Farmacia dall'a.a. 2023/2024",
+      "ente": "Università di Firenze",
+      "url": "https://www.corsodilaureafarmacia.unifi.it/upload/sub/didattica/2023/Laurea%20abilitante_%202023.pdf"
+    },
+    {
+      "titolo": "Lauree abilitanti: i decreti per farmacia, veterinaria, odontoiatria e psicologia",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/mercoledi-27072022/lauree-abilitanti-ecco-i-decreti-farmacia-veterinaria-odontoiatria-e"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In farmacia lo stipendio segue il contratto del settore; i titolari dipendono dall'andamento della farmacia.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile e richiesto",
+      "Aiuti le persone ogni giorno",
+      "Tante strade dopo la laurea"
+    ],
+    "contro": [
+      "Turni anche il sabato e nei festivi",
+      "Studio lungo e impegnativo",
+      "Responsabilità su ogni farmaco consegnato"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura chimica e biologia",
+    "Scegli bene il tirocinio",
+    "Impara a spiegare le terapie in modo semplice"
+  ],
+  "ai": "Software controllano interazioni e scorte in pochi secondi. Il consiglio, l'ascolto e la responsabilità restano del farmacista."
+}

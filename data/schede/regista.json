@@ -1,0 +1,195 @@
+{
+  "slug": "regista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Le strade più solide sono la Scuola nazionale di cinema del Centro sperimentale, l'Accademia d'arte drammatica per il teatro, le lauree DAMS e tanta pratica.",
+  "cosaFa": "Il regista guida un film, una serie, uno spettacolo, uno spot. Parte da una storia, sceglie come raccontarla, dirige attori e troupe, decide inquadrature, ritmo e tono, segue il montaggio. È responsabile della visione d'insieme del lavoro.",
+  "giornataTipo": "In preparazione: letture del copione, sopralluoghi, provini, riunioni con la squadra. Sul set: giornate lunghe di riprese. Dopo: ore in sala di montaggio. Tra un progetto e l'altro: scrittura e ricerca di finanziamenti.",
+  "doveLavora": [
+    "Case di produzione",
+    "Televisione e piattaforme",
+    "Teatri",
+    "Pubblicità",
+    "In proprio, con progetti indipendenti"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Linguaggio cinematografico",
+      "Direzione degli attori",
+      "Montaggio",
+      "Scrittura",
+      "Organizzazione di un set"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Visione",
+      "Comunicazione",
+      "Capacità di decidere",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Raccontare storie",
+    "Creatività",
+    "Guidare un gruppo",
+    "Passione"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema",
+      "testo": "Film e cortometraggi."
+    },
+    {
+      "nome": "Serie",
+      "testo": "Televisione e piattaforme."
+    },
+    {
+      "nome": "Pubblicità e videoclip",
+      "testo": "Lavori brevi e frequenti."
+    },
+    {
+      "nome": "Teatro",
+      "testo": "Messe in scena con attori dal vivo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Guarda tanti film e inizia a girare con il telefono.",
+      "azioni": [
+        "Gira piccole storie con gli amici",
+        "Guarda film di epoche diverse",
+        "Scrivi storie"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Realizza cortometraggi e partecipa a festival per giovani.",
+      "azioni": [
+        "Fai un cortometraggio completo",
+        "Partecipa a laboratori di cinema",
+        "Impara il montaggio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuola nazionale di cinema, accademie, lauree DAMS. Molti iniziano come assistenti alla regia.",
+      "azioni": [
+        "Prepara le selezioni delle scuole",
+        "Fai l'assistente su set veri",
+        "Costruisci un portfolio di corti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da corti, pubblicità, videoclip, assistenze. Il primo lungometraggio arriva dopo anni.",
+      "azioni": [
+        "Porta i tuoi corti ai festival",
+        "Costruisci una squadra di fiducia",
+        "Impara a scrivere progetti e cercare fondi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare alla regia da altri mestieri del set o dalla scrittura. Le scuole nazionali hanno spesso limiti di età: controlla i bandi.",
+    "azioni": [
+      "Lavora su set in altri ruoli",
+      "Realizza progetti tuoi",
+      "Controlla i limiti di età delle scuole"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cortometraggio",
+      "cosa": "Ti fa capire il mestiere."
+    },
+    {
+      "quando": "Selezioni delle scuole",
+      "cosa": "Molto competitive."
+    },
+    {
+      "quando": "Primo festival",
+      "cosa": "Fa conoscere il tuo lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il diploma della Scuola nazionale di cinema del Centro sperimentale, esclusa la conservazione del patrimonio, è equipollente alla laurea triennale L-03 (DAMS).",
+      "fonte": 1
+    },
+    {
+      "testo": "La Scuola seleziona gli allievi con un bando per corsi triennali; quello per il triennio 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 2
+    },
+    {
+      "testo": "L'Accademia nazionale d'arte drammatica forma anche registi di teatro, con titoli di livello universitario.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di scuola o università; poi anni di esperienza sul set.",
+  "prospettive": "Il settore audiovisivo cresce con le piattaforme, ma la regia è un ruolo molto competitivo. Si arriva passo dopo passo, spesso partendo da altri ruoli.",
+  "carriereVicine": [
+    "videomaker",
+    "sceneggiatore",
+    "attore",
+    "fotografo",
+    "producer-musicale",
+    "motion-designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando della Scuola nazionale di cinema del Centro sperimentale, 2022",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/22932"
+    },
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "Accademia nazionale d'arte drammatica",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/en/node/2123"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Centro sperimentale di cinematografia",
+      "descrizione": "Il sito della Scuola nazionale di cinema: corsi, bandi, ammissioni.",
+      "url": "https://www.fondazionecsc.it"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Compensi a progetto, molto variabili; nei primi anni il lavoro è discontinuo e spesso si fanno altri ruoli del set."
+    },
+    "costi": {
+      "testo": "Le scuole nazionali hanno costi contenuti ma posti limitati; le scuole private possono costare molto. Fare film costa: servono fondi e attrezzature."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Racconti le tue storie",
+      "Guidi un gruppo creativo",
+      "Lavoro mai uguale"
+    ],
+    "contro": [
+      "Molto competitivo",
+      "Lavoro discontinuo",
+      "Progetti che richiedono anni"
+    ]
+  },
+  "stradeMigliori": [
+    "Gira tanti cortometraggi",
+    "Lavora su set veri in altri ruoli",
+    "Impara a scrivere e cercare fondi"
+  ],
+  "ai": "L'AI genera immagini e aiuta nel montaggio. La visione, la direzione degli attori e la scelta di cosa raccontare restano umane."
+}

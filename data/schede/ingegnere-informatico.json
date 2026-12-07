@@ -1,0 +1,201 @@
+{
+  "slug": "ingegnere-informatico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si studia Ingegneria informatica: laurea triennale e, spesso, magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo, settore dell'informazione.",
+  "cosaFa": "L'ingegnere informatico progetta sistemi digitali: software complessi, reti, basi di dati, infrastrutture cloud, sistemi che collegano macchine e sensori. Analizza i requisiti, sceglie le architetture, guida lo sviluppo e controlla che tutto funzioni in modo sicuro e affidabile.",
+  "giornataTipo": "Una giornata può comprendere una riunione con il gruppo per decidere le priorità, ore di progettazione e scrittura di codice, revisioni del lavoro dei colleghi, analisi di un problema in produzione. Si lavora molto al computer e molto in squadra, spesso anche da remoto.",
+  "doveLavora": [
+    "Aziende informatiche e software house",
+    "Banche, assicurazioni, telecomunicazioni",
+    "Industria e automazione",
+    "Pubblica amministrazione",
+    "Startup",
+    "Università e ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmazione",
+      "Architetture software",
+      "Reti e sistemi",
+      "Basi di dati",
+      "Sicurezza informatica"
+    ],
+    "trasversali": [
+      "Ragionamento logico",
+      "Problem solving",
+      "Lavoro in squadra",
+      "Precisione",
+      "Voglia di imparare sempre"
+    ]
+  },
+  "valori": [
+    "Risolvere problemi",
+    "Innovazione",
+    "Buone prospettive",
+    "Lavoro anche da remoto"
+  ],
+  "strade": [
+    {
+      "nome": "Sviluppo e architettura",
+      "testo": "Progettare software grandi e affidabili."
+    },
+    {
+      "nome": "Cloud e infrastrutture",
+      "testo": "Server, reti, sistemi che reggono milioni di utenti."
+    },
+    {
+      "nome": "Sicurezza",
+      "testo": "Proteggere dati e sistemi."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Dottorato, università, laboratori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per ingegneria serve un diploma di scuola superiore. Il liceo scientifico e l'istituto tecnico informatico sono le scelte più vicine.",
+      "azioni": [
+        "Prova a programmare con risorse gratuite",
+        "Cura bene la matematica",
+        "Partecipa a corsi di coding o robotica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e logica contano più di tutto per il test d'ingresso. Fai progetti tuoi: un sito, un gioco, una piccola app.",
+      "azioni": [
+        "Fai le simulazioni del test d'ingresso",
+        "Partecipa alle Olimpiadi di informatica",
+        "Impara le basi dell'inglese tecnico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Ingegneria informatica, poi magistrale per ruoli di progettazione. Tirocini e progetti contano molto.",
+      "azioni": [
+        "Fai un tirocinio in azienda",
+        "Contribuisci a progetti open source",
+        "Valuta un periodo all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte come sviluppatore o analista, poi si cresce verso architetture, gestione di gruppi o specializzazioni. L'esame di Stato serve se vuoi firmare progetti come ingegnere.",
+      "azioni": [
+        "Aggiornati di continuo",
+        "Scegli una specializzazione",
+        "Valuta l'esame di Stato se ti serve"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi arriva da altre lauree scientifiche può entrare nell'informatica con magistrali o corsi specifici. Contano i progetti che sai mostrare.",
+    "azioni": [
+      "Costruisci un portfolio di progetti",
+      "Valuta una magistrale affine",
+      "Studia con costanza, anche online"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta delle superiori",
+      "cosa": "La matematica è la base."
+    },
+    {
+      "quando": "Test d'ingresso",
+      "cosa": "Logica e matematica decidono."
+    },
+    {
+      "quando": "Primo tirocinio",
+      "cosa": "Ti fa capire che lavoro ti piace."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al settore dell'informazione della sezione B si accede, per esempio, con la laurea L-8 in Ingegneria dell'informazione o con le lauree in Scienze e tecnologie informatiche.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 l'esame di Stato per ingegnere si è svolto in due sessioni, da fine luglio e da metà novembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea, cinque con la magistrale.",
+  "prospettive": "Le aziende cercano ingegneri informatici in quasi tutti i settori. Il lavoro cambia in fretta: chi continua a studiare ha molte strade aperte, anche all'estero.",
+  "carriereVicine": [
+    "sviluppatore-software",
+    "esperto-cybersecurity",
+    "cloud-engineer",
+    "ingegnere-machine-learning",
+    "data-scientist",
+    "tecnico-informatico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Ingegnere: titoli per l'accesso all'esame di Stato, sezione B",
+      "ente": "Università della Basilicata",
+      "url": "https://portale.unibas.it/site/home/didattica/esami-di-stato/anni-precedenti/documento44626.html"
+    },
+    {
+      "titolo": "Esame di Stato per ingegnere dell'informazione, sessioni 2026",
+      "ente": "Università Ca' Foscari Venezia",
+      "url": "https://www.unive.it/pag/9511/"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Molte offerte di lavoro",
+      "Puoi lavorare in tanti settori",
+      "Spesso si lavora anche da remoto"
+    ],
+    "contro": [
+      "Studio impegnativo, soprattutto in matematica",
+      "Tecnologie che cambiano in fretta",
+      "Molte ore davanti allo schermo"
+    ]
+  },
+  "stradeMigliori": [
+    "Programma fin da giovane, anche per gioco",
+    "Cura matematica e logica",
+    "Fai tirocini e progetti veri"
+  ],
+  "ai": "L'AI scrive codice e aiuta a trovare errori. Cresce il valore di chi sa progettare sistemi, valutare cosa produce l'AI e prendersi la responsabilità del risultato."
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "docente-sostegno",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Il docente di sostegno è un insegnante con una specializzazione in più, che si prende all'università con una selezione. Per le superiori serve prima l'abilitazione in una classe di concorso.",
+  "cosaFa": "Il docente di sostegno lavora con la classe in cui c'è un alunno con disabilità. Costruisce con i colleghi un piano educativo su misura, adatta materiali e verifiche, aiuta l'alunno a partecipare e la classe a includerlo. Collabora con la famiglia e con i servizi.",
+  "giornataTipo": "Si sta in classe con alunni e colleghi, a volte si lavora in piccolo gruppo. Fuori dalle lezioni ci sono riunioni, incontri con famiglia e specialisti, preparazione di materiali e documenti.",
+  "doveLavora": [
+    "Scuole dell'infanzia",
+    "Scuole primarie",
+    "Scuole medie",
+    "Scuole superiori",
+    "Scuole paritarie"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Didattica inclusiva",
+      "Piano educativo individualizzato",
+      "Tecnologie di supporto",
+      "Conoscenza delle disabilità",
+      "Normativa scolastica"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Empatia",
+      "Capacità di mediare",
+      "Creatività",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Inclusione",
+    "Far crescere gli altri",
+    "Aiutare gli altri",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Infanzia e primaria",
+      "testo": "Con la laurea in Scienze della formazione primaria."
+    },
+    {
+      "nome": "Scuola secondaria",
+      "testo": "Con l'abilitazione in una materia."
+    },
+    {
+      "nome": "Referente inclusione",
+      "testo": "Coordinare l'inclusione nella scuola."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Formare altri docenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per insegnare serve l'università. Qualsiasi scuola va bene; il liceo delle scienze umane è vicino.",
+      "azioni": [
+        "Fai volontariato con persone con disabilità",
+        "Aiuta i compagni in difficoltà",
+        "Informati su come si diventa insegnante"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scegli la laurea: Scienze della formazione primaria per infanzia e primaria, oppure una laurea nella materia che vuoi insegnare.",
+      "azioni": [
+        "Fai esperienze nei centri estivi inclusivi",
+        "Visita gli open day",
+        "Informati sui percorsi per insegnare"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Specializzazione",
+      "testo": "Dopo laurea e abilitazione, si accede alla specializzazione sul sostegno con una selezione all'università: prova preselettiva, scritta e orale.",
+      "azioni": [
+        "Prepara la selezione",
+        "Scegli l'ordine di scuola",
+        "Fai tirocinio con attenzione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "A scuola",
+      "testo": "Si lavora con supplenze, poi si entra di ruolo con i concorsi.",
+      "azioni": [
+        "Partecipa ai concorsi",
+        "Aggiornati su tecnologie e metodi",
+        "Collabora con i colleghi di classe"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti insegnanti già abilitati scelgono la specializzazione sul sostegno dopo qualche anno in classe.",
+    "azioni": [
+      "Controlla i requisiti per il tuo grado di scuola",
+      "Prepara la selezione",
+      "Organizza la frequenza obbligatoria"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della laurea",
+      "cosa": "Decide il grado di scuola."
+    },
+    {
+      "quando": "Abilitazione",
+      "cosa": "Necessaria per la secondaria."
+    },
+    {
+      "quando": "Selezione per la specializzazione",
+      "cosa": "Preselettiva, scritta e orale."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "I percorsi di specializzazione sul sostegno sono attivati dalle università con autorizzazione del Ministero: per il 2025/2026 li ha autorizzati il decreto 926 del 26 giugno 2026.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per la scuola secondaria serve l'abilitazione specifica nella classe di concorso del grado di scuola scelto.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Laurea, abilitazione e poi la specializzazione, che dura circa un anno accademico.",
+  "prospettive": "Le scuole hanno molto bisogno di docenti di sostegno specializzati: oggi molti posti sono coperti da supplenti senza specializzazione.",
+  "carriereVicine": [
+    "insegnante",
+    "maestro-primaria",
+    "educatore-professionale",
+    "pedagogista",
+    "logopedista",
+    "tutor-apprendimento"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando per i percorsi di specializzazione sul sostegno, XI ciclo, a.a. 2025/2026",
+      "ente": "Università di Foggia",
+      "url": "https://www.unifg.it/sites/default/files/2026-07/tfa-sostegno-2026-bando.pdf"
+    },
+    {
+      "titolo": "Bando TFA sostegno XI ciclo, a.a. 2025/2026",
+      "ente": "Università di Trieste",
+      "url": "https://portale.units.it/sites/default/files/2026-07/Bando%20TFA%20SOS%2025-26.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Nella scuola statale lo stipendio è fissato dal contratto nazionale e cresce con gli anni di servizio. Prima del ruolo, di solito, si lavora con supplenze."
+    },
+    "costi": {
+      "testo": "La specializzazione si paga all'università, con costi che variano tra le sedi. Per la laurea conta l'ISEE della famiglia."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro importante per l'inclusione",
+      "Molti posti disponibili",
+      "Ogni alunno è una sfida diversa"
+    ],
+    "contro": [
+      "Percorso lungo per arrivarci",
+      "Situazioni complesse",
+      "Molta documentazione"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza con persone con disabilità",
+    "Scegli bene il grado di scuola",
+    "Prepara la selezione con anticipo"
+  ],
+  "ai": "Strumenti digitali e AI aiutano ad adattare testi e materiali. Capire un alunno e costruire la sua inclusione resta lavoro umano."
+}

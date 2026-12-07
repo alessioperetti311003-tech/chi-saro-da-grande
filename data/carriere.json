@@ -61,7 +61,7 @@
    "albo"
   ],
   "inBreve": "Cura denti e bocca: previene i problemi, ripara, estrae e progetta apparecchi e protesi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "farmacista",
@@ -75,7 +75,7 @@
    "albo"
   ],
   "inBreve": "Conosce a fondo i farmaci, li consiglia e li prepara, e aiuta le persone a usarli nel modo giusto.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "fisioterapista",
@@ -125,7 +125,7 @@
    "albo"
   ],
   "inBreve": "Accompagna la gravidanza, il parto e i primi giorni dopo la nascita, insieme alla famiglia.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-radiologia",
@@ -155,7 +155,7 @@
    "albo"
   ],
   "inBreve": "Lavora con bambini e adulti che hanno difficoltà a parlare, comunicare o deglutire.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "dietista",
@@ -227,7 +227,7 @@
    "albo"
   ],
   "inBreve": "Accompagna le persone in un percorso di cura psicologica lungo e strutturato.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "operatore-socio-sanitario",
@@ -543,7 +543,7 @@
    "digitale"
   ],
   "inBreve": "Scrive il codice dei programmi che usiamo ogni giorno, dai gestionali ai servizi online.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sviluppatore-app",
@@ -575,7 +575,7 @@
    "digitale"
   ],
   "inBreve": "Trasforma i dati di un'organizzazione in grafici e risposte utili per decidere.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "data-scientist",
@@ -676,7 +676,7 @@
    "digitale"
   ],
   "inBreve": "Progetta come funzionano e come appaiono app e siti, partendo da come le persone li usano.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "game-developer",
@@ -744,7 +744,7 @@
    "digitale"
   ],
   "inBreve": "Progetta sistemi informatici complessi, dall'architettura del software all'hardware.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Software",
    "Reti",
@@ -813,7 +813,7 @@
    "albo"
   ],
   "inBreve": "Progetta e controlla ponti, strade ed edifici che devono durare e restare sicuri.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-gestionale",
@@ -827,7 +827,7 @@
    "albo"
   ],
   "inBreve": "Organizza processi, costi e produzione per far funzionare meglio un'azienda.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-biomedico",
@@ -2041,7 +2041,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Cerca e seleziona le persone giuste per i posti di lavoro di un'azienda.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "formatore-aziendale",
@@ -2187,7 +2187,7 @@
    "digitale"
   ],
   "inBreve": "Pianifica campagne online e misura i risultati per far conoscere e vendere un prodotto.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "seo-specialist",
@@ -2267,7 +2267,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Decide come un'azienda si presenta al mercato: prodotti, prezzi, canali e campagne.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "community-manager",
@@ -2422,7 +2422,7 @@
    "in-proprio"
   ],
   "inBreve": "Racconta persone, luoghi e prodotti con le immagini, in studio o sul campo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "videomaker",
@@ -2440,7 +2440,7 @@
    "in-proprio"
   ],
   "inBreve": "Gira e monta video per aziende, eventi, social e cinema.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "motion-designer",
@@ -2468,7 +2468,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Interpreta personaggi a teatro, al cinema, in TV e nel doppiaggio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "musicista",
@@ -2488,7 +2488,7 @@
    "in-proprio"
   ],
   "inBreve": "Suona, compone o canta, dal vivo o in studio, e spesso insegna musica.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "regista",
@@ -2500,7 +2500,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Guida la realizzazione di un film, uno spettacolo o una serie, dall'idea al set.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sceneggiatore",
@@ -2686,7 +2686,7 @@
    "albo"
   ],
   "inBreve": "Misura terreni ed edifici, progetta piccoli interventi e segue pratiche e cantieri.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "urbanista",
@@ -2900,7 +2900,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia i reati, chi li commette e come prevenirli, collaborando con tribunali, carceri, servizi e ricerca.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "consulente-privacy",
@@ -2985,7 +2985,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Cura e accompagna la crescita dei bambini da 0 a 3 anni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "educatore-professionale",
@@ -3025,7 +3025,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta e coordina interventi educativi in scuole, servizi e comunità.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "orientatore",
@@ -3058,7 +3058,7 @@
    "concorso"
   ],
   "inBreve": "Accompagna a scuola gli studenti con disabilità e costruisce con la classe un percorso su misura.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "mediatore-culturale",
@@ -3306,7 +3306,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Pilota aerei che trasportano passeggeri o merci, seguendo procedure molto precise.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "assistente-volo",

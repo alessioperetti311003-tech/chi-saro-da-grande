@@ -1,0 +1,182 @@
+{
+  "slug": "criminologo",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo dei criminologi. Si arriva da giurisprudenza, psicologia, sociologia o scienze investigative, con master o corsi di specializzazione in criminologia.",
+  "cosaFa": "Il criminologo studia i reati, chi li commette, chi li subisce e come prevenirli. Analizza dati e casi, collabora a ricerche, fa consulenze in procedimenti giudiziari quando è nominato, lavora su progetti di prevenzione e di reinserimento.",
+  "giornataTipo": "Dipende dal ruolo: in ricerca si leggono studi e si analizzano dati; in consulenza si studiano atti e si scrivono relazioni; nei progetti sociali si lavora con scuole, servizi e carceri.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Studi legali e consulenze",
+    "Servizi per la giustizia",
+    "Progetti di prevenzione",
+    "Forze dell'ordine, con concorso"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Criminologia e vittimologia",
+      "Diritto penale di base",
+      "Metodi di ricerca",
+      "Analisi di dati",
+      "Scrittura di relazioni"
+    ],
+    "trasversali": [
+      "Spirito critico",
+      "Rigore",
+      "Riservatezza",
+      "Equilibrio",
+      "Capacità di scrivere"
+    ]
+  },
+  "valori": [
+    "Giustizia",
+    "Capire le persone",
+    "Ricerca",
+    "Sicurezza delle persone"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca",
+      "testo": "Università, istituti, dottorato."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Su incarico in procedimenti."
+    },
+    {
+      "nome": "Prevenzione",
+      "testo": "Scuole, Comuni, progetti."
+    },
+    {
+      "nome": "Forze dell'ordine",
+      "testo": "Con concorsi, per esempio come psicologo o investigatore."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Qualsiasi liceo va bene.",
+      "azioni": [
+        "Leggi di attualità e giustizia, con spirito critico",
+        "Allenati a scrivere bene",
+        "Diffida dei racconti spettacolari: la realtà è diversa"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Pensa a quale laurea di base scegliere: giurisprudenza, psicologia o sociologia.",
+      "azioni": [
+        "Visita gli open day",
+        "Informati sui corsi di criminologia",
+        "Studia un po' di diritto"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Università e specializzazione",
+      "testo": "Una laurea di base, poi una magistrale o un master in criminologia.",
+      "azioni": [
+        "Scegli corsi universitari riconosciuti",
+        "Fai tirocini in servizi per la giustizia",
+        "Impara metodi di ricerca e statistica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti affiancano la criminologia a una professione principale: avvocato, psicologo, ricercatore.",
+      "azioni": [
+        "Costruisci una professione di base solida",
+        "Pubblica e partecipa a convegni",
+        "Valuta i concorsi pubblici"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Professionisti del diritto, della psicologia o delle forze dell'ordine possono specializzarsi con un master.",
+    "azioni": [
+      "Scegli master universitari",
+      "Valorizza l'esperienza",
+      "Costruisci una rete"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della laurea di base",
+      "cosa": "Decide la tua professione principale."
+    },
+    {
+      "quando": "Master o magistrale",
+      "cosa": "Ti specializza."
+    },
+    {
+      "quando": "Primi incarichi",
+      "cosa": "Spesso legati alla professione principale."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di università più un master.",
+  "prospettive": "I posti da criminologo puro sono pochi. Le prospettive migliori sono per chi unisce la criminologia a una professione solida.",
+  "carriereVicine": [
+    "avvocato",
+    "psicologo",
+    "sociologo",
+    "esperto-scienze-forensi",
+    "poliziotto",
+    "analista-osint"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Il guadagno dipende molto dalla professione principale.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I master privati possono costare molto.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Temi di grande interesse",
+      "Unisce diritto, psicologia e società",
+      "Lavoro utile per la sicurezza"
+    ],
+    "contro": [
+      "Pochi posti dedicati",
+      "Serve una professione di base",
+      "Temi pesanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una laurea di base forte",
+    "Diffida dei corsi che promettono troppo",
+    "Impara a fare ricerca"
+  ],
+  "ai": "L'AI analizza dati e documenti in fretta. Il giudizio, l'interpretazione dei casi e la responsabilità restano umani."
+}

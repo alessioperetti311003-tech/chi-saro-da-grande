@@ -1,0 +1,192 @@
+{
+  "slug": "ingegnere-gestionale",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si studia Ingegneria gestionale: laurea triennale e magistrale. L'esame di Stato, settore industriale, serve solo per le attività riservate all'ingegnere.",
+  "cosaFa": "L'ingegnere gestionale unisce tecnica ed economia. Organizza la produzione e la logistica, ottimizza processi e costi, analizza dati, gestisce progetti, valuta investimenti. Fa da ponte tra chi produce, chi vende e chi decide.",
+  "giornataTipo": "Molto tempo è fatto di analisi al computer, riunioni con reparti diversi, visite in produzione o in magazzino, presentazioni per la direzione. Spesso si lavora su più progetti nello stesso periodo.",
+  "doveLavora": [
+    "Industria manifatturiera",
+    "Società di consulenza",
+    "Logistica e trasporti",
+    "Banche e finanza",
+    "Energia e servizi",
+    "Startup"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione dei progetti",
+      "Logistica e catena di fornitura",
+      "Analisi dei dati",
+      "Economia e contabilità",
+      "Ricerca operativa"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Comunicazione",
+      "Visione d'insieme",
+      "Capacità di negoziare",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Far funzionare le cose",
+    "Buone prospettive",
+    "Varietà",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Operations",
+      "testo": "Produzione, qualità, logistica."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Progetti in aziende diverse."
+    },
+    {
+      "nome": "Supply chain",
+      "testo": "Acquisti, fornitori, magazzini."
+    },
+    {
+      "nome": "Finanza e controllo",
+      "testo": "Costi, investimenti, budget."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per ingegneria serve un diploma. Liceo scientifico o istituto tecnico vanno bene.",
+      "azioni": [
+        "Cura la matematica",
+        "Organizza un evento a scuola",
+        "Leggi come funziona un'azienda"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e logica per il test; curiosità per economia e organizzazione.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Partecipa a progetti di impresa simulata",
+        "Impara un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria gestionale. Stage in azienda e progetti con le imprese sono molto utili.",
+      "azioni": [
+        "Fai uno stage in azienda",
+        "Impara strumenti di analisi dati",
+        "Valuta un periodo all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso in consulenza o in ruoli di analisi e pianificazione. Con l'esperienza si gestiscono progetti, reparti, interi stabilimenti.",
+      "azioni": [
+        "Scegli un settore e approfondiscilo",
+        "Cura le competenze di gestione delle persone",
+        "Valuta certificazioni di gestione progetti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea tecnica o economica può specializzarsi in gestione con una magistrale o un master.",
+    "azioni": [
+      "Valuta un master in gestione",
+      "Parti da ruoli di analisi",
+      "Impara a gestire progetti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test d'ingresso",
+      "cosa": "Matematica e logica."
+    },
+    {
+      "quando": "Primo stage",
+      "cosa": "Ti fa capire quale settore ti piace."
+    },
+    {
+      "quando": "Primo progetto gestito",
+      "cosa": "Il passo verso la responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al settore industriale della sezione B si accede, per esempio, con la laurea L-9 in Ingegneria industriale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale.",
+  "prospettive": "Le aziende cercano chi sa unire tecnica, dati ed economia. È un profilo molto richiesto, in Italia e all'estero.",
+  "carriereVicine": [
+    "supply-chain-manager",
+    "project-manager",
+    "consulente-aziendale",
+    "business-analyst",
+    "manager",
+    "ingegnere-meccanico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Ingegnere: titoli per l'accesso all'esame di Stato, sezione B",
+      "ente": "Università della Basilicata",
+      "url": "https://portale.unibas.it/site/home/didattica/esami-di-stato/anni-precedenti/documento44626.html"
+    },
+    {
+      "titolo": "Rapporto 2026 sugli esiti occupazionali della laurea, capitolo sulle retribuzioni",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea, chi viene da informatica o da ingegneria industriale e dell'informazione supera in media i 2.000 € netti al mese, sopra la media dei laureati.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Molte offerte di lavoro",
+      "Lavoro vario, tra tecnica ed economia",
+      "Si può crescere verso la direzione"
+    ],
+    "contro": [
+      "Ritmi alti, soprattutto in consulenza",
+      "Molte riunioni",
+      "Responsabilità su costi e risultati"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in aziende diverse",
+    "Impara ad analizzare dati",
+    "Allenati a presentare in modo chiaro"
+  ],
+  "ai": "L'AI ottimizza magazzini, previsioni e pianificazioni. Serve chi sa decidere tra le opzioni e far cambiare il modo di lavorare delle persone."
+}

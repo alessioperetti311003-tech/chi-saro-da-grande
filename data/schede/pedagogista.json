@@ -1,0 +1,201 @@
+{
+  "slug": "pedagogista",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve una laurea magistrale in ambito pedagogico (per esempio LM-85 Scienze pedagogiche). La legge 55 del 2024 ha istituito l'albo dei pedagogisti.",
+  "cosaFa": "Il pedagogista è l'esperto dei processi educativi. Progetta e coordina servizi educativi, supporta famiglie e scuole, forma educatori e insegnanti, valuta progetti, fa consulenza su difficoltà di crescita e di apprendimento. Lavora con bambini, ragazzi e adulti.",
+  "giornataTipo": "Una giornata può comprendere un colloquio con una famiglia, una riunione di coordinamento con educatori, la progettazione di un intervento, una formazione per insegnanti. C'è molto lavoro di scrittura e di relazione.",
+  "doveLavora": [
+    "Servizi educativi e sociali",
+    "Scuole e reti di scuole",
+    "Cooperative",
+    "Comuni e aziende sanitarie",
+    "Studi privati",
+    "Enti di formazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione educativa",
+      "Consulenza alle famiglie",
+      "Coordinamento di servizi",
+      "Valutazione",
+      "Formazione degli adulti"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Visione d'insieme",
+      "Capacità di mediare",
+      "Comunicazione",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Crescita delle persone",
+    "Aiutare le famiglie",
+    "Responsabilità",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Coordinamento",
+      "testo": "Nidi, servizi educativi, comunità."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Famiglie, scuole, difficoltà di apprendimento."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Insegnanti ed educatori."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Università."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Il liceo delle scienze umane è vicino a questo lavoro.",
+      "azioni": [
+        "Leggi e informati sull'educazione",
+        "Fai volontariato con bambini e ragazzi",
+        "Allenati a scrivere"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Pensa a Scienze dell'educazione come triennale.",
+      "azioni": [
+        "Fai esperienze educative",
+        "Visita gli open day",
+        "Informati sulle lauree magistrali pedagogiche"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale L-19 e poi magistrale pedagogica. Tirocini in servizi diversi.",
+      "azioni": [
+        "Scegli tirocini variati",
+        "Impara a progettare e valutare",
+        "Informati sull'iscrizione all'albo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora spesso prima come educatore, poi come coordinatore o consulente.",
+      "azioni": [
+        "Iscriviti all'albo quando previsto",
+        "Specializzati in un'area",
+        "Aggiornati con la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Educatori e insegnanti possono diventare pedagogisti con una laurea magistrale. Le regole sull'albo sono recenti: informati bene.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Informati sull'albo nella tua Regione",
+      "Valorizza l'esperienza educativa"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Triennale",
+      "cosa": "Scienze dell'educazione è la base."
+    },
+    {
+      "quando": "Magistrale",
+      "cosa": "Ti qualifica come pedagogista."
+    },
+    {
+      "quando": "Albo",
+      "cosa": "Le regole sono in definizione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La legge di bilancio 2018 attribuisce la qualifica di pedagogista a chi ha una laurea magistrale nelle classi pedagogiche indicate dalla legge.",
+      "fonte": 1
+    },
+    {
+      "testo": "La legge 55 del 2024 ha istituito l'albo dei pedagogisti, all'interno dell'Ordine delle professioni pedagogiche ed educative.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 il Parlamento discute modifiche a questa legge: prima di iscriverti controlla le regole in vigore.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale.",
+  "prospettive": "Servizi educativi, scuole e famiglie chiedono sempre più consulenza pedagogica. L'albo è recente: il ruolo si sta definendo.",
+  "carriereVicine": [
+    "educatore-professionale",
+    "educatore-infanzia",
+    "psicologo",
+    "insegnante",
+    "orientatore",
+    "formatore-aziendale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Legge 205/2017, commi 594-601: educatori e pedagogisti",
+      "ente": "Università di Ferrara (testo della legge)",
+      "url": "https://www.unife.it/letterefilosofia/filo.edu/insegnamenti/sociologia_educazione/materiale-didattico/legge-205-commi-594-601_testo-integrale"
+    },
+    {
+      "titolo": "Legge 15 aprile 2024, n. 55, sulle professioni pedagogiche ed educative",
+      "ente": "Normattiva",
+      "url": "https://www.normattiva.it/eli/id/2024/04/23/24G00072/CONSOLIDATED/"
+    },
+    {
+      "titolo": "Dossier sul disegno di legge A.S. 1712, modifiche alla legge 55/2024",
+      "ente": "Senato della Repubblica, Servizio Studi",
+      "url": "https://documenti.camera.it/leg19/dossier/pdf/CU0183.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da coordinatore o consulente il guadagno dipende da incarichi ed esperienza.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro con impatto su famiglie e scuole",
+      "Ruoli di responsabilità",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Si parte spesso da ruoli meno pagati",
+      "Regole dell'albo ancora in evoluzione",
+      "Molto lavoro di scrittura"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza come educatore",
+    "Scegli una magistrale con tirocini",
+    "Specializzati in un'area"
+  ],
+  "ai": "L'AI può preparare materiali e prime bozze di progetto. Capire le persone e accompagnare il cambiamento resta lavoro del pedagogista."
+}

@@ -1,0 +1,199 @@
+{
+  "slug": "odontoiatra",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea magistrale a ciclo unico in Odontoiatria e protesi dentaria (LM-46), sei anni, abilitante. Si entra con il semestre filtro: tre esami comuni con Medicina e una graduatoria nazionale.",
+  "cosaFa": "L'odontoiatra, il dentista, cura denti, gengive e bocca. Visita, cura le carie, estrae denti, fa protesi e impianti, corregge la posizione dei denti, insegna la prevenzione. Lavora con assistenti, igienisti e odontotecnici.",
+  "giornataTipo": "La giornata è fatta di appuntamenti: visite, cure, interventi. Tra un paziente e l'altro si guardano radiografie, si scrivono piani di cura, si parla con lo staff. Chi ha uno studio si occupa anche di gestione e conti.",
+  "doveLavora": [
+    "Studi dentistici privati",
+    "Cliniche odontoiatriche",
+    "Ospedali e strutture pubbliche",
+    "Università e ricerca",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Visita e cura delle carie",
+      "Chirurgia orale",
+      "Protesi e implantologia",
+      "Ortodonzia",
+      "Radiologia odontoiatrica"
+    ],
+    "trasversali": [
+      "Manualità fine",
+      "Calma",
+      "Empatia",
+      "Precisione",
+      "Spirito imprenditoriale"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Lavoro manuale preciso",
+    "Autonomia",
+    "Buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "Studio proprio",
+      "testo": "Libera professione con un team."
+    },
+    {
+      "nome": "Ortodonzia",
+      "testo": "Apparecchi e allineamento dei denti."
+    },
+    {
+      "nome": "Chirurgia e implantologia",
+      "testo": "Interventi e impianti."
+    },
+    {
+      "nome": "Pedodonzia",
+      "testo": "Cure per bambini."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Il liceo scientifico ti prepara alle materie del semestre filtro.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Prova lavori manuali di precisione",
+        "Chiedi al tuo dentista com'è il lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il semestre filtro si basa su chimica, fisica e biologia. Prepara queste materie con anticipo.",
+      "azioni": [
+        "Rafforza chimica, fisica e biologia",
+        "Usa le piattaforme gratuite del Ministero per prepararti",
+        "Valuta anche un corso affine come seconda scelta"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Sei anni, con molta pratica clinica negli ultimi anni. La laurea è abilitante.",
+      "azioni": [
+        "Sfrutta il tirocinio clinico",
+        "Allena la manualità",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso collaborando in studi già avviati, poi si sceglie una specializzazione o si apre uno studio.",
+      "azioni": [
+        "Scegli un campo in cui specializzarti",
+        "Impara la gestione di uno studio",
+        "Aggiornati con la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può entrare anche dopo altri studi, passando dal semestre filtro e dalla graduatoria.",
+    "azioni": [
+      "Iscriviti al semestre filtro",
+      "Scegli un corso affine come paracadute",
+      "Prepara bene le tre materie"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Semestre filtro",
+      "cosa": "Tre esami e una graduatoria nazionale."
+    },
+    {
+      "quando": "Tirocinio clinico",
+      "cosa": "Ti mette davanti ai pazienti."
+    },
+    {
+      "quando": "Laurea abilitante",
+      "cosa": "Poi l'iscrizione all'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dal 2025/2026 il primo semestre di Medicina, Odontoiatria e Veterinaria è aperto e senza test: si seguono Chimica e propedeutica biochimica, Fisica e Biologia.",
+      "fonte": 1
+    },
+    {
+      "testo": "I punteggi dei tre esami del semestre filtro formano la graduatoria nazionale per entrare al corso.",
+      "fonte": 2
+    },
+    {
+      "testo": "La laurea in Odontoiatria e protesi dentaria è stata resa abilitante con la legge 163 del 2021, con un tirocinio pratico-valutativo nel corso.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Sei anni di laurea magistrale a ciclo unico.",
+  "prospettive": "La cura dei denti è sempre richiesta. All'inizio si lavora spesso come collaboratore; aprire uno studio richiede investimenti importanti.",
+  "carriereVicine": [
+    "medico",
+    "igienista-dentale",
+    "assistente-studio-odontoiatrico",
+    "veterinario",
+    "farmacista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Medicina, Odontoiatria e Veterinaria: accesso e semestre filtro",
+      "ente": "Università di Milano",
+      "url": "https://www.unimi.it/it/studiare/immatricolarsi-e-iscriversi/medicina-odontoiatria-e-veterinaria-accesso-e-semestre-aperto"
+    },
+    {
+      "titolo": "Esami del semestre filtro 2026/2027",
+      "ente": "Università di Bari",
+      "url": "https://www.uniba.it/it/didattica/numero-programmato/semestre-aperto/2026-2027/semestre-filtro/esami"
+    },
+    {
+      "titolo": "Lauree abilitanti: i decreti per farmacia, veterinaria, odontoiatria e psicologia",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/mercoledi-27072022/lauree-abilitanti-ecco-i-decreti-farmacia-veterinaria-odontoiatria-e"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende da pazienti, specializzazione e costi dello studio.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Aprire uno studio richiede attrezzature costose.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro autonomo con buone prospettive",
+      "Vedi subito il risultato",
+      "Unisci scienza e manualità"
+    ],
+    "contro": [
+      "Studio lungo e selettivo",
+      "Aprire uno studio costa molto",
+      "Posture faticose"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto chimica, fisica e biologia",
+    "Allena la manualità fine",
+    "Scegli una specializzazione dopo qualche anno"
+  ],
+  "ai": "Scanner, stampa 3D e AI aiutano a progettare protesi e leggere radiografie. Le mani, il giudizio clinico e il rapporto con il paziente restano umani."
+}

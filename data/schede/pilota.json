@@ -1,0 +1,190 @@
+{
+  "slug": "pilota",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Per volare come professionista servono la licenza di pilota commerciale e poi quella di linea, rilasciate dall'ENAC, con un certificato medico di prima classe. Ci si forma in scuole di volo autorizzate.",
+  "cosaFa": "Il pilota conduce aerei o elicotteri per trasportare passeggeri e merci in sicurezza. Prepara il volo controllando meteo, carburante e rotta, esegue le procedure con il collega in cabina, comunica con il controllo del traffico aereo, gestisce gli imprevisti.",
+  "giornataTipo": "Ci si presenta in aeroporto prima del volo per il briefing. Poi i controlli, il volo, l'atterraggio, e a volte altri voli nello stesso giorno. Sul lungo raggio si passano notti all'estero. Ci sono addestramenti periodici al simulatore.",
+  "doveLavora": [
+    "Compagnie aeree di linea",
+    "Compagnie cargo",
+    "Voli privati e aerotaxi",
+    "Elisoccorso e lavoro aereo",
+    "Scuole di volo, come istruttore"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pilotaggio",
+      "Navigazione e meteorologia",
+      "Procedure di sicurezza",
+      "Inglese aeronautico",
+      "Gestione dell'equipaggio"
+    ],
+    "trasversali": [
+      "Calma",
+      "Responsabilità",
+      "Concentrazione",
+      "Lavoro in squadra",
+      "Capacità di decidere"
+    ]
+  },
+  "valori": [
+    "Volare",
+    "Sicurezza delle persone",
+    "Possibilità di viaggiare",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Linea",
+      "testo": "Compagnie aeree, da primo ufficiale a comandante."
+    },
+    {
+      "nome": "Cargo",
+      "testo": "Trasporto merci."
+    },
+    {
+      "nome": "Elicottero",
+      "testo": "Elisoccorso, lavoro aereo."
+    },
+    {
+      "nome": "Istruttore",
+      "testo": "Insegnare a volare."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Matematica, fisica e inglese sono le materie che contano di più.",
+      "azioni": [
+        "Cura matematica, fisica e inglese",
+        "Visita un aeroclub",
+        "Informati sulla visita medica di prima classe"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fai presto la visita medica di prima classe: senza, la strada non si può fare.",
+      "azioni": [
+        "Fai la visita in un centro aeromedico",
+        "Prova un volo introduttivo",
+        "Rafforza l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Scuola di volo",
+      "testo": "Corso integrato o modulare in una scuola autorizzata: teoria per la licenza di linea e ore di volo per la licenza commerciale.",
+      "azioni": [
+        "Confronta costi e risultati delle scuole",
+        "Valuta i programmi delle compagnie",
+        "Studia con costanza per gli esami teorici"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In compagnia",
+      "testo": "Si parte da primo ufficiale; con ore di volo ed esperienza si diventa comandante.",
+      "azioni": [
+        "Mantieni valide licenze e visite",
+        "Prepara i controlli periodici",
+        "Accumula ore di volo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, se si supera la visita di prima classe. Il costo della formazione è il vero ostacolo.",
+    "azioni": [
+      "Fai prima la visita medica",
+      "Valuta i finanziamenti e i programmi delle compagnie",
+      "Scegli una scuola autorizzata"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Visita medica di prima classe",
+      "cosa": "Decide se puoi fare questo lavoro."
+    },
+    {
+      "quando": "Scelta della scuola di volo",
+      "cosa": "Costo e qualità contano."
+    },
+    {
+      "quando": "Prima assunzione",
+      "cosa": "Spesso legata alle ore di volo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'ENAC rilascia le licenze: con la licenza commerciale (CPL) e con quella di linea (ATPL) si vola come professionista.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per la licenza commerciale e quella di linea serve l'idoneità psicofisica di prima classe, certificata da un centro aeromedico.",
+      "fonte": 2
+    },
+    {
+      "testo": "Il corso integrato porta alla licenza commerciale con la teoria della licenza di linea, con 750 ore di istruzione teorica.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Circa due anni di scuola di volo intensiva; poi anni di esperienza.",
+  "prospettive": "Il traffico aereo è in crescita e le compagnie cercano piloti, ma la formazione costa molto e l'assunzione dipende dal mercato.",
+  "carriereVicine": [
+    "assistente-volo",
+    "controllore-volo",
+    "pilota-militare",
+    "tecnico-manutenzione-aeronautica",
+    "ingegnere-aerospaziale",
+    "pilota-droni"
+  ],
+  "fonti": [
+    {
+      "titolo": "Piloti: licenze e percorsi",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/piloti/"
+    },
+    {
+      "titolo": "Diventare pilota: l'idoneità psicofisica",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/?p=18072"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "ENAC, piloti",
+      "descrizione": "La pagina ufficiale dell'ENAC sulle licenze di pilotaggio, gli esami e la modulistica.",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/piloti/"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio dipende dalla compagnia, dal ruolo e dalle ore di volo: cresce molto da primo ufficiale a comandante."
+    },
+    "costi": {
+      "testo": "La formazione in una scuola di volo privata costa molto; alcune compagnie hanno programmi che la finanziano in parte."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Volare per lavoro",
+      "Buone prospettive con l'esperienza",
+      "Viaggi"
+    ],
+    "contro": [
+      "Formazione molto costosa",
+      "Orari irregolari e notti fuori",
+      "Controlli medici e professionali continui"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai subito la visita di prima classe",
+    "Cura inglese, matematica e fisica",
+    "Confronta bene le scuole di volo"
+  ],
+  "ai": "Il pilota automatico e i sistemi di bordo fanno già molto. Restano del pilota le decisioni, la sicurezza e la gestione degli imprevisti."
+}

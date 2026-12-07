@@ -1,0 +1,200 @@
+{
+  "slug": "ingegnere-civile",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si studia Ingegneria civile, edile o ambientale: laurea triennale e magistrale. Per firmare progetti servono l'esame di Stato e l'iscrizione all'albo, settore civile e ambientale.",
+  "cosaFa": "L'ingegnere civile progetta e segue la costruzione di edifici, ponti, strade, gallerie, reti idriche, opere di difesa del territorio. Calcola strutture e materiali, rispetta norme e sicurezza, dirige i lavori in cantiere, controlla costi e tempi.",
+  "giornataTipo": "Una parte del tempo è in ufficio: calcoli, disegni, relazioni, pratiche. L'altra è in cantiere: sopralluoghi, riunioni con imprese e tecnici, controlli. Ci sono scadenze legate ai permessi e ai lavori.",
+  "doveLavora": [
+    "Studi di ingegneria",
+    "Imprese di costruzione",
+    "Società di infrastrutture e trasporti",
+    "Pubblica amministrazione",
+    "In proprio, come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scienza delle costruzioni",
+      "Calcolo strutturale",
+      "Software di progettazione",
+      "Norme tecniche e sicurezza",
+      "Direzione lavori"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Responsabilità",
+      "Organizzazione",
+      "Capacità di decidere",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Costruire cose che restano",
+    "Sicurezza delle persone",
+    "Responsabilità",
+    "Lavoro vario tra ufficio e cantiere"
+  ],
+  "strade": [
+    {
+      "nome": "Strutture",
+      "testo": "Calcolo di edifici e ponti, anche antisismici."
+    },
+    {
+      "nome": "Infrastrutture",
+      "testo": "Strade, ferrovie, gallerie."
+    },
+    {
+      "nome": "Idraulica e ambiente",
+      "testo": "Acqua, territorio, rischio idrogeologico."
+    },
+    {
+      "nome": "Cantiere",
+      "testo": "Direzione lavori e gestione dei progetti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per ingegneria serve un diploma. Il liceo scientifico e il tecnico Costruzioni, ambiente e territorio sono vicini.",
+      "azioni": [
+        "Cura la matematica",
+        "Osserva un cantiere: chi fa cosa?",
+        "Prova il disegno tecnico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e fisica contano per il test d'ingresso.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Visita gli open day di ingegneria",
+        "Impara un software di disegno"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria civile, edile o ambientale. Tirocini in studi o imprese ti preparano.",
+      "azioni": [
+        "Fai un tirocinio in uno studio o in un'impresa",
+        "Scegli la specializzazione in magistrale",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo l'esame di Stato puoi firmare progetti. Si cresce da collaboratore a progettista, direttore lavori o responsabile di commessa.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Aggiornati con la formazione continua",
+        "Specializzati: strutture, idraulica, trasporti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea tecnica affine può completare gli studi in ingegneria con una magistrale, se ha i requisiti.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai esperienza in uno studio",
+      "Prepara l'esame di Stato"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test d'ingresso",
+      "cosa": "Matematica e fisica."
+    },
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Decide la tua specializzazione."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Ti abilita a firmare progetti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al settore civile e ambientale della sezione B si accede, per esempio, con la laurea L-7 in Ingegneria civile e ambientale o L-23 in Scienze e tecniche dell'edilizia.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 l'esame di Stato per ingegnere si è svolto in due sessioni, da fine luglio e da metà novembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "Manutenzione di infrastrutture, sicurezza sismica e transizione energetica tengono alta la richiesta. Il settore segue però l'andamento delle costruzioni.",
+  "carriereVicine": [
+    "architetto",
+    "geometra",
+    "capo-cantiere",
+    "ingegnere-ambientale",
+    "urbanista",
+    "bim-specialist"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Ingegnere: titoli per l'accesso all'esame di Stato, sezione B",
+      "ente": "Università della Basilicata",
+      "url": "https://portale.unibas.it/site/home/didattica/esami-di-stato/anni-precedenti/documento44626.html"
+    },
+    {
+      "titolo": "Esame di Stato per ingegnere dell'informazione, sessioni 2026",
+      "ente": "Università Ca' Foscari Venezia",
+      "url": "https://www.unive.it/pag/9511/"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da libero professionista il guadagno dipende da clienti e progetti.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Costruisci opere che restano nel tempo",
+      "Lavoro tra ufficio e cantiere",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Grande responsabilità legale",
+      "Molta burocrazia",
+      "Il lavoro segue l'andamento dell'edilizia"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura matematica e fisica",
+    "Fai tirocini in cantiere",
+    "Impara bene i software di calcolo e modellazione"
+  ],
+  "ai": "Software e AI fanno calcoli e varianti velocemente. Restano dell'ingegnere il giudizio, la responsabilità della firma e la gestione del cantiere."
+}

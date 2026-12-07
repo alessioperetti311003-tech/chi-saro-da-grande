@@ -1,0 +1,199 @@
+{
+  "slug": "ostetrico",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Serve la laurea triennale in Ostetricia (classe L/SNT1), che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "L'ostetrica o l'ostetrico segue la salute della donna in tutte le fasi: gravidanza, parto, dopo il parto, allattamento, contraccezione, prevenzione. Assiste i parti fisiologici in autonomia, riconosce quando serve il medico, sostiene le famiglie con il neonato.",
+  "giornataTipo": "In sala parto si lavora a turni, giorno e notte, con momenti calmi e momenti molto intensi. In consultorio o in ambulatorio ci sono visite, corsi di accompagnamento alla nascita, controlli dopo il parto.",
+  "doveLavora": [
+    "Sale parto e reparti di ostetricia",
+    "Consultori familiari",
+    "Ambulatori e servizi territoriali",
+    "Libera professione, anche a domicilio",
+    "Cooperazione internazionale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Assistenza alla gravidanza e al parto",
+      "Cura del neonato",
+      "Prevenzione e screening",
+      "Sostegno all'allattamento",
+      "Educazione alla salute"
+    ],
+    "trasversali": [
+      "Calma",
+      "Empatia",
+      "Capacità di decidere",
+      "Resistenza",
+      "Comunicazione"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Accompagnare momenti importanti",
+    "Responsabilità",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Sala parto",
+      "testo": "Assistenza in ospedale."
+    },
+    {
+      "nome": "Territorio",
+      "testo": "Consultori, prevenzione, corsi."
+    },
+    {
+      "nome": "Libera professione",
+      "testo": "Accompagnamento e visite a domicilio."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Con la laurea magistrale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Le scienze aiutano per il test.",
+      "azioni": [
+        "Cura scienze e biologia",
+        "Informati su cosa fa un'ostetrica",
+        "Fai volontariato in ambito sociale o sanitario"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Ripassa biologia e chimica",
+        "Fai le simulazioni del test",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tanto tirocinio in sala parto, reparti e consultori. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara a gestire l'emergenza con calma",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in ospedale, sul territorio o in libera professione. Con la magistrale si può coordinare.",
+      "azioni": [
+        "Partecipa ai concorsi delle aziende sanitarie",
+        "Specializzati con master",
+        "Aggiornati con la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può entrare anche da adulti, passando il test nazionale.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza tirocini e turni",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Primo tirocinio in sala parto",
+      "cosa": "Ti mostra il lavoro vero."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti abilita; poi l'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Ostetricia è ad accesso programmato nazionale e abilita all'esercizio della professione sanitaria di ostetrica e ostetrico.",
+      "fonte": 1
+    },
+    {
+      "testo": "Si è abilitati con l'esame di laurea e l'iscrizione al relativo albo professionale.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea; due in più per la magistrale.",
+  "prospettive": "Ospedali e consultori cercano ostetriche e ostetrici; il lavoro sul territorio e la libera professione stanno crescendo.",
+  "carriereVicine": [
+    "infermiere",
+    "infermiere-pediatrico",
+    "medico",
+    "psicologo",
+    "educatore-infanzia"
+  ],
+  "fonti": [
+    {
+      "titolo": "Corso di laurea in Ostetricia",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/ostetricia-ost-l/"
+    },
+    {
+      "titolo": "Ostetricia (classe L/SNT1): profilo professionale",
+      "ente": "Università di Milano",
+      "url": "https://www.unimi.it/it/corsi/altre_offerte/aa-2020/2021/ostetricia-classe-l/snt1-immatricolati-dallanno-accademico-2011/12-allanno-accademico-2018/19"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nel pubblico lo stipendio segue il contratto della sanità, con indennità per i turni.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Accompagni momenti unici",
+      "Lavoro autonomo nelle situazioni fisiologiche",
+      "Si trova lavoro"
+    ],
+    "contro": [
+      "Turni di notte e nei festivi",
+      "Situazioni di emergenza",
+      "Responsabilità molto alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati per il test con anticipo",
+    "Fai il tirocinio con attenzione e domande",
+    "Impara a mantenere la calma"
+  ],
+  "ai": "Monitor e software aiutano a seguire madre e bambino. La presenza, l'ascolto e le mani dell'ostetrica restano insostituibili."
+}

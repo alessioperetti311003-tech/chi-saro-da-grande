@@ -1,0 +1,187 @@
+{
+  "slug": "attore",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio, ma una scuola seria conta molto. L'Accademia nazionale d'arte drammatica è l'istituzione statale che rilascia titoli di livello universitario.",
+  "cosaFa": "L'attore interpreta personaggi a teatro, al cinema, in televisione, nella pubblicità, nel doppiaggio. Studia il testo, prova con il regista e gli altri attori, cura voce e corpo, va ai provini. Spesso alterna periodi di lavoro intenso e periodi di attesa.",
+  "giornataTipo": "Durante una produzione: prove lunghe, poi spettacoli la sera o riprese anche di notte. Tra un lavoro e l'altro: allenamento, studio, provini, contatti con agenti. Molti fanno anche altri lavori.",
+  "doveLavora": [
+    "Teatri e compagnie",
+    "Cinema e serie",
+    "Televisione",
+    "Doppiaggio",
+    "Pubblicità",
+    "Laboratori teatrali per scuole"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Recitazione",
+      "Uso della voce e dizione",
+      "Movimento scenico",
+      "Lettura e analisi del testo",
+      "Recitazione davanti alla camera"
+    ],
+    "trasversali": [
+      "Sensibilità",
+      "Disciplina",
+      "Resistenza ai rifiuti",
+      "Lavoro in squadra",
+      "Memoria"
+    ]
+  },
+  "valori": [
+    "Esprimersi",
+    "Creatività",
+    "Raccontare storie",
+    "Passione"
+  ],
+  "strade": [
+    {
+      "nome": "Teatro",
+      "testo": "Compagnie, tournée, festival."
+    },
+    {
+      "nome": "Cinema e serie",
+      "testo": "Provini e casting."
+    },
+    {
+      "nome": "Doppiaggio",
+      "testo": "La voce come strumento."
+    },
+    {
+      "nome": "Teatro educativo",
+      "testo": "Laboratori con ragazzi e scuole."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Fai teatro: a scuola, in parrocchia, in un laboratorio.",
+      "azioni": [
+        "Iscriviti a un laboratorio teatrale",
+        "Leggi testi teatrali",
+        "Allenati a parlare in pubblico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Continua con il teatro e informati sulle scuole e accademie: molte hanno selezioni.",
+      "azioni": [
+        "Prepara monologhi per le selezioni",
+        "Vai a teatro spesso",
+        "Cura dizione e voce"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Accademia o scuola",
+      "testo": "Accademie e scuole riconosciute hanno corsi triennali con frequenza obbligatoria e selezioni d'ingresso.",
+      "azioni": [
+        "Prepara bene le selezioni",
+        "Lavora su voce e corpo",
+        "Fai saggi e spettacoli"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Provini, compagnie, primi ruoli. Un agente aiuta per cinema e televisione.",
+      "azioni": [
+        "Prepara un buon materiale video",
+        "Cerca un agente",
+        "Continua ad allenarti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, ma le selezioni delle accademie hanno spesso limiti di età: controlla i bandi.",
+    "azioni": [
+      "Frequenta laboratori seri",
+      "Controlla i limiti di età nei bandi",
+      "Prepara materiale per i provini"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo laboratorio",
+      "cosa": "Ti fa capire se il palco fa per te."
+    },
+    {
+      "quando": "Selezioni dell'accademia",
+      "cosa": "Molto competitive."
+    },
+    {
+      "quando": "Primi provini",
+      "cosa": "Parte del lavoro, anche i no."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'Accademia nazionale d'arte drammatica è l'unica istituzione statale per la formazione di attori e registi che rilascia titoli di livello universitario.",
+      "fonte": 1
+    },
+    {
+      "testo": "Come tutte le istituzioni AFAM, prevede un esame di ammissione ai corsi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di accademia o scuola; poi formazione continua.",
+  "prospettive": "Il lavoro c'è, ma è discontinuo e molto competitivo. Molti uniscono recitazione, doppiaggio, insegnamento e altri lavori.",
+  "carriereVicine": [
+    "regista",
+    "musicista",
+    "ballerino",
+    "sceneggiatore",
+    "content-creator",
+    "podcaster"
+  ],
+  "fonti": [
+    {
+      "titolo": "Accademia nazionale d'arte drammatica",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/en/node/2123"
+    },
+    {
+      "titolo": "URP Orienta: i corsi AFAM",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/urp/urp-orienta"
+    }
+  ],
+  "approfondimenti": [
+    {
+      "tipo": "sito",
+      "titolo": "Accademia nazionale d'arte drammatica",
+      "descrizione": "La pagina del Ministero sull'accademia statale che forma attori e registi.",
+      "url": "https://www.mur.gov.it/en/node/2123"
+    }
+  ],
+  "soldi": {
+    "guadagno": {
+      "testo": "Compensi a produzione o a giornata, molto variabili; periodi senza lavoro sono normali. Molti hanno altre entrate."
+    },
+    "costi": {
+      "testo": "Le accademie statali hanno contributi contenuti; le scuole private possono costare molto."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Ti esprimi e racconti storie",
+      "Lavori in squadra con artisti",
+      "Ogni ruolo è diverso"
+    ],
+    "contro": [
+      "Lavoro discontinuo",
+      "Molti rifiuti",
+      "Entrate incerte"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanto teatro fin da giovane",
+    "Prepara con cura le selezioni",
+    "Allena voce e corpo"
+  ],
+  "ai": "L'AI genera voci e volti digitali, e il doppiaggio cambia. Il lavoro dal vivo e l'interpretazione restano umani."
+}

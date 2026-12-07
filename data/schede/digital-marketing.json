@@ -1,0 +1,183 @@
+{
+  "slug": "digital-marketing",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva da comunicazione, economia o informatica, oppure da un ITS Academy e corsi specifici, con tanta pratica su progetti veri.",
+  "cosaFa": "L'esperto di marketing digitale fa crescere un'azienda online: pubblicità sui motori di ricerca e sui social, posizionamento del sito, email, contenuti. Imposta le campagne, sceglie il pubblico, controlla i numeri ogni giorno e corregge ciò che non funziona.",
+  "giornataTipo": "Si controllano i risultati delle campagne, si preparano nuovi annunci, si fanno prove tra versioni diverse, si scrivono report per i clienti o i responsabili. Molto lavoro al computer, spesso da remoto.",
+  "doveLavora": [
+    "Agenzie digitali",
+    "E-commerce",
+    "Aziende di ogni settore",
+    "Startup",
+    "In proprio, come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pubblicità online",
+      "SEO",
+      "Strumenti di analisi web",
+      "Email marketing",
+      "Scrittura per il web"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Precisione",
+      "Creatività",
+      "Capacità di analisi",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Risultati misurabili",
+    "Creatività",
+    "Lavoro anche da remoto",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Pubblicità online",
+      "testo": "Campagne su motori di ricerca e social."
+    },
+    {
+      "nome": "SEO e contenuti",
+      "testo": "Farsi trovare su internet."
+    },
+    {
+      "nome": "E-commerce",
+      "testo": "Far crescere le vendite online."
+    },
+    {
+      "nome": "Analisi",
+      "testo": "Dati e risultati."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Curiosità per internet e per i numeri aiuta.",
+      "azioni": [
+        "Osserva come ti arrivano le pubblicità online",
+        "Apri un piccolo blog o un canale",
+        "Cura l'italiano scritto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fai pratica: un sito, una pagina social per un'associazione.",
+      "azioni": [
+        "Gestisci la comunicazione online di un'associazione",
+        "Impara le basi di uno strumento di analisi web",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in comunicazione o economia, oppure un ITS Academy sul digitale. Le certificazioni delle piattaforme aiutano.",
+      "azioni": [
+        "Fai uno stage in un'agenzia",
+        "Prendi le certificazioni gratuite delle piattaforme",
+        "Costruisci un portfolio di risultati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a specialista, poi responsabile di un'area o freelance con clienti propri.",
+      "azioni": [
+        "Specializzati in un canale",
+        "Impara a leggere i dati",
+        "Aggiornati di continuo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano al digital marketing da altri lavori, con corsi e pratica.",
+    "azioni": [
+      "Scegli corsi con progetti veri",
+      "Fai pratica per un'attività reale",
+      "Cerca un ruolo junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto online",
+      "cosa": "Ti fa capire se ti diverte."
+    },
+    {
+      "quando": "Prima campagna con budget vero",
+      "cosa": "Impari dai numeri."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Ti rende più richiesto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corsi a tre anni di università o ITS.",
+  "prospettive": "Le aziende spostano sempre più budget online. Gli strumenti cambiano di continuo: chi impara in fretta trova lavoro.",
+  "carriereVicine": [
+    "marketing-manager",
+    "seo-specialist",
+    "social-media-manager",
+    "growth-marketer",
+    "content-creator",
+    "ecommerce-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente il guadagno dipende da azienda ed esperienza; da freelance dai clienti e dai risultati."
+    },
+    "costi": {
+      "testo": "ITS e certificazioni delle piattaforme costano poco o nulla; i corsi privati possono costare molto."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Si inizia anche senza laurea",
+      "Risultati misurabili",
+      "Spesso da remoto"
+    ],
+    "contro": [
+      "Strumenti che cambiano di continuo",
+      "Pressione sui risultati",
+      "Tanto tempo al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica su progetti veri",
+    "Prendi le certificazioni delle piattaforme",
+    "Impara a leggere i dati"
+  ],
+  "ai": "L'AI scrive annunci e ottimizza campagne da sola. Serve chi sa scegliere la strategia, controllare i risultati e capire le persone."
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "marketing-manager",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Di solito si arriva con una laurea in economia, marketing o comunicazione, e si cresce con l'esperienza fino a ruoli di responsabilità.",
+  "cosaFa": "Il marketing manager decide come un'azienda fa conoscere e vende i suoi prodotti. Studia il mercato e i clienti, sceglie a chi rivolgersi e con quale messaggio, pianifica campagne e budget, coordina agenzie e colleghi, misura i risultati e corregge la strada.",
+  "giornataTipo": "Molte riunioni: con vendite, prodotto, agenzie. Poi analisi di dati e risultati, approvazione di campagne, piani e presentazioni per la direzione. I periodi di lancio sono intensi.",
+  "doveLavora": [
+    "Aziende di prodotti e servizi",
+    "Agenzie di comunicazione",
+    "Multinazionali",
+    "Startup",
+    "Società di consulenza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ricerche di mercato",
+      "Pianificazione di campagne",
+      "Gestione del budget",
+      "Analisi dei risultati",
+      "Marketing digitale"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Leadership",
+      "Capacità di decidere",
+      "Comunicazione",
+      "Visione d'insieme"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Risultati",
+    "Lavoro in squadra",
+    "Buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "Prodotto",
+      "testo": "Seguire una linea di prodotti."
+    },
+    {
+      "nome": "Brand",
+      "testo": "Curare l'immagine della marca."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Campagne online e dati."
+    },
+    {
+      "nome": "Direzione",
+      "testo": "Guidare tutto il marketing."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Qualsiasi indirizzo va bene.",
+      "azioni": [
+        "Osserva le pubblicità: perché funzionano?",
+        "Crea una piccola campagna per un evento a scuola",
+        "Cura l'italiano e l'inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Pensa a economia, marketing o comunicazione.",
+      "azioni": [
+        "Partecipa a progetti di impresa simulata",
+        "Gestisci i social di un'associazione",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Università",
+      "testo": "Laurea in economia o comunicazione, poi spesso una magistrale o un master in marketing. Gli stage contano molto.",
+      "azioni": [
+        "Fai stage in aziende o agenzie",
+        "Impara a leggere i dati",
+        "Valuta un'esperienza all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a specialista, poi responsabile di prodotto o di marca, fino alla direzione marketing.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara a gestire budget e persone",
+        "Aggiornati sul digitale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da vendite, comunicazione o prodotto può passare al marketing con un master e un ruolo junior.",
+    "azioni": [
+      "Valuta un master serio",
+      "Parti da progetti nella tua azienda",
+      "Impara gli strumenti digitali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo ruolo da specialista",
+      "cosa": "Ti dà responsabilità su un progetto."
+    },
+    {
+      "quando": "Gestione di un budget",
+      "cosa": "Il passo verso il management."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più anni di esperienza.",
+  "prospettive": "Ogni azienda ha bisogno di farsi conoscere. I ruoli manageriali arrivano con l'esperienza e i risultati; il digitale è ormai centrale.",
+  "carriereVicine": [
+    "digital-marketing",
+    "growth-marketer",
+    "social-media-manager",
+    "copywriter",
+    "product-manager",
+    "commerciale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nei ruoli manageriali il guadagno cresce molto con l'esperienza.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e strategico",
+      "Ruoli di responsabilità",
+      "Tanti settori possibili"
+    ],
+    "contro": [
+      "Pressione sui risultati",
+      "Ritmi alti nei lanci",
+      "Concorrenza per i ruoli senior"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in aziende e agenzie",
+    "Impara a leggere i dati",
+    "Costruisci esperienza su progetti veri"
+  ],
+  "ai": "L'AI crea testi, immagini e analisi in pochi minuti. Restano umane le scelte di strategia e la conoscenza vera dei clienti."
+}

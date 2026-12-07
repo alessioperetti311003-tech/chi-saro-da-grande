@@ -1,0 +1,200 @@
+{
+  "slug": "psicoterapeuta",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Si diventa psicoterapeuti dopo la laurea in Psicologia (o Medicina) e l'iscrizione all'albo, frequentando una scuola di specializzazione in psicoterapia di almeno quattro anni, riconosciuta dal Ministero.",
+  "cosaFa": "Lo psicoterapeuta cura il disagio psicologico con colloqui strutturati: ansia, depressione, difficoltà nelle relazioni, traumi, disturbi alimentari e molto altro. Segue un metodo preciso, legato all'indirizzo in cui si è formato, e lavora con singoli, coppie, famiglie o gruppi.",
+  "giornataTipo": "La giornata è fatta di sedute, spesso di circa un'ora, con pause per prendere appunti e prepararsi. Ci sono momenti di supervisione con colleghi, formazione continua, a volte riunioni con altri professionisti.",
+  "doveLavora": [
+    "Studi privati",
+    "Servizi di salute mentale pubblici",
+    "Ospedali",
+    "Comunità terapeutiche",
+    "Centri per famiglie e minori"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Colloquio clinico",
+      "Valutazione psicologica",
+      "Tecniche dell'indirizzo terapeutico",
+      "Lavoro con coppie e famiglie",
+      "Etica e deontologia"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Empatia",
+      "Equilibrio",
+      "Riservatezza",
+      "Capacità di riflettere"
+    ]
+  },
+  "valori": [
+    "Aiutare gli altri",
+    "Capire le persone",
+    "Autonomia",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Studio privato",
+      "testo": "Libera professione."
+    },
+    {
+      "nome": "Servizi pubblici",
+      "testo": "Salute mentale, dipendenze, età evolutiva."
+    },
+    {
+      "nome": "Specializzazioni",
+      "testo": "Infanzia, coppie, traumi, gruppi."
+    },
+    {
+      "nome": "Formazione e ricerca",
+      "testo": "Insegnare nelle scuole di specializzazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Qualsiasi liceo va bene; scienze umane e scientifico sono vicini.",
+      "azioni": [
+        "Leggi di psicologia, con spirito critico",
+        "Fai volontariato di ascolto",
+        "Allenati a scrivere"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Psicologia ha spesso un test d'ingresso.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Informati sui corsi di laurea",
+        "Fai esperienze di volontariato"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Università e specializzazione",
+      "testo": "Laurea triennale e magistrale in psicologia (abilitante), iscrizione all'albo, poi quattro anni di scuola di specializzazione.",
+      "azioni": [
+        "Scegli con cura l'indirizzo della scuola",
+        "Fai tirocini clinici",
+        "Inizia la tua formazione personale"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti iniziano con studio privato e collaborazioni, oppure nel pubblico tramite concorsi.",
+      "azioni": [
+        "Cura la supervisione",
+        "Specializzati in un'area",
+        "Aggiornati con la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi è già psicologo o medico può iscriversi a una scuola di specializzazione in qualsiasi momento.",
+    "azioni": [
+      "Confronta le scuole riconosciute",
+      "Valuta costi e orari",
+      "Organizza il tirocinio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di Psicologia",
+      "cosa": "Spesso c'è un numero limitato di posti."
+    },
+    {
+      "quando": "Laurea magistrale abilitante",
+      "cosa": "Poi l'albo."
+    },
+    {
+      "quando": "Scelta della scuola",
+      "cosa": "Decide l'indirizzo del tuo lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il titolo di specializzazione in psicoterapia è riconosciuto secondo gli articoli 3 e 35 della legge 56 del 1989.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per esercitare la psicoterapia serve un corso di specializzazione almeno quadriennale, in università o in istituti riconosciuti dal Ministero.",
+      "fonte": 2
+    },
+    {
+      "testo": "La laurea magistrale in Psicologia è stata resa abilitante con la legge 163 del 2021.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di università più quattro di specializzazione: circa nove anni.",
+  "prospettive": "La richiesta di cura psicologica cresce. Il percorso è lungo e costoso; molti affiancano lo studio privato ad altri incarichi.",
+  "carriereVicine": [
+    "psicologo",
+    "medico",
+    "educatore-professionale",
+    "assistente-sociale",
+    "pedagogista",
+    "orientatore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Psicoterapia: fonti normative",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/universita/il-sistema-universitario/istitutiabilitati-titoli-equipollenti/psicoterapia/fontinormative"
+    },
+    {
+      "titolo": "Decreto di nomina della Commissione tecnico-consultiva per la psicoterapia",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/sites/default/files/2025-01/DECRETO%20NOMINA%20COMMISSIONE%20TECNICA%20CONSULTIVA%20PSICOTERAPIA.pdf"
+    },
+    {
+      "titolo": "Lauree abilitanti: i decreti per farmacia, veterinaria, odontoiatria e psicologia",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/mercoledi-27072022/lauree-abilitanti-ecco-i-decreti-farmacia-veterinaria-odontoiatria-e"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti e cresce nel tempo.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Le scuole di specializzazione private hanno rette annuali importanti.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a stare meglio",
+      "Lavoro autonomo",
+      "Non si smette mai di imparare"
+    ],
+    "contro": [
+      "Percorso molto lungo e costoso",
+      "Carico emotivo",
+      "Inizio della libera professione lento"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli la scuola con calma, confrontandone diverse",
+    "Cura la supervisione",
+    "Fai tirocini clinici seri"
+  ],
+  "ai": "App e chatbot offrono supporto di base. La relazione terapeutica, il giudizio clinico e la responsabilità restano umani."
+}

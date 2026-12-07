@@ -1,0 +1,191 @@
+{
+  "slug": "recruiter",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non c'è un albo. Di solito si arriva con una laurea in psicologia, economia, scienze sociali o comunicazione, e si cresce in azienda o in un'agenzia per il lavoro.",
+  "cosaFa": "Il recruiter trova le persone giuste per un'azienda. Capisce che profilo serve, scrive gli annunci, cerca candidati, legge i curriculum, fa colloqui, accompagna chi viene scelto fino all'ingresso. Cura anche il modo in cui l'azienda si presenta a chi cerca lavoro.",
+  "giornataTipo": "Una giornata può comprendere colloqui online e in presenza, ricerche sui siti di lavoro e sui social professionali, riunioni con i responsabili che cercano personale, telefonate ai candidati, aggiornamento dei sistemi di selezione.",
+  "doveLavora": [
+    "Uffici risorse umane delle aziende",
+    "Agenzie per il lavoro",
+    "Società di ricerca e selezione",
+    "Società di consulenza",
+    "Startup in crescita"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Colloquio di selezione",
+      "Ricerca di candidati",
+      "Scrittura di annunci",
+      "Strumenti digitali di selezione",
+      "Diritto del lavoro di base"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Comunicazione",
+      "Capacità di valutare",
+      "Organizzazione",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Lavoro con le persone",
+    "Aiutare a trovare lavoro",
+    "Ritmo dinamico",
+    "Buone prospettive"
+  ],
+  "strade": [
+    {
+      "nome": "In azienda",
+      "testo": "Selezione per la propria organizzazione."
+    },
+    {
+      "nome": "In agenzia",
+      "testo": "Tante aziende clienti, ritmo alto."
+    },
+    {
+      "nome": "Ricerca di dirigenti",
+      "testo": "Profili alti e trattative."
+    },
+    {
+      "nome": "Employer branding",
+      "testo": "Come l'azienda si racconta ai candidati."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Qualsiasi liceo o istituto va bene.",
+      "azioni": [
+        "Allenati a parlare con persone nuove",
+        "Organizza attività di gruppo",
+        "Leggi offerte di lavoro per capire cosa chiedono"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Pensa a lauree come psicologia del lavoro, economia o scienze sociali.",
+      "azioni": [
+        "Fai esperienze di organizzazione",
+        "Prepara il tuo curriculum",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Università e primi passi",
+      "testo": "Tirocini in uffici risorse umane o agenzie sono la porta d'ingresso.",
+      "azioni": [
+        "Fai un tirocinio in risorse umane",
+        "Impara i software di selezione",
+        "Studia un po' di diritto del lavoro"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a recruiter esperto, poi responsabile della selezione o delle risorse umane.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Cura la tua rete professionale",
+        "Aggiornati su strumenti e normative"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano alla selezione da vendite, formazione o ruoli tecnici, portando la conoscenza di un settore.",
+    "azioni": [
+      "Valuta un master in risorse umane",
+      "Inizia in agenzia per fare pratica",
+      "Valorizza la tua esperienza di settore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della laurea",
+      "cosa": "Psicologia, economia o scienze sociali."
+    },
+    {
+      "quando": "Primo tirocinio",
+      "cosa": "Ti mostra il lavoro vero."
+    },
+    {
+      "quando": "Prime selezioni gestite",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le agenzie che fanno ricerca e selezione per conto di altre aziende devono essere autorizzate e iscritte all'Albo nazionale delle agenzie per il lavoro.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, più esperienza.",
+  "prospettive": "Le aziende fanno fatica a trovare personale e cercano chi sa selezionare bene. Il lavoro cambia con gli strumenti digitali e l'AI.",
+  "carriereVicine": [
+    "risorse-umane",
+    "orientatore",
+    "consulente-lavoro",
+    "formatore-aziendale",
+    "psicologo",
+    "commerciale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Albo nazionale delle Agenzie per il lavoro",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/strumenti-e-servizi/pagine/albo-nazionale-delle-agenzie-il-lavoro"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In agenzia spesso c'è anche una parte variabile legata ai risultati.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con tante persone",
+      "Aiuti a trovare lavoro",
+      "Ruolo dinamico"
+    ],
+    "contro": [
+      "Ritmi alti e obiettivi",
+      "Molti rifiuti da comunicare",
+      "Ricerche che a volte non trovano nessuno"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai un tirocinio in risorse umane",
+    "Impara a fare buoni colloqui",
+    "Conosci bene un settore"
+  ],
+  "ai": "L'AI filtra curriculum e scrive annunci. Valutare le persone, capire cosa serve davvero e farlo con equità resta compito umano."
+}

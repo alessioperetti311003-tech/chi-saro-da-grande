@@ -1,0 +1,179 @@
+{
+  "slug": "geometra",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Ci sono due strade: il diploma Costruzioni, ambiente e territorio con 18 mesi di tirocinio ed esame di Stato, oppure la laurea professionalizzante L-P01, che abilita.",
+  "cosaFa": "Il geometra si occupa di terreni ed edifici: misura e rileva, aggiorna il catasto, progetta piccole costruzioni e ristrutturazioni, segue pratiche edilizie, valuta immobili, dirige lavori in cantiere, cura la sicurezza. È spesso il primo tecnico a cui ci si rivolge per una casa.",
+  "giornataTipo": "Una parte del tempo è all'aperto: rilievi con strumenti, sopralluoghi, cantieri. L'altra in ufficio: disegni, pratiche online con Comune e catasto, preventivi, incontri con i clienti.",
+  "doveLavora": [
+    "Studi tecnici",
+    "Imprese edili",
+    "Agenzie immobiliari",
+    "Uffici tecnici dei Comuni",
+    "In proprio, come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Rilievo topografico",
+      "Disegno e modellazione al computer",
+      "Catasto e pratiche edilizie",
+      "Stima degli immobili",
+      "Sicurezza in cantiere"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Rapporto con i clienti",
+      "Organizzazione",
+      "Senso pratico",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Autonomia",
+    "Varietà",
+    "Aiutare le persone con la casa"
+  ],
+  "strade": [
+    {
+      "nome": "Edilizia",
+      "testo": "Progetti, ristrutturazioni, direzione lavori."
+    },
+    {
+      "nome": "Catasto e topografia",
+      "testo": "Rilievi e aggiornamenti."
+    },
+    {
+      "nome": "Stime e immobiliare",
+      "testo": "Valutare case e terreni."
+    },
+    {
+      "nome": "Sicurezza",
+      "testo": "Coordinamento della sicurezza nei cantieri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "La strada diretta è l'istituto tecnico Costruzioni, ambiente e territorio (CAT). Va bene anche un altro diploma, se poi fai la laurea L-P01.",
+      "azioni": [
+        "Visita gli open day dei tecnici CAT",
+        "Osserva come si misura un terreno o una stanza",
+        "Cura matematica e disegno"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Al CAT impari topografia, costruzioni, estimo. Scegli se fare il tirocinio dopo il diploma o la laurea professionalizzante.",
+      "azioni": [
+        "Fai stage in studi tecnici",
+        "Impara un software di disegno",
+        "Informati sulla laurea L-P01 vicino a te"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Tirocinio o laurea",
+      "testo": "Dopo il diploma: 18 mesi di tirocinio e l'esame di Stato. Oppure la laurea professionalizzante L-P01, che abilita direttamente.",
+      "azioni": [
+        "Scegli uno studio che ti insegni davvero",
+        "Prepara l'esame di Stato",
+        "Valuta la laurea abilitante"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con l'iscrizione all'albo lavori in studio, in impresa o in proprio. Ci si può specializzare in sicurezza, catasto, stime.",
+      "azioni": [
+        "Iscriviti all'albo dei geometri",
+        "Segui la formazione continua",
+        "Specializzati in un campo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha un altro diploma può arrivare alla professione con la laurea professionalizzante L-P01.",
+    "azioni": [
+      "Controlla l'offerta di lauree L-P01",
+      "Fai esperienza in uno studio",
+      "Informati sull'albo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Fine della terza media",
+      "cosa": "Il CAT è la strada diretta."
+    },
+    {
+      "quando": "Dopo il diploma",
+      "cosa": "Tirocinio di 18 mesi o laurea L-P01."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Ti abilita, se non hai la laurea abilitante."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il percorso tradizionale prevede il diploma, 18 mesi di praticantato e l'esame di Stato; la laurea L-P01 in Professioni tecniche per l'edilizia e il territorio porta all'albo dei geometri.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il conseguimento della laurea professionalizzante L-P01 abilita all'esercizio della professione, secondo il decreto interministeriale del 2023.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola più 18 mesi di tirocinio, oppure tre anni di laurea professionalizzante.",
+  "prospettive": "Ristrutturazioni, efficienza energetica e pratiche edilizie danno lavoro ai geometri. Molti professionisti vanno in pensione e servono tecnici giovani.",
+  "carriereVicine": [
+    "ingegnere-civile",
+    "architetto",
+    "capo-cantiere",
+    "agente-immobiliare",
+    "topografo-droni",
+    "bim-specialist"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche per l'edilizia e il territorio, classe L-P01",
+      "ente": "Università di Bologna",
+      "url": "https://site.unibo.it/scuola-universita/it/agenda/virtual-open-day-corsi-laurea-ad-orientamento-professionale-5-luglio-2021/tecniche-per-edilizia-e-territorio-unibo.pdf/@@download/file/Tecniche%20per%20edilizia%20e%20territorio-%20UNIBO.pdf"
+    },
+    {
+      "titolo": "Decreto interministeriale 682 del 24 maggio 2023, laurea professionalizzante abilitante L-P01",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/sites/default/files/2023-05/Decreto%20Interministeriale%20n.%20682%20del%2024-05-2023.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Durante il tirocinio il compenso è basso; da dipendente segui il contratto del settore; in proprio il guadagno dipende da clienti e incarichi."
+    },
+    "costi": {
+      "testo": "L'istituto tecnico statale costa poco; per la laurea L-P01 conta l'ISEE della famiglia."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Si lavora presto, anche senza laurea",
+      "Lavoro tra ufficio e cantiere",
+      "Puoi aprire uno studio tuo"
+    ],
+    "contro": [
+      "Molte pratiche burocratiche",
+      "Responsabilità su misure e progetti",
+      "Il lavoro segue l'andamento dell'edilizia"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli bene lo studio per il tirocinio",
+    "Impara bene i software di disegno e rilievo",
+    "Valuta la laurea abilitante"
+  ],
+  "ai": "Droni, scanner e software rilevano e disegnano più in fretta. Restano tuoi il sopralluogo, il rapporto con i clienti e la firma sulle pratiche."
+}

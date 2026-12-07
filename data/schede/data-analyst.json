@@ -1,0 +1,191 @@
+{
+  "slug": "data-analyst",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Di solito si arriva con una laurea in statistica, economia, informatica, matematica o ingegneria, oppure con un ITS Academy e corsi specifici.",
+  "cosaFa": "Il data analyst raccoglie, pulisce e analizza dati per rispondere a domande concrete: quali prodotti vendono di più, dove si perdono clienti, cosa funziona in una campagna. Crea grafici e cruscotti, spiega i risultati a chi deve decidere.",
+  "giornataTipo": "Si parte da una domanda di un collega. Si cercano i dati, si scrivono interrogazioni ai database, si puliscono le tabelle, si fanno analisi e grafici. Poi si presenta cosa è emerso, in modo chiaro, a chi non è esperto di dati.",
+  "doveLavora": [
+    "Aziende di ogni settore",
+    "Società di consulenza",
+    "Banche e assicurazioni",
+    "E-commerce e marketing digitale",
+    "Enti pubblici e di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Fogli di calcolo avanzati",
+      "Linguaggio SQL",
+      "Statistica",
+      "Strumenti di visualizzazione dei dati",
+      "Basi di programmazione"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Curiosità",
+      "Capacità di spiegare",
+      "Spirito critico",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Basarsi sui dati",
+    "Risolvere problemi",
+    "Buone prospettive",
+    "Lavoro anche da remoto"
+  ],
+  "strade": [
+    {
+      "nome": "Business",
+      "testo": "Vendite, clienti, risultati economici."
+    },
+    {
+      "nome": "Marketing",
+      "testo": "Campagne, siti, comportamento degli utenti."
+    },
+    {
+      "nome": "Prodotto",
+      "testo": "Come le persone usano un'app o un servizio."
+    },
+    {
+      "nome": "Data science",
+      "testo": "Modelli statistici e machine learning, con più studio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università o un ITS ti serve un diploma. Cura matematica e informatica.",
+      "azioni": [
+        "Gioca con i numeri: statistiche di sport o videogiochi",
+        "Impara un foglio di calcolo",
+        "Cura la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Statistica e informatica sono la base. Prova piccoli progetti con dati veri.",
+      "azioni": [
+        "Analizza un insieme di dati pubblico",
+        "Impara a fare grafici chiari",
+        "Valuta lauree in statistica, economia o informatica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in statistica, economia, informatica o ingegneria, oppure un ITS Academy sui dati. Corsi brevi su SQL e visualizzazione aiutano.",
+      "azioni": [
+        "Impara SQL",
+        "Fai uno stage in un'azienda",
+        "Costruisci un portfolio di analisi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista junior a senior, poi responsabile dei dati o data scientist con altro studio.",
+      "azioni": [
+        "Impara a raccontare i dati",
+        "Approfondisci la statistica",
+        "Studia un linguaggio come Python"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora già con numeri, vendite o marketing può diventare analista imparando gli strumenti giusti.",
+    "azioni": [
+      "Studia SQL e un buon strumento di grafici",
+      "Parti dai dati del tuo lavoro attuale",
+      "Valuta un master o un corso serio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della formazione",
+      "cosa": "Statistica, economia o informatica."
+    },
+    {
+      "quando": "Primo progetto con dati veri",
+      "cosa": "Ti fa capire se ti appassiona."
+    },
+    {
+      "quando": "Primo lavoro",
+      "cosa": "Spesso in un'azienda che ha molti dati."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a tre o cinque di università.",
+  "prospettive": "Le aziende hanno sempre più dati e cercano chi sa trasformarli in decisioni. Chi unisce strumenti tecnici e capacità di spiegare ha più strade.",
+  "carriereVicine": [
+    "data-scientist",
+    "statistico",
+    "business-analyst",
+    "digital-marketing",
+    "growth-marketer",
+    "attuario"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Con la specializzazione e l'esperienza il guadagno cresce.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto in tanti settori",
+      "Le tue analisi aiutano a decidere",
+      "Spesso si lavora anche da remoto"
+    ],
+    "contro": [
+      "Molto tempo a pulire dati disordinati",
+      "A volte i risultati non piacciono a chi li chiede",
+      "Tante ore al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara SQL e la statistica di base",
+    "Allenati a spiegare i risultati in modo semplice",
+    "Lavora con dati veri, anche pubblici"
+  ],
+  "ai": "L'AI fa grafici e prime analisi su richiesta. Serve chi sa fare le domande giuste, controllare i dati e capire se un risultato ha senso."
+}

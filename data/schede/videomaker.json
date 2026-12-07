@@ -1,0 +1,188 @@
+{
+  "slug": "videomaker",
+  "verificatoIl": "2026-12-07",
+  "accesso": "Non serve un titolo obbligatorio. Si impara con scuole di cinema e audiovisivo, accademie, ITS Academy o corsi, e soprattutto girando e montando tanto.",
+  "cosaFa": "Il videomaker realizza video dall'idea alla consegna: video per aziende, social, eventi, musica, documentari. Scrive l'idea, organizza le riprese, gira, registra l'audio, monta, colora, aggiunge musica e grafica. Spesso lavora da solo o in piccole squadre.",
+  "giornataTipo": "Ci sono giorni di riprese, anche lunghi e fuori sede, e giorni al computer a montare. In mezzo, incontri con i clienti, preventivi, revisioni.",
+  "doveLavora": [
+    "In proprio, come freelance",
+    "Case di produzione",
+    "Agenzie di comunicazione",
+    "Aziende con un reparto video",
+    "Redazioni e testate online"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ripresa",
+      "Montaggio",
+      "Audio",
+      "Correzione del colore",
+      "Grafica animata di base"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Organizzazione",
+      "Capacità di ascoltare il cliente",
+      "Pazienza",
+      "Spirito imprenditoriale"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Raccontare storie",
+    "Autonomia",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Aziende e pubblicità",
+      "testo": "Video per prodotti e marchi."
+    },
+    {
+      "nome": "Social",
+      "testo": "Video brevi e frequenti."
+    },
+    {
+      "nome": "Eventi e musica",
+      "testo": "Concerti, matrimoni, videoclip."
+    },
+    {
+      "nome": "Documentario",
+      "testo": "Storie vere, più lunghe."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Inizia a girare e montare con il telefono.",
+      "azioni": [
+        "Gira piccoli video e montali",
+        "Guarda film e chiediti come sono fatti",
+        "Impara un programma di montaggio gratuito"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fai video per la scuola, le associazioni, gli amici: costruisci un portfolio.",
+      "azioni": [
+        "Realizza un cortometraggio",
+        "Partecipa a festival per giovani",
+        "Impara l'audio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuole di cinema, accademie, ITS Academy o corsi. Lavorare su un set ti insegna moltissimo.",
+      "azioni": [
+        "Fai l'assistente su set veri",
+        "Impara bene un programma di montaggio professionale",
+        "Prendi l'attestato da pilota di drone"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si costruiscono clienti e reputazione. Ci si può specializzare in montaggio, riprese, regia.",
+      "azioni": [
+        "Cura un portfolio online",
+        "Impara preventivi e contratti",
+        "Specializzati in un tipo di video"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano videomaker da adulti. Serve un portfolio e tanta pratica.",
+    "azioni": [
+      "Segui un corso pratico",
+      "Lavora su piccoli progetti veri",
+      "Costruisci una rete"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo video montato",
+      "cosa": "Spesso nasce per gioco."
+    },
+    {
+      "quando": "Primo set vero",
+      "cosa": "Ti mostra il lavoro di squadra."
+    },
+    {
+      "quando": "Primi clienti",
+      "cosa": "Il passo verso il lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per far volare un drone da 250 grammi in su serve l'attestato di pilota rilasciato dopo un esame online dell'ENAC; a 16 e 17 anni serve il consenso di un genitore.",
+      "fonte": 1
+    },
+    {
+      "testo": "Chi usa un drone deve registrarsi come operatore sul portale d-flight e controllare le zone in cui il volo è vietato o limitato.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da corsi brevi a tre anni di scuola o accademia; poi esperienza.",
+  "prospettive": "Il video è ovunque, dai social alle aziende. La concorrenza è forte; chi sa fare tutto il processo e ha uno stile riconoscibile trova lavoro.",
+  "carriereVicine": [
+    "fotografo",
+    "regista",
+    "motion-designer",
+    "content-creator",
+    "tecnico-audio",
+    "pilota-droni"
+  ],
+  "fonti": [
+    {
+      "titolo": "Come si diventa pilota di drone, categoria aperta A1-A3",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/?p=47597"
+    },
+    {
+      "titolo": "Categoria aperta: requisiti generali per operare",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella/"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora in proprio: il guadagno dipende da clienti, progetti e reputazione. All'inizio è irregolare."
+    },
+    "costi": {
+      "testo": "Videocamera, microfoni, luci e computer costano. Le scuole statali costano meno di quelle private."
+    },
+    "verificatoIl": "2026-12-07"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e vario",
+      "Domanda di video in crescita",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Molta concorrenza",
+      "Guadagno irregolare all'inizio",
+      "Giornate di ripresa lunghe"
+    ]
+  },
+  "stradeMigliori": [
+    "Gira e monta tantissimo",
+    "Lavora su set veri",
+    "Impara anche l'audio"
+  ],
+  "ai": "L'AI monta, sottotitola e genera clip in fretta. Serve chi ha idee, sa raccontare e sa dirigere le persone davanti alla camera."
+}
