@@ -4,7 +4,6 @@ import type { Fase } from "@/lib/carriere";
 import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
 import { AzioniRisultato } from "@/components/percorso/azioni";
 import type { ParteReport } from "@/lib/report";
-import { LETTERA_AREA } from "@/lib/aree";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string; tinta: string };
 export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; prova?: boolean; posta?: boolean; annullato?: boolean; email?: string | null };
@@ -186,14 +185,14 @@ export function Risultato({
       <nav aria-label="Vai a" className="sticky top-[65px] z-10 -mx-6 mt-6 overflow-x-auto border-b border-line bg-surface/95 px-6 py-2 backdrop-blur">
         <ul className="flex gap-2 whitespace-nowrap text-[14px] font-extrabold">
           {[
-            ["#lavori", "I lavori più vicini", "bg-highlight-soft"],
-            ...(report?.length ? [["#report", "Il report", "bg-area-investigativa-soft"]] : []),
-            ["#interessi", "Interessi e aree", "bg-area-realistica-soft"],
-            ["#pdf", "Il PDF", "bg-area-sociale-soft"],
-            ...(consulenza ? [["#consulenza", "Consulenza", "bg-area-intraprendente-soft"]] : []),
-          ].map(([href, nome, tinta]) => (
+            ["#lavori", "I lavori più vicini"],
+            ...(report?.length ? [["#report", "Il report"]] : []),
+            ["#interessi", "Interessi e aree"],
+            ["#pdf", "Il PDF"],
+            ...(consulenza ? [["#consulenza", "Consulenza"]] : []),
+          ].map(([href, nome]) => (
             <li key={href}>
-              <a href={href} className={`inline-block rounded-pill border-2 border-transparent px-3 py-1.5 hover:border-ink ${tinta}`}>
+              <a href={href} className="inline-block rounded-pill border-2 border-line bg-surface-raised px-3 py-1.5 hover:border-ink">
                 {nome}
               </a>
             </li>
@@ -210,17 +209,14 @@ export function Risultato({
         <ol className="mt-4 space-y-4">
           {ris.prime.map((a) => {
             const passo = primiPassi[a.carriera.slug]?.[fase];
-            const ac = area[LETTERA_AREA[a.carriera.codice[0]]];
             return (
-              <li key={a.carriera.slug} className="overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
-                <div className={`h-2 ${ac?.sfondo ?? "bg-ink"}`} aria-hidden />
-                <div className="flex items-start gap-4 p-5">
-                  <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-pill text-[20px] font-extrabold ${ac ? `${ac.sfondo} ${ac.testo}` : "bg-ink text-on-dark"}`}>
+              <li key={a.carriera.slug} className="rounded-md border-2 border-ink bg-surface-raised p-5">
+                <div className="flex items-start gap-4">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-pill bg-ink text-[20px] font-extrabold text-on-dark">
                     {a.posizione}
                   </span>
                   <div className="min-w-0 flex-1">
                     <h3 className="text-[22px] font-extrabold leading-[28px]">{a.carriera.nome}</h3>
-                    {ac && <span className={`mt-1 inline-block rounded-pill px-2.5 py-0.5 text-[13px] font-bold ${ac.tinta}`}>{ac.nome}</span>}
                     <div className="mt-1 flex items-center gap-2 text-[13px] font-bold text-ink-muted">
                       <Pallini n={a.pallini} /> Quanto ti somiglia
                     </div>
@@ -253,25 +249,15 @@ export function Risultato({
           <h2 id="titolo-report" className="text-[24px] font-extrabold">
             Il report del questionario
           </h2>
-          <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
-            Cosa è emerso in ognuna delle quattro parti, a partire dalle tue risposte. I colori sono quelli delle tue aree più forti.
-          </p>
+          <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">Cosa è emerso in ognuna delle quattro parti, a partire dalle tue risposte.</p>
           <div className="mt-4 space-y-3">
-            {report.map((r, i) => {
-              const ar = area[[...p.aree].sort((x, y) => y.punteggio - x.punteggio)[i % 4]?.area];
-              return (
-                <article key={r.numero} className={`flex gap-4 rounded-md p-5 ${ar?.tinta ?? "bg-surface-raised"}`}>
-                  <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-pill text-[18px] font-extrabold ${ar ? `${ar.sfondo} ${ar.testo}` : "bg-ink text-on-dark"}`}>
-                    {r.numero}
-                  </span>
-                  <div className="min-w-0">
-                    <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Parte {r.numero}</p>
-                    <h3 className="text-[19px] font-extrabold leading-[25px]">{r.titolo}</h3>
-                    <p className="mt-2 text-[16px] leading-[25px]">{r.testo}</p>
-                  </div>
-                </article>
-              );
-            })}
+            {report.map((r) => (
+              <article key={r.numero} className="rounded-md border-2 border-line bg-surface-raised p-5">
+                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Parte {r.numero}</p>
+                <h3 className="text-[19px] font-extrabold leading-[25px]">{r.titolo}</h3>
+                <p className="mt-2 text-[16px] leading-[25px]">{r.testo}</p>
+              </article>
+            ))}
           </div>
         </section>
       )}
@@ -316,12 +302,9 @@ export function Risultato({
             </p>
             <div className="mt-4 space-y-5">
               {ris.strade.map((s) => (
-                <div key={s.scala} className="overflow-hidden rounded-md border-2 border-line bg-surface-raised">
-                  <h3 className={`flex items-center gap-2 px-5 py-3 text-[18px] font-extrabold ${area[scala[s.scala].area]?.tinta ?? ""}`}>
-                    <span className={`h-3 w-3 rounded-pill ${area[scala[s.scala].area]?.sfondo ?? "bg-ink"}`} aria-hidden />
-                    {scala[s.scala].nome}
-                  </h3>
-                  <ol className="divide-y-2 divide-line px-5 py-3">
+                <div key={s.scala} className="rounded-md border-2 border-line bg-surface-raised p-5">
+                  <h3 className="text-[18px] font-extrabold">{scala[s.scala].nome}</h3>
+                  <ol className="mt-3 divide-y-2 divide-line">
                     {s.carriere.map((a) => (
                       <li key={a.carriera.slug} className="flex items-start gap-3 py-3 first:pt-0 last:pb-0">
                         <span className="w-8 shrink-0 text-[16px] font-extrabold text-ink-muted">{a.posizione}.</span>
@@ -348,7 +331,7 @@ export function Risultato({
             </h2>
             <ol className="mt-3 flex flex-wrap gap-2">
               {p.valori.slice(0, 3).map((v, i) => (
-                <li key={v.slug} className="rounded-pill border-2 border-ink bg-highlight-soft px-4 py-1.5 text-[15px] font-bold">
+                <li key={v.slug} className="rounded-pill border-2 border-ink bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
                   {i + 1}. {valore[v.slug].nome}
                 </li>
               ))}
@@ -390,7 +373,7 @@ export function Risultato({
                   ? p.competenze.filter((c) => c.punteggio >= 0.75).slice(0, 4).map((c) => nomeCompetenza[c.slug])
                   : p.materie.filter((m) => m.piace >= 1.5).slice(0, 4).map((m) => nomeMateria[m.slug])
                 ).map((x) => (
-                  <li key={x} className="rounded-pill border-2 border-line bg-highlight-soft px-4 py-1.5 text-[15px] font-bold">
+                  <li key={x} className="rounded-pill border-2 border-line bg-surface-raised px-4 py-1.5 text-[15px] font-bold">
                     {x}
                   </li>
                 ))}
@@ -398,11 +381,11 @@ export function Risultato({
             </section>
           )}
 
-          <section className="mt-10 rounded-md bg-area-realistica-soft p-5" aria-labelledby="titolo-adesso">
+          <section className="mt-10 rounded-md border-2 border-line bg-surface-raised p-5" aria-labelledby="titolo-adesso">
             <h2 id="titolo-adesso" className="text-[22px] font-extrabold">
               E adesso?
             </h2>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-[16px] leading-[24px] text-ink-muted">
               {ADESSO[fascia].map((x) => (
                 <li key={x}>{x}</li>
               ))}
@@ -410,7 +393,7 @@ export function Risultato({
           </section>
 
           {consulenza && (
-            <section id="consulenza" className="mt-10 scroll-mt-32 rounded-md border-2 border-ink bg-highlight-soft p-6" aria-labelledby="titolo-consulenza">
+            <section id="consulenza" className="mt-10 scroll-mt-32 rounded-md border-2 border-ink bg-surface-raised p-6" aria-labelledby="titolo-consulenza">
               <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il passo successivo</p>
               <h2 id="titolo-consulenza" className="mt-1 text-[24px] font-extrabold leading-[30px]">
                 Una consulenza di orientamento, in videochiamata

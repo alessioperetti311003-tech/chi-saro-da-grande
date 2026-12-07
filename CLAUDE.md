@@ -23,7 +23,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Usa solo i token in `app/globals.css`: `surface`, `surface-raised`, `ink`, `ink-muted`, `line`, `highlight`, `highlight-soft`, `on-dark`, i sei `area-*` e le loro tinte `area-*-soft`.
 - `highlight` è l'unico colore del brand: evidenziatore (`.evidenzia`) su 1–3 parole per schermata, pulsante principale, la meta. Testo sopra sempre `ink`.
 - I colori pieni delle aree compaiono solo quando si parla di quell'area. Testo sopra: `on-dark` per realistica, investigativa, artistica, intraprendente; `ink` per sociale e convenzionale.
-- Le tinte chiare (`highlight-soft` e `area-*-soft`) danno colore a fondi di riquadri, tessere e fasce, sempre con testo `ink`: dove si parla di aree seguono l'area giusta (report, risultati, schede), altrove si usano a rotazione. Il pubblico è giovane: un po' di colore sì, mai più di tre tinte vicine.
+- Le tinte chiare (`highlight-soft` e `area-*-soft`) si usano solo nella home, per fondi di riquadri, tessere e fasce, sempre con testo `ink` e mai più di tre tinte vicine; fuori dalla home solo il pulsante «Il mio profilo» nel menu. Profilo, report, risultati, schede e le altre pagine restano sobri: `surface`, `surface-raised` e bordi `line` (scelta di Alessio del 7 dicembre 2026).
 - Card `rounded-md`, pulsanti e badge `rounded-pill`, niente ombre forti né gradienti.
 - Omini: tavola 120 × 160, tratto `ink` spesso 6, testa senza volto, maglia dritta (mai sagome a vestito), scarpe, sentiero tratteggiato sotto i piedi, un solo colore di area (il giallo solo per la meta), niente armi né stereotipi di genere. Generatore `gen_omini.py`, file in `public/brand/omini/`.
 

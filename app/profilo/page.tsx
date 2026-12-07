@@ -21,21 +21,18 @@ const SCORCIATOIE = [
     nome: "Rifai il questionario",
     testo: "Le risposte cambiano con te: puoi rifarlo quando vuoi.",
     icona: "cursori",
-    tinta: "bg-area-investigativa-soft",
   },
   {
     href: "/carriere",
     nome: "Esplora le carriere",
     testo: "Tutti i lavori, con il percorso per arrivarci.",
     icona: "segnaposto",
-    tinta: "bg-area-realistica-soft",
   },
   {
     href: "/contribuisci",
     nome: "Contribuisci",
     testo: "Hai visto un dato da correggere? Segnalalo.",
     icona: "persone",
-    tinta: "bg-area-sociale-soft",
   },
 ];
 
@@ -57,7 +54,7 @@ export default async function PaginaMioProfilo() {
     <>
       <Intestazione />
       <main>
-        <section className="bg-highlight-soft px-6 pb-10 pt-10">
+        <section className="px-6 pt-10">
           <div className="mx-auto max-w-3xl">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h1 className="text-[34px] font-extrabold leading-[40px] md:text-[44px] md:leading-[50px]">
@@ -117,7 +114,7 @@ export default async function PaginaMioProfilo() {
             />
 
             {!u.user && (
-              <section aria-labelledby="titolo-email" className="rounded-md bg-area-investigativa-soft p-6">
+              <section aria-labelledby="titolo-email" className="rounded-md border-2 border-line bg-surface-raised p-6">
                 <h2 id="titolo-email" className="text-[22px] font-extrabold">
                   Ritrova tutto con la tua email
                 </h2>
@@ -138,10 +135,10 @@ export default async function PaginaMioProfilo() {
               <ul className="grid gap-3 sm:grid-cols-3">
                 {SCORCIATOIE.map((s) => (
                   <li key={s.href}>
-                    <a href={s.href} className={`flex h-full flex-col gap-2 rounded-md border-2 border-transparent p-4 hover:border-ink ${s.tinta}`}>
+                    <a href={s.href} className="flex h-full flex-col gap-2 rounded-md border-2 border-line bg-surface-raised p-4 hover:border-ink">
                       <Icona nome={s.icona} className="h-8 w-8" />
                       <span className="text-[17px] font-extrabold">{s.nome}</span>
-                      <span className="text-[14px] leading-[20px]">{s.testo}</span>
+                      <span className="text-[14px] leading-[20px] text-ink-muted">{s.testo}</span>
                     </a>
                   </li>
                 ))}

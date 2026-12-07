@@ -16,22 +16,22 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
   const base = `/profilo/${p.id}?k=${p.chiave}`;
   const prossima = p.consulenze.find((c) => c.futura);
   const tessere = [
-    { href: `${base}#lavori`, nome: "I lavori più vicini", icona: "segnaposto", tinta: "bg-highlight-soft" },
-    { href: `${base}#report`, nome: "Il report", icona: "cursori", tinta: "bg-area-investigativa-soft" },
-    { href: `${base}#pdf`, nome: "Il PDF", icona: "foglio", tinta: "bg-area-sociale-soft" },
+    { href: `${base}#lavori`, nome: "I lavori più vicini", icona: "segnaposto" },
+    { href: `${base}#report`, nome: "Il report", icona: "cursori" },
+    { href: `${base}#pdf`, nome: "Il PDF", icona: "foglio" },
     ...(consulenza.attiva && !prossima
-      ? [{ href: `/consulenza?profilo=${p.id}&k=${p.chiave}`, nome: `Consulenza, ${consulenza.prezzo}`, icona: "persone", tinta: "bg-area-intraprendente-soft" }]
+      ? [{ href: `/consulenza?profilo=${p.id}&k=${p.chiave}`, nome: `Consulenza, ${consulenza.prezzo}`, icona: "persone" }]
       : []),
   ];
   return (
     <article className="overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
-      <div className="flex flex-wrap items-center justify-between gap-2 bg-highlight-soft px-5 py-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-line px-5 py-3">
         <h3 className="text-[19px] font-extrabold">
           <a href={base} className="hover:underline">
             Profilo del {dataLunga(p.creato)}
           </a>
         </h3>
-        <span className={`rounded-pill px-3 py-1 text-[13px] font-extrabold ${p.sbloccato ? "bg-area-realistica-soft" : "border-2 border-ink bg-surface-raised"}`}>
+        <span className="rounded-pill border-2 border-ink px-3 py-1 text-[13px] font-extrabold">
           {p.sbloccato ? "Completo" : "Da sbloccare"}
         </span>
       </div>
@@ -50,7 +50,7 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
             <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
               {tessere.map((t) => (
                 <li key={t.nome}>
-                  <a href={t.href} className={`flex h-full flex-col gap-2 rounded-md border-2 border-transparent p-3 text-[15px] font-extrabold leading-[19px] hover:border-ink ${t.tinta}`}>
+                  <a href={t.href} className="flex h-full flex-col gap-2 rounded-md border-2 border-line bg-surface p-3 text-[15px] font-extrabold leading-[19px] hover:border-ink">
                     <Icona nome={t.icona} className="h-7 w-7" />
                     {t.nome}
                   </a>
@@ -69,7 +69,7 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
         {p.consulenze.length > 0 && (
           <ul className="mt-4 space-y-2">
             {p.consulenze.map((c) => (
-              <li key={c.inizio} className="flex flex-wrap items-center gap-3 rounded-md bg-area-intraprendente-soft px-4 py-3 text-[15px]">
+              <li key={c.inizio} className="flex flex-wrap items-center gap-3 rounded-md border-2 border-line bg-surface px-4 py-3 text-[15px]">
                 <span>
                   <span className="font-extrabold">Consulenza</span> {c.futura ? "di" : "fatta"} {quando(c.inizio)}
                 </span>

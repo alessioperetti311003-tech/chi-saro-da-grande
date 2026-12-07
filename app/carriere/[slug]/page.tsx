@@ -91,8 +91,7 @@ export default async function PaginaCarriera({ params }: Props) {
             <a href={`/carriere?settore=${settore.slug}`} className="underline">{settore.nome}</a>
           </nav>
 
-          <header className={`-mx-6 mt-3 px-6 py-6 sm:mx-0 sm:rounded-md ${aree[0]?.tinta ?? "bg-highlight-soft"}`}>
-          <h1 className="text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">{c.nome}</h1>
+          <h1 className="mt-3 text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">{c.nome}</h1>
           {c.altriNomi.length > 0 && (
             <p className="mt-1 text-[15px] font-semibold text-ink-muted">Si dice anche: {c.altriNomi.slice(0, 5).join(", ")}</p>
           )}
@@ -110,7 +109,6 @@ export default async function PaginaCarriera({ params }: Props) {
           <p className="mt-2 text-[13px] text-ink-muted">
             I colori indicano le aree di interesse più vicine a questo lavoro. Sono una stima: la affiniamo con le risposte al questionario.
           </p>
-          </header>
 
           {c.specializzazioni && (
             <div className="mt-6">
