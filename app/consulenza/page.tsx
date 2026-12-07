@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Consulenza di orientamento — Chi S
 export const dynamic = "force-dynamic";
 
 const COME = [
-  { titolo: `${DURATA} minuti in videochiamata`, testo: "Dal computer o dal telefono, senza installare nulla. Il link arriva via email con l'invito per il calendario." },
+  { titolo: `${DURATA} minuti su Google Meet`, testo: "Dal computer o dal telefono. Il link arriva via email, con l'invito per il calendario." },
   { titolo: "Si parte dal tuo profilo", testo: "Lavori più vicini, report del questionario parte per parte, dubbi e alternative: si guardano insieme." },
   { titolo: "Si esce con i prossimi passi", testo: "Quali scuole, corsi o esperienze valutare adesso, e con chi parlare per capire di più." },
 ];

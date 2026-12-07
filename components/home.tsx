@@ -53,6 +53,12 @@ const ICONE: Record<string, ReactNode> = {
       <path d="M33 25 V34 M33 34 L29.5 42 M33 34 L36.5 42 M28 29 H38" />
     </>
   ),
+  foglio: (
+    <>
+      <path d="M12 6 H30 L37 13 V42 H12 Z" />
+      <path d="M18 20 H31 M18 27 H31 M18 34 H26" />
+    </>
+  ),
   lucchetto: (
     <>
       <rect x="10" y="21" width="28" height="20" rx="3" />

@@ -1,6 +1,7 @@
 import { AREE, CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
 import { CARRIERE } from "@/lib/carriere";
-import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { consulenzeAttive, pagamentoObbligatorio, prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
+import { DURATA } from "@/lib/consulenze";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Omino, Pulsante } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
@@ -50,18 +51,16 @@ export default function Home() {
   const pagamento = pagamentoObbligatorio();
   const DA_SAPERE = [
     {
-      icona: "euro",
-      titolo: "Quanto costa",
-      testo: pagamento
-        ? `Rispondere al questionario è gratuito. Il profilo con i risultati, il report e il PDF costa ${prezzoTesto()}, una volta sola.`
-        : "Il questionario e il profilo sono gratuiti.",
-    },
-    {
       icona: "persone",
       titolo: "Se hai meno di 18 anni",
       testo: pagamento
         ? "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il pagamento lo può fare solo un adulto: il link al profilo arriva via email."
         : "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il link al profilo arriva via email, da guardare anche insieme.",
+    },
+    {
+      icona: "foglio",
+      titolo: "Cosa non è",
+      testo: "Il profilo e la consulenza sono strumenti di orientamento: non sono valutazioni psicologiche e non decidono al posto tuo.",
     },
     {
       icona: "lucchetto",
@@ -269,13 +268,75 @@ export default function Home() {
           </div>
         </Fascia>
 
+        {/* Quanto costa: prima il profilo, poi, se serve, la consulenza */}
+        <Fascia chiara id="prezzi">
+          <Testata
+            occhiello="Quanto costa"
+            titolo="Prima il profilo. Poi, se vuoi, una consulenza"
+            testo="Rispondere al questionario è gratuito. Si paga per vedere i risultati; la consulenza è un passo in più, del tutto facoltativo."
+          />
+          <div className="grid items-stretch gap-4 md:grid-cols-[1fr_auto_1fr]">
+            <div className="flex flex-col rounded-md border-2 border-ink bg-surface p-6">
+              <div className="flex items-center gap-2">
+                <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-highlight text-[18px] font-extrabold">1</span>
+                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il punto di partenza</p>
+              </div>
+              <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">Il profilo di orientamento</h3>
+              <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{pagamento ? prezzoTesto() : "Gratis"}</p>
+              <p className="text-[14px] font-bold text-ink-muted">{pagamento ? "Una volta sola, alla fine del questionario" : "Alla fine del questionario"}</p>
+              <ul className="mt-4 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
+                <li>i lavori più vicini a te, in ordine, con il perché</li>
+                <li>il report del questionario, parte per parte</li>
+                <li>interessi, valori e modo di lavorare</li>
+                <li>il primo passo da fare e il PDF da tenere</li>
+              </ul>
+              <div className="mt-auto pt-6">
+                <Pulsante href="/questionario">Inizia il questionario</Pulsante>
+              </div>
+            </div>
+
+            {consulenzeAttive() && (
+              <>
+                <div className="flex items-center justify-center gap-2 py-1 md:flex-col md:px-1" aria-hidden>
+                  <span className="text-[13px] font-extrabold uppercase tracking-wider text-ink-muted">Se non basta</span>
+                  <svg viewBox="0 0 48 24" className="h-6 w-12 rotate-90 md:rotate-0" fill="none" stroke="currentColor" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M4 12 H40 M30 4 L42 12 L30 20" strokeDasharray="0" />
+                  </svg>
+                </div>
+
+                <div className="flex flex-col rounded-md border-2 border-dashed border-ink bg-surface p-6">
+                  <div className="flex items-center gap-2">
+                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-[18px] font-extrabold">2</span>
+                    <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Facoltativa</p>
+                  </div>
+                  <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">La consulenza individuale</h3>
+                  <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{prezzoConsulenzaTesto()}</p>
+                  <p className="text-[14px] font-bold text-ink-muted">{DURATA} minuti in videochiamata su Google Meet</p>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/brand/scena-consulenza.svg"
+                    alt="Due omini alla scrivania, ognuno con il suo computer, collegati in videochiamata"
+                    className="mt-4 w-full max-w-[340px]"
+                    width={360}
+                    height={168}
+                  />
+                  <p className="mt-4 text-[16px] leading-[24px]">
+                    A tu per tu, con il tuo profilo davanti: si guardano i lavori più vicini, i dubbi e le scelte da fare adesso. Si prenota dal
+                    profilo, quando è sbloccato.
+                  </p>
+                </div>
+              </>
+            )}
+          </div>
+        </Fascia>
+
         {/* Da sapere, anche per i genitori */}
-        <Fascia chiara id="da-sapere">
+        <Fascia id="da-sapere">
           <Testata occhiello="Anche per i genitori" titolo="Da sapere prima di iniziare" />
           <div className="grid gap-4 md:grid-cols-3">
             {DA_SAPERE.map((d) => (
-              <div key={d.titolo} className="rounded-md border-2 border-line bg-surface p-6">
-                <span className="flex h-14 w-14 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-ink">
+              <div key={d.titolo} className="rounded-md border-2 border-line bg-surface-raised p-6">
+                <span className="flex h-14 w-14 items-center justify-center rounded-pill border-2 border-ink bg-surface text-ink">
                   <Icona nome={d.icona} className="h-8 w-8" />
                 </span>
                 <h3 className="mt-4 text-[19px] font-extrabold leading-[25px]">{d.titolo}</h3>
@@ -286,8 +347,8 @@ export default function Home() {
         </Fascia>
 
         {/* Chiusura */}
-        <Fascia>
-          <div className="flex flex-col items-center gap-8 rounded-md border-2 border-ink bg-surface-raised p-6 text-center md:flex-row md:p-10 md:text-left">
+        <Fascia chiara>
+          <div className="flex flex-col items-center gap-8 rounded-md border-2 border-ink bg-surface p-6 text-center md:flex-row md:p-10 md:text-left">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/logo-marchio.svg" alt="" className="h-36 w-36 shrink-0" width={160} height={160} />
             <div className="flex-1">

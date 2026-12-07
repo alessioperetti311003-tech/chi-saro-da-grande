@@ -381,14 +381,14 @@ export function Risultato({
                 Una consulenza di orientamento, in videochiamata
               </h2>
               <p className="mt-2 text-[16px] leading-[24px]">
-                50 minuti a tu per tu, a partire da questo profilo e dal report: si guardano insieme i lavori più vicini, i dubbi e le scelte da
+                45 minuti a tu per tu su Google Meet, a partire da questo profilo e dal report: si guardano insieme i lavori più vicini, i dubbi e le scelte da
                 fare adesso, con le strade concrete per arrivarci.
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-4">
                 <a href={consulenza.href} className="rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[16px] font-extrabold">
                   Prenota la consulenza, {consulenza.prezzo}
                 </a>
-                <span className="text-[14px] text-ink-muted">Scegli giorno e ora. Il link alla videochiamata arriva via email.</span>
+                <span className="text-[14px] text-ink-muted">Facoltativa. Scegli giorno e ora: il link alla videochiamata arriva via email.</span>
               </div>
             </section>
           )}

@@ -69,7 +69,7 @@ export default function Termini() {
         <Parte titolo="Consulenza individuale di orientamento">
           <ul>
             <li>
-              Costa {prezzoConsulenzaTesto()}, IVA inclusa se dovuta. Dura 50 minuti, in videochiamata, nel giorno e nell&apos;ora scelti al
+              Costa {prezzoConsulenzaTesto()}, IVA inclusa se dovuta. Dura 45 minuti, in videochiamata su Google Meet, nel giorno e nell&apos;ora scelti al
               momento della prenotazione. Il link e l&apos;invito al calendario arrivano via email dopo il pagamento.
             </li>
             <li>

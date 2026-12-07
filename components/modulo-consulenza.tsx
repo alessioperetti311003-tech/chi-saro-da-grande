@@ -71,7 +71,7 @@ export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { g
             </button>
           ))}
         </div>
-        <p className="mt-2 text-[14px] text-ink-muted">Ore italiane. La consulenza dura 50 minuti.</p>
+        <p className="mt-2 text-[14px] text-ink-muted">Ore italiane. La consulenza dura 45 minuti, su Google Meet.</p>
       </fieldset>
 
       <fieldset className="space-y-4">

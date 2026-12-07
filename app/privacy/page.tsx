@@ -73,7 +73,7 @@ export default function Privacy() {
           <li>Google Ireland Ltd. (Gmail) o Resend, per inviare le email;</li>
           <li>GitHub Inc., archivio privato delle proposte;</li>
           <li>Stripe Payments Europe Ltd., per i pagamenti, come titolare autonomo dei dati di pagamento;</li>
-          <li>Google Ireland Ltd. (Google Meet) o 8x8 (Jitsi Meet), per le videochiamate delle consulenze.</li>
+          <li>Google Ireland Ltd. (Google Meet), per le videochiamate delle consulenze.</li>
         </ul>
         <p>
           Alcuni fornitori hanno sede negli Stati Uniti: i trasferimenti si basano sull&apos;EU-U.S. Data Privacy Framework o sulle clausole

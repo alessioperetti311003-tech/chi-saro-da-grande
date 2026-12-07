@@ -22,8 +22,8 @@ export const prezzoTesto = () => `${(prezzoCentesimi() / 100).toLocaleString("it
 // Consulenza individuale di orientamento: si prenota e si paga dopo aver sbloccato il profilo.
 export const consulenzeAttive = () => stripeAttivo() && emailAttive() && process.env.CONSULENZA_ATTIVA !== "0";
 export const prezzoConsulenzaCentesimi = () => {
-  const n = Number(process.env.CONSULENZA_CENTESIMI ?? 4999);
-  return Number.isInteger(n) && n >= 100 ? n : 4999;
+  const n = Number(process.env.CONSULENZA_CENTESIMI ?? 2999);
+  return Number.isInteger(n) && n >= 100 ? n : 2999;
 };
 export const prezzoConsulenzaTesto = () =>
   `${(prezzoConsulenzaCentesimi() / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
