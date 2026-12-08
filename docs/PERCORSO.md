@@ -143,3 +143,12 @@ Esito della prova del primo posto: 305 carriere su 305 in tutte e quattro le fas
 (2.000): 227 carriere escono almeno una volta prime e 304 almeno una volta tra le prime dieci. `prove/flusso.ts` passa in tutte le
 fasce.
 
+
+## Aggiornamento dell'8 dicembre 2026, notte: tutte le schede complete
+
+Con i lotti 10 e 11 tutte le 305 carriere hanno la scheda completa, quindi il piccolo vantaggio per gli ex aequo ai lavori con la
+scheda (`BONUS_SCHEDA` in `lib/percorso.ts`) vale ormai per tutti e non sposta più l'ordine. Domande, abbinamenti e versione non
+cambiano.
+
+Esito della prova del primo posto rifatta: 305 carriere su 305 in tutte e quattro le fasce, con e senza le sfide tra lavori. Profili
+casuali (2.000): 230 carriere escono almeno una volta prime e 305 su 305 almeno una volta tra le prime dieci. `prove/flusso.ts` passa.

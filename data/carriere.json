@@ -144,7 +144,7 @@
    "albo"
   ],
   "inBreve": "Esegue radiografie, TAC e risonanze con macchinari complessi, curando la sicurezza del paziente.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "logopedista",
@@ -328,7 +328,7 @@
    "albo"
   ],
   "inBreve": "Studia gli esseri viventi, dalle cellule agli ecosistemi, in laboratorio o sul campo.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Biologia marina",
    "Biologia molecolare",
@@ -384,7 +384,7 @@
    "green"
   ],
   "inBreve": "Studia rocce, suolo e acqua per prevenire frane e alluvioni e cercare risorse naturali.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "matematico",
@@ -434,7 +434,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Usa organismi viventi e tecniche genetiche per sviluppare farmaci, alimenti o materiali.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ricercatore-universitario",
@@ -450,7 +450,7 @@
    "concorso"
   ],
   "inBreve": "Fa ricerca su un tema, pubblica i risultati e insegna all'università.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "divulgatore-scientifico",
@@ -508,7 +508,7 @@
    "green"
   ],
   "inBreve": "Studia l'atmosfera per prevedere il tempo e capire come cambia il clima.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sviluppatore-web",
@@ -857,7 +857,7 @@
    "albo"
   ],
   "inBreve": "Progetta dispositivi e tecnologie per la salute, come protesi e apparecchi medici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-aerospaziale",
@@ -871,7 +871,7 @@
    "albo"
   ],
   "inBreve": "Progetta aerei, satelliti e componenti che devono funzionare in condizioni estreme.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-elettronico",
@@ -885,7 +885,7 @@
    "albo"
   ],
   "inBreve": "Progetta circuiti, sensori e sistemi elettronici presenti in quasi ogni oggetto.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-robotico",
@@ -899,7 +899,7 @@
   "tipo": "emergente",
   "etichette": [],
   "inBreve": "Progetta robot e sistemi automatici per fabbriche, ospedali e logistica.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-automazione",
@@ -1010,7 +1010,7 @@
    "albo"
   ],
   "inBreve": "Progetta navi, yacht e strutture in mare, dallo scafo agli impianti di bordo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "elettricista",
@@ -1165,7 +1165,7 @@
    "in-proprio"
   ],
   "inBreve": "Tinteggia e decora pareti e superfici, dentro e fuori dagli edifici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "fabbro",
@@ -1285,7 +1285,7 @@
    "green"
   ],
   "inBreve": "Analizza i consumi di aziende ed enti e propone come ridurre sprechi e costi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "installatore-fotovoltaico",
@@ -1331,7 +1331,7 @@
    "albo"
   ],
   "inBreve": "Progetta soluzioni per depurare, bonificare e proteggere il territorio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "esperto-sostenibilita",
@@ -1513,7 +1513,7 @@
    "senza-laurea"
   ],
   "inBreve": "Lava, tosa e cura il pelo di cani e gatti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "giardiniere",
@@ -1577,7 +1577,7 @@
    "in-proprio"
   ],
   "inBreve": "Prepara impasti e cuoce pizze, spesso a contatto diretto con i clienti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "barista",
@@ -1781,7 +1781,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Controlla che i bilanci delle aziende siano corretti e veritieri.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "analista-finanziario",
@@ -1795,7 +1795,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia aziende e mercati per capire se conviene investire.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "impiegato-amministrativo",
@@ -1839,7 +1839,7 @@
    "albo"
   ],
   "inBreve": "Usa matematica e statistica per calcolare rischi e prezzi di assicurazioni e pensioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "agente-assicurativo",
@@ -1869,7 +1869,7 @@
    "digitale"
   ],
   "inBreve": "Lavora su servizi finanziari digitali: pagamenti, app di risparmio, piattaforme di investimento.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "risk-manager",
@@ -1881,7 +1881,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Individua i rischi a cui è esposta un'azienda e propone come ridurli.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "educatore-finanziario",
@@ -2033,7 +2033,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Analizza i problemi di un'azienda e propone soluzioni concrete ai vertici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "business-analyst",
@@ -2047,7 +2047,7 @@
    "digitale"
   ],
   "inBreve": "Studia processi e dati di un'azienda per capire cosa migliorare.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "commerciale",
@@ -2497,7 +2497,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Si esprime con il corpo in spettacoli di danza, musical, video e televisione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "producer-musicale",
@@ -2530,7 +2530,7 @@
    "digitale"
   ],
   "inBreve": "Inventa le regole, i livelli e l'esperienza di un videogioco.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "restauratore",
@@ -2574,7 +2574,7 @@
    "senza-laurea"
   ],
   "inBreve": "Progetta e realizza tatuaggi lavorando con cura su igiene e sicurezza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "gallerista",
@@ -2645,7 +2645,7 @@
    "albo"
   ],
   "inBreve": "Progetta come crescono e cambiano città e territori: trasporti, verde, servizi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "interior-designer",
@@ -2678,7 +2678,7 @@
    "green"
   ],
   "inBreve": "Progetta parchi, giardini e paesaggi pensando a persone, natura e clima.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "bim-specialist",
@@ -2759,7 +2759,7 @@
    "concorso"
   ],
   "inBreve": "Decide le cause o guida le indagini, applicando la legge in modo imparziale.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "notaio",
@@ -2773,7 +2773,7 @@
    "concorso"
   ],
   "inBreve": "Garantisce che atti importanti, come compravendite e testamenti, siano validi e sicuri.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "funzionario-pubblico",
@@ -2823,7 +2823,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Segue gli aspetti legali di un'azienda, dai contratti alla tutela dei marchi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "criminologo",
@@ -3222,7 +3222,7 @@
    "concorso"
   ],
   "inBreve": "Analizza tracce e prove di un reato con metodi scientifici, in laboratorio e sul campo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "pilota-militare",
@@ -3238,7 +3238,7 @@
    "concorso"
   ],
   "inBreve": "Pilota aerei o elicotteri delle forze armate, dopo l'accademia e un lungo addestramento al volo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "pilota",
@@ -3298,7 +3298,7 @@
    "in-proprio"
   ],
   "inBreve": "Trasporta merci su camion e mezzi pesanti, in Italia e all'estero.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "macchinista",
@@ -3312,7 +3312,7 @@
    "senza-laurea"
   ],
   "inBreve": "Guida treni passeggeri o merci, controllando sicurezza e orari.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "supply-chain-manager",
@@ -3517,7 +3517,7 @@
    "digitale"
   ],
   "inBreve": "Unisce lingue e informatica per insegnare ai computer a capire e scrivere testi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "editor",
@@ -3921,7 +3921,7 @@
    "green"
   ],
   "inBreve": "Studia gli organismi e gli ambienti del mare, in laboratorio, in barca e sott'acqua.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "assistente-studio-odontoiatrico",
@@ -4068,7 +4068,7 @@
    "albo"
   ],
   "inBreve": "In sala operatoria guida le macchine che fanno il lavoro di cuore e polmoni durante gli interventi al cuore.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-prevenzione",
@@ -4169,7 +4169,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Progetta, produce e controlla i farmaci nell'industria, dal laboratorio alle regole per metterli in commercio.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Ricerca e sviluppo",
    "Produzione e controllo qualità",
@@ -4210,7 +4210,7 @@
    "concorso"
   ],
   "inBreve": "Insegna all'università, segue tesi e dottorati e guida ricerche nel suo campo, dopo anni da ricercatore.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "economista",
@@ -4225,7 +4225,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia mercati, prezzi, lavoro e scelte pubbliche e scrive analisi per istituzioni, banche e imprese.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "filologo",
@@ -4241,7 +4241,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia testi antichi e moderni, li confronta e ricostruisce com'erano davvero, per edizioni e ricerche.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "europrogettista",
@@ -4275,7 +4275,7 @@
    "albo"
   ],
   "inBreve": "Progetta e migliora gli impianti che trasformano materie prime in prodotti: farmaci, plastiche, carburanti, cibi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-elettrico",
@@ -4289,7 +4289,7 @@
    "albo"
   ],
   "inBreve": "Progetta reti, impianti e macchine elettriche, dalla centrale fino alle case, ai treni e alle fabbriche.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-energetico",
@@ -4306,7 +4306,7 @@
    "green"
   ],
   "inBreve": "Progetta impianti e sistemi per produrre e usare l'energia senza sprechi, con fonti rinnovabili e reti intelligenti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-materiali",
@@ -4323,7 +4323,7 @@
    "albo"
   ],
   "inBreve": "Studia e sviluppa materiali nuovi, più leggeri, resistenti o riciclabili, per auto, aerei, elettronica e medicina.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-telecomunicazioni",
@@ -4340,7 +4340,7 @@
    "digitale"
   ],
   "inBreve": "Progetta le reti che portano internet, telefonia e segnali satellitari, dalla fibra al 5G.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-sicurezza-lavoro",
@@ -4473,7 +4473,7 @@
    "concorso"
   ],
   "inBreve": "Lavora per ONU, OCSE, NATO o altre organizzazioni su pace, sviluppo, diritti, salute ed economia.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "cooperante",
@@ -4629,7 +4629,7 @@
    "senza-laurea"
   ],
   "inBreve": "Monta, programma e guida le luci di concerti, teatri, set ed eventi, creando l'atmosfera giusta.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "montatore",
@@ -4699,7 +4699,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Presenta programmi in radio, in TV e online: guida il racconto, intervista gli ospiti e tiene compagnia al pubblico.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "autore-tv",

@@ -1,0 +1,191 @@
+{
+  "slug": "esperto-fintech",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva da economia, finanza, ingegneria o informatica, di solito con la laurea magistrale. Contano la conoscenza della tecnologia e delle regole del settore finanziario.",
+  "cosaFa": "L'esperto di fintech progetta e gestisce servizi finanziari digitali: pagamenti con lo smartphone, conti online, prestiti tra privati, strumenti per investire, tecnologie come la blockchain. Unisce finanza, tecnologia e regole.",
+  "giornataTipo": "Riunioni con sviluppatori, esperti di rischio e legali, analisi dei dati dei clienti, controllo delle regole, prove dei nuovi servizi e contatti con banche e autorità.",
+  "doveLavora": [
+    "Startup fintech",
+    "Banche e istituti di pagamento",
+    "Società di consulenza",
+    "Aziende di software finanziario",
+    "Autorità di vigilanza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Finanza e pagamenti",
+      "Tecnologie digitali e blockchain",
+      "Analisi dei dati",
+      "Regole del settore finanziario",
+      "Sicurezza informatica"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Rigore",
+      "Lavoro in squadra",
+      "Problem solving",
+      "Comunicazione"
+    ]
+  },
+  "valori": [
+    "Innovazione",
+    "Tecnologia",
+    "Trasparenza",
+    "Crescita"
+  ],
+  "strade": [
+    {
+      "nome": "Pagamenti",
+      "testo": "App e carte."
+    },
+    {
+      "nome": "Credito",
+      "testo": "Prestiti digitali."
+    },
+    {
+      "nome": "Investimenti",
+      "testo": "Piattaforme e consulenza automatica."
+    },
+    {
+      "nome": "Regole",
+      "testo": "Compliance e vigilanza."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico economico o informatico preparano bene.",
+      "azioni": [
+        "Gestisci la paghetta con un'app insieme a un adulto",
+        "Allena la matematica",
+        "Prova a programmare"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, economia e informatica; scopri come funzionano banche e pagamenti.",
+      "azioni": [
+        "Partecipa a un corso di educazione finanziaria",
+        "Fai un progetto con dati veri",
+        "Impara le basi della programmazione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Economia, finanza, ingegneria o informatica, con corsi di finanza digitale.",
+      "azioni": [
+        "Scegli corsi di fintech",
+        "Fai uno stage in una startup",
+        "Studia le regole del settore"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "In startup, banche o autorità, da analista a responsabile di prodotto.",
+      "azioni": [
+        "Specializzati in un servizio",
+        "Aggiornati sulle regole europee",
+        "Impara a lavorare con gli sviluppatori"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in banca o nell'informatica passa al fintech con un master o corsi specifici.",
+    "azioni": [
+      "Valuta un master in fintech",
+      "Studia le regole del settore",
+      "Fai un progetto pratico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo servizio digitale lanciato",
+      "cosa": "Le persone lo usano davvero."
+    },
+    {
+      "quando": "Primo confronto con le autorità",
+      "cosa": "Capisci il peso delle regole."
+    },
+    {
+      "quando": "Primo progetto guidato",
+      "cosa": "Unisci tecnici e finanza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La sandbox regolamentare permette alle imprese di provare servizi finanziari innovativi per un periodo limitato, in dialogo con Banca d'Italia, CONSOB e IVASS (decreto MEF 30 aprile 2021, n. 100).",
+      "fonte": 1
+    },
+    {
+      "testo": "Milano Hub è il centro di innovazione creato dalla Banca d'Italia per accompagnare l'evoluzione digitale del mercato finanziario.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; spesso un master.",
+  "prospettive": "Banche e startup digitalizzano i servizi e cercano chi conosca insieme finanza, tecnologia e regole.",
+  "carriereVicine": [
+    "analista-finanziario",
+    "bancario",
+    "compliance-officer",
+    "data-scientist",
+    "sviluppatore-software",
+    "founder-startup"
+  ],
+  "fonti": [
+    {
+      "titolo": "Sandbox regolamentare",
+      "ente": "Banca d'Italia",
+      "url": "https://www.bancaditalia.it/focus/sandbox/index.html"
+    },
+    {
+      "titolo": "Milano Hub",
+      "ente": "Banca d'Italia",
+      "url": "https://www.bancaditalia.it/focus/milano-hub/index.html"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Settore nuovo e in movimento",
+      "Unisci finanza e tecnologia",
+      "Ambienti giovani e internazionali"
+    ],
+    "contro": [
+      "Regole complesse e che cambiano",
+      "Startup a volte instabili",
+      "Aggiornamento continuo"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia insieme finanza e tecnologia",
+    "Conosci le regole del settore",
+    "Fai uno stage in una startup"
+  ],
+  "ai": "L'AI valuta rischi, scopre frodi e risponde ai clienti. Decidere che cosa è corretto e sicuro per le persone resta lavoro tuo."
+}

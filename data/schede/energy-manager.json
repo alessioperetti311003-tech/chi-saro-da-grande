@@ -1,0 +1,186 @@
+{
+  "slug": "energy-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito si arriva da una laurea in ingegneria (energetica, meccanica, gestionale) o da studi tecnici, con esperienza nel settore. Per alcune attività serve la certificazione di esperto in gestione dell'energia (EGE).",
+  "cosaFa": "L'energy manager aiuta aziende ed enti a consumare meno energia e a spendere meno: misura i consumi, fa audit energetici, propone interventi come impianti efficienti o fonti rinnovabili, segue i lavori e controlla i risultati.",
+  "giornataTipo": "Lettura dei dati dei contatori, sopralluoghi negli impianti, calcoli di convenienza, relazioni per la direzione e contatti con fornitori e installatori.",
+  "doveLavora": [
+    "Industria",
+    "Società di servizi energetici (ESCo)",
+    "Enti pubblici e ospedali",
+    "Studi di consulenza",
+    "Grande distribuzione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impianti termici ed elettrici",
+      "Analisi dei consumi",
+      "Fonti rinnovabili",
+      "Calcoli economici",
+      "Norme sull'energia"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Capacità di convincere",
+      "Organizzazione",
+      "Visione d'insieme",
+      "Comunicazione"
+    ]
+  },
+  "valori": [
+    "Ambiente",
+    "Risparmio",
+    "Risolvere problemi",
+    "Utilità"
+  ],
+  "strade": [
+    {
+      "nome": "Azienda",
+      "testo": "Energy manager interno."
+    },
+    {
+      "nome": "ESCo",
+      "testo": "Progetti per i clienti."
+    },
+    {
+      "nome": "Pubblico",
+      "testo": "Scuole, ospedali, comuni."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Audit e certificazioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico (elettrotecnica, meccanica, energia) preparano bene.",
+      "azioni": [
+        "Leggi la bolletta di casa con un adulto",
+        "Cura matematica e scienze",
+        "Informati sulle fonti rinnovabili"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fisica e matematica sono la base; studia come funzionano gli impianti.",
+      "azioni": [
+        "Fai un progetto sui consumi della scuola",
+        "Visita un impianto a energia rinnovabile",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Ingegneria energetica, meccanica o gestionale, fino alla magistrale; poi esperienza nel settore.",
+      "azioni": [
+        "Scegli corsi su impianti ed efficienza",
+        "Fai la tesi con un'azienda",
+        "Informati sulla certificazione EGE"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico dell'energia a energy manager o responsabile in una ESCo.",
+      "azioni": [
+        "Fai esperienza con gli audit",
+        "Ottieni la certificazione EGE",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Tecnici di impianti e ingegneri con esperienza nel settore possono diventare energy manager con la certificazione.",
+    "azioni": [
+      "Raccogli esperienza sugli impianti",
+      "Segui un corso sulla gestione dell'energia",
+      "Informati sulla certificazione EGE"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo audit energetico",
+      "cosa": "Vedi dove si spreca."
+    },
+    {
+      "quando": "Primo intervento che fa risparmiare",
+      "cosa": "I numeri ti danno ragione."
+    },
+    {
+      "quando": "Certificazione EGE",
+      "cosa": "Ti riconoscono come esperto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per la legge sull'efficienza energetica (d.lgs. 102/2014) l'esperto in gestione dell'energia (EGE) è una persona certificata secondo la norma UNI CEI 11339 da un organismo accreditato.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le grandi imprese, salvo alcune eccezioni, devono far fare ogni quattro anni un audit energetico da soggetti certificati.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più alcuni anni di esperienza nel settore.",
+  "prospettive": "Le regole sull'efficienza e il costo dell'energia spingono aziende ed enti a cercare chi sappia ridurre i consumi.",
+  "carriereVicine": [
+    "ingegnere-energetico",
+    "esperto-sostenibilita",
+    "installatore-fotovoltaico",
+    "ingegnere-ambientale",
+    "tecnico-ambientale",
+    "ingegnere-elettrico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto legislativo 4 luglio 2014, n. 102, sull'efficienza energetica (testo vigente al 26 febbraio 2026)",
+      "ente": "Consiglio regionale della Calabria",
+      "url": "https://www.consiglioregionale.calabria.it/upload/istruttoria/d.lgs%20102_2014.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro utile per l'ambiente",
+      "Risultati misurabili",
+      "Richiesto in molti settori"
+    ],
+    "contro": [
+      "Norme che cambiano spesso",
+      "Bisogna convincere chi decide",
+      "Molti calcoli e documenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene come funzionano gli impianti",
+    "Fai esperienza con gli audit",
+    "Aggiornati su norme e incentivi"
+  ],
+  "ai": "L'AI analizza i dati dei contatori e trova gli sprechi. Scegliere gli interventi giusti e convincere chi decide resta lavoro tuo."
+}

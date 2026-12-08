@@ -1,0 +1,205 @@
+{
+  "slug": "tecnico-perfusionista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche di fisiopatologia cardiocircolatoria e perfusione cardiovascolare, ad accesso programmato, e l'iscrizione all'albo.",
+  "cosaFa": "Il tecnico perfusionista fa funzionare la macchina cuore-polmone durante gli interventi al cuore: mantiene il sangue ossigenato e in circolo mentre il cuore è fermo. Esegue anche esami del cuore e dei vasi e assiste le procedure di cardiologia.",
+  "giornataTipo": "Preparazione e controllo delle macchine, interventi in sala operatoria accanto a cardiochirurghi e anestesisti, esami in cardiologia, turni e reperibilità.",
+  "doveLavora": [
+    "Cardiochirurgie",
+    "Reparti di cardiologia",
+    "Terapie intensive",
+    "Laboratori di emodinamica",
+    "Aziende di dispositivi medici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Circolazione extracorporea",
+      "Fisiologia del cuore",
+      "Esami cardiovascolari",
+      "Monitoraggio dei parametri",
+      "Apparecchiature biomediche"
+    ],
+    "trasversali": [
+      "Calma sotto pressione",
+      "Precisione",
+      "Lavoro in squadra",
+      "Responsabilità",
+      "Concentrazione"
+    ]
+  },
+  "valori": [
+    "Salute",
+    "Tecnologia",
+    "Aiutare",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Sala operatoria",
+      "testo": "Circolazione extracorporea."
+    },
+    {
+      "nome": "Cardiologia",
+      "testo": "Esami del cuore."
+    },
+    {
+      "nome": "Terapia intensiva",
+      "testo": "Supporto a cuore e polmoni."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Dispositivi medici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico preparano bene; contano scienze e fisica.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Scopri come funziona il cuore",
+        "Fai volontariato in ambito sanitario"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica e fisica; la prova di ammissione è unica per le professioni sanitarie.",
+      "azioni": [
+        "Prova i test degli anni passati",
+        "Partecipa agli open day di medicina",
+        "Fai un corso di primo soccorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con molto tirocinio in cardiochirurgia e cardiologia.",
+      "azioni": [
+        "Fai bene il tirocinio",
+        "Studia la fisiologia del cuore",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Cardiochirurgia, cardiologia o aziende; con la magistrale si può coordinare.",
+      "azioni": [
+        "Specializzati in una tecnica",
+        "Fai i corsi di aggiornamento",
+        "Valuta la laurea magistrale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in sanità può iscriversi al corso superando la prova di ammissione.",
+    "azioni": [
+      "Controlla i posti disponibili",
+      "Prepara la prova",
+      "Parla con un perfusionista"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo intervento in sala",
+      "cosa": "Vedi il cuore fermarsi e ripartire."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Puoi lavorare."
+    },
+    {
+      "quando": "Primo intervento alla macchina",
+      "cosa": "Il tuo lavoro sostiene il paziente."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea (classe L/SNT3) dura tre anni ed è ad accesso programmato nazionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 3
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea triennale.",
+  "prospettive": "Ogni cardiochirurgia ha bisogno di perfusionisti; a volte bisogna spostarsi per trovare il posto.",
+  "carriereVicine": [
+    "tecnico-radiologia",
+    "infermiere",
+    "tecnico-neurofisiopatologia",
+    "medico",
+    "ingegnere-biomedico",
+    "tecnico-laboratorio-biomedico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Manifesto degli studi del corso di laurea in Tecniche di fisiopatologia cardiocircolatoria e perfusione cardiovascolare",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://apps.unimi.it/files/manifesti/ita_manifesto_D78of1_2022.pdf"
+    },
+    {
+      "titolo": "Tecniche di fisiopatologia cardiocircolatoria e perfusione cardiovascolare, laurea triennale",
+      "ente": "Università degli Studi di Bari Aldo Moro",
+      "url": "https://www.uniba.it/it/corsi/tecniche-fisiopatologia-cardiocircolatoria-e-perfusione-cardiovascolare?set_language=it"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Ruolo chiave in sala operatoria",
+      "Tecnologia e medicina insieme",
+      "Professione specializzata"
+    ],
+    "contro": [
+      "Grande responsabilità",
+      "Turni e reperibilità",
+      "Interventi lunghi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai bene il tirocinio",
+    "Studia a fondo la fisiologia",
+    "Allena la calma"
+  ],
+  "ai": "Le macchine controllano da sole molti parametri e segnalano gli allarmi. Decidere come intervenire durante l'operazione resta lavoro tuo."
+}

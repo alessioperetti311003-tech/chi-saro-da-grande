@@ -379,7 +379,6 @@ export default async function PaginaCarriera({ params }: Props) {
                         <a href={`/carriere/${v.slug}`} className="block h-full rounded-md border-2 border-line bg-surface-raised p-4 hover:border-ink">
                           <span className="block text-[17px] font-extrabold">{v.nome}</span>
                           <span className="mt-1 block text-[15px] leading-[22px] text-ink-muted">{v.inBreve}</span>
-                          {v.scheda && <span className="mt-2 inline-block rounded-pill border-2 border-ink px-2.5 py-0.5 text-[12px] font-bold">Scheda completa</span>}
                         </a>
                       </li>
                     ))}
@@ -394,7 +393,6 @@ export default async function PaginaCarriera({ params }: Props) {
                         <a href={`/carriere/${v.slug}`} className="block h-full rounded-md border-2 border-line bg-surface-raised p-4 hover:border-ink">
                           <span className="block text-[17px] font-extrabold">{v.nome}</span>
                           <span className="mt-1 block text-[15px] leading-[22px] text-ink-muted">{v.inBreve}</span>
-                          {v.scheda && <span className="mt-2 inline-block rounded-pill border-2 border-ink px-2.5 py-0.5 text-[12px] font-bold">Scheda completa</span>}
                         </a>
                       </li>
                     ))}

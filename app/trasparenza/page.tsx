@@ -14,7 +14,7 @@ export default function Trasparenza() {
       <Parte titolo="Il sito è scritto anche con l'AI">
         <p>
           Codice, testi, domande e bozze delle schede sono scritti con l&apos;aiuto di un&apos;intelligenza artificiale (Claude, di
-          Anthropic), sotto la guida di {SITO.titolare}, che decide cosa pubblicare e ne risponde. Ogni scheda completa va online solo dopo il
+          Anthropic), sotto la guida di {SITO.titolare}, che decide cosa pubblicare e ne risponde. Ogni scheda va online solo dopo il
           controllo delle fonti ufficiali, con la data di verifica. Lo diciamo anche se il Regolamento europeo sull&apos;AI (art. 50) lo chiede
           solo per i testi che nessuno rivede.
         </p>

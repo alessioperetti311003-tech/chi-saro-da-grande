@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-elettronico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria elettronica fino alla laurea magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "L'ingegnere elettronico progetta circuiti, schede e sistemi elettronici: chip, sensori, dispositivi per auto, telefoni, macchine industriali e strumenti medici. Li disegna al computer, li prova in laboratorio e ne segue la produzione.",
+  "giornataTipo": "Progettazione con software di simulazione, programmazione di microcontrollori, prove in laboratorio con strumenti di misura, riunioni con produzione e clienti.",
+  "doveLavora": [
+    "Industria elettronica e dei semiconduttori",
+    "Automotive",
+    "Telecomunicazioni",
+    "Aziende di automazione",
+    "Centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Circuiti analogici e digitali",
+      "Microcontrollori",
+      "Progettazione di schede",
+      "Strumenti di misura",
+      "Programmazione (C)"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Problem solving",
+      "Lavoro in squadra",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Innovazione",
+    "Risolvere problemi",
+    "Qualità"
+  ],
+  "strade": [
+    {
+      "nome": "Chip",
+      "testo": "Microelettronica."
+    },
+    {
+      "nome": "Sistemi embedded",
+      "testo": "Elettronica e software insieme."
+    },
+    {
+      "nome": "Potenza",
+      "testo": "Energia e motori."
+    },
+    {
+      "nome": "Sensori",
+      "testo": "Misure e dispositivi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico di elettronica preparano bene.",
+      "azioni": [
+        "Smonta con un adulto un vecchio apparecchio",
+        "Prova un kit di elettronica",
+        "Allena la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, fisica ed elettronica; costruisci piccoli progetti.",
+      "azioni": [
+        "Programma una scheda come Arduino",
+        "Partecipa a gare di robotica o elettronica",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria elettronica.",
+      "azioni": [
+        "Passa molte ore in laboratorio",
+        "Scegli un indirizzo",
+        "Fai la tesi in azienda"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Progettazione, collaudo, ricerca; poi responsabile di progetto.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara le norme di sicurezza elettrica",
+        "Valuta l'esame di Stato"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Periti elettronici e fisici possono passare a ingegneria elettronica, anche con una magistrale.",
+    "azioni": [
+      "Controlla i requisiti",
+      "Rafforza la matematica",
+      "Fai progetti pratici"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo circuito che funziona",
+      "cosa": "Il disegno prende vita."
+    },
+    {
+      "quando": "Tesi in azienda",
+      "cosa": "Lavori su un prodotto vero."
+    },
+    {
+      "quando": "Primo prodotto in vendita",
+      "cosa": "Il tuo circuito è nelle mani di altri."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato se serve.",
+  "prospettive": "Chip, auto elettriche ed energia hanno bisogno di ingegneri elettronici.",
+  "carriereVicine": [
+    "ingegnere-telecomunicazioni",
+    "ingegnere-elettrico",
+    "ingegnere-robotico",
+    "riparatore-elettronica",
+    "ingegnere-informatico",
+    "ingegnere-biomedico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei tecnologie usate ogni giorno",
+      "Molti settori",
+      "Lavoro pratico in laboratorio"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Ricerca dei guasti lunga",
+      "Aggiornamento continuo"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molti progetti pratici",
+    "Impara bene la programmazione",
+    "Fai la tesi in azienda"
+  ],
+  "ai": "L'AI aiuta a disegnare i circuiti e a trovare gli errori. Decidere l'architettura e provare davvero il prodotto resta lavoro tuo."
+}

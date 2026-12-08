@@ -1,0 +1,200 @@
+{
+  "slug": "biologo-marino",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Scienze biologiche (o naturali, ambientali) e poi una magistrale in biologia marina. Per il titolo di biologo servono l'esame di Stato e l'iscrizione all'albo; per la ricerca un dottorato.",
+  "cosaFa": "Il biologo marino studia gli organismi del mare e i loro ambienti: pesci, plancton, coralli, praterie di posidonia, mammiferi marini. Raccoglie campioni in mare e in immersione, analizza dati in laboratorio, controlla la qualità delle acque e aiuta a proteggere gli ecosistemi.",
+  "giornataTipo": "Uscite in barca e immersioni per raccogliere campioni, analisi in laboratorio, elaborazione dei dati, relazioni per enti e progetti di ricerca.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Aree marine protette",
+    "Agenzie per l'ambiente",
+    "Acquari",
+    "Acquacoltura e pesca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ecologia marina",
+      "Campionamento in mare",
+      "Immersione scientifica",
+      "Analisi di laboratorio",
+      "Statistica"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Resistenza fisica",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Adattabilità"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Scienza",
+    "Ambiente",
+    "Scoperta"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca",
+      "testo": "Ecosistemi del mare."
+    },
+    {
+      "nome": "Tutela",
+      "testo": "Aree protette."
+    },
+    {
+      "nome": "Monitoraggio",
+      "testo": "Qualità delle acque."
+    },
+    {
+      "nome": "Divulgazione",
+      "testo": "Acquari e musei."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico con indirizzo ambientale preparano bene.",
+      "azioni": [
+        "Impara a nuotare bene",
+        "Osserva la vita in spiaggia o in un acquario",
+        "Cura scienze e matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica e matematica; prendi un brevetto di immersione.",
+      "azioni": [
+        "Prendi un brevetto subacqueo",
+        "Partecipa a un progetto di scienza partecipata sul mare",
+        "Fai volontariato in un'area marina protetta"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Scienze biologiche, magistrale in biologia marina; molte uscite in mare.",
+      "azioni": [
+        "Scegli una tesi sul campo",
+        "Impara la statistica",
+        "Fai esperienza su una nave di ricerca"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca, enti ambientali, aree protette o acquari.",
+      "azioni": [
+        "Iscriviti all'albo se ti serve firmare",
+        "Specializzati in un gruppo di organismi",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Laureati in scienze naturali o ambientali possono passare a una magistrale in biologia marina se hanno i requisiti.",
+    "azioni": [
+      "Controlla i requisiti",
+      "Prendi un brevetto subacqueo",
+      "Fai volontariato in un ente marino"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima immersione scientifica",
+      "cosa": "Il mare diventa laboratorio."
+    },
+    {
+      "quando": "Tesi sul campo",
+      "cosa": "Studi un ecosistema vero."
+    },
+    {
+      "quando": "Primo progetto di tutela",
+      "cosa": "Il mare è più protetto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Università di Pisa la magistrale in Biologia marina (classe LM-6) è ad accesso libero; serve l'inglese di livello B1.",
+      "fonte": 1
+    },
+    {
+      "testo": "All'Università di Bologna la magistrale in Biologia marina si frequenta al campus di Ravenna ed è ad accesso libero.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per l'esame di Stato da biologo, sezione A, servono lauree magistrali come LM-6 Biologia o LM-61 Scienze della nutrizione umana.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "I posti sono pochi: contano esperienza sul campo, inglese e capacità di analizzare dati.",
+  "carriereVicine": [
+    "biologo",
+    "naturalista",
+    "guida-ambientale",
+    "tecnico-ambientale",
+    "divulgatore-scientifico",
+    "ricercatore-universitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Biologia marina, laurea magistrale (LM-6)",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-magistrali/biologia-marina-wbmr-lm/"
+    },
+    {
+      "titolo": "Biologia marina, laurea magistrale, campus di Ravenna",
+      "ente": "Università di Bologna",
+      "url": "https://www.unibo.it/it/studiare/lauree-magistrali/corso/2026/6772"
+    },
+    {
+      "titolo": "Biologo e biologo iunior: titoli di accesso e prove dell'esame di Stato",
+      "ente": "Università di Siena",
+      "url": "https://www.unisi.it/sites/default/files/allegatiparagrafo/biologo_programmi_prove_0.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con il mare",
+      "Contribuisci a proteggere l'ambiente",
+      "Lavoro sul campo"
+    ],
+    "contro": [
+      "Pochi posti stabili",
+      "Lavoro in mare legato alle stagioni",
+      "Ricerca con contratti a termine"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi presto un brevetto subacqueo",
+    "Impara a usare i dati",
+    "Fai esperienza sul campo"
+  ],
+  "ai": "L'AI riconosce le specie nelle immagini subacquee e analizza i dati dei sensori. Uscire in mare e capire che cosa succede resta lavoro tuo."
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "attuario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia statistica, matematica o scienze attuariali fino alla laurea magistrale. Per firmare come attuario servono l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "L'attuario usa matematica e statistica per misurare i rischi: calcola premi e riserve delle assicurazioni, la tenuta dei fondi pensione, le probabilità di eventi come incidenti o malattie. Le sue stime aiutano le aziende a restare solide.",
+  "giornataTipo": "Molto lavoro al computer con dati e modelli, relazioni per la direzione e per le autorità di controllo, riunioni con colleghi di finanza e gestione del rischio.",
+  "doveLavora": [
+    "Compagnie di assicurazione",
+    "Fondi pensione",
+    "Società di consulenza",
+    "Banche",
+    "Enti di previdenza e di vigilanza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Matematica attuariale",
+      "Statistica",
+      "Programmazione (R, Python)",
+      "Norme assicurative",
+      "Modelli di rischio"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Rigore",
+      "Riservatezza",
+      "Spiegare i numeri",
+      "Responsabilità"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Precisione",
+    "Stabilità",
+    "Risolvere problemi"
+  ],
+  "strade": [
+    {
+      "nome": "Vita",
+      "testo": "Polizze e pensioni."
+    },
+    {
+      "nome": "Danni",
+      "testo": "Auto, casa, salute."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Progetti per più clienti."
+    },
+    {
+      "nome": "Vigilanza",
+      "testo": "Controllo sulle compagnie."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico prepara bene; conta la passione per la matematica.",
+      "azioni": [
+        "Allena la matematica",
+        "Gioca con la probabilità",
+        "Leggi le notizie di economia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e statistica; impara a usare un foglio di calcolo e a programmare.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di matematica",
+        "Impara le basi di un linguaggio di programmazione",
+        "Studia la probabilità"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in statistica o matematica, magistrale in scienze statistiche e attuariali.",
+      "azioni": [
+        "Scegli corsi di matematica attuariale",
+        "Fai uno stage in un'assicurazione",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista ad attuario responsabile.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Aggiornati sulle norme europee delle assicurazioni",
+        "Impara a spiegare i numeri a chi decide"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Matematici, fisici e statistici passano al lavoro attuariale con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Studia matematica attuariale",
+      "Fai uno stage in un'assicurazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo modello di rischio",
+      "cosa": "I numeri raccontano il futuro."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Ottieni il titolo."
+    },
+    {
+      "quando": "Prima relazione firmata",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per attuario si accede con una laurea magistrale nelle classi LM-16, LM-82 o LM-83; per attuario iunior basta la triennale L-41.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "Assicurazioni, fondi pensione e consulenza cercano persone con queste competenze.",
+  "carriereVicine": [
+    "statistico",
+    "risk-manager",
+    "matematico",
+    "analista-finanziario",
+    "data-scientist",
+    "agente-assicurativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Attuario: esame di Stato",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://www.uniroma1.it/it/node/24935"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Matematica applicata",
+      "Ruolo di responsabilità"
+    ],
+    "contro": [
+      "Esame di Stato impegnativo",
+      "Molte norme",
+      "Lavoro al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una magistrale attuariale",
+    "Impara a programmare",
+    "Fai uno stage in assicurazione"
+  ],
+  "ai": "L'AI aiuta a stimare i rischi su grandi quantità di dati. Controllare i modelli e rispondere delle stime resta lavoro tuo."
+}

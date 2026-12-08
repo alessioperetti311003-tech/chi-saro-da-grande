@@ -1,0 +1,191 @@
+{
+  "slug": "chimico-farmaceutico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Chimica e tecnologia farmaceutiche (CTF), una laurea magistrale a ciclo unico di cinque anni. Il titolo abilita alla professione di farmacista e permette l'esame di Stato da chimico.",
+  "cosaFa": "Il chimico farmaceutico progetta, produce e controlla i farmaci: studia le molecole, sviluppa le formulazioni, segue la produzione e i controlli di qualità, prepara i documenti per le autorità. Può lavorare anche in farmacia.",
+  "giornataTipo": "Lavoro in laboratorio o in produzione, analisi dei lotti, controllo delle procedure, documenti tecnici e riunioni con qualità, ricerca e affari regolatori.",
+  "doveLavora": [
+    "Industria farmaceutica",
+    "Aziende di cosmetici e integratori",
+    "Laboratori di controllo qualità",
+    "Farmacie e ospedali",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Chimica farmaceutica",
+      "Tecnologia farmaceutica",
+      "Analisi dei farmaci",
+      "Norme di buona fabbricazione",
+      "Documenti regolatori"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Rigore",
+      "Lavoro in squadra",
+      "Responsabilità",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Salute",
+    "Scienza",
+    "Qualità",
+    "Sicurezza"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca e sviluppo",
+      "testo": "Nuovi farmaci."
+    },
+    {
+      "nome": "Produzione",
+      "testo": "Fabbrica e lotti."
+    },
+    {
+      "nome": "Qualità",
+      "testo": "Controlli e rilascio."
+    },
+    {
+      "nome": "Regolatorio",
+      "testo": "Dossier per le autorità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico chimico preparano bene.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Fai esperimenti sicuri con un adulto",
+        "Leggi come nasce un farmaco"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, biologia e matematica sono la base; il corso è spesso ad accesso programmato.",
+      "azioni": [
+        "Partecipa ai Giochi della chimica",
+        "Informati sul test di ingresso",
+        "Fai uno stage in laboratorio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "CTF, cinque anni a ciclo unico con tirocinio in farmacia.",
+      "azioni": [
+        "Scegli una tesi sperimentale",
+        "Fai uno stage in un'azienda farmaceutica",
+        "Studia le norme di buona fabbricazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Industria, laboratori o farmacia; per la ricerca serve un dottorato.",
+      "azioni": [
+        "Scegli tra produzione, qualità e ricerca",
+        "Iscriviti all'albo se lavori in farmacia",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha studiato chimica o biotecnologie può entrare nell'industria farmaceutica con un master.",
+    "azioni": [
+      "Cerca un master sul farmaco",
+      "Studia le norme di qualità",
+      "Fai uno stage in azienda"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo lotto analizzato",
+      "cosa": "Il controllo diventa reale."
+    },
+    {
+      "quando": "Laurea abilitante",
+      "cosa": "Puoi lavorare anche in farmacia."
+    },
+    {
+      "quando": "Primo farmaco a cui contribuisci",
+      "cosa": "Il tuo lavoro arriva ai pazienti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Università di Milano Chimica e tecnologia farmaceutiche (classe LM-13) dura cinque anni ed è ad accesso programmato.",
+      "fonte": 1
+    },
+    {
+      "testo": "All'Università di Pisa il corso abilita alla professione di farmacista e permette di sostenere l'esame di Stato per chimico.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni a ciclo unico; tre in più per il dottorato.",
+  "prospettive": "L'industria farmaceutica cerca laureati in CTF per produzione, qualità e ricerca.",
+  "carriereVicine": [
+    "farmacista",
+    "chimico",
+    "informatore-scientifico",
+    "biotecnologo",
+    "tecnico-laboratorio-chimico",
+    "controllo-qualita"
+  ],
+  "fonti": [
+    {
+      "titolo": "Chimica e tecnologia farmaceutiche a ciclo unico: scheda del corso 2026/2027",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/it/node/46344"
+    },
+    {
+      "titolo": "Chimica e tecnologia farmaceutiche, laurea magistrale a ciclo unico",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/chimica-e-tecnologia-farmaceutiche-chtfr-lm5/"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Contribuisci alla salute",
+      "Molte strade, anche la farmacia",
+      "Industria solida"
+    ],
+    "contro": [
+      "Studio lungo e impegnativo",
+      "Regole e controlli rigidi",
+      "Molti documenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai uno stage in azienda",
+    "Impara le norme di qualità",
+    "Cura l'inglese"
+  ],
+  "ai": "L'AI aiuta a scegliere le molecole da provare e a controllare la produzione. Fare gli esperimenti e garantire la qualità resta lavoro tuo."
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "biotecnologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Biotecnologie: laurea triennale, spesso ad accesso programmato, e poi una magistrale in biotecnologie mediche, industriali, agrarie o molecolari. Per la ricerca serve un dottorato.",
+  "cosaFa": "Il biotecnologo usa cellule, microrganismi e geni per creare prodotti e soluzioni: farmaci e vaccini, test di laboratorio, alimenti, piante resistenti, processi industriali meno inquinanti. Lavora soprattutto in laboratorio e in produzione.",
+  "giornataTipo": "Esperimenti in laboratorio con colture e strumenti di biologia molecolare, analisi dei dati, documenti di qualità e riunioni con il gruppo di ricerca o di produzione.",
+  "doveLavora": [
+    "Aziende biotecnologiche e farmaceutiche",
+    "Università e centri di ricerca",
+    "Industria alimentare e agraria",
+    "Laboratori di analisi",
+    "Aziende per l'ambiente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Biologia molecolare",
+      "Colture cellulari",
+      "Ingegneria genetica",
+      "Bioprocessi",
+      "Analisi dei dati"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Curiosità",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Rigore"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Innovazione",
+    "Salute",
+    "Ambiente"
+  ],
+  "strade": [
+    {
+      "nome": "Mediche",
+      "testo": "Farmaci e test."
+    },
+    {
+      "nome": "Industriali",
+      "testo": "Processi e prodotti."
+    },
+    {
+      "nome": "Agrarie",
+      "testo": "Piante e alimenti."
+    },
+    {
+      "nome": "Ambientali",
+      "testo": "Pulizia di acque e suoli."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico con indirizzo biotecnologie preparano bene.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Leggi di DNA e vaccini",
+        "Fai esperimenti sicuri con un adulto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica e matematica; prepara il test di ingresso.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di scienze naturali",
+        "Prova il test TOLC in anticipo",
+        "Fai uno stage in laboratorio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Biotecnologie, magistrale in un indirizzo specifico; per la ricerca un dottorato.",
+      "azioni": [
+        "Scegli presto un indirizzo",
+        "Fai la tesi in laboratorio",
+        "Impara l'analisi dei dati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca e sviluppo, produzione, qualità o affari regolatori.",
+      "azioni": [
+        "Fai uno stage in azienda",
+        "Studia le norme di qualità",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Biologi e chimici si avvicinano alle biotecnologie con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai pratica di laboratorio",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo esperimento di biologia molecolare riuscito",
+      "cosa": "La teoria funziona davvero."
+    },
+    {
+      "quando": "Tesi in laboratorio",
+      "cosa": "Lavori a un progetto vero."
+    },
+    {
+      "quando": "Primo prodotto a cui contribuisci",
+      "cosa": "La scoperta diventa utile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Università di Pisa la triennale in Biotecnologie (classe L-2) è ad accesso programmato, con 75 posti e una prova selettiva obbligatoria.",
+      "fonte": 1
+    },
+    {
+      "testo": "All'Università di Milano-Bicocca per entrare servono il test TOLC-B del CISIA e l'iscrizione al concorso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "Farmaceutica, agroalimentare e ambiente usano sempre più biotecnologie; la ricerca resta competitiva.",
+  "carriereVicine": [
+    "biologo",
+    "bioinformatico",
+    "chimico-farmaceutico",
+    "tecnico-laboratorio-biomedico",
+    "tecnologo-alimentare",
+    "ricercatore-universitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Biotecnologie, laurea triennale (L-2)",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/biotecnologie-btcr-l"
+    },
+    {
+      "titolo": "Biotecnologie, laurea triennale",
+      "ente": "Università degli Studi di Milano-Bicocca",
+      "url": "https://www.unimib.it/triennale/biotecnologie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori su scoperte utili",
+      "Molti settori",
+      "Laboratorio e tecnologia"
+    ],
+    "contro": [
+      "Test di ingresso selettivo",
+      "Ricerca con contratti a termine",
+      "Lavoro di laboratorio ripetitivo"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli presto un indirizzo",
+    "Impara l'analisi dei dati",
+    "Fai uno stage in azienda"
+  ],
+  "ai": "L'AI predice la forma delle proteine e propone esperimenti. Fare le prove in laboratorio e capire i risultati resta lavoro tuo."
+}

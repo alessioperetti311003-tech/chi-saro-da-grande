@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-robotico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria (meccanica, elettronica, informatica o dell'automazione) fino alla laurea magistrale, spesso con un indirizzo in robotica. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "L'ingegnere robotico progetta e programma robot: bracci industriali, robot mobili, droni, robot per la chirurgia o la logistica. Unisce meccanica, elettronica e software, prova i prototipi e li mette al lavoro in sicurezza.",
+  "giornataTipo": "Progetto al computer, codice per sensori e movimenti, prove in laboratorio con il robot, correzione degli errori e riunioni con clienti e colleghi. Nelle fabbriche si installano e si collaudano gli impianti.",
+  "doveLavora": [
+    "Aziende di automazione industriale",
+    "Produttori di robot",
+    "Logistica e magazzini automatici",
+    "Robotica medica",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Meccanica e cinematica",
+      "Elettronica e sensori",
+      "Programmazione (C++, Python)",
+      "Controllo automatico",
+      "Visione artificiale"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Lavoro in squadra",
+      "Curiosità",
+      "Pazienza nelle prove"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Innovazione",
+    "Risolvere problemi",
+    "Sicurezza"
+  ],
+  "strade": [
+    {
+      "nome": "Industria",
+      "testo": "Robot in fabbrica."
+    },
+    {
+      "nome": "Robot mobili",
+      "testo": "Logistica e veicoli."
+    },
+    {
+      "nome": "Medicina",
+      "testo": "Chirurgia e riabilitazione."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Robot che imparano."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico (meccatronica, elettronica, informatica) preparano bene.",
+      "azioni": [
+        "Costruisci un robot con un kit",
+        "Impara a programmare",
+        "Allena la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, fisica e informatica; partecipa a gare di robotica.",
+      "azioni": [
+        "Partecipa a una gara di robotica",
+        "Programma una scheda come Arduino",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in ingegneria, poi magistrale in robotica, automazione o meccatronica.",
+      "azioni": [
+        "Scegli corsi di controllo e visione",
+        "Fai la tesi in un laboratorio di robotica",
+        "Fai uno stage in un'azienda di automazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da progettista a responsabile di progetto o ricercatore.",
+      "azioni": [
+        "Specializzati in un tipo di robot",
+        "Studia le norme di sicurezza delle macchine",
+        "Valuta l'esame di Stato"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ingegneri meccanici, elettronici o informatici passano alla robotica con una magistrale o un master.",
+    "azioni": [
+      "Rafforza programmazione e controllo",
+      "Fai un progetto con un robot vero",
+      "Valuta un master in robotica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo robot che si muove",
+      "cosa": "Il codice diventa movimento."
+    },
+    {
+      "quando": "Tesi in laboratorio",
+      "cosa": "Lavori a un progetto vero."
+    },
+    {
+      "quando": "Primo impianto collaudato",
+      "cosa": "Il robot lavora in fabbrica."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato se serve.",
+  "prospettive": "Industria, logistica e sanità usano sempre più robot e cercano ingegneri che sappiano progettarli.",
+  "carriereVicine": [
+    "specialista-automazione",
+    "ingegnere-elettronico",
+    "ingegnere-meccanico",
+    "ingegnere-informatico",
+    "tecnico-automazione",
+    "ingegnere-machine-learning"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci meccanica, elettronica e software",
+      "Settore in crescita",
+      "Vedi subito i risultati"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Prove lunghe e a volte frustranti",
+      "Aggiornamento continuo"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci robot già da studente",
+    "Impara bene a programmare",
+    "Fai la tesi in un laboratorio"
+  ],
+  "ai": "L'AI insegna ai robot a vedere e a muoversi. Progettare robot sicuri e controllare quello che fanno resta lavoro tuo."
+}

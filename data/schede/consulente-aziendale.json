@@ -1,0 +1,182 @@
+{
+  "slug": "consulente-aziendale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un titolo obbligatorio: si arriva da lauree in economia, ingegneria gestionale o altre discipline, spesso entrando come junior in una società di consulenza.",
+  "cosaFa": "Il consulente di direzione aiuta le aziende a risolvere problemi e a cambiare: analizza strategia, organizzazione, processi e conti, propone soluzioni e accompagna il management nel metterle in pratica.",
+  "giornataTipo": "Interviste e workshop con i clienti, analisi di dati, preparazione di presentazioni, riunioni con il gruppo di progetto, spesso trasferte presso il cliente.",
+  "doveLavora": [
+    "Società di consulenza strategica",
+    "Società di consulenza organizzativa",
+    "Grandi società di revisione e consulenza",
+    "Studio proprio",
+    "Uffici strategia delle aziende"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Analisi strategica",
+      "Analisi dei dati",
+      "Presentazioni",
+      "Gestione di progetti",
+      "Organizzazione aziendale"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Comunicazione",
+      "Sintesi",
+      "Lavoro in squadra",
+      "Resistenza allo stress"
+    ]
+  },
+  "valori": [
+    "Imparare",
+    "Risolvere problemi",
+    "Crescita",
+    "Sfida"
+  ],
+  "strade": [
+    {
+      "nome": "Strategia",
+      "testo": "Dove andare."
+    },
+    {
+      "nome": "Organizzazione",
+      "testo": "Persone e ruoli."
+    },
+    {
+      "nome": "Operations",
+      "testo": "Processi e costi."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Tecnologie e dati."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene se ti piace risolvere problemi e parlare in pubblico.",
+      "azioni": [
+        "Organizza un progetto con i compagni",
+        "Allena la matematica",
+        "Fai presentazioni a scuola"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, economia e inglese aiutano.",
+      "azioni": [
+        "Partecipa a un'impresa simulata",
+        "Impara a fare presentazioni chiare",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Economia, ingegneria gestionale o altre lauree; contano stage e casi aziendali.",
+      "azioni": [
+        "Partecipa a competizioni di casi aziendali",
+        "Fai uno stage in consulenza",
+        "Impara bene i fogli di calcolo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analyst a consultant, manager e partner.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara a guidare i progetti",
+        "Cura le relazioni con i clienti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Manager con esperienza in un settore diventano consulenti portando le loro competenze.",
+    "azioni": [
+      "Definisci la tua specializzazione",
+      "Valuta un master in management",
+      "Costruisci una rete di contatti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto con un cliente",
+      "cosa": "Vedi un'azienda dall'interno."
+    },
+    {
+      "quando": "Prima presentazione alla direzione",
+      "cosa": "Le tue analisi pesano."
+    },
+    {
+      "quando": "Primo cambiamento realizzato",
+      "cosa": "L'azienda lavora meglio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università; molti aggiungono un master.",
+  "prospettive": "Le aziende chiedono aiuto su digitale, sostenibilità e organizzazione.",
+  "carriereVicine": [
+    "business-analyst",
+    "manager",
+    "project-manager",
+    "risorse-umane",
+    "ingegnere-gestionale",
+    "risk-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Impari molto in fretta",
+      "Progetti sempre diversi",
+      "Possibilità di crescita"
+    ],
+    "contro": [
+      "Orari lunghi",
+      "Molte trasferte",
+      "Pressione delle scadenze"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in consulenza",
+    "Allena la sintesi",
+    "Cura l'inglese"
+  ],
+  "ai": "L'AI prepara analisi e bozze di presentazioni in poco tempo. Capire il cliente e guidare il cambiamento resta lavoro tuo."
+}

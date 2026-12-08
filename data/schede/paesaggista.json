@@ -1,0 +1,182 @@
+{
+  "slug": "paesaggista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia architettura del paesaggio o una laurea affine fino alla magistrale. Per firmare i progetti servono l'esame di Stato e l'iscrizione all'albo come paesaggista.",
+  "cosaFa": "Il paesaggista progetta parchi, giardini, piazze, spazi verdi in città e interventi sul paesaggio: sceglie piante e materiali, studia acqua, suolo e clima, e cerca di unire bellezza, natura e uso da parte delle persone.",
+  "giornataTipo": "Sopralluoghi, rilievi, disegni e modelli al computer, scelta delle piante con vivai e agronomi, incontri con enti e clienti, direzione dei lavori.",
+  "doveLavora": [
+    "Studi di architettura del paesaggio",
+    "Studi di architettura e urbanistica",
+    "Enti pubblici",
+    "Imprese del verde",
+    "Parchi e aree protette"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione del paesaggio",
+      "Botanica applicata",
+      "Disegno CAD e GIS",
+      "Norme sul paesaggio",
+      "Gestione dell'acqua"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Visione d'insieme",
+      "Sensibilità per la natura",
+      "Comunicazione",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Bellezza",
+    "Bene comune",
+    "Ambiente"
+  ],
+  "strade": [
+    {
+      "nome": "Giardini",
+      "testo": "Privati e storici."
+    },
+    {
+      "nome": "Parchi urbani",
+      "testo": "Verde in città."
+    },
+    {
+      "nome": "Paesaggio",
+      "testo": "Territori e campagne."
+    },
+    {
+      "nome": "Restauro",
+      "testo": "Giardini storici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico, l'artistico o un istituto tecnico agrario preparano bene.",
+      "azioni": [
+        "Coltiva piante sul balcone",
+        "Disegna gli spazi verdi della tua città",
+        "Visita un giardino storico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno, scienze e geografia; impara a riconoscere le piante.",
+      "azioni": [
+        "Partecipa a un progetto di verde a scuola",
+        "Impara un programma di disegno",
+        "Visita un vivaio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in architettura, scienze agrarie o affini, magistrale in architettura del paesaggio.",
+      "azioni": [
+        "Fai la tesi su un progetto reale",
+        "Studia la botanica",
+        "Impara CAD e GIS"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Studi, enti o libera professione con l'esame di Stato.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Partecipa a concorsi di progettazione",
+        "Specializzati in un tipo di spazio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Architetti, agronomi e urbanisti si avvicinano al paesaggio con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Studia botanica",
+      "Fai esperienza in uno studio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto di giardino",
+      "cosa": "Disegni con le piante."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Puoi firmare i progetti."
+    },
+    {
+      "quando": "Primo parco realizzato",
+      "cosa": "Le persone lo vivono."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per paesaggista (sezione A) si accede, per esempio, con le lauree magistrali LM-3, LM-4 o LM-75.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "Città più verdi e adattamento al clima aumentano la domanda di progetti di paesaggio, anche pubblici.",
+  "carriereVicine": [
+    "urbanista",
+    "architetto",
+    "agronomo",
+    "giardiniere",
+    "dottore-forestale",
+    "naturalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esami di Stato: norme generali e requisiti di ammissione",
+      "ente": "Politecnico di Torino",
+      "url": "https://www.polito.it/en/education/applying-studying-graduating/after-graduation/esami-di-stato/norme-generali-e-requisiti-di-ammissione"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con la natura",
+      "Progetti visibili e utili",
+      "Unisci creatività e scienza"
+    ],
+    "contro": [
+      "Tempi lunghi dei progetti",
+      "Concorrenza tra studi",
+      "Molte regole"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene le piante",
+    "Impara CAD e GIS",
+    "Partecipa a concorsi di idee"
+  ],
+  "ai": "L'AI simula come crescerà un giardino e come reagirà al clima. Scegliere piante e spazi adatti alle persone resta lavoro tuo."
+}

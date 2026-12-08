@@ -1,0 +1,191 @@
+{
+  "slug": "urbanista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia pianificazione territoriale, urbanistica o architettura fino alla laurea magistrale. Per firmare i piani servono l'esame di Stato e l'iscrizione all'albo come pianificatore.",
+  "cosaFa": "L'urbanista progetta come cambiano città e territori: dove costruire case, scuole, parchi e strade, come muoversi meglio, come proteggere ambiente e paesaggio. Scrive piani, li discute con amministrazioni e cittadini e ne segue l'attuazione.",
+  "giornataTipo": "Analisi di mappe e dati, sopralluoghi, disegno di piani con software cartografici, incontri con amministratori, tecnici e cittadini, relazioni e regolamenti.",
+  "doveLavora": [
+    "Comuni, Regioni e altri enti pubblici",
+    "Studi di progettazione",
+    "Società di consulenza",
+    "Agenzie per la mobilità e l'ambiente",
+    "Università e ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pianificazione urbana",
+      "Sistemi informativi geografici (GIS)",
+      "Norme urbanistiche",
+      "Analisi di dati territoriali",
+      "Progettazione partecipata"
+    ],
+    "trasversali": [
+      "Visione d'insieme",
+      "Mediazione",
+      "Comunicazione",
+      "Pazienza",
+      "Senso civico"
+    ]
+  },
+  "valori": [
+    "Bene comune",
+    "Ambiente",
+    "Città vivibili",
+    "Futuro"
+  ],
+  "strade": [
+    {
+      "nome": "Pianificazione",
+      "testo": "Piani urbanistici."
+    },
+    {
+      "nome": "Mobilità",
+      "testo": "Trasporti e strade."
+    },
+    {
+      "nome": "Rigenerazione",
+      "testo": "Quartieri da rinnovare."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Clima e verde urbano."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico, l'artistico o un istituto tecnico per geometri preparano bene.",
+      "azioni": [
+        "Osserva come è fatto il tuo quartiere",
+        "Disegna una mappa della tua città",
+        "Cura geografia e matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Geografia, storia, matematica e disegno; scopri come si decide in Comune.",
+      "azioni": [
+        "Assisti a un consiglio comunale",
+        "Prova un programma di mappe (GIS)",
+        "Fai un progetto sul tuo quartiere"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in pianificazione o architettura, magistrale in pianificazione territoriale e urbanistica.",
+      "azioni": [
+        "Scegli una tesi su un caso reale",
+        "Impara bene i GIS",
+        "Fai uno stage in un ente pubblico"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Enti pubblici, studi o consulenze; con l'esame di Stato puoi firmare i piani.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Segui i concorsi pubblici",
+        "Specializzati in mobilità o ambiente"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Architetti, ingegneri e geografi possono passare all'urbanistica con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Impara i GIS",
+      "Fai esperienza in un ufficio tecnico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo sopralluogo",
+      "cosa": "La mappa diventa città."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Puoi firmare i piani."
+    },
+    {
+      "quando": "Primo piano approvato",
+      "cosa": "Il territorio cambia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per pianificatore territoriale (sezione A) si accede, per esempio, con le lauree magistrali LM-4 o LM-48.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nell'esame di Stato per pianificatore c'è anche una prova pratica, per esempio su un tema di città e territorio o sulla valutazione di un piano.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "Enti pubblici e studi cercano urbanisti per clima, mobilità e rigenerazione; nel pubblico si entra con concorsi.",
+  "carriereVicine": [
+    "architetto",
+    "paesaggista",
+    "geometra",
+    "ingegnere-civile",
+    "esperto-sostenibilita",
+    "funzionario-pubblico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esami di Stato: norme generali e requisiti di ammissione",
+      "ente": "Politecnico di Torino",
+      "url": "https://www.polito.it/en/education/applying-studying-graduating/after-graduation/esami-di-stato/norme-generali-e-requisiti-di-ammissione"
+    },
+    {
+      "titolo": "Pianificatore territoriale: esame di Stato",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://www.uniroma1.it/it/node/24883"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Migliori la vita delle persone",
+      "Lavoro tra tecnica e società",
+      "Vedi la città cambiare"
+    ],
+    "contro": [
+      "Tempi lunghi per vedere i risultati",
+      "Molte regole e passaggi",
+      "Interessi diversi da mettere d'accordo"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene i GIS",
+    "Fai esperienza in un ente pubblico",
+    "Studia anche le norme"
+  ],
+  "ai": "L'AI simula il traffico e gli effetti del clima sulle città. Ascoltare le persone e scegliere che cosa serve resta lavoro tuo."
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "macchinista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Le aziende ferroviarie selezionano diplomati e li formano con un corso di alcuni mesi, esami e tirocinio per ottenere la licenza europea e il certificato complementare. Servono anche requisiti fisici controllati con visite mediche.",
+  "cosaFa": "Il macchinista guida i treni: controlla il mezzo prima della partenza, rispetta segnali, velocità e orari, comunica con la sala operativa e con il capotreno, gestisce guasti ed emergenze in sicurezza.",
+  "giornataTipo": "Presa di servizio in deposito o in stazione, controlli sul treno, corse secondo il turno con le pause previste, rapporto a fine servizio. I turni coprono anche notti e festivi.",
+  "doveLavora": [
+    "Aziende di trasporto regionale",
+    "Alta velocità",
+    "Trasporto merci su ferro",
+    "Metropolitane",
+    "Ferrovie locali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Condotta dei treni",
+      "Segnalamento ferroviario",
+      "Regole di circolazione",
+      "Gestione dei guasti",
+      "Sicurezza ferroviaria"
+    ],
+    "trasversali": [
+      "Concentrazione",
+      "Responsabilità",
+      "Calma",
+      "Puntualità",
+      "Rispetto delle regole"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Stabilità",
+    "Servizio",
+    "Precisione"
+  ],
+  "strade": [
+    {
+      "nome": "Regionale",
+      "testo": "Treni per pendolari."
+    },
+    {
+      "nome": "Alta velocità",
+      "testo": "Lunghe distanze."
+    },
+    {
+      "nome": "Merci",
+      "testo": "Treni di merci."
+    },
+    {
+      "nome": "Metropolitana",
+      "testo": "Trasporto in città."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola che porti al diploma va bene; un istituto tecnico (trasporti, elettrotecnica, meccanica) aiuta.",
+      "azioni": [
+        "Scopri come funziona una ferrovia",
+        "Allena l'attenzione",
+        "Cura la puntualità"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Arriva al diploma e prendi la patente B.",
+      "azioni": [
+        "Prendi la patente B",
+        "Informati sulle selezioni delle aziende ferroviarie",
+        "Cura l'italiano e le regole"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso aziendale per la licenza europea e il certificato complementare, poi tirocinio alla guida.",
+      "azioni": [
+        "Supera le visite mediche",
+        "Studia regole e segnali",
+        "Fai bene il tirocinio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da macchinista a istruttore o a ruoli di coordinamento.",
+      "azioni": [
+        "Impara nuove linee e nuovi treni",
+        "Fai gli aggiornamenti",
+        "Valuta il ruolo di istruttore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano macchinisti da adulti, con il diploma, partecipando alle selezioni delle aziende ferroviarie.",
+    "azioni": [
+      "Segui le selezioni aperte",
+      "Prepara le prove",
+      "Informati sui requisiti sanitari"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Licenza europea",
+      "cosa": "Il primo passo per guidare."
+    },
+    {
+      "quando": "Prima corsa con un istruttore",
+      "cosa": "Senti il treno."
+    },
+    {
+      "quando": "Prima corsa da solo",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Nella selezione Trenord di ottobre 2026 servivano il diploma quinquennale, l'italiano da madrelingua o con certificazione B1 e la patente B; i selezionati seguono un corso aziendale per la licenza europea e il certificato complementare A4/B1.",
+      "fonte": 1
+    },
+    {
+      "testo": "La certificazione dei macchinisti è regolata dal decreto legislativo 247/2010.",
+      "fonte": 2
+    },
+    {
+      "testo": "La condotta dei treni è un'attività di sicurezza: chi la svolge deve avere requisiti sanitari specifici, controllati con visite mediche.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Circa un anno tra corso, esami e tirocinio, dopo il diploma.",
+  "prospettive": "Le aziende ferroviarie cercano macchinisti in molte regioni.",
+  "carriereVicine": [
+    "capotreno",
+    "autista-autobus",
+    "autotrasportatore",
+    "tecnico-manutenzione",
+    "pilota",
+    "corriere"
+  ],
+  "fonti": [
+    {
+      "titolo": "Aperte le candidature per nuovi macchinisti (20 ottobre 2026)",
+      "ente": "Trenord",
+      "url": "https://www.trenord.it/news/trenord-informa/comunicati-stampa/aperte-le-candidature-per-nuovi-macchinisti-trenord-avvia-da-mercoledi-le-selezioni/"
+    },
+    {
+      "titolo": "Decreto legislativo 30 dicembre 2010, n. 247, sulla certificazione dei macchinisti",
+      "ente": "Normattiva",
+      "url": "https://www.normattiva.it/eli/id/2011/01/21//011G0013/CONSOLIDATED"
+    },
+    {
+      "titolo": "Nota ANSFISA sui requisiti sanitari per le attività di sicurezza ferroviaria",
+      "ente": "Gruppo FS Italiane",
+      "url": "https://www.fsitaliane.it/content/dam/fsi-lavora-con-noi/Requisiti-%20DISPOSIZIONE55-2006-Nota-ANSFISA-n0059345%2023_12_22.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto delle attività ferroviarie; turni e indennità cambiano il totale."
+    },
+    "costi": {
+      "testo": "La formazione è organizzata dall'azienda che seleziona."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Si entra con il diploma",
+      "Formazione organizzata dall'azienda"
+    ],
+    "contro": [
+      "Turni di notte e nei festivi",
+      "Grande responsabilità",
+      "Molte ore da solo in cabina"
+    ]
+  },
+  "stradeMigliori": [
+    "Segui le selezioni delle aziende",
+    "Studia bene le regole",
+    "Cura la salute per le visite"
+  ],
+  "ai": "Sistemi automatici controllano velocità e segnali. Guidare con attenzione e gestire gli imprevisti resta lavoro tuo."
+}

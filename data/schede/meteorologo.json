@@ -1,0 +1,191 @@
+{
+  "slug": "meteorologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia fisica (o scienze ambientali, matematica, ingegneria) e poi una magistrale con indirizzo in fisica dell'atmosfera, meteorologia o clima.",
+  "cosaFa": "Il meteorologo studia l'atmosfera e prevede il tempo: analizza dati di stazioni, satelliti e radar, usa modelli al computer, prepara previsioni e allerte per protezione civile, aeroporti, agricoltura e media. Alcuni studiano il clima.",
+  "giornataTipo": "Analisi delle carte e dei dati, confronto tra modelli, scrittura di previsioni e bollettini, turni nelle sale operative, a volte interviste o presentazioni.",
+  "doveLavora": [
+    "Servizi meteorologici regionali",
+    "Aeronautica Militare",
+    "Protezione civile",
+    "Aziende di previsioni e media",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Fisica dell'atmosfera",
+      "Modelli numerici",
+      "Programmazione",
+      "Dati satellitari e radar",
+      "Statistica"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Calma sotto pressione",
+      "Lavoro in squadra",
+      "Comunicazione chiara",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Sicurezza",
+    "Natura",
+    "Utilità"
+  ],
+  "strade": [
+    {
+      "nome": "Previsioni",
+      "testo": "Bollettini e allerte."
+    },
+    {
+      "nome": "Aeronautica",
+      "testo": "Meteo per il volo."
+    },
+    {
+      "nome": "Clima",
+      "testo": "Ricerca sul lungo periodo."
+    },
+    {
+      "nome": "Media",
+      "testo": "Previsioni per il pubblico."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico prepara bene; conta la passione per il cielo e la fisica.",
+      "azioni": [
+        "Tieni un diario del tempo",
+        "Costruisci una piccola stazione meteo",
+        "Allena la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fisica, matematica e informatica sono la base.",
+      "azioni": [
+        "Impara a programmare",
+        "Segui le carte meteo ogni giorno",
+        "Partecipa alle Olimpiadi di fisica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in fisica o affine, magistrale con indirizzo in atmosfera e clima; per la ricerca un dottorato.",
+      "azioni": [
+        "Scegli il curriculum di atmosfera",
+        "Fai la tesi con un servizio meteo",
+        "Impara i modelli numerici"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Servizi meteo, aziende, ricerca; nel pubblico si entra con concorsi.",
+      "azioni": [
+        "Fai i turni in sala operativa",
+        "Specializzati in previsioni o clima",
+        "Cura la comunicazione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ingegneri, matematici e informatici possono passare alla meteorologia con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Studia fisica dell'atmosfera",
+      "Fai un progetto con dati meteo pubblici"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima previsione azzeccata",
+      "cosa": "I dati diventano futuro."
+    },
+    {
+      "quando": "Tesi con un servizio meteo",
+      "cosa": "Lavori su previsioni vere."
+    },
+    {
+      "quando": "Prima allerta gestita",
+      "cosa": "Il tuo lavoro protegge le persone."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Università di Roma Tor Vergata la magistrale in Fisica (classe LM-17) ha un curriculum in fisica dell'atmosfera e del clima e meteorologia.",
+      "fonte": 1
+    },
+    {
+      "testo": "All'Università di Bologna la magistrale in Fisica del sistema Terra prepara, tra gli altri, al profilo di meteorologo.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "Clima ed eventi estremi rendono le previsioni sempre più importanti; i posti pubblici dipendono dai concorsi.",
+  "carriereVicine": [
+    "fisico",
+    "data-scientist",
+    "geologo",
+    "esperto-sostenibilita",
+    "pilota",
+    "divulgatore-scientifico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Scheda del corso di laurea magistrale in Fisica (LM-17), 2025",
+      "ente": "Università degli Studi di Roma Tor Vergata",
+      "url": "https://scienze.uniroma2.it/wp-content/uploads/2026/04/SUA_LM_FISICA_2025.pdf"
+    },
+    {
+      "titolo": "Laurea magistrale in Fisica del sistema Terra: prospettive",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/magistrale/FisicaSistemaTerra/prospettive"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro utile per la sicurezza",
+      "Scienza applicata ogni giorno",
+      "Natura e tecnologia insieme"
+    ],
+    "contro": [
+      "Turni anche di notte e nei festivi",
+      "Previsioni a volte sbagliate",
+      "Pochi posti stabili"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene fisica e programmazione",
+    "Fai la tesi con un servizio meteo",
+    "Impara a comunicare le previsioni"
+  ],
+  "ai": "L'AI prepara previsioni veloci partendo da enormi quantità di dati. Valutare quale previsione è affidabile e dare l'allerta giusta resta lavoro tuo."
+}

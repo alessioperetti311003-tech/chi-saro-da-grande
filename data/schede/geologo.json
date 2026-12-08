@@ -1,0 +1,182 @@
+{
+  "slug": "geologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Scienze geologiche (triennale) e poi una magistrale in geologia. Per firmare come geologo servono l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "Il geologo studia il terreno e le rocce: valuta se un terreno può reggere un edificio, controlla frane, alluvioni e terremoti, cerca acqua e materie prime, segue la bonifica di suoli inquinati. Lavora sul campo e in ufficio.",
+  "giornataTipo": "Rilievi sul terreno, sondaggi e prove, analisi in laboratorio, mappe con software GIS, relazioni per progetti e cantieri.",
+  "doveLavora": [
+    "Studi di geologia e ingegneria",
+    "Enti pubblici e Protezione civile",
+    "Imprese di costruzione",
+    "Aziende di energia e acqua",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Geologia del terreno",
+      "Rilievo sul campo",
+      "Cartografia e GIS",
+      "Geotecnica",
+      "Norme su costruzioni e ambiente"
+    ],
+    "trasversali": [
+      "Spirito di osservazione",
+      "Resistenza fisica",
+      "Precisione",
+      "Autonomia",
+      "Responsabilità"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Sicurezza",
+    "Scienza",
+    "Ambiente"
+  ],
+  "strade": [
+    {
+      "nome": "Costruzioni",
+      "testo": "Terreni e fondazioni."
+    },
+    {
+      "nome": "Rischi",
+      "testo": "Frane, alluvioni, terremoti."
+    },
+    {
+      "nome": "Acqua",
+      "testo": "Falde e sorgenti."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Bonifiche."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico (costruzioni, ambiente) preparano bene.",
+      "azioni": [
+        "Raccogli e classifica pietre",
+        "Fai escursioni e osserva il paesaggio",
+        "Cura scienze e geografia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scienze della Terra, chimica, fisica e matematica.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di scienze della Terra",
+        "Visita un museo di mineralogia",
+        "Impara a leggere una carta topografica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Scienze geologiche, magistrale in geologia; molto lavoro sul campo.",
+      "azioni": [
+        "Partecipa ai campi di rilevamento",
+        "Impara i GIS",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Libera professione, enti pubblici o aziende.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Specializzati in un settore",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Laureati in scienze naturali o ingegneria possono passare a una magistrale in geologia se hanno i requisiti.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai esperienza sul campo",
+      "Parla con un geologo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo campo di rilevamento",
+      "cosa": "Leggi la storia nelle rocce."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Puoi firmare le relazioni."
+    },
+    {
+      "quando": "Prima relazione per un cantiere",
+      "cosa": "Il tuo lavoro rende sicuro un edificio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per geologo (sezione A) si accede con le lauree magistrali LM-74, LM-75 o LM-79; l'esame ha due prove scritte, una orale e una pratica.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "Frane, terremoti e transizione energetica tengono viva la richiesta di geologi.",
+  "carriereVicine": [
+    "ingegnere-civile",
+    "ingegnere-ambientale",
+    "naturalista",
+    "meteorologo",
+    "tecnico-ambientale",
+    "geometra"
+  ],
+  "fonti": [
+    {
+      "titolo": "Geologo: esame di Stato",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://www.uniroma1.it/it/pagina/geologo"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro all'aperto",
+      "Utile per la sicurezza",
+      "Mix di campo e ufficio"
+    ],
+    "contro": [
+      "Lavoro fisico in ogni stagione",
+      "Responsabilità sulle relazioni",
+      "Lavoro legato ai cantieri"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molto lavoro sul campo",
+    "Impara bene i GIS",
+    "Specializzati in un settore"
+  ],
+  "ai": "L'AI analizza immagini satellitari e dati di sensori per prevedere frane e terremoti. Andare sul posto e interpretare il terreno resta lavoro tuo."
+}

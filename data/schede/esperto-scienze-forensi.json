@@ -1,0 +1,191 @@
+{
+  "slug": "esperto-scienze-forensi",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia chimica, biologia, biotecnologie, fisica o informatica, spesso con un master in scienze forensi. Nelle forze di polizia si entra con concorsi pubblici.",
+  "cosaFa": "L'esperto di scienze forensi analizza le tracce di un reato: DNA, impronte, sostanze, fibre, armi, dati di telefoni e computer. Lavora in laboratorio e sulla scena del crimine e spiega i risultati a investigatori e giudici.",
+  "giornataTipo": "Sopralluoghi e raccolta delle tracce, analisi in laboratorio con strumenti precisi, relazioni tecniche e, a volte, testimonianze in tribunale.",
+  "doveLavora": [
+    "Polizia scientifica",
+    "Reparti investigativi scientifici dei Carabinieri",
+    "Laboratori privati",
+    "Università",
+    "Consulenze per tribunali e avvocati"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Genetica forense",
+      "Chimica analitica",
+      "Analisi delle impronte",
+      "Informatica forense",
+      "Custodia delle prove"
+    ],
+    "trasversali": [
+      "Rigore",
+      "Imparzialità",
+      "Calma",
+      "Riservatezza",
+      "Precisione"
+    ]
+  },
+  "valori": [
+    "Giustizia",
+    "Verità",
+    "Scienza",
+    "Sicurezza"
+  ],
+  "strade": [
+    {
+      "nome": "Genetica",
+      "testo": "DNA."
+    },
+    {
+      "nome": "Chimica",
+      "testo": "Droghe e residui."
+    },
+    {
+      "nome": "Informatica",
+      "testo": "Telefoni e computer."
+    },
+    {
+      "nome": "Balistica",
+      "testo": "Armi e proiettili."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico chimico o biologico preparano bene.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Leggi divulgazione sulle scienze forensi",
+        "Allena l'attenzione ai dettagli"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, biologia e fisica sono la base.",
+      "azioni": [
+        "Partecipa ai Giochi della chimica",
+        "Fai uno stage in laboratorio",
+        "Informati sui concorsi delle forze di polizia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea scientifica e magistrale, spesso un master in scienze forensi.",
+      "azioni": [
+        "Scegli una tesi di analisi",
+        "Studia anche le regole del processo",
+        "Valuta un master"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con un concorso nelle forze di polizia, oppure in laboratori e consulenze.",
+      "azioni": [
+        "Prepara i concorsi tecnici",
+        "Specializzati in un tipo di prova",
+        "Impara a scrivere relazioni chiare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chimici, biologi e informatici possono specializzarsi con un master e partecipare ai concorsi tecnici.",
+    "azioni": [
+      "Cerca un master in scienze forensi",
+      "Segui i bandi sul portale inPA",
+      "Fai pratica in un laboratorio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima traccia analizzata",
+      "cosa": "Un dettaglio diventa una prova."
+    },
+    {
+      "quando": "Concorso superato",
+      "cosa": "Entri nella polizia scientifica."
+    },
+    {
+      "quando": "Prima relazione in tribunale",
+      "cosa": "La tua analisi pesa sul processo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Nella Polizia di Stato i commissari tecnici chimici, biologi e psicologi entrano con un concorso pubblico: quello con domande fino al 4 marzo 2024 aveva 23 posti (3 chimici, 8 biologi, 12 psicologi).",
+      "fonte": 1
+    },
+    {
+      "testo": "Anche agli ispettori tecnici si accede con un concorso pubblico per titoli ed esami, pubblicato sul portale inPA.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, spesso un master; dopo il concorso, il corso di formazione.",
+  "prospettive": "I posti nelle forze di polizia dipendono dai concorsi; laboratori privati e informatica forense offrono altre strade.",
+  "carriereVicine": [
+    "criminologo",
+    "poliziotto",
+    "chimico",
+    "biologo",
+    "esperto-cybersecurity",
+    "carabiniere"
+  ],
+  "fonti": [
+    {
+      "titolo": "Concorso per 23 commissari tecnici: chimici, biologi e psicologi",
+      "ente": "Polizia di Stato",
+      "url": "https://poliziadistato.it/articolo/pdf/199665bdfdb0b3cfd279963369"
+    },
+    {
+      "titolo": "Ispettore tecnico: scheda sul ruolo e sull'accesso",
+      "ente": "Polizia di Stato",
+      "url": "https://www.poliziadistato.it/statics/06/scheda_ispettore-tecnico-sito.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti a scoprire la verità",
+      "Lavoro scientifico e concreto",
+      "Ogni caso è diverso"
+    ],
+    "contro": [
+      "Casi pesanti da affrontare",
+      "Pochi posti nei concorsi",
+      "Grande responsabilità"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene chimica o biologia",
+    "Impara le regole del processo",
+    "Segui i concorsi tecnici"
+  ],
+  "ai": "L'AI confronta impronte e dati in pochi secondi. Verificare i risultati e risponderne davanti al giudice resta lavoro tuo."
+}

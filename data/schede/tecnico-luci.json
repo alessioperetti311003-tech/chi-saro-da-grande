@@ -1,0 +1,179 @@
+{
+  "slug": "tecnico-luci",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con corsi per tecnici luci, ITS o accademie dello spettacolo, e soprattutto lavorando in teatri, concerti ed eventi accanto a tecnici esperti.",
+  "cosaFa": "Il tecnico luci monta, programma e guida le luci di spettacoli, concerti, eventi e set. Segue il progetto del light designer, manovra la console durante lo spettacolo e risolve i problemi elettrici e tecnici.",
+  "giornataTipo": "Montaggio di proiettori e cavi, puntamento delle luci, programmazione della console, prove con artisti e regia, spettacolo la sera e smontaggio. Spesso si lavora in tournée.",
+  "doveLavora": [
+    "Teatri",
+    "Concerti e tournée",
+    "Eventi e fiere",
+    "Produzioni TV e cinema",
+    "Service audio e luci"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Console luci",
+      "Proiettori e luci motorizzate",
+      "Elettricità di base",
+      "Lavoro in quota in sicurezza",
+      "Lettura di un progetto luci"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Calma sotto pressione",
+      "Lavoro in squadra",
+      "Resistenza fisica",
+      "Senso estetico"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Collaborazione",
+    "Bellezza",
+    "Libertà"
+  ],
+  "strade": [
+    {
+      "nome": "Teatro",
+      "testo": "Spettacoli e opere."
+    },
+    {
+      "nome": "Concerti",
+      "testo": "Tournée e festival."
+    },
+    {
+      "nome": "Eventi",
+      "testo": "Fiere e congressi."
+    },
+    {
+      "nome": "Light designer",
+      "testo": "Progetti l'illuminazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o professionale del settore elettrico, o un liceo artistico, sono buone basi.",
+      "azioni": [
+        "Guarda come cambiano le luci in uno spettacolo",
+        "Fai foto e osserva la luce",
+        "Aiuta nella recita della scuola"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Elettricità, fisica e informatica servono; fai esperienza nei teatri della tua zona.",
+      "azioni": [
+        "Proponiti come aiuto in un teatro",
+        "Impara le basi di una console luci",
+        "Studia la sicurezza elettrica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi per tecnici luci, ITS o accademie dello spettacolo, con tanta pratica.",
+      "azioni": [
+        "Scegli un corso con stage",
+        "Impara a programmare le luci motorizzate",
+        "Fai i corsi per il lavoro in quota"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aiuto tecnico a capo elettricista o light designer.",
+      "azioni": [
+        "Lavora con più service",
+        "Raccogli foto e video dei tuoi spettacoli",
+        "Impara anche video e laser"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Elettricisti e tecnici audio entrano spesso nelle luci lavorando per un service.",
+    "azioni": [
+      "Proponiti a un service luci",
+      "Segui un corso sulla console",
+      "Fai esperienza in un teatro"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo spettacolo alla console",
+      "cosa": "Le luci seguono il tuo tempo."
+    },
+    {
+      "quando": "Prima tournée",
+      "cosa": "Impari a montare ovunque."
+    },
+    {
+      "quando": "Primo progetto luci tuo",
+      "cosa": "Disegni l'atmosfera."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese a tre anni di corso, più molta pratica sul campo.",
+  "prospettive": "Spettacoli dal vivo ed eventi cercano tecnici preparati; il lavoro è spesso a chiamata e stagionale.",
+  "carriereVicine": [
+    "tecnico-audio",
+    "elettricista",
+    "direttore-fotografia",
+    "scenografo",
+    "event-planner",
+    "videomaker"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora a giornata o a progetto; tournée e grandi eventi pagano più delle date singole."
+    },
+    "costi": {
+      "testo": "Gli ITS pubblici costano poco; i corsi privati per tecnici luci hanno prezzi diversi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori nello spettacolo",
+      "Mestiere pratico e creativo",
+      "Ogni sera è diversa"
+    ],
+    "contro": [
+      "Orari di sera e nei weekend",
+      "Lavoro fisico e in quota",
+      "Contratti spesso a chiamata"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molta pratica nei teatri",
+    "Impara bene una console",
+    "Cura la sicurezza sul lavoro"
+  ],
+  "ai": "Software e AI aiutano a programmare le luci e a simulare lo spettacolo prima del montaggio. Leggere il palco e reagire dal vivo resta lavoro tuo."
+}

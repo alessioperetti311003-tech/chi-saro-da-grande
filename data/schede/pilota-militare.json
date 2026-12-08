@@ -1,0 +1,178 @@
+{
+  "slug": "pilota-militare",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si entra con il concorso per l'Accademia Aeronautica, o per i ruoli piloti di altre Forze armate, dopo il diploma. Si diventa ufficiali, si studia all'università e si fa un lungo addestramento al volo.",
+  "cosaFa": "Il pilota militare guida aerei ed elicotteri delle Forze armate: difesa dello spazio aereo, trasporto di persone e materiali, soccorso, missioni internazionali. È un ufficiale: oltre a volare guida persone e si addestra di continuo.",
+  "giornataTipo": "Briefing prima del volo, missioni o voli di addestramento, simulatore, studio delle procedure, attività fisica e compiti da ufficiale.",
+  "doveLavora": [
+    "Aeronautica Militare",
+    "Marina Militare (aviazione navale)",
+    "Esercito (aviazione dell'Esercito)",
+    "Missioni internazionali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pilotaggio",
+      "Navigazione aerea",
+      "Meteorologia",
+      "Procedure di emergenza",
+      "Inglese aeronautico"
+    ],
+    "trasversali": [
+      "Disciplina",
+      "Sangue freddo",
+      "Lavoro in squadra",
+      "Leadership",
+      "Resistenza fisica"
+    ]
+  },
+  "valori": [
+    "Servizio",
+    "Disciplina",
+    "Sicurezza",
+    "Avventura"
+  ],
+  "strade": [
+    {
+      "nome": "Caccia",
+      "testo": "Difesa dello spazio aereo."
+    },
+    {
+      "nome": "Trasporto",
+      "testo": "Aerei cargo e passeggeri."
+    },
+    {
+      "nome": "Elicotteri",
+      "testo": "Soccorso e trasporto."
+    },
+    {
+      "nome": "Istruttore",
+      "testo": "Formazione dei nuovi piloti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico aeronautico preparano bene; conta la forma fisica.",
+      "azioni": [
+        "Fai sport con regolarità",
+        "Allena la matematica",
+        "Visita un museo dell'aeronautica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, fisica e inglese; prepara le prove fisiche e quelle di selezione.",
+      "azioni": [
+        "Informati sul bando dell'Accademia",
+        "Allenati per le prove fisiche",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia con studi universitari e addestramento al volo per alcuni anni.",
+      "azioni": [
+        "Studia con costanza",
+        "Supera le fasi di volo",
+        "Cura la forma fisica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Reparti di volo, poi istruttore, comandante o incarichi di staff.",
+      "azioni": [
+        "Specializzati su un tipo di velivolo",
+        "Mantieni la forma fisica",
+        "Prepara gli incarichi da ufficiale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha superato l'età per l'Accademia può guardare all'aviazione civile o ad altri ruoli nelle Forze armate.",
+    "azioni": [
+      "Informati sulle licenze di pilota civile",
+      "Valuta altri concorsi militari",
+      "Coltiva la passione per il volo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Concorso superato",
+      "cosa": "Entri in Accademia."
+    },
+    {
+      "quando": "Primo volo da solo",
+      "cosa": "Il cielo è tuo."
+    },
+    {
+      "quando": "Brevetto di pilota militare",
+      "cosa": "Diventi pilota."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai concorsi per le Accademie militari partecipano cittadini italiani tra i 17 e i 22 anni con il diploma di scuola superiore; i bandi escono di solito entro dicembre.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per l'anno 2026-2027 l'Accademia Aeronautica aveva 155 posti, 60 dei quali per i piloti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Diversi anni tra Accademia, università e addestramento al volo.",
+  "prospettive": "I posti dipendono dai concorsi e sono pochi; chi diventa pilota ha un lavoro stabile da ufficiale.",
+  "carriereVicine": [
+    "pilota",
+    "ufficiale",
+    "controllore-volo",
+    "ingegnere-aerospaziale",
+    "astronauta",
+    "militare"
+  ],
+  "fonti": [
+    {
+      "titolo": "Domande frequenti sui concorsi per le Accademie militari 2026",
+      "ente": "Ministero della Difesa",
+      "url": "https://www.difesa.it/assets/allegati/29196/faq_1_accademie_2026.pdf"
+    },
+    {
+      "titolo": "Graduatoria del concorso per l'Accademia Aeronautica 2026-2027, ruolo naviganti (estratto)",
+      "ente": "Ministero della Difesa",
+      "url": "https://www.difesa.it/assets/allegati/84638/dd_graduatorie_2026_2027_aarnn_estratto.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da ufficiale lo stipendio segue le regole delle Forze armate e cresce con grado e incarichi."
+    },
+    "costi": {
+      "testo": "Studio e addestramento in Accademia sono a carico dello Stato."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Voli per lavoro",
+      "Lavoro stabile da ufficiale",
+      "Spirito di squadra"
+    ],
+    "contro": [
+      "Selezione molto dura",
+      "Trasferimenti e missioni",
+      "Rischi del volo"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura la forma fisica",
+    "Studia matematica e inglese",
+    "Informati per tempo sul bando"
+  ],
+  "ai": "Sistemi automatici e AI aiutano a pilotare e a gestire le missioni. Decidere in volo e assumersi la responsabilità resta lavoro tuo."
+}

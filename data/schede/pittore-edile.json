@@ -1,0 +1,188 @@
+{
+  "slug": "pittore-edile",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso di formazione professionale per l'edilizia o lavorando in un'impresa accanto a un imbianchino esperto. Prima di lavorare in cantiere serve la formazione sulla sicurezza.",
+  "cosaFa": "L'imbianchino prepara e dipinge pareti e soffitti, dentro e fuori dagli edifici: stucca, carteggia, protegge mobili e pavimenti, applica pitture e vernici. Il decoratore realizza anche effetti decorativi, stucchi e carte da parati.",
+  "giornataTipo": "Si arriva in cantiere o a casa del cliente, si protegge l'ambiente, si preparano le superfici, si dipinge, si pulisce. Si lavora anche su ponteggi e scale.",
+  "doveLavora": [
+    "Imprese edili",
+    "Imprese di tinteggiatura",
+    "Impresa propria",
+    "Cantieri di restauro",
+    "Manutenzione di edifici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Preparazione delle superfici",
+      "Pitture e vernici",
+      "Stucchi e decorazioni",
+      "Cappotto e isolamento",
+      "Sicurezza in quota"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Ordine",
+      "Gusto estetico",
+      "Affidabilità"
+    ]
+  },
+  "valori": [
+    "Manualità",
+    "Autonomia",
+    "Bellezza",
+    "Concretezza"
+  ],
+  "strade": [
+    {
+      "nome": "Tinteggiatura",
+      "testo": "Case e uffici."
+    },
+    {
+      "nome": "Decorazione",
+      "testo": "Effetti e stucchi."
+    },
+    {
+      "nome": "Facciate",
+      "testo": "Esterni e cappotti."
+    },
+    {
+      "nome": "Titolare",
+      "testo": "Impresa propria."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso di formazione professionale per l'edilizia o un istituto professionale preparano bene.",
+      "azioni": [
+        "Aiuta a dipingere una stanza con un adulto",
+        "Prova tecniche di disegno e colore",
+        "Osserva come lavora un imbianchino"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "In un IeFP impari in laboratorio e in stage; dai 16 anni puoi iniziare come apprendista.",
+      "azioni": [
+        "Fai uno stage in un'impresa",
+        "Impara i tipi di pittura",
+        "Fai la formazione sulla sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica professionale e pratica in cantiere; corsi su decorazione e isolamento.",
+      "azioni": [
+        "Lavora accanto a un esperto",
+        "Fai un corso di decorazione",
+        "Impara a lavorare in quota in sicurezza"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da apprendista a imbianchino esperto, fino a un'impresa tua.",
+      "azioni": [
+        "Specializzati in decorazione o facciate",
+        "Impara a fare preventivi",
+        "Valuta di metterti in proprio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può iniziare da adulti come aiuto in un'impresa di tinteggiatura.",
+    "azioni": [
+      "Fai la formazione sulla sicurezza",
+      "Proponiti come aiuto in un'impresa",
+      "Segui un corso di decorazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima stanza finita da solo",
+      "cosa": "Il risultato si vede subito."
+    },
+    {
+      "quando": "Primo lavoro di decorazione",
+      "cosa": "Unisci tecnica e gusto."
+    },
+    {
+      "quando": "Impresa tua",
+      "cosa": "Scegli clienti e lavori."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    },
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure apprendistato e pratica in cantiere.",
+  "prospettive": "Ristrutturazioni e manutenzioni tengono alta la richiesta di imbianchini capaci.",
+  "carriereVicine": [
+    "muratore",
+    "piastrellista",
+    "carpentiere",
+    "restauratore",
+    "capo-cantiere",
+    "falegname"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    },
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente si parte dai minimi del contratto dell'edilizia; in proprio il guadagno dipende dai lavori e dai clienti."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP pubblici di solito sono gratuiti; per lavorare in proprio servono attrezzi e un'assicurazione."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Risultati visibili subito",
+      "Lavoro richiesto",
+      "Puoi metterti in proprio"
+    ],
+    "contro": [
+      "Lavoro fisico",
+      "Prodotti da usare con attenzione",
+      "Lavoro in quota"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene la preparazione delle superfici",
+    "Specializzati in decorazione",
+    "Cura sempre la sicurezza"
+  ],
+  "ai": "App e AI mostrano ai clienti come verrà una stanza con colori diversi. Preparare e dipingere bene resta lavoro tuo."
+}

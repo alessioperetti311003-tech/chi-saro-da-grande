@@ -1,0 +1,187 @@
+{
+  "slug": "tatuatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Le regole cambiano da Regione a Regione: di solito servono 18 anni e un corso su igiene e rischi per la salute, che in alcune Regioni è una vera qualifica professionale. Il mestiere si impara in studio, accanto a tatuatori esperti.",
+  "cosaFa": "Il tatuatore disegna e realizza tatuaggi: ascolta l'idea del cliente, prepara il disegno, sterilizza strumenti e postazione, esegue il tatuaggio e spiega come curarlo. Molti fanno anche piercing.",
+  "giornataTipo": "Appuntamenti con i clienti, disegni su carta o tablet, preparazione della postazione, sedute di tatuaggio anche lunghe, pulizia e sterilizzazione, social per mostrare i lavori.",
+  "doveLavora": [
+    "Studi di tatuaggio",
+    "Studio proprio",
+    "Convention e fiere",
+    "Studi all'estero come ospite"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno",
+      "Uso della macchinetta",
+      "Igiene e sterilizzazione",
+      "Conoscenza della pelle",
+      "Stili di tatuaggio"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Ascolto",
+      "Creatività",
+      "Mano ferma"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Autonomia",
+    "Arte",
+    "Relazioni"
+  ],
+  "strade": [
+    {
+      "nome": "Realistico",
+      "testo": "Ritratti e chiaroscuri."
+    },
+    {
+      "nome": "Tradizionale",
+      "testo": "Linee e colori pieni."
+    },
+    {
+      "nome": "Lettering",
+      "testo": "Scritte."
+    },
+    {
+      "nome": "Titolare",
+      "testo": "Studio proprio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo artistico o un percorso di grafica aiutano; conta disegnare tanto.",
+      "azioni": [
+        "Disegna ogni giorno",
+        "Studia stili diversi",
+        "Tieni un quaderno di disegni"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno e storia dell'arte; inizia a raccogliere i tuoi lavori.",
+      "azioni": [
+        "Prepara un portfolio di disegni",
+        "Prova il disegno digitale",
+        "Visita una convention di tatuaggi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso regionale su igiene e rischi, poi pratica come apprendista in uno studio.",
+      "azioni": [
+        "Informati sulle regole della tua Regione",
+        "Cerca uno studio che ti faccia da maestro",
+        "Esercitati su pelle sintetica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da apprendista a tatuatore, fino a uno studio tuo.",
+      "azioni": [
+        "Trova uno stile riconoscibile",
+        "Cura i social",
+        "Rispetta sempre l'igiene"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Illustratori e grafici passano al tatuaggio con il corso regionale e un periodo da apprendista.",
+    "azioni": [
+      "Prepara un portfolio di disegni",
+      "Fai il corso richiesto nella tua Regione",
+      "Cerca uno studio che ti segua"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo tatuaggio su pelle",
+      "cosa": "Il disegno diventa per sempre."
+    },
+    {
+      "quando": "Primo cliente che torna",
+      "cosa": "Si fida di te."
+    },
+    {
+      "quando": "Studio tuo",
+      "cosa": "Decidi tu come lavorare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Veneto servono 18 anni e un corso di 90 ore su igiene e salute, con esame finale; al corso si accede con il diploma o con una qualifica professionale di almeno tre anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "In Toscana serve una qualifica professionale da 600 ore.",
+      "fonte": 2
+    },
+    {
+      "testo": "In Piemonte serve un corso di 94 ore sui rischi per la salute.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da un corso di qualche decina di ore a una qualifica di 600 ore, a seconda della Regione, più anni di pratica.",
+  "prospettive": "I tatuaggi sono diffusi e gli studi sono molti: chi ha uno stile riconoscibile e lavora con cura trova clienti.",
+  "carriereVicine": [
+    "illustratore",
+    "graphic-designer",
+    "estetista",
+    "make-up-artist",
+    "fumettista",
+    "orafo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tatuatore e piercer",
+      "ente": "Regione del Veneto",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/tatuatore-e-piercer"
+    },
+    {
+      "titolo": "Piercing e tatuaggi",
+      "ente": "Regione Toscana",
+      "url": "https://www.regione.toscana.it/it/-/piercing-e-tatuaggi"
+    },
+    {
+      "titolo": "Estetica, tatuaggi, piercing e cosmesi",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/sanita/prevenzione/estetica-tatuaggi-piercing-cosmesi"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si lavora spesso in proprio o a percentuale in uno studio: il guadagno dipende dai clienti e dallo stile."
+    },
+    "costi": {
+      "testo": "Il corso regionale si paga; per aprire uno studio servono attrezzatura, un locale a norma e le pratiche in Comune."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Rapporto diretto con le persone",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Responsabilità sulla salute del cliente",
+      "Molte ore chino sul lavoro",
+      "Concorrenza alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Disegna ogni giorno",
+    "Impara da un maestro",
+    "Non trascurare mai l'igiene"
+  ],
+  "ai": "L'AI propone bozze di disegni e mostra come staranno sul corpo. Tatuare con mano sicura e in sicurezza resta lavoro tuo."
+}

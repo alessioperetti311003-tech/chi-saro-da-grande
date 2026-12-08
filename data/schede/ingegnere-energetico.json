@@ -1,0 +1,200 @@
+{
+  "slug": "ingegnere-energetico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria energetica fino alla laurea magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo, settore industriale.",
+  "cosaFa": "L'ingegnere energetico progetta e migliora i sistemi che producono e usano energia: impianti a fonti rinnovabili, centrali, reti di calore, impianti di edifici e industrie, sistemi di accumulo e idrogeno. Cerca il modo di usare meno energia con meno emissioni.",
+  "giornataTipo": "Calcoli e simulazioni energetiche, progetti di impianti, sopralluoghi, audit energetici, relazioni per clienti ed enti.",
+  "doveLavora": [
+    "Aziende energetiche",
+    "Società di servizi energetici (ESCo)",
+    "Studi di progettazione",
+    "Industria",
+    "Centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Termodinamica",
+      "Impianti energetici",
+      "Fonti rinnovabili",
+      "Accumulo e idrogeno",
+      "Analisi dei consumi"
+    ],
+    "trasversali": [
+      "Visione d'insieme",
+      "Precisione",
+      "Problem solving",
+      "Lavoro in squadra",
+      "Comunicazione"
+    ]
+  },
+  "valori": [
+    "Ambiente",
+    "Futuro",
+    "Tecnologia",
+    "Efficienza"
+  ],
+  "strade": [
+    {
+      "nome": "Rinnovabili",
+      "testo": "Sole, vento, geotermia."
+    },
+    {
+      "nome": "Efficienza",
+      "testo": "Consumi di edifici e industrie."
+    },
+    {
+      "nome": "Idrogeno e accumulo",
+      "testo": "Energia da conservare."
+    },
+    {
+      "nome": "Reti",
+      "testo": "Calore ed elettricità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico (energia, meccanica, elettrotecnica) preparano bene.",
+      "azioni": [
+        "Leggi la bolletta di casa con un adulto",
+        "Cura matematica e scienze",
+        "Informati sulle fonti rinnovabili"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, fisica e chimica.",
+      "azioni": [
+        "Visita un impianto a energia rinnovabile",
+        "Fai un progetto sui consumi della scuola",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria energetica.",
+      "azioni": [
+        "Scegli un indirizzo",
+        "Fai la tesi in un'azienda energetica",
+        "Impara un software di simulazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Progettazione, gestione di impianti, consulenza energetica.",
+      "azioni": [
+        "Specializzati in una tecnologia",
+        "Valuta la certificazione EGE",
+        "Valuta l'esame di Stato"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ingegneri meccanici, elettrici o chimici possono specializzarsi in energia con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Studia le rinnovabili",
+      "Fai esperienza in una ESCo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo impianto rinnovabile visto da vicino",
+      "cosa": "L'energia diventa concreta."
+    },
+    {
+      "quando": "Tesi in azienda",
+      "cosa": "Lavori su un impianto vero."
+    },
+    {
+      "quando": "Primo progetto realizzato",
+      "cosa": "Si consuma meno."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per la legge sull'efficienza energetica (d.lgs. 102/2014) l'esperto in gestione dell'energia (EGE) è una persona certificata secondo la norma UNI CEI 11339 da un organismo accreditato.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato se serve.",
+  "prospettive": "La transizione energetica cerca ingegneri capaci di progettare impianti e ridurre i consumi.",
+  "carriereVicine": [
+    "energy-manager",
+    "ingegnere-elettrico",
+    "installatore-fotovoltaico",
+    "ingegnere-ambientale",
+    "esperto-sostenibilita",
+    "ingegnere-chimico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Decreto legislativo 4 luglio 2014, n. 102, sull'efficienza energetica (testo vigente al 26 febbraio 2026)",
+      "ente": "Consiglio regionale della Calabria",
+      "url": "https://www.consiglioregionale.calabria.it/upload/istruttoria/d.lgs%20102_2014.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per il clima",
+      "Settore in crescita",
+      "Progetti concreti"
+    ],
+    "contro": [
+      "Norme e incentivi che cambiano",
+      "Molti calcoli",
+      "Bisogna convincere chi investe"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene la termodinamica",
+    "Fai la tesi in azienda",
+    "Aggiornati su norme e incentivi"
+  ],
+  "ai": "L'AI prevede la produzione di sole e vento e ottimizza gli impianti. Scegliere le soluzioni giuste e progettarle resta lavoro tuo."
+}

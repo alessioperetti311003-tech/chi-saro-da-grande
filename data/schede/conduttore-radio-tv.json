@@ -1,0 +1,179 @@
+{
+  "slug": "conduttore-radio-tv",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo preciso: si entra con provini, esperienza in radio locali e sul web, scuole di comunicazione o di recitazione. Per condurre programmi di informazione bisogna diventare giornalisti.",
+  "cosaFa": "Il conduttore guida un programma alla radio, in TV o online: presenta ospiti e argomenti, fa interviste, tiene il ritmo, parla con il pubblico e collabora con autori e regia. Spesso prepara anche i contenuti.",
+  "giornataTipo": "Riunione con gli autori, preparazione della scaletta e delle interviste, prove, diretta o registrazione, poi social e contatti con gli ospiti.",
+  "doveLavora": [
+    "Radio nazionali e locali",
+    "Televisioni",
+    "Piattaforme online e podcast",
+    "Eventi dal vivo",
+    "Agenzie di comunicazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Dizione e uso della voce",
+      "Tecniche di intervista",
+      "Improvvisazione",
+      "Uso di microfono e telecamera",
+      "Scrittura per radio e TV"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Prontezza",
+      "Empatia",
+      "Calma in diretta",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Comunicazione",
+    "Creatività",
+    "Relazioni",
+    "Visibilità"
+  ],
+  "strade": [
+    {
+      "nome": "Radio",
+      "testo": "Programmi e musica."
+    },
+    {
+      "nome": "TV",
+      "testo": "Intrattenimento e informazione."
+    },
+    {
+      "nome": "Web",
+      "testo": "Podcast e dirette."
+    },
+    {
+      "nome": "Eventi",
+      "testo": "Presentazioni dal vivo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta parlare in pubblico e leggere molto.",
+      "azioni": [
+        "Fai teatro o letture ad alta voce",
+        "Registra un podcast con gli amici",
+        "Informati sulle notizie"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Italiano, storia e lingue aiutano; fai esperienza nella radio della scuola o della città.",
+      "azioni": [
+        "Proponiti a una radio locale",
+        "Fai un corso di dizione",
+        "Intervista una persona interessante"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuole di comunicazione, dizione o recitazione; per l'informazione la strada del giornalismo.",
+      "azioni": [
+        "Raccogli in un archivio le tue registrazioni",
+        "Fai provini",
+        "Valuta il percorso da giornalista"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da radio locali e web a programmi più seguiti, anche come autore.",
+      "azioni": [
+        "Trova uno stile tuo",
+        "Cura i social",
+        "Impara a scrivere i programmi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Giornalisti, attori, content creator e presentatori di eventi passano alla conduzione con provini e progetti propri.",
+    "azioni": [
+      "Prepara un breve video di presentazione",
+      "Proponiti a una radio locale",
+      "Lancia un podcast"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima diretta",
+      "cosa": "Parli a chi non vedi."
+    },
+    {
+      "quando": "Primo programma tuo",
+      "cosa": "Scegli tu argomenti e tono."
+    },
+    {
+      "quando": "Prima intervista importante",
+      "cosa": "Impari ad ascoltare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per iscriversi all'elenco dei pubblicisti dell'Ordine dei giornalisti bisogna dimostrare collaborazioni giornalistiche non occasionali e regolarmente retribuite.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'attività da documentare è di almeno due anni, deve essere continuativa e si calcola a ritroso dalla domanda.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa: contano corsi brevi e anni di esperienza.",
+  "prospettive": "I posti in radio e TV sono pochi e contesi; web e podcast aprono nuove strade.",
+  "carriereVicine": [
+    "giornalista",
+    "podcaster",
+    "attore",
+    "autore-tv",
+    "doppiatore",
+    "content-creator"
+  ],
+  "fonti": [
+    {
+      "titolo": "Linee guida per ottenere l'iscrizione all'Albo nell'elenco pubblicisti (30 gennaio 2024)",
+      "ente": "Consiglio nazionale dell'Ordine dei giornalisti",
+      "url": "https://odg.it/wp-content/uploads/2024/07/Linee-guida-iscrizione-pubblicisti-30gen2024.pdf"
+    },
+    {
+      "titolo": "Modalità di iscrizione all'elenco dei pubblicisti",
+      "ente": "Ordine dei giornalisti del Veneto",
+      "url": "https://www.ordinegiornalisti.veneto.it/files/pubblicisti-11_4_16.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Cambia molto: radio locali e web pagano poco, i programmi nazionali molto di più; spesso si lavora a contratto."
+    },
+    "costi": {
+      "testo": "Scuole di dizione e comunicazione hanno prezzi diversi; molti iniziano facendo esperienza nelle radio locali."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con la voce e con le persone",
+      "Ogni giorno è diverso",
+      "Puoi farti conoscere"
+    ],
+    "contro": [
+      "Settore difficile in cui entrare",
+      "Lavoro spesso precario",
+      "Esposizione alle critiche"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molta esperienza nelle radio locali",
+    "Cura la dizione",
+    "Raccogli le tue registrazioni"
+  ],
+  "ai": "L'AI genera voci, sottotitoli e scalette. Creare un rapporto con il pubblico e reagire in diretta resta lavoro tuo."
+}

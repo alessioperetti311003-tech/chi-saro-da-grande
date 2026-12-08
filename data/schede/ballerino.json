@@ -1,0 +1,179 @@
+{
+  "slug": "ballerino",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia danza fin da piccoli in scuole di danza; poi si entra in accademie, compagnie o corsi AFAM superando audizioni ed esami di ammissione.",
+  "cosaFa": "Il ballerino interpreta coreografie in spettacoli di teatro, televisione, musical, video ed eventi. Si allena ogni giorno, prova a lungo con il coreografo e la compagnia e cura il corpo per prevenire gli infortuni.",
+  "giornataTipo": "Lezione di tecnica al mattino, prove per molte ore, stretching e recupero, spettacolo la sera e spesso tournée.",
+  "doveLavora": [
+    "Compagnie di danza",
+    "Teatri d'opera",
+    "Musical e spettacoli",
+    "Televisione e video",
+    "Scuole di danza, come insegnante"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Danza classica",
+      "Danza contemporanea",
+      "Musicalità",
+      "Preparazione fisica",
+      "Interpretazione"
+    ],
+    "trasversali": [
+      "Disciplina",
+      "Costanza",
+      "Resistenza",
+      "Lavoro in squadra",
+      "Espressività"
+    ]
+  },
+  "valori": [
+    "Arte",
+    "Bellezza",
+    "Disciplina",
+    "Espressione"
+  ],
+  "strade": [
+    {
+      "nome": "Classica",
+      "testo": "Balletti e teatri d'opera."
+    },
+    {
+      "nome": "Contemporanea",
+      "testo": "Compagnie e festival."
+    },
+    {
+      "nome": "Musical e TV",
+      "testo": "Spettacoli e programmi."
+    },
+    {
+      "nome": "Insegnamento",
+      "testo": "Scuole di danza."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Studia danza con continuità; alcune accademie hanno corsi per ragazzi.",
+      "azioni": [
+        "Frequenta una scuola di danza seria",
+        "Allenati con regolarità",
+        "Guarda spettacoli dal vivo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il liceo coreutico unisce scuola e danza; servono molte ore di allenamento.",
+      "azioni": [
+        "Valuta il liceo coreutico",
+        "Partecipa a stage e audizioni",
+        "Impara a prevenire gli infortuni"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademie, corsi AFAM di danza o scuole di compagnie, con audizioni.",
+      "azioni": [
+        "Prepara le audizioni",
+        "Studia più stili",
+        "Fai esperienza in palcoscenico"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Compagnie, spettacoli, TV; poi insegnamento o coreografia.",
+      "azioni": [
+        "Cerca audizioni anche all'estero",
+        "Prepara un video di presentazione",
+        "Pensa presto anche all'insegnamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi ha studiato danza da ragazzo può rientrare con stage e audizioni o diventando insegnante.",
+    "azioni": [
+      "Riprendi l'allenamento con costanza",
+      "Partecipa a stage",
+      "Informati sui titoli per insegnare"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima audizione superata",
+      "cosa": "Ti scelgono per un ruolo."
+    },
+    {
+      "quando": "Primo spettacolo in teatro",
+      "cosa": "Anni di allenamento in scena."
+    },
+    {
+      "quando": "Prima tournée",
+      "cosa": "Balli in città diverse."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'Accademia Nazionale di Danza, a Roma, è un istituto AFAM con quattro scuole: danza classica, danza contemporanea, coreografia e didattica della danza.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Molti anni di studio fin da bambini; i corsi AFAM di primo livello durano tre anni.",
+  "prospettive": "I posti stabili sono pochi; molti ballerini lavorano a progetto e poi insegnano o diventano coreografi.",
+  "carriereVicine": [
+    "coreografo",
+    "attore",
+    "insegnante",
+    "personal-trainer",
+    "musicista",
+    "atleta"
+  ],
+  "fonti": [
+    {
+      "titolo": "Accademia Nazionale di Danza",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/gli-istituti/accademia-nazionale-di-danza"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si lavora a contratto per una produzione o una stagione; i posti stabili nelle compagnie sono pochi."
+    },
+    "costi": {
+      "testo": "Scuole di danza, stage e accademie hanno costi diversi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Ti esprimi con il corpo",
+      "Lavori nello spettacolo",
+      "Viaggi molto"
+    ],
+    "contro": [
+      "Carriera breve sul palco",
+      "Rischio di infortuni",
+      "Lavoro spesso precario"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati con costanza",
+    "Studia più stili",
+    "Prepara un piano per dopo il palco"
+  ],
+  "ai": "Video e AI aiutano a rivedere i movimenti e a creare scenografie. Danzare e dare emozioni al pubblico resta lavoro tuo."
+}

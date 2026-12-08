@@ -1,0 +1,182 @@
+{
+  "slug": "analista-finanziario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia economia, finanza, statistica o ingegneria, di solito fino alla laurea magistrale. Molti aggiungono certificazioni internazionali, che sono facoltative.",
+  "cosaFa": "L'analista finanziario studia aziende, mercati e titoli: legge bilanci e notizie, costruisce modelli e previsioni, valuta quanto vale un'azienda o un investimento e scrive raccomandazioni per chi deve decidere.",
+  "giornataTipo": "Lettura di bilanci, notizie e dati di mercato, modelli con fogli di calcolo, incontri con le aziende, report e presentazioni per gestori e clienti.",
+  "doveLavora": [
+    "Banche d'investimento",
+    "Società di gestione del risparmio",
+    "Assicurazioni",
+    "Uffici finanza delle aziende",
+    "Società di consulenza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Analisi di bilancio",
+      "Modelli finanziari",
+      "Fogli di calcolo",
+      "Statistica",
+      "Mercati finanziari"
+    ],
+    "trasversali": [
+      "Spirito critico",
+      "Precisione",
+      "Sintesi",
+      "Lavoro sotto pressione",
+      "Inglese"
+    ]
+  },
+  "valori": [
+    "Precisione",
+    "Crescita",
+    "Indipendenza",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "Azioni",
+      "testo": "Aziende quotate."
+    },
+    {
+      "nome": "Credito",
+      "testo": "Prestiti e obbligazioni."
+    },
+    {
+      "nome": "Corporate",
+      "testo": "Finanza delle aziende."
+    },
+    {
+      "nome": "Fondi",
+      "testo": "Gestione del risparmio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico economico preparano bene.",
+      "azioni": [
+        "Allena la matematica",
+        "Leggi le notizie di economia",
+        "Prova un simulatore di investimenti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, economia e inglese.",
+      "azioni": [
+        "Partecipa a un corso di educazione finanziaria",
+        "Impara bene i fogli di calcolo",
+        "Segui un'azienda quotata per un anno"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Economia, finanza o statistica, fino alla magistrale.",
+      "azioni": [
+        "Scegli corsi di finanza e valutazione",
+        "Fai uno stage in banca o in una società di gestione",
+        "Valuta una certificazione internazionale"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista junior a senior, gestore o responsabile.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Cura l'inglese",
+        "Impara a scrivere report chiari"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ingegneri, matematici e laureati in economia passano all'analisi finanziaria con un master o una certificazione.",
+    "azioni": [
+      "Studia finanza aziendale",
+      "Costruisci un modello di valutazione",
+      "Valuta un master"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo modello di valutazione",
+      "cosa": "I numeri raccontano un'azienda."
+    },
+    {
+      "quando": "Primo stage in banca",
+      "cosa": "Vedi i mercati da vicino."
+    },
+    {
+      "quando": "Primo report pubblicato",
+      "cosa": "Il tuo giudizio conta."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; le certificazioni richiedono altro studio.",
+  "prospettive": "Banche, fondi e aziende cercano analisti; la concorrenza è alta e conta l'inglese.",
+  "carriereVicine": [
+    "consulente-finanziario",
+    "risk-manager",
+    "economista",
+    "bancario",
+    "attuario",
+    "esperto-fintech"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stimolante",
+      "Ambienti internazionali",
+      "Possibilità di crescita"
+    ],
+    "contro": [
+      "Orari lunghi",
+      "Pressione dei mercati",
+      "Concorrenza alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene i fogli di calcolo",
+    "Cura l'inglese",
+    "Fai uno stage in un'istituzione finanziaria"
+  ],
+  "ai": "L'AI legge migliaia di notizie e bilanci in pochi secondi. Giudicare che cosa conta e rispondere delle scelte resta lavoro tuo."
+}

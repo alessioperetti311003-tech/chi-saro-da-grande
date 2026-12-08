@@ -1,0 +1,200 @@
+{
+  "slug": "tecnico-radiologia",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche di radiologia medica, per immagini e radioterapia, ad accesso programmato, e l'iscrizione all'albo.",
+  "cosaFa": "Il tecnico di radiologia medica esegue radiografie, TAC, risonanze, mammografie ed esami di medicina nucleare, e prepara e fa i trattamenti di radioterapia. Posiziona il paziente, usa le apparecchiature, protegge tutti dalle radiazioni e controlla la qualità delle immagini.",
+  "giornataTipo": "Turni in ospedale o in centri di radiologia: accoglienza dei pazienti, preparazione all'esame, esecuzione, controllo delle immagini e collaborazione con medici radiologi e fisici.",
+  "doveLavora": [
+    "Ospedali pubblici",
+    "Centri di radiologia privati",
+    "Centri di radioterapia",
+    "Reparti di medicina nucleare",
+    "Aziende di apparecchiature medicali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Radiografia e TAC",
+      "Risonanza magnetica",
+      "Radioprotezione",
+      "Anatomia",
+      "Software per le immagini"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Empatia",
+      "Calma",
+      "Lavoro in squadra",
+      "Responsabilità"
+    ]
+  },
+  "valori": [
+    "Salute",
+    "Tecnologia",
+    "Sicurezza",
+    "Aiutare"
+  ],
+  "strade": [
+    {
+      "nome": "Radiologia",
+      "testo": "Radiografie e TAC."
+    },
+    {
+      "nome": "Risonanza",
+      "testo": "Immagini senza raggi X."
+    },
+    {
+      "nome": "Radioterapia",
+      "testo": "Cure con le radiazioni."
+    },
+    {
+      "nome": "Medicina nucleare",
+      "testo": "Esami con traccianti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico preparano bene; contano scienze e fisica.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Informati sulle professioni sanitarie",
+        "Fai volontariato in ambito sanitario"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, fisica e chimica sono la base; la prova di ammissione è unica per le professioni sanitarie.",
+      "azioni": [
+        "Prova i test degli anni passati",
+        "Visita un reparto di radiologia agli open day",
+        "Fai un corso di primo soccorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con molto tirocinio in ospedale.",
+      "azioni": [
+        "Fai bene il tirocinio",
+        "Studia la radioprotezione",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ospedale, centri privati o aziende; con la magistrale si può coordinare.",
+      "azioni": [
+        "Specializzati in una tecnica",
+        "Fai i corsi di aggiornamento",
+        "Valuta la laurea magistrale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in sanità o ha un'altra laurea può iscriversi al corso superando la prova di ammissione.",
+    "azioni": [
+      "Controlla i posti nella tua regione",
+      "Prepara la prova",
+      "Parla con un tecnico di radiologia"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo tirocinio in reparto",
+      "cosa": "Vedi i pazienti da vicino."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Puoi lavorare."
+    },
+    {
+      "quando": "Prima TAC da solo",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Università di Pisa il corso (classe L/SNT3) dura tre anni ed è ad accesso programmato nazionale: la prova è unica per 16 professioni sanitarie e si possono scegliere al massimo due corsi.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea triennale.",
+  "prospettive": "Ospedali e centri privati cercano tecnici di radiologia; le apparecchiature cambiano e chiedono aggiornamento continuo.",
+  "carriereVicine": [
+    "tecnico-laboratorio-biomedico",
+    "tecnico-neurofisiopatologia",
+    "infermiere",
+    "medico",
+    "tecnico-perfusionista",
+    "fisico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche di radiologia medica, per immagini e radioterapia, laurea triennale",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/tecniche-di-radiologia-medica-per-immagini-e-radioterapia-trm-l"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto",
+      "Tecnologia avanzata",
+      "Aiuti le persone a curarsi"
+    ],
+    "contro": [
+      "Turni anche di notte",
+      "Attenzione costante alle radiazioni",
+      "Pazienti in difficoltà"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai bene il tirocinio",
+    "Studia la radioprotezione",
+    "Aggiornati sulle nuove macchine"
+  ],
+  "ai": "L'AI migliora le immagini e segnala al medico che cosa guardare. Preparare il paziente e fare l'esame in sicurezza resta lavoro tuo."
+}

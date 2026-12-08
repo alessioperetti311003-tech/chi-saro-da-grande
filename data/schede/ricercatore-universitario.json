@@ -1,0 +1,191 @@
+{
+  "slug": "ricercatore-universitario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Dopo la laurea magistrale serve un dottorato di ricerca. Poi si partecipa alle selezioni pubbliche delle università per contratti di ricerca e per i posti di ricercatore in tenure track.",
+  "cosaFa": "Il ricercatore universitario studia problemi nuovi nella sua materia: progetta esperimenti o analisi, raccoglie e interpreta dati, scrive articoli, partecipa a progetti nazionali ed europei e tiene alcuni corsi.",
+  "giornataTipo": "Lavoro in laboratorio, in archivio o al computer, lettura di articoli, scrittura di testi e richieste di finanziamento, lezioni, riunioni con il gruppo e convegni.",
+  "doveLavora": [
+    "Università",
+    "Enti pubblici di ricerca",
+    "Centri di ricerca europei",
+    "Atenei esteri",
+    "Fondazioni di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Metodo scientifico",
+      "Analisi dei dati",
+      "Scrittura scientifica",
+      "Progetti di ricerca",
+      "Inglese"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Costanza",
+      "Autonomia",
+      "Pensiero critico",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Scoperta",
+    "Conoscenza",
+    "Autonomia",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "Laboratorio",
+      "testo": "Esperimenti."
+    },
+    {
+      "nome": "Teoria",
+      "testo": "Modelli e idee."
+    },
+    {
+      "nome": "Archivio",
+      "testo": "Fonti e testi."
+    },
+    {
+      "nome": "Progetti europei",
+      "testo": "Ricerca in rete."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Scegli la scuola che ti incuriosisce; conta la voglia di fare domande.",
+      "azioni": [
+        "Fai domande e cerca le risposte",
+        "Leggi divulgazione scientifica",
+        "Visita un museo della scienza"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Approfondisci la materia che ami e impara bene l'inglese.",
+      "azioni": [
+        "Partecipa a olimpiadi o progetti di ricerca",
+        "Frequenta le giornate aperte all'università",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea magistrale e dottorato di ricerca, spesso con periodi all'estero.",
+      "azioni": [
+        "Scegli una tesi di ricerca",
+        "Cerca dottorati con borsa",
+        "Presenta il tuo lavoro a un convegno"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Contratti di ricerca, poi ricercatore in tenure track e professore associato.",
+      "azioni": [
+        "Pubblica con regolarità",
+        "Partecipa a progetti europei",
+        "Fai esperienze all'estero"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in un'azienda può tornare alla ricerca con un dottorato, anche industriale.",
+    "azioni": [
+      "Parla con un docente",
+      "Cerca bandi di dottorato",
+      "Prepara un progetto"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima tesi di ricerca",
+      "cosa": "Lavori su una domanda aperta."
+    },
+    {
+      "quando": "Dottorato",
+      "cosa": "Diventi ricercatore."
+    },
+    {
+      "quando": "Primo progetto finanziato",
+      "cosa": "Guidi la tua ricerca."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Oggi i ricercatori universitari sono assunti con contratti a tempo determinato in tenure track (RTT), attraverso una selezione pubblica (legge 240/2010, art. 24, modificata dal decreto-legge 36/2022).",
+      "fonte": 1
+    },
+    {
+      "testo": "Una legge del 2026 cambia il reclutamento dei professori: l'abilitazione scientifica nazionale è sostituita da requisiti nazionali di produttività scientifica. A luglio 2026 i decreti per applicarla erano ancora in preparazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, tre o quattro di dottorato, poi alcuni anni di contratti di ricerca.",
+  "prospettive": "I posti stabili sono pochi rispetto ai dottori di ricerca; molti lavorano all'estero o in aziende ed enti.",
+  "carriereVicine": [
+    "professore-universitario",
+    "divulgatore-scientifico",
+    "data-scientist",
+    "biologo",
+    "fisico",
+    "storico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Regolamento per il reclutamento dei ricercatori a tempo determinato in tenure track (RTT)",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://unimi.it/sites/default/files/regolamenti/Regolamento%20reclutamento%20RTT_def.pdf"
+    },
+    {
+      "titolo": "Contributo del CNSU alla definizione della decretazione attuativa (luglio 2026)",
+      "ente": "Consiglio nazionale degli studenti universitari",
+      "url": "https://www.cnsu.mur.gov.it/sites/cnsu/files/2026-07/Contributo%20del%20CNSU%20alla%20definizione%20della%20decretazione%20attuativa.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Durante il dottorato si riceve una borsa.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Studi quello che ti appassiona",
+      "Ambiente internazionale",
+      "Libertà nelle domande"
+    ],
+    "contro": [
+      "Anni di contratti a termine",
+      "Concorrenza per i posti",
+      "Spesso bisogna trasferirsi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza all'estero",
+    "Pubblica con regolarità",
+    "Impara a scrivere progetti"
+  ],
+  "ai": "L'AI cerca articoli, analizza dati e propone ipotesi. Scegliere le domande giuste e verificare i risultati resta lavoro tuo."
+}

@@ -1,9 +1,9 @@
 # Schede complete: ordine di lavoro
 
-All'8 dicembre 2026: 305 carriere, 255 schede complete (lotti da 1 a 9 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
-questionario, lavori vicini) e l'invito a contribuire.
+Dall'8 dicembre 2026, sera: 305 carriere, 305 schede complete (lotti da 1 a 11). Tutte le carriere hanno la scheda completa. La scheda
+base (dati del questionario, lavori vicini, invito a contribuire) resta nel codice solo per un'eventuale carriera nuova.
 
-Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
+Le schede complete sono state scritte a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
 lavori che escono più spesso tra i primi dieci dei profili (simulazione su 1.500 profili casuali, 7 dicembre 2026) e quelli più cercati.
 
 ## Lotto 1 (completato il 7 dicembre 2026)
@@ -80,16 +80,24 @@ instructional-designer, agronomo, event-planner, copywriter, fashion-designer, a
 piastrellista, consulente-privacy, ecommerce-manager, chimico, pilota-droni, infermiere-pediatrico, tecnico-ortopedico,
 guida-alpina, bioinformatico.
 
-## Lotto 10 (prossimo)
+## Lotto 10 (completato l'8 dicembre 2026)
 
 Dalla simulazione dell'8 dicembre 2026 dopo il lotto 9 (2.000 profili casuali): game-designer, tecnico-luci, ingegnere-robotico,
 energy-manager, ingegnere-materiali, biologo, chimico-farmaceutico, professore-universitario, attuario, business-analyst, filologo,
 conduttore-radio-tv, tecnico-radiologia, tatuatore, pizzaiolo, esperto-scienze-forensi, esperto-fintech, ballerino, urbanista,
 meteorologo, pittore-edile, linguista-computazionale, biotecnologo, giurista-impresa, ingegnere-chimico.
 
-## Lotti successivi
+## Lotto 11 (completato l'8 dicembre 2026): le ultime 25
 
-Tutte le altre, nell'ordine della simulazione aggiornata a ogni lotto.
+tecnico-perfusionista, geologo, ricercatore-universitario, ingegnere-biomedico, ingegnere-aerospaziale, ingegnere-elettronico,
+ingegnere-navale, ingegnere-ambientale, ingegnere-elettrico, ingegnere-energetico, ingegnere-telecomunicazioni, toelettatore,
+revisore-legale, analista-finanziario, risk-manager, consulente-aziendale, paesaggista, magistrato, notaio, pilota-militare,
+autotrasportatore, macchinista, biologo-marino, economista, funzionario-organizzazioni-internazionali.
+
+## Dopo il lotto 11
+
+Non ci sono più schede da scrivere: il lavoro diventa la manutenzione. A ogni nuovo bando o decreto citato si aggiorna la frase e la
+data di verifica (vedi le voci «Da ricontrollare» qui sotto). Le proposte degli utenti seguono `docs/PROPOSTE.md`.
 
 ## Note sui lotti
 
@@ -128,3 +136,24 @@ e A2), EDPB e Garante (RPD), Commissione europea (prime norme dell'AI Act), Regi
 Università di Roma Tor Vergata, Ferrara, Bari, Bologna e Sapienza. Da ricontrollare: istruttore di guida (regole regionali), capotreno
 (requisiti delle singole aziende), AI Act (le regole sono state modificate nel 2026).
 
+Il lotto 10 è generato da `gen_lotto10.py` con i dati in `gen_lotto10_dati.py`. Fonti nuove: Politecnico di Milano (test di
+ingegneria), testo del d.lgs. 102/2014 sull'efficienza energetica (esperto in gestione dell'energia), Università di Milano e di Pisa
+(Chimica e tecnologia farmaceutiche), Ministero dell'Università (abilitazione scientifica nazionale) e documento del CNSU di luglio
+2026 sulla riforma del reclutamento, Sapienza (esami di Stato per attuario e pianificatore), Politecnico di Torino (titoli per gli
+esami di Stato di architettura), Università di Bergamo e Roma Tre (filologia), Ordine dei giornalisti (pubblicisti), Regioni Veneto,
+Toscana e Piemonte (tatuatori), Regioni Valle d'Aosta, Emilia-Romagna e Piemonte (alimentaristi e somministrazione), Polizia di Stato
+(commissari e ispettori tecnici), Banca d'Italia (sandbox regolamentare e Milano Hub), Università di Tor Vergata e Bologna
+(meteorologia), Pisa e Milano-Bicocca (biotecnologie), Firenze (Giurisprudenza). Da ricontrollare: professore universitario (i decreti
+della riforma 2026 cambiano l'abilitazione), esperto di scienze forensi (cita il concorso per commissari tecnici del 2024), tatuatore e
+pizzaiolo (regole regionali).
+
+Il lotto 11 è generato da `gen_lotto11.py` con i dati in `gen_lotto11_dati.py`. Fonti nuove: Università di Bari e di Milano
+(perfusionisti), Sapienza (esame di Stato per geologo), regolamento RTT dell'Università di Milano, Camera dei deputati (dossier sulla
+toelettatura) e circolare dell'Emilia-Romagna sul benessere animale, decreto MEF 145/2012 sui revisori legali (dal sito CONSOB), Banca
+d'Italia (traineeship) e Milano-Bicocca (tirocini ARET), Ministero degli Esteri (programma JPO), Ministero della Giustizia (concorsi
+per magistrati del 22 ottobre 2025 e per notai del 16 dicembre 2025, pagina sui notai), Ministero della Difesa (graduatoria
+dell'Accademia Aeronautica 2026-2027), Ministero dei Trasporti (patente C), Trenord (selezione macchinisti di ottobre 2026) e d.lgs.
+247/2010, Università di Pisa e Bologna (biologia marina). Da ricontrollare: magistrato (è uscito un nuovo bando a novembre 2026, ma
+senza una pagina ufficiale trovata la scheda cita quello del 2025), notaio (concorso 2025), pilota militare (graduatoria 2026-2027),
+macchinista (requisiti delle singole aziende; l'età minima non è citata perché manca una fonte ufficiale), economista (bandi 2026 della
+Banca d'Italia), JPO (età e requisiti cambiano a ogni bando).

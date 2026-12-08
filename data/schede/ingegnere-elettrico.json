@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-elettrico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria elettrica fino alla laurea magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo, settore industriale.",
+  "cosaFa": "L'ingegnere elettrico progetta impianti e macchine che producono, trasportano e usano l'energia elettrica: reti, centrali, impianti fotovoltaici, motori, impianti di edifici e fabbriche, ricarica dei veicoli elettrici.",
+  "giornataTipo": "Progetti e calcoli con software dedicati, sopralluoghi in cantieri e impianti, collaudi, riunioni con clienti e installatori, documenti tecnici.",
+  "doveLavora": [
+    "Aziende energetiche e gestori di rete",
+    "Studi di progettazione di impianti",
+    "Industria",
+    "Aziende di mobilità elettrica",
+    "Enti pubblici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impianti elettrici",
+      "Macchine elettriche",
+      "Reti di distribuzione",
+      "Elettronica di potenza",
+      "Norme di sicurezza elettrica"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Responsabilità",
+      "Problem solving",
+      "Lavoro in squadra",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Tecnologia",
+    "Ambiente",
+    "Efficienza"
+  ],
+  "strade": [
+    {
+      "nome": "Reti",
+      "testo": "Trasporto dell'energia."
+    },
+    {
+      "nome": "Impianti",
+      "testo": "Edifici e industrie."
+    },
+    {
+      "nome": "Rinnovabili",
+      "testo": "Sole e vento."
+    },
+    {
+      "nome": "Mobilità",
+      "testo": "Auto e treni elettrici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico di elettrotecnica preparano bene.",
+      "azioni": [
+        "Scopri come arriva la corrente a casa",
+        "Prova un kit di elettronica",
+        "Allena la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, fisica ed elettrotecnica.",
+      "azioni": [
+        "Visita un impianto di produzione di energia",
+        "Studia la sicurezza elettrica",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria elettrica.",
+      "azioni": [
+        "Scegli un indirizzo (reti, macchine, impianti)",
+        "Fai la tesi in azienda",
+        "Impara un software di progettazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Progettazione, gestione di impianti o reti.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Aggiornati sulle norme tecniche",
+        "Valuta l'esame di Stato per firmare progetti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Periti elettrotecnici e ingegneri di altri settori possono passare all'elettrico con una magistrale.",
+    "azioni": [
+      "Controlla i requisiti",
+      "Rafforza la matematica",
+      "Fai esperienza sugli impianti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo impianto progettato",
+      "cosa": "L'energia arriva dove serve."
+    },
+    {
+      "quando": "Tesi in azienda",
+      "cosa": "Lavori su una rete vera."
+    },
+    {
+      "quando": "Primo collaudo",
+      "cosa": "Tutto funziona in sicurezza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato se serve.",
+  "prospettive": "Rinnovabili, reti e mobilità elettrica cercano ingegneri elettrici.",
+  "carriereVicine": [
+    "elettricista",
+    "ingegnere-energetico",
+    "ingegnere-elettronico",
+    "installatore-fotovoltaico",
+    "energy-manager",
+    "tecnico-automazione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto",
+      "Contribuisci alla transizione energetica",
+      "Progetti concreti"
+    ],
+    "contro": [
+      "Grande responsabilità sulla sicurezza",
+      "Norme tecniche complesse",
+      "Lavoro anche in cantiere"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene le norme",
+    "Fai la tesi in azienda",
+    "Fai esperienza sugli impianti"
+  ],
+  "ai": "L'AI bilancia le reti e prevede i consumi. Progettare impianti sicuri e firmarli resta lavoro tuo."
+}

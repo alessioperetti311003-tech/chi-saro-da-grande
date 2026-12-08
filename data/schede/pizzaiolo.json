@@ -1,0 +1,197 @@
+{
+  "slug": "pizzaiolo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso di formazione professionale per la ristorazione o all'alberghiero, con corsi per pizzaioli e lavorando in pizzeria. Serve la formazione sull'igiene degli alimenti; per aprire una pizzeria servono anche requisiti professionali.",
+  "cosaFa": "Il pizzaiolo prepara l'impasto, ne segue la lievitazione, stende e farcisce le pizze, gestisce il forno e i tempi delle comande. Sceglie gli ingredienti, tiene pulita la postazione e spesso inventa pizze nuove.",
+  "giornataTipo": "Nel pomeriggio si preparano impasti e ingredienti; la sera si lavora al banco e al forno a ritmo veloce; alla fine si pulisce e si prepara il giorno dopo.",
+  "doveLavora": [
+    "Pizzerie",
+    "Ristoranti",
+    "Pizzerie al taglio e da asporto",
+    "Catering ed eventi",
+    "Pizzerie all'estero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impasti e lievitazione",
+      "Uso del forno",
+      "Igiene degli alimenti",
+      "Scelta degli ingredienti",
+      "Organizzazione del banco"
+    ],
+    "trasversali": [
+      "Velocità",
+      "Resistenza",
+      "Precisione",
+      "Lavoro in squadra",
+      "Creatività"
+    ]
+  },
+  "valori": [
+    "Manualità",
+    "Tradizione",
+    "Autonomia",
+    "Ospitalità"
+  ],
+  "strade": [
+    {
+      "nome": "Napoletana",
+      "testo": "Impasto e cottura a legna."
+    },
+    {
+      "nome": "Al taglio",
+      "testo": "Teglie e pale."
+    },
+    {
+      "nome": "Gourmet",
+      "testo": "Ingredienti scelti."
+    },
+    {
+      "nome": "Titolare",
+      "testo": "Pizzeria propria."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto alberghiero o un percorso di formazione professionale per la ristorazione preparano bene.",
+      "azioni": [
+        "Fai la pizza a casa e prendi appunti",
+        "Osserva un pizzaiolo al lavoro",
+        "Impara le regole di igiene in cucina"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "All'alberghiero o in un IeFP fai pratica in laboratorio e stage.",
+      "azioni": [
+        "Fai uno stage in pizzeria",
+        "Prova impasti diversi",
+        "Studia le farine"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi per pizzaioli e tanta pratica; la formazione sull'igiene è obbligatoria.",
+      "azioni": [
+        "Fai il corso sull'igiene degli alimenti",
+        "Lavora accanto a un pizzaiolo esperto",
+        "Partecipa a una gara di pizza"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aiuto a pizzaiolo, poi capo pizzaiolo o titolare.",
+      "azioni": [
+        "Crea un impasto tuo",
+        "Impara a gestire i costi",
+        "Informati sui requisiti per aprire una pizzeria"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano pizzaioli da adulti con un corso breve e un periodo in pizzeria.",
+    "azioni": [
+      "Fai un corso per pizzaioli",
+      "Fai il corso sull'igiene",
+      "Proponiti come aiuto in pizzeria"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima pizza servita a un cliente",
+      "cosa": "Il tuo lavoro piace a qualcuno."
+    },
+    {
+      "quando": "Prima serata da solo al forno",
+      "cosa": "Reggi il ritmo."
+    },
+    {
+      "quando": "Pizzeria tua",
+      "cosa": "Decidi tu menu e impasti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il Regolamento (CE) n. 852/2004 sull'igiene degli alimenti chiede che chi manipola gli alimenti sia controllato o formato in materia di igiene.",
+      "fonte": 2
+    },
+    {
+      "testo": "In Emilia-Romagna il libretto sanitario è stato sostituito da un attestato di formazione per chi lavora con gli alimenti.",
+      "fonte": 3
+    },
+    {
+      "testo": "In Piemonte chi apre un locale che serve cibi e bevande e non ha già uno dei requisiti professionali previsti (d.lgs. 59/2010, art. 71) deve fare un corso di 104 ore con esame finale; ogni tre anni serve un aggiornamento di 16 ore.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP o cinque di alberghiero, oppure un corso breve da adulti, più tanta pratica.",
+  "prospettive": "Le pizzerie in Italia e all'estero cercano pizzaioli preparati.",
+  "carriereVicine": [
+    "cuoco",
+    "panettiere",
+    "pasticcere",
+    "addetto-sala",
+    "barista",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Linee guida per la formazione igienico-sanitaria degli addetti del settore alimentare",
+      "ente": "Regione Autonoma Valle d'Aosta",
+      "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=112927"
+    },
+    {
+      "titolo": "Delibera di Giunta regionale 342/2004 sulla formazione degli alimentaristi",
+      "ente": "Regione Emilia-Romagna",
+      "url": "https://salute.regione.emilia-romagna.it/normativa-e-documentazione/leggi-atti/regionali/delibere/archivio/dgr-342-2004"
+    },
+    {
+      "titolo": "Formazione professionale per l'esercizio del commercio alimentare e di somministrazione",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/node/19"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente si parte dai minimi del contratto del turismo e dei pubblici esercizi; esperienza e locale cambiano molto il totale."
+    },
+    "costi": {
+      "testo": "Il corso sull'igiene è breve; i corsi per pizzaioli hanno prezzi diversi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Mestiere richiesto anche all'estero",
+      "Lavoro pratico e creativo",
+      "Puoi aprire un locale tuo"
+    ],
+    "contro": [
+      "Sere e weekend al lavoro",
+      "Caldo e ritmo veloce",
+      "Molte ore in piedi"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene impasti e farine",
+    "Fai pratica in pizzerie diverse",
+    "Impara anche a gestire i costi"
+  ],
+  "ai": "Forni e impastatrici intelligenti controllano tempi e temperature. Sentire l'impasto e cuocere al punto giusto resta lavoro tuo."
+}

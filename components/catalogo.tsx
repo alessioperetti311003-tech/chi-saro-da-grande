@@ -26,7 +26,6 @@ export function Catalogo({ carriere, settori }: { carriere: Voce[]; settori: Set
   const [cerca, setCerca] = useState("");
   const [settore, setSettore] = useState("");
   const [area, setArea] = useState("");
-  const [soloSchede, setSoloSchede] = useState(false);
   const [soloEmergenti, setSoloEmergenti] = useState(false);
 
   // Permette di arrivare già filtrati, per esempio da /carriere?settore=sport
@@ -41,12 +40,11 @@ export function Catalogo({ carriere, settori }: { carriere: Voce[]; settori: Set
       if (settore && c.settore !== settore) return false;
       // Un'area conta se è tra le due più forti del codice.
       if (area && !c.codice.slice(0, 2).includes(LETTERA[area])) return false;
-      if (soloSchede && !c.scheda) return false;
       if (soloEmergenti && c.tipo !== "emergente") return false;
       if (q && !normalizza([c.nome, ...c.altriNomi, ...c.cercaAnche, ...c.specializzazioni, c.inBreve].join(" ")).includes(q)) return false;
       return true;
     });
-  }, [carriere, cerca, settore, area, soloSchede, soloEmergenti]);
+  }, [carriere, cerca, settore, area, soloEmergenti]);
 
   const gruppi = settori
     .map((s) => ({ settore: s, voci: filtrate.filter((c) => c.settore === s.slug).sort((a, b) => a.nome.localeCompare(b.nome, "it")) }))
@@ -56,7 +54,6 @@ export function Catalogo({ carriere, settori }: { carriere: Voce[]; settori: Set
     setCerca("");
     setSettore("");
     setArea("");
-    setSoloSchede(false);
     setSoloEmergenti(false);
   };
 
@@ -111,10 +108,6 @@ export function Catalogo({ carriere, settori }: { carriere: Voce[]; settori: Set
 
         <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px] font-semibold">
           <label className="inline-flex items-center gap-2">
-            <input type="checkbox" checked={soloSchede} onChange={(e) => setSoloSchede(e.target.checked)} className="h-4 w-4 accent-ink" />
-            Solo schede complete
-          </label>
-          <label className="inline-flex items-center gap-2">
             <input type="checkbox" checked={soloEmergenti} onChange={(e) => setSoloEmergenti(e.target.checked)} className="h-4 w-4 accent-ink" />
             Solo lavori emergenti
           </label>
@@ -152,9 +145,6 @@ export function Catalogo({ carriere, settori }: { carriere: Voce[]; settori: Set
                       <span className={`${a.sfondo} ${a.testo} rounded-pill px-2.5 py-0.5 text-[12px] font-bold`}>{a.nome}</span>
                       {c.tipo === "emergente" && (
                         <span className="rounded-pill border-2 border-line px-2.5 py-0.5 text-[12px] font-bold">Emergente</span>
-                      )}
-                      {c.scheda && (
-                        <span className="rounded-pill border-2 border-ink px-2.5 py-0.5 text-[12px] font-bold">Scheda completa</span>
                       )}
                     </span>
                   </a>

@@ -1,0 +1,186 @@
+{
+  "slug": "funzionario-organizzazioni-internazionali",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito servono una laurea magistrale (relazioni internazionali, economia, giurisprudenza, scienze politiche o discipline tecniche), una buona padronanza dell'inglese e di un'altra lingua, ed esperienza. Per i giovani italiani c'è anche il programma JPO.",
+  "cosaFa": "Il funzionario delle organizzazioni internazionali lavora per enti come ONU, FAO, UNICEF, OCSE o Banca mondiale: segue progetti di sviluppo, aiuto umanitario, diritti, ambiente o economia, prepara rapporti, tratta con governi e partner e gestisce fondi.",
+  "giornataTipo": "Riunioni con colleghi di molti Paesi, scrittura di rapporti e proposte, gestione di progetti e budget, missioni sul campo e incontri con le autorità.",
+  "doveLavora": [
+    "Agenzie delle Nazioni Unite",
+    "FAO, IFAD e WFP a Roma",
+    "OCSE e Banca mondiale",
+    "Organizzazioni regionali",
+    "Sedi sul campo nei Paesi in via di sviluppo"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Relazioni internazionali",
+      "Gestione di progetti",
+      "Lingue straniere",
+      "Scrittura di rapporti",
+      "Analisi economica o giuridica"
+    ],
+    "trasversali": [
+      "Apertura culturale",
+      "Adattabilità",
+      "Diplomazia",
+      "Lavoro in squadra",
+      "Resistenza allo stress"
+    ]
+  },
+  "valori": [
+    "Pace",
+    "Giustizia",
+    "Bene comune",
+    "Cooperazione"
+  ],
+  "strade": [
+    {
+      "nome": "Sviluppo",
+      "testo": "Progetti nei Paesi poveri."
+    },
+    {
+      "nome": "Umanitario",
+      "testo": "Emergenze e crisi."
+    },
+    {
+      "nome": "Economia",
+      "testo": "Politiche e dati."
+    },
+    {
+      "nome": "Diritti",
+      "testo": "Tutela delle persone."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo linguistico, classico o scientifico preparano bene; contano le lingue.",
+      "azioni": [
+        "Studia bene l'inglese",
+        "Leggi notizie dal mondo",
+        "Fai amicizia con ragazzi di altri Paesi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, storia, geografia ed economia; fai esperienze all'estero.",
+      "azioni": [
+        "Partecipa a una simulazione dell'ONU",
+        "Fai uno scambio all'estero",
+        "Impara una seconda lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea magistrale e spesso un master; stage in organizzazioni internazionali.",
+      "azioni": [
+        "Fai un Erasmus",
+        "Cerca stage in organizzazioni internazionali o ONG",
+        "Studia una terza lingua"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Primi incarichi con il programma JPO o contratti a termine, poi posti di funzionario.",
+      "azioni": [
+        "Candidati al programma JPO",
+        "Fai esperienza sul campo",
+        "Costruisci una rete di contatti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi lavora nella cooperazione, nella pubblica amministrazione o in ONG può entrare con esperienza e selezioni delle organizzazioni.",
+    "azioni": [
+      "Segui le offerte delle organizzazioni",
+      "Rafforza le lingue",
+      "Valuta un master in relazioni internazionali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage internazionale",
+      "cosa": "Lavori con colleghi di tutto il mondo."
+    },
+    {
+      "quando": "Selezione JPO",
+      "cosa": "Entri in un'organizzazione."
+    },
+    {
+      "quando": "Prima missione sul campo",
+      "cosa": "Vedi i progetti da vicino."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il programma JPO è finanziato dal Governo italiano (Ministero degli Esteri e AICS) e gestito da UN DESA: offre due anni di lavoro in un'organizzazione internazionale al livello P2, con un possibile terzo anno.",
+      "fonte": 1
+    },
+    {
+      "testo": "Possono candidarsi cittadini italiani con al massimo 31 anni nell'anno della domanda, una laurea magistrale (o una triennale con master) e una piena padronanza di inglese e italiano. Le domande sono circa 2.500 all'anno.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, spesso un master e qualche anno di esperienza.",
+  "prospettive": "I posti sono pochi e molto contesi; esperienza sul campo e lingue fanno la differenza.",
+  "carriereVicine": [
+    "diplomatico",
+    "cooperante",
+    "funzionario-ue",
+    "economista",
+    "mediatore-culturale",
+    "europrogettista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Programma Giovani Funzionari delle Organizzazioni Internazionali (JPO)",
+      "ente": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "url": "https://www.esteri.it/it/servizi-opportunita/opportunita/nelle_oo_ii/pergiovani/programma-jpo/"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro con impatto internazionale",
+      "Ambienti multiculturali",
+      "Viaggi e missioni"
+    ],
+    "contro": [
+      "Selezione molto competitiva",
+      "Contratti a termine all'inizio",
+      "Sedi lontane da casa"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene almeno due lingue straniere",
+    "Fai esperienze all'estero",
+    "Candidati al programma JPO"
+  ],
+  "ai": "L'AI traduce documenti e analizza dati dai Paesi. Costruire fiducia con le persone e trattare resta lavoro tuo."
+}

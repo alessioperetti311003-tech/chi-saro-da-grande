@@ -1,0 +1,187 @@
+{
+  "slug": "filologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Lettere (triennale) e poi una magistrale in filologia moderna o in filologia, letterature e storia dell'antichità. Per la ricerca serve un dottorato.",
+  "cosaFa": "Il filologo studia i testi del passato: confronta manoscritti ed edizioni, ricostruisce la forma originale di un testo, ne spiega lingua e storia, prepara edizioni critiche e commenti. Lavora in università, biblioteche, archivi ed editoria.",
+  "giornataTipo": "Lettura di manoscritti e libri antichi, anche digitalizzati, confronto tra versioni, scrittura di note e articoli, lezioni e lavoro in biblioteca.",
+  "doveLavora": [
+    "Università",
+    "Biblioteche e archivi",
+    "Case editrici",
+    "Scuole",
+    "Progetti di digitalizzazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lingue antiche o medievali",
+      "Paleografia",
+      "Edizione critica",
+      "Storia della lingua",
+      "Strumenti digitali per i testi"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Precisione",
+      "Curiosità",
+      "Memoria",
+      "Scrittura chiara"
+    ]
+  },
+  "valori": [
+    "Conoscenza",
+    "Cultura",
+    "Memoria",
+    "Precisione"
+  ],
+  "strade": [
+    {
+      "nome": "Classica",
+      "testo": "Greco e latino."
+    },
+    {
+      "nome": "Romanza",
+      "testo": "Lingue nate dal latino."
+    },
+    {
+      "nome": "Italiana",
+      "testo": "Dante e i classici."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Testi e computer."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo classico o linguistico preparano bene; conta l'amore per i libri.",
+      "azioni": [
+        "Leggi molto",
+        "Scopri la storia delle parole",
+        "Visita una biblioteca storica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Latino, greco, italiano e storia sono la base.",
+      "azioni": [
+        "Partecipa a un certamen",
+        "Leggi un testo in due edizioni diverse",
+        "Studia una lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Lettere, magistrale in filologia, poi dottorato.",
+      "azioni": [
+        "Scegli una tesi su un testo",
+        "Impara la paleografia",
+        "Prova gli strumenti digitali per i testi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca, insegnamento, editoria o biblioteche.",
+      "azioni": [
+        "Pubblica il tuo lavoro",
+        "Fai esperienza all'estero",
+        "Unisci filologia e digitale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea umanistica può avvicinarsi con una magistrale o un dottorato in filologia.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Rafforza il latino",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo manoscritto tra le mani",
+      "cosa": "Il testo ha una storia."
+    },
+    {
+      "quando": "Tesi su un testo",
+      "cosa": "Scopri qualcosa di nuovo."
+    },
+    {
+      "quando": "Prima edizione pubblicata",
+      "cosa": "Altri leggono il testo grazie a te."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le magistrali di filologia sono nelle classi LM-14 (Filologia moderna) e LM-15 (Filologia, letterature e storia dell'antichità). All'Università di Bergamo la magistrale LM-14 in Culture umanistiche è ad accesso libero.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "I posti nella ricerca sono pochi; molti filologi lavorano nella scuola, nell'editoria, in archivi e biblioteche e nei progetti digitali.",
+  "carriereVicine": [
+    "storico",
+    "bibliotecario",
+    "archivista",
+    "editor",
+    "esperto-digital-humanities",
+    "linguista-computazionale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Culture umanistiche, laurea magistrale (LM-14)",
+      "ente": "Università degli Studi di Bergamo",
+      "url": "https://www.unibg.it/studiare/corsi/offertaformativa/culture-umanistiche"
+    },
+    {
+      "titolo": "Regolamento didattico della magistrale in Filologia, letterature e storia dell'antichità (LM-15), 2024/2025",
+      "ente": "Università Roma Tre",
+      "url": "https://studiumanistici.uniroma3.it/wp-content/uploads/sites/21/file_locked/2024/07/4.1_All_07_RD_LM15_AA_24_25_CDSU_200324.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con testi preziosi",
+      "Custodisci la memoria",
+      "Competenze utili anche nell'editoria"
+    ],
+    "contro": [
+      "Pochi posti nella ricerca",
+      "Studio lungo",
+      "Lavoro lento e minuzioso"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene le lingue antiche",
+    "Unisci filologia e strumenti digitali",
+    "Tieni aperte scuola ed editoria"
+  ],
+  "ai": "L'AI legge manoscritti digitalizzati e confronta versioni di un testo. Decidere quale lezione è giusta e spiegarlo resta lavoro tuo."
+}

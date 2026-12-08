@@ -1,0 +1,191 @@
+{
+  "slug": "linguista-computazionale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia linguistica, lettere o lingue insieme all'informatica, oppure informatica con corsi di linguistica, fino alla laurea magistrale. Per la ricerca serve un dottorato.",
+  "cosaFa": "Il linguista computazionale insegna ai computer a capire e produrre il linguaggio umano: costruisce e valuta sistemi di traduzione automatica, chatbot, correttori, motori di ricerca, assistenti vocali. Prepara raccolte di testi e controlla come si comportano i modelli.",
+  "giornataTipo": "Preparazione e annotazione di testi, programmi in Python, prove e valutazione dei modelli di linguaggio, riunioni con informatici e linguisti, lettura di articoli scientifici.",
+  "doveLavora": [
+    "Aziende tecnologiche e di AI",
+    "Centri di ricerca",
+    "Università",
+    "Aziende di traduzione",
+    "Editoria digitale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Linguistica",
+      "Programmazione (Python)",
+      "Modelli di linguaggio",
+      "Annotazione di testi",
+      "Statistica"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Precisione",
+      "Lavoro in squadra",
+      "Pensiero critico",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Conoscenza",
+    "Innovazione",
+    "Lingue"
+  ],
+  "strade": [
+    {
+      "nome": "Assistenti",
+      "testo": "Chatbot e voce."
+    },
+    {
+      "nome": "Traduzione",
+      "testo": "Sistemi automatici."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Lingua e mente."
+    },
+    {
+      "nome": "Valutazione",
+      "testo": "Qualità dei modelli."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo classico, linguistico o scientifico preparano bene; conta amare le lingue e la logica.",
+      "azioni": [
+        "Scopri come funzionano le parole",
+        "Prova a programmare",
+        "Impara una lingua nuova"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, matematica e informatica insieme.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di linguistica",
+        "Impara le basi di Python",
+        "Analizza testi con un programma semplice"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in lettere, lingue o informatica, magistrale in informatica umanistica o linguistica computazionale.",
+      "azioni": [
+        "Unisci corsi di linguistica e programmazione",
+        "Fai la tesi su un modello di linguaggio",
+        "Fai uno stage in un'azienda di AI"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Aziende di AI, ricerca o editoria digitale.",
+      "azioni": [
+        "Specializzati in una lingua o in un compito",
+        "Pubblica i tuoi progetti",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Linguisti e traduttori passano alla linguistica computazionale imparando a programmare; gli informatici studiando linguistica.",
+    "azioni": [
+      "Impara Python",
+      "Fai un progetto con testi veri",
+      "Valuta una magistrale o un master"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo programma che analizza testi",
+      "cosa": "La lingua diventa dati."
+    },
+    {
+      "quando": "Tesi su un modello",
+      "cosa": "Vedi dove sbaglia la macchina."
+    },
+    {
+      "quando": "Primo sistema usato dalle persone",
+      "cosa": "Il tuo lavoro parla con tutti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La magistrale in Informatica umanistica dell'Università di Pisa (classe LM-43) dura due anni, ha l'accesso libero e comprende corsi di linguistica computazionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2 febbraio 2025 si applicano le prime regole del regolamento europeo sull'intelligenza artificiale, tra cui quelle sull'alfabetizzazione in materia di IA e il divieto di alcuni usi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "I modelli di linguaggio hanno aumentato la richiesta di chi conosce sia la lingua sia l'informatica.",
+  "carriereVicine": [
+    "esperto-digital-humanities",
+    "ingegnere-machine-learning",
+    "traduttore",
+    "data-scientist",
+    "consulente-ai",
+    "filologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Digital humanities (Informatica umanistica), classe LM-43 R",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/en/education/courses/master-degree/digital-humanities-wfur-lm-en"
+    },
+    {
+      "titolo": "Si applicano le prime norme della legge sull'intelligenza artificiale",
+      "ente": "Commissione europea",
+      "url": "https://digital-strategy.ec.europa.eu/it/news/first-rules-artificial-intelligence-act-are-now-applicable"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci lingue e tecnologia",
+      "Settore in crescita",
+      "Lavori su strumenti usati da tutti"
+    ],
+    "contro": [
+      "Serve imparare a programmare bene",
+      "Il settore cambia in fretta",
+      "Ricerca con contratti a termine"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara Python presto",
+    "Studia bene la linguistica",
+    "Fai progetti con testi veri"
+  ],
+  "ai": "L'AI scrive e traduce testi in modo sempre più fluido. Capire dove sbaglia, misurarne la qualità e renderla corretta in tutte le lingue resta lavoro tuo."
+}

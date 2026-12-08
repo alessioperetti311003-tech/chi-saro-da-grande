@@ -1,0 +1,201 @@
+{
+  "slug": "notaio",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Giurisprudenza, si fa la pratica presso un notaio e si supera il concorso nazionale. Poi si viene assegnati a una sede.",
+  "cosaFa": "Il notaio è un pubblico ufficiale che dà valore certo agli atti importanti: compravendite di case, testamenti, nascita di società, mutui. Controlla l'identità e la volontà delle persone, verifica che l'atto rispetti la legge e lo conserva.",
+  "giornataTipo": "Incontri con i clienti, studio delle pratiche, controlli nei registri pubblici, stipula degli atti, rapporti con banche, agenzie e uffici pubblici.",
+  "doveLavora": [
+    "Studio notarile proprio",
+    "Studi associati",
+    "Sede assegnata dal Ministero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto civile e commerciale",
+      "Famiglia e successioni",
+      "Tasse sugli atti",
+      "Registri pubblici",
+      "Scrittura di atti"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Imparzialità",
+      "Riservatezza",
+      "Capacità di spiegare",
+      "Affidabilità"
+    ]
+  },
+  "valori": [
+    "Legalità",
+    "Fiducia",
+    "Precisione",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Immobili",
+      "testo": "Compravendite e mutui."
+    },
+    {
+      "nome": "Società",
+      "testo": "Nascita e modifiche."
+    },
+    {
+      "nome": "Famiglia",
+      "testo": "Testamenti e successioni."
+    },
+    {
+      "nome": "Volontaria giurisdizione",
+      "testo": "Atti per minori e persone fragili."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo classico o scientifico preparano bene.",
+      "azioni": [
+        "Leggi molto",
+        "Allena la precisione",
+        "Scopri che cosa fa un notaio"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Italiano, storia e latino allenano il ragionamento.",
+      "azioni": [
+        "Partecipa a una simulazione di processo",
+        "Cura la scrittura",
+        "Leggi le notizie di economia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Giurisprudenza, pratica notarile e preparazione al concorso, spesso in una scuola di notariato.",
+      "azioni": [
+        "Scegli una tesi di diritto civile",
+        "Valuta di iniziare la pratica nell'ultimo anno",
+        "Allenati con le prove scritte"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo il concorso si apre lo studio nella sede assegnata.",
+      "azioni": [
+        "Costruisci un buon gruppo di lavoro",
+        "Aggiornati sulle norme",
+        "Cura i rapporti con i clienti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Laureati in giurisprudenza che lavorano in altri ambiti possono prepararsi al concorso con la pratica.",
+    "azioni": [
+      "Cerca uno studio per la pratica",
+      "Organizza la preparazione",
+      "Valuta una scuola di notariato"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Inizio della pratica",
+      "cosa": "Vedi gli atti da vicino."
+    },
+    {
+      "quando": "Concorso superato",
+      "cosa": "Diventi notaio."
+    },
+    {
+      "quando": "Primo atto firmato",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per il concorso servono la laurea in giurisprudenza e 18 mesi di pratica presso un notaio, di cui almeno un anno continuativo dopo la laurea; fino a sei mesi si possono fare nell'ultimo anno di università.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il concorso ha tre prove scritte (un testamento e due atti tra vivi, uno di diritto commerciale) e tre prove orali.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il concorso bandito con il decreto del 16 dicembre 2025 aveva 400 posti.",
+      "fonte": 2
+    },
+    {
+      "testo": "All'Università di Firenze Giurisprudenza (classe LMG/01) dura cinque anni ed è ad accesso libero.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, 18 mesi di pratica e il tempo di preparazione al concorso.",
+  "prospettive": "I posti dipendono dai concorsi; la preparazione richiede spesso anni.",
+  "carriereVicine": [
+    "avvocato",
+    "magistrato",
+    "commercialista",
+    "giurista-impresa",
+    "agente-immobiliare",
+    "funzionario-giudiziario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Notai: come si accede alla professione",
+      "ente": "Ministero della Giustizia",
+      "url": "https://www.giustizia.it/giustizia/page/it/notai"
+    },
+    {
+      "titolo": "Decreto 16 dicembre 2025: concorso per 400 posti di notaio",
+      "ente": "Ministero della Giustizia",
+      "url": "https://www.giustizia.it/giustizia/page/it/provvedimento_ministeriale_selezionato?contentId=SDC1485280"
+    },
+    {
+      "titolo": "Giurisprudenza, laurea magistrale a ciclo unico",
+      "ente": "Università degli Studi di Firenze",
+      "url": "https://www.unifi.it/it/studia-con-noi/corsi-di-laurea/corsi-di-laurea-triennali-e-a-ciclo-unico/giurisprudenza"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Il notaio lavora in proprio: il guadagno dipende dalla sede e dal numero di atti, e copre le spese dello studio."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Professione autonoma",
+      "Ruolo di garanzia",
+      "Lavoro preciso e vario"
+    ],
+    "contro": [
+      "Concorso molto selettivo",
+      "Anni di preparazione",
+      "Grande responsabilità"
+    ]
+  },
+  "stradeMigliori": [
+    "Inizia la pratica per tempo",
+    "Allenati con le prove scritte",
+    "Studia con metodo"
+  ],
+  "ai": "L'AI controlla documenti e registri in pochi secondi. Verificare la volontà delle persone e garantire l'atto resta lavoro tuo."
+}

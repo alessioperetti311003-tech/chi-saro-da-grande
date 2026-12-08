@@ -22,7 +22,7 @@ const SI = [
   "Canali, podcast e siti noti o ufficiali che spiegano bene un mestiere: creator seguiti, enti, Ordini, università, testate di settore",
   "Correzioni con la fonte ufficiale: un bando, un decreto, il sito di un Ordine o di un'università",
   "La tua esperienza: com'è davvero la giornata, cosa avresti voluto sapere prima",
-  "Le carriere che mancano e le schede da completare",
+  "Le carriere che mancano",
 ];
 
 const NO = [

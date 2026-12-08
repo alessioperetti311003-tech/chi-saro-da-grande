@@ -1,0 +1,182 @@
+{
+  "slug": "risk-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia economia, finanza, statistica, matematica o ingegneria, di solito fino alla magistrale, e si fa esperienza in banche, assicurazioni o aziende.",
+  "cosaFa": "Il risk manager individua e misura i rischi che possono danneggiare un'organizzazione: finanziari, operativi, informatici, legali, ambientali. Propone come ridurli, controlla che le regole siano rispettate e riferisce alla direzione.",
+  "giornataTipo": "Analisi di dati e scenari, aggiornamento delle mappe dei rischi, riunioni con i reparti, report per la direzione e per le autorità di vigilanza.",
+  "doveLavora": [
+    "Banche",
+    "Assicurazioni",
+    "Grandi imprese",
+    "Società di consulenza",
+    "Enti pubblici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Modelli di rischio",
+      "Statistica",
+      "Norme bancarie e assicurative",
+      "Fogli di calcolo e programmazione",
+      "Controlli interni"
+    ],
+    "trasversali": [
+      "Spirito critico",
+      "Precisione",
+      "Comunicazione",
+      "Indipendenza",
+      "Visione d'insieme"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Responsabilità",
+    "Precisione",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Finanziario",
+      "testo": "Mercati e credito."
+    },
+    {
+      "nome": "Operativo",
+      "testo": "Processi e frodi."
+    },
+    {
+      "nome": "Informatico",
+      "testo": "Attacchi e dati."
+    },
+    {
+      "nome": "Ambientale",
+      "testo": "Clima e sostenibilità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico economico preparano bene.",
+      "azioni": [
+        "Allena la matematica",
+        "Gioca con la probabilità",
+        "Leggi le notizie di economia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, statistica ed economia.",
+      "azioni": [
+        "Studia la probabilità",
+        "Impara bene i fogli di calcolo",
+        "Partecipa a un'impresa simulata"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Economia, finanza, statistica o ingegneria gestionale, fino alla magistrale.",
+      "azioni": [
+        "Scegli corsi di gestione del rischio",
+        "Fai uno stage in banca o in assicurazione",
+        "Impara un linguaggio di programmazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista dei rischi a responsabile della funzione.",
+      "azioni": [
+        "Specializzati in un tipo di rischio",
+        "Aggiornati sulle norme",
+        "Impara a parlare con la direzione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi lavora in controllo di gestione, audit o compliance può passare al risk management con corsi specifici.",
+    "azioni": [
+      "Studia i modelli di rischio",
+      "Proponiti per progetti sui rischi",
+      "Valuta un master"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima mappa dei rischi",
+      "cosa": "Vedi che cosa può andare storto."
+    },
+    {
+      "quando": "Primo rischio evitato",
+      "cosa": "Il tuo lavoro protegge l'azienda."
+    },
+    {
+      "quando": "Primo report alla direzione",
+      "cosa": "Le tue analisi guidano le scelte."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più esperienza.",
+  "prospettive": "Regole più severe e rischi nuovi, informatici e climatici, fanno crescere la richiesta di risk manager.",
+  "carriereVicine": [
+    "compliance-officer",
+    "attuario",
+    "analista-finanziario",
+    "revisore-legale",
+    "esperto-cybersecurity",
+    "consulente-aziendale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Ruolo di responsabilità",
+      "Visione su tutta l'azienda",
+      "Richiesto in molti settori"
+    ],
+    "contro": [
+      "Spesso devi dire di no",
+      "Molte norme",
+      "Pressione nelle crisi"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene statistica",
+    "Conosci le norme del settore",
+    "Impara a spiegare i rischi"
+  ],
+  "ai": "L'AI scopre segnali di rischio in grandi quantità di dati. Decidere quali rischi accettare e spiegarlo a chi decide resta lavoro tuo."
+}

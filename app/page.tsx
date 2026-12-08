@@ -241,7 +241,7 @@ export default function Home() {
           <Testata
             occhiello="Le carriere"
             titolo="Un omino per ogni carriera"
-            testo={`${CARRIERE.length} lavori in ${new Set(CARRIERE.map((c) => c.settore)).size} settori. Le schede complete spiegano cosa si fa, come ci si arriva, quanto si guadagna e cosa conta da dove sei, con le fonti ufficiali.`}
+            testo={`${CARRIERE.length} lavori in ${new Set(CARRIERE.map((c) => c.settore)).size} settori. Ogni scheda spiega cosa si fa, come ci si arriva, quanto si guadagna e cosa conta da dove sei, con le fonti ufficiali.`}
           />
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
             {CARRIERE_VETRINA.map((c) => {

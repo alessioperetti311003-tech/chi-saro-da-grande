@@ -1,0 +1,191 @@
+{
+  "slug": "economista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia economia fino alla laurea magistrale, spesso con un dottorato per la ricerca. Banca d'Italia, ministeri e organizzazioni internazionali selezionano economisti con concorsi e bandi.",
+  "cosaFa": "L'economista studia come funzionano mercati, imprese, lavoro, prezzi e conti pubblici: raccoglie e analizza dati, costruisce modelli, fa previsioni e valuta gli effetti delle politiche. Le sue analisi aiutano governi, banche e aziende a decidere.",
+  "giornataTipo": "Analisi di dati con programmi statistici, lettura di studi, scrittura di rapporti e articoli, riunioni e presentazioni.",
+  "doveLavora": [
+    "Banca d'Italia e Banca centrale europea",
+    "Ministeri ed enti pubblici",
+    "Università e centri studi",
+    "Banche e assicurazioni",
+    "Organizzazioni internazionali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Macroeconomia e microeconomia",
+      "Econometria",
+      "Programmazione (R, Python, Stata)",
+      "Analisi dei dati",
+      "Scrittura di rapporti"
+    ],
+    "trasversali": [
+      "Spirito critico",
+      "Rigore",
+      "Curiosità",
+      "Comunicazione",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Conoscenza",
+    "Bene comune",
+    "Precisione",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "Banche centrali",
+      "testo": "Prezzi e politica monetaria."
+    },
+    {
+      "nome": "Istituzioni",
+      "testo": "Conti pubblici e politiche."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Università e centri studi."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Uffici studi e strategia."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico economico preparano bene.",
+      "azioni": [
+        "Leggi le notizie di economia",
+        "Allena la matematica",
+        "Chiediti perché i prezzi cambiano"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, storia e inglese; partecipa a gare di economia.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di economia e finanza",
+        "Impara a usare i dati in un foglio di calcolo",
+        "Leggi un rapporto della Banca d'Italia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Economia triennale e magistrale con molta statistica; per la ricerca un dottorato.",
+      "azioni": [
+        "Scegli corsi di econometria",
+        "Impara un linguaggio di programmazione",
+        "Cura il voto: alcuni bandi chiedono almeno 105/110"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Concorsi pubblici, centri studi, aziende o ricerca.",
+      "azioni": [
+        "Segui i bandi della Banca d'Italia",
+        "Pubblica le tue analisi",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Laureati in statistica, matematica o scienze politiche possono passare all'economia con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Studia econometria",
+      "Fai un progetto con dati pubblici"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima analisi con dati veri",
+      "cosa": "L'economia diventa misurabile."
+    },
+    {
+      "quando": "Tirocinio in un'istituzione",
+      "cosa": "Vedi come si decide."
+    },
+    {
+      "quando": "Primo rapporto pubblicato",
+      "cosa": "Le tue analisi orientano le scelte."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Nel bando del 29 luglio 2026 la Banca d'Italia offriva 12 borse di formazione alla ricerca (traineeship) di sei mesi, rinnovabili, per laureati magistrali con almeno 105/110 e meno di 30 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel 2026 la Banca d'Italia ha offerto anche tirocini di tre mesi nelle sue unità di analisi e ricerca economica territoriale, per laureati magistrali in materie economiche e statistiche.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre o quattro in più per il dottorato.",
+  "prospettive": "Istituzioni, banche e aziende cercano economisti capaci di usare i dati; i posti pubblici dipendono dai concorsi.",
+  "carriereVicine": [
+    "statistico",
+    "analista-finanziario",
+    "data-scientist",
+    "funzionario-pubblico",
+    "funzionario-ue",
+    "professore-universitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Traineeship: borse di formazione alla ricerca",
+      "ente": "Banca d'Italia",
+      "url": "https://www.bancaditalia.it/chi-siamo/lavorare-bi/traineeship/index.html"
+    },
+    {
+      "titolo": "Tirocini presso la Banca d'Italia, Unità di analisi e ricerca economica territoriale",
+      "ente": "Università degli Studi di Milano-Bicocca",
+      "url": "https://www.unimib.it/news/tirocini-presso-banca-ditalia-unita-analisi-e-ricerca-economica-territoriale-5"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro utile per la società",
+      "Ambienti internazionali",
+      "Molti sbocchi"
+    ],
+    "contro": [
+      "Selezioni impegnative",
+      "Molta matematica",
+      "Previsioni spesso incerte"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene econometria",
+    "Impara a programmare",
+    "Cura l'inglese"
+  ],
+  "ai": "L'AI elabora grandi quantità di dati e scrive bozze di rapporti. Fare le domande giuste e interpretare i risultati resta lavoro tuo."
+}

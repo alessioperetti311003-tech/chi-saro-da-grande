@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-aerospaziale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria aerospaziale fino alla laurea magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo, settore industriale.",
+  "cosaFa": "L'ingegnere aerospaziale progetta, costruisce e prova aerei, elicotteri, satelliti, razzi e droni: studia strutture, motori, aerodinamica e sistemi di bordo, segue le prove e la manutenzione e lavora alle missioni spaziali.",
+  "giornataTipo": "Calcoli e simulazioni al computer, progetti con software tecnici, prove in galleria del vento o in laboratorio, riunioni con gruppi internazionali e documenti di certificazione.",
+  "doveLavora": [
+    "Industria aeronautica",
+    "Industria spaziale",
+    "Agenzie spaziali",
+    "Compagnie aeree (ingegneria e manutenzione)",
+    "Centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Aerodinamica",
+      "Strutture e materiali",
+      "Propulsione",
+      "Simulazioni numeriche",
+      "Sistemi di controllo"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Lavoro in squadra",
+      "Problem solving",
+      "Inglese",
+      "Rigore"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Scoperta",
+    "Sicurezza",
+    "Innovazione"
+  ],
+  "strade": [
+    {
+      "nome": "Aeronautica",
+      "testo": "Aerei ed elicotteri."
+    },
+    {
+      "nome": "Spazio",
+      "testo": "Satelliti e lanciatori."
+    },
+    {
+      "nome": "Droni",
+      "testo": "Velivoli senza pilota."
+    },
+    {
+      "nome": "Manutenzione",
+      "testo": "Aerei in servizio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico aeronautico preparano bene.",
+      "azioni": [
+        "Costruisci modellini di aerei o razzi",
+        "Allena la matematica",
+        "Leggi delle missioni spaziali"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e fisica sono la base; cura l'inglese.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di fisica",
+        "Prova il test di ingegneria in anticipo",
+        "Visita un museo dell'aeronautica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria aerospaziale.",
+      "azioni": [
+        "Scegli tra aeronautica e spazio",
+        "Partecipa a un progetto studentesco di razzi, droni o satelliti",
+        "Fai la tesi in azienda"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Industria, agenzie spaziali o ricerca, anche all'estero.",
+      "azioni": [
+        "Specializzati in un sistema",
+        "Impara le regole di certificazione",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ingegneri meccanici ed elettronici possono passare all'aerospazio con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Studia aerodinamica",
+      "Partecipa a un progetto del settore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo modello in galleria del vento",
+      "cosa": "La teoria vola."
+    },
+    {
+      "quando": "Progetto studentesco",
+      "cosa": "Costruisci qualcosa che vola davvero."
+    },
+    {
+      "quando": "Primo componente in volo",
+      "cosa": "Il tuo lavoro va in cielo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato se serve.",
+  "prospettive": "L'industria aerospaziale italiana ed europea cerca ingegneri; la concorrenza è alta e conta l'inglese.",
+  "carriereVicine": [
+    "ingegnere-meccanico",
+    "astronauta",
+    "pilota",
+    "tecnico-manutenzione-aeronautica",
+    "ingegnere-materiali",
+    "astrofisico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori su aerei e spazio",
+      "Ambiente internazionale",
+      "Tecnologie avanzate"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Regole di sicurezza severe",
+      "Progetti molto lunghi"
+    ]
+  },
+  "stradeMigliori": [
+    "Partecipa a progetti studenteschi",
+    "Cura l'inglese",
+    "Fai la tesi in azienda"
+  ],
+  "ai": "L'AI accelera le simulazioni e controlla lo stato dei motori. Progettare in sicurezza e certificare ogni componente resta lavoro tuo."
+}

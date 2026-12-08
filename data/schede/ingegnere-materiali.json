@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-materiali",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria dei materiali (o chimica, meccanica) fino alla laurea magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "L'ingegnere dei materiali sceglie, studia e inventa materiali per prodotti e costruzioni: metalli, plastiche, ceramiche, compositi, materiali per batterie o per il corpo umano. Prova come resistono, li migliora e li rende sostenibili.",
+  "giornataTipo": "Prove di laboratorio su campioni, analisi al microscopio, simulazioni al computer, riunioni con progettisti e produzione. Si segue anche il controllo qualità e il riciclo.",
+  "doveLavora": [
+    "Industria meccanica e automobilistica",
+    "Aerospazio",
+    "Industria chimica e delle plastiche",
+    "Aziende di batterie ed energia",
+    "Centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scienza dei materiali",
+      "Prove meccaniche",
+      "Microscopia",
+      "Processi di produzione",
+      "Simulazioni"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Precisione",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Problem solving"
+    ]
+  },
+  "valori": [
+    "Innovazione",
+    "Scienza",
+    "Sostenibilità",
+    "Qualità"
+  ],
+  "strade": [
+    {
+      "nome": "Metalli",
+      "testo": "Leghe e lavorazioni."
+    },
+    {
+      "nome": "Polimeri",
+      "testo": "Plastiche e compositi."
+    },
+    {
+      "nome": "Energia",
+      "testo": "Batterie e celle solari."
+    },
+    {
+      "nome": "Biomateriali",
+      "testo": "Protesi e dispositivi medici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico (chimica, meccanica) preparano bene.",
+      "azioni": [
+        "Osserva di cosa sono fatti gli oggetti",
+        "Cura scienze e matematica",
+        "Fai esperimenti sicuri con un adulto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, fisica e matematica sono la base.",
+      "azioni": [
+        "Partecipa ai Giochi della chimica",
+        "Visita un laboratorio universitario",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria dei materiali o affini.",
+      "azioni": [
+        "Fai pratica in laboratorio",
+        "Scegli una tesi con un'azienda",
+        "Studia il riciclo dei materiali"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca e sviluppo, produzione, qualità; per la ricerca serve un dottorato.",
+      "azioni": [
+        "Specializzati in una famiglia di materiali",
+        "Impara le norme sui materiali",
+        "Valuta l'esame di Stato"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chimici e ingegneri meccanici si avvicinano ai materiali con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Rafforza chimica e fisica",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima prova di rottura in laboratorio",
+      "cosa": "Vedi come cede un materiale."
+    },
+    {
+      "quando": "Tesi in azienda",
+      "cosa": "Lavori su un prodotto vero."
+    },
+    {
+      "quando": "Primo materiale migliorato",
+      "cosa": "Il prodotto dura di più."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "Energia, trasporti e riciclo hanno bisogno di materiali nuovi: chi li sa progettare trova spazio nell'industria e nella ricerca.",
+  "carriereVicine": [
+    "ingegnere-chimico",
+    "chimico",
+    "ingegnere-meccanico",
+    "ingegnere-aerospaziale",
+    "controllo-qualita",
+    "ingegnere-biomedico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro tra laboratorio e industria",
+      "Contribuisci a prodotti sostenibili",
+      "Molti settori"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Prove lunghe",
+      "Ricerca con contratti a termine"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molta pratica di laboratorio",
+    "Scegli una tesi in azienda",
+    "Studia anche il riciclo"
+  ],
+  "ai": "L'AI propone materiali nuovi e prevede le loro proprietà. Provare davvero i materiali e capire i risultati resta lavoro tuo."
+}

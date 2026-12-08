@@ -1,0 +1,179 @@
+{
+  "slug": "autotrasportatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Servono la patente C (o C1) e la carta di qualificazione del conducente (CQC) per il trasporto di cose. Si lavora come dipendenti di aziende di trasporto o in proprio.",
+  "cosaFa": "L'autista di mezzi pesanti guida camion e autoarticolati per trasportare merci in Italia e all'estero: carica e scarica, controlla il mezzo, rispetta i tempi di guida e di riposo, gestisce i documenti di viaggio e le consegne.",
+  "giornataTipo": "Controllo del mezzo, carico, viaggio con le pause previste, consegne ai clienti, documenti. Nei viaggi lunghi si dorme fuori casa.",
+  "doveLavora": [
+    "Aziende di autotrasporto",
+    "Corrieri e logistica",
+    "Aziende di costruzioni",
+    "Grande distribuzione",
+    "Impresa propria"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Guida di mezzi pesanti",
+      "Codice della strada",
+      "Tempi di guida e riposo",
+      "Sistemazione del carico",
+      "Documenti di trasporto"
+    ],
+    "trasversali": [
+      "Responsabilità",
+      "Autonomia",
+      "Calma",
+      "Puntualità",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Autonomia",
+    "Libertà",
+    "Stabilità",
+    "Concretezza"
+  ],
+  "strade": [
+    {
+      "nome": "Locale",
+      "testo": "Consegne in zona."
+    },
+    {
+      "nome": "Nazionale",
+      "testo": "Viaggi in Italia."
+    },
+    {
+      "nome": "Internazionale",
+      "testo": "Viaggi all'estero."
+    },
+    {
+      "nome": "Merci speciali",
+      "testo": "Cisterne e trasporti eccezionali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta essere affidabili.",
+      "azioni": [
+        "Impara il codice della strada",
+        "Scopri come lavorano gli autisti",
+        "Cura la puntualità"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prendi la patente B e informati sui percorsi per i mezzi pesanti.",
+      "azioni": [
+        "Prendi la patente B",
+        "Fai un corso di primo soccorso",
+        "Informati sulle aziende di trasporto della tua zona"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Patente C e CQC merci in autoscuola; alcune aziende pagano il percorso.",
+      "azioni": [
+        "Cerca aziende che formano i nuovi autisti",
+        "Fai il corso CQC",
+        "Supera la prova pratica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da autista a capo flotta o impresa propria.",
+      "azioni": [
+        "Fai l'aggiornamento CQC",
+        "Valuta le abilitazioni per merci speciali",
+        "Impara la logistica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano autisti da adulti: le aziende cercano personale e a volte pagano patente e CQC.",
+    "azioni": [
+      "Informati sulle selezioni aperte",
+      "Iscriviti a un corso CQC",
+      "Prepara la prova pratica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Patente C e CQC",
+      "cosa": "Puoi guidare per lavoro."
+    },
+    {
+      "quando": "Primo viaggio da solo",
+      "cosa": "La responsabilità è tua."
+    },
+    {
+      "quando": "Primo viaggio all'estero",
+      "cosa": "Scopri strade nuove."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La patente C si può prendere a 21 anni, oppure a 18 se si fa il corso CQC per il trasporto di cose; la C1 a 18 anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Chi guida autobus o camion per lavoro deve avere la carta di qualificazione del conducente (CQC), che si ottiene con un corso e un esame alla Motorizzazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Alcuni mesi tra patente C e corso CQC, dopo la patente B.",
+  "prospettive": "Le aziende di trasporto cercano autisti in molte zone d'Italia.",
+  "carriereVicine": [
+    "autista-autobus",
+    "corriere",
+    "magazziniere",
+    "tassista",
+    "macchinista",
+    "supply-chain-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Conseguimento patente C1 - C",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://www.mit.gov.it/come-fare-per/patenti-mezzi-e-abilitazioni/patenti-mezzi-stradali/conseguimento-patente-c1-c"
+    },
+    {
+      "titolo": "Carta di qualificazione del conducente (CQC): informazioni generali",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://mit.gov.it/node/3008"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto della logistica e del trasporto merci; viaggi e trasferte cambiano il totale."
+    },
+    "costi": {
+      "testo": "Patente C e corso CQC costano qualche migliaio di euro; alcune aziende li pagano a chi assumono."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto",
+      "Autonomia",
+      "Si inizia senza laurea"
+    ],
+    "contro": [
+      "Molte ore alla guida",
+      "Notti fuori casa",
+      "Traffico e stress"
+    ]
+  },
+  "stradeMigliori": [
+    "Cerca aziende che pagano la formazione",
+    "Cura la sicurezza alla guida",
+    "Impara a sistemare bene i carichi"
+  ],
+  "ai": "Sistemi di assistenza e AI pianificano i percorsi e aiutano a frenare. Guidare in sicurezza e gestire gli imprevisti resta lavoro tuo."
+}

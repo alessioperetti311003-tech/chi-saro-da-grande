@@ -1,0 +1,179 @@
+{
+  "slug": "toelettatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è una legge nazionale: ogni Regione decide le regole. Di solito si impara con un corso di toelettatura e un periodo in un salone; per aprire un'attività servono pratiche in Comune e, in alcune Regioni, un attestato.",
+  "cosaFa": "Il toelettatore cura l'igiene e l'aspetto di cani, gatti e altri animali da compagnia: li lava, asciuga, spazzola, tosa, taglia le unghie e pulisce le orecchie. Osserva pelle e pelo e dà consigli ai proprietari.",
+  "giornataTipo": "Appuntamenti con i clienti, bagni e asciugature, tosature e rifiniture, pulizia degli strumenti e del salone, consigli ai proprietari.",
+  "doveLavora": [
+    "Saloni di toelettatura",
+    "Negozi per animali",
+    "Cliniche veterinarie",
+    "Servizi a domicilio",
+    "Salone proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tosatura e taglio",
+      "Lavaggio e asciugatura",
+      "Igiene degli strumenti",
+      "Conoscenza delle razze",
+      "Gestione dell'animale"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Calma",
+      "Precisione",
+      "Empatia con gli animali",
+      "Cortesia con i clienti"
+    ]
+  },
+  "valori": [
+    "Animali",
+    "Cura",
+    "Autonomia",
+    "Manualità"
+  ],
+  "strade": [
+    {
+      "nome": "Salone",
+      "testo": "Cani e gatti."
+    },
+    {
+      "nome": "Esposizioni",
+      "testo": "Toelettatura per le mostre."
+    },
+    {
+      "nome": "Domicilio",
+      "testo": "Servizio mobile."
+    },
+    {
+      "nome": "Titolare",
+      "testo": "Salone proprio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta il rapporto con gli animali.",
+      "azioni": [
+        "Prenditi cura di un animale con la famiglia",
+        "Fai volontariato in un canile",
+        "Osserva un toelettatore al lavoro"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un percorso professionale o un istituto agrario aiutano; fai esperienza con gli animali.",
+      "azioni": [
+        "Fai uno stage in un salone",
+        "Studia le razze dei cani",
+        "Impara le regole di igiene"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso di toelettatura, spesso regionale, e pratica in un salone.",
+      "azioni": [
+        "Informati sulle regole della tua Regione",
+        "Scegli un corso con molta pratica",
+        "Lavora accanto a un toelettatore esperto"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da dipendente a titolare di un salone, o servizio a domicilio.",
+      "azioni": [
+        "Specializzati in alcune razze",
+        "Partecipa a gare di toelettatura",
+        "Impara a gestire un'attività"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano toelettatori da adulti con un corso e un periodo di pratica.",
+    "azioni": [
+      "Fai un corso di toelettatura",
+      "Proponiti come aiuto in un salone",
+      "Informati sulle pratiche per aprire"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cane tosato da solo",
+      "cosa": "Il lavoro si vede subito."
+    },
+    {
+      "quando": "Primo cliente fisso",
+      "cosa": "Si fida di te."
+    },
+    {
+      "quando": "Salone tuo",
+      "cosa": "Decidi tu come lavorare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Italia non c'è una legge nazionale sulla toelettatura: ogni Regione decide le regole, per esempio una SCIA o un'autorizzazione sanitaria.",
+      "fonte": 1
+    },
+    {
+      "testo": "In Emilia-Romagna chi apre un'attività di toelettatura presenta una SCIA al SUAP con l'attestato di un corso sul benessere animale svolto da un ente accreditato.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche settimana a qualche mese di corso, più pratica in salone.",
+  "prospettive": "Gli animali da compagnia sono molti e i saloni cercano toelettatori capaci.",
+  "carriereVicine": [
+    "educatore-cinofilo",
+    "veterinario",
+    "allevatore",
+    "acconciatore",
+    "estetista",
+    "commesso"
+  ],
+  "fonti": [
+    {
+      "titolo": "Dossier sulla proposta di legge «Disciplina dell'attività di toelettatura degli animali di affezione» (31 luglio 2023)",
+      "ente": "Camera dei deputati, Servizio Studi",
+      "url": "https://documenti.camera.it/leg19/dossier/testi/AP0074.htm"
+    },
+    {
+      "titolo": "Circolare del 15 aprile 2019 sulla formazione per il benessere animale (legge regionale 5/2005)",
+      "ente": "Regione Emilia-Romagna, dal sito del SUAP della Città metropolitana di Bologna",
+      "url": "https://www.cittametropolitana.bo.it/suap/Engine/RAServeFile.php/f/News/legge_5_corsi_benessere.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del settore; in proprio dipende dai clienti."
+    },
+    "costi": {
+      "testo": "I corsi di toelettatura hanno prezzi diversi; per aprire servono attrezzatura e un locale a norma."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con gli animali",
+      "Risultati visibili subito",
+      "Puoi metterti in proprio"
+    ],
+    "contro": [
+      "Animali agitati o aggressivi",
+      "Lavoro fisico",
+      "Allergie possibili"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molta pratica",
+    "Impara a calmare gli animali",
+    "Studia le razze"
+  ],
+  "ai": "App e AI gestiscono gli appuntamenti e mostrano i tagli possibili. Rassicurare l'animale e tosarlo con cura resta lavoro tuo."
+}

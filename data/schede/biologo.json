@@ -1,0 +1,191 @@
+{
+  "slug": "biologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Scienze biologiche (triennale) e poi Biologia (magistrale). Per il titolo di biologo servono l'esame di Stato e l'iscrizione all'albo; per la ricerca un dottorato.",
+  "cosaFa": "Il biologo studia gli esseri viventi, dalle cellule agli ecosistemi. Fa analisi in laboratorio, ricerche su geni, microrganismi, piante e animali, controlli su alimenti e ambiente, e lavora in ospedali, aziende e università.",
+  "giornataTipo": "Esperimenti e analisi in laboratorio, uso di microscopi e strumenti, raccolta di campioni sul campo, lettura dei risultati, relazioni e riunioni con il gruppo.",
+  "doveLavora": [
+    "Laboratori di analisi",
+    "Università e centri di ricerca",
+    "Industria farmaceutica e alimentare",
+    "Agenzie per l'ambiente",
+    "Ospedali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Biologia molecolare",
+      "Microscopia",
+      "Tecniche di laboratorio",
+      "Statistica",
+      "Sicurezza biologica"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Precisione",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Rigore"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Scoperta",
+    "Salute",
+    "Natura"
+  ],
+  "strade": [
+    {
+      "nome": "Laboratorio",
+      "testo": "Analisi cliniche e controlli."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Geni e cellule."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Ecosistemi e acque."
+    },
+    {
+      "nome": "Nutrizione",
+      "testo": "Diete e alimenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico (biotecnologie, chimica) preparano bene.",
+      "azioni": [
+        "Osserva piante e animali e prendi appunti",
+        "Cura scienze e matematica",
+        "Leggi divulgazione scientifica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica e matematica sono la base.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di scienze naturali",
+        "Fai uno stage in laboratorio",
+        "Prova il test di ingresso in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Scienze biologiche, magistrale in Biologia; per la ricerca un dottorato.",
+      "azioni": [
+        "Scegli una tesi sperimentale",
+        "Impara la statistica",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Laboratorio, ricerca, ambiente o industria.",
+      "azioni": [
+        "Iscriviti all'albo se ti serve firmare",
+        "Specializzati in un settore",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea scientifica affine può passare a una magistrale in biologia se ha i requisiti.",
+    "azioni": [
+      "Controlla i requisiti",
+      "Fai pratica di laboratorio",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo esperimento riuscito",
+      "cosa": "La teoria si vede al microscopio."
+    },
+    {
+      "quando": "Tesi in laboratorio",
+      "cosa": "Lavori a una domanda vera."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Ottieni il titolo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'esame di Stato da biologo, sezione A, servono lauree magistrali come LM-6 Biologia o LM-61 Scienze della nutrizione umana.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il 16 giugno 2026 il Consiglio dei ministri ha approvato in esame preliminare un regolamento che cambia l'accesso alla professione di biologo: prima di iscriverti controlla le regole in vigore.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato; tre in più per il dottorato.",
+  "prospettive": "I biologi lavorano in molti settori; la ricerca è competitiva e spesso con contratti a termine.",
+  "carriereVicine": [
+    "biologo-marino",
+    "biotecnologo",
+    "bioinformatico",
+    "tecnico-laboratorio-biomedico",
+    "nutrizionista",
+    "naturalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Biologo e biologo iunior: titoli di accesso e prove dell'esame di Stato",
+      "ente": "Università di Siena",
+      "url": "https://www.unisi.it/sites/default/files/allegatiparagrafo/biologo_programmi_prove_0.pdf"
+    },
+    {
+      "titolo": "Comunicato stampa del Consiglio dei ministri n. 178 del 16 giugno 2026",
+      "ente": "Presidenza del Consiglio dei ministri (testo pubblicato dalla Federazione degli Ordini dei Biologi)",
+      "url": "https://www.fnob.it/wp-content/uploads/2026/06/Cdm-178.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Studi la vita",
+      "Molti settori",
+      "Lavoro utile per salute e ambiente"
+    ],
+    "contro": [
+      "Molti laureati, posti contesi",
+      "Ricerca con contratti a termine",
+      "Ore di laboratorio ripetitive"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli presto un settore",
+    "Fai molta pratica di laboratorio",
+    "Impara statistica e informatica"
+  ],
+  "ai": "L'AI analizza immagini al microscopio e grandi quantità di dati. Progettare gli esperimenti e capire i risultati resta lavoro tuo."
+}

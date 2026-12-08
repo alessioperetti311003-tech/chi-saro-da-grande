@@ -1,0 +1,179 @@
+{
+  "slug": "game-designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un percorso obbligatorio: si arriva da corsi di game design in accademie, università e scuole specializzate, oppure dall'informatica. Conta molto un portfolio di giochi e prototipi.",
+  "cosaFa": "Il game designer inventa come funziona un gioco: regole, obiettivi, livelli, sfide e ricompense. Scrive i documenti di progetto, costruisce prototipi, li fa provare ai giocatori e li corregge finché il gioco diverte.",
+  "giornataTipo": "Riunioni con programmatori, artisti e produttori, scrittura dei documenti di progetto, prototipi con un motore di gioco, sessioni di prova con i giocatori e molte modifiche ai numeri del gioco.",
+  "doveLavora": [
+    "Studi di sviluppo di videogiochi",
+    "Aziende di giochi per smartphone",
+    "Editori di giochi da tavolo",
+    "Aziende di giochi educativi o per la formazione",
+    "Studio indipendente proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione di regole e livelli",
+      "Motori di gioco (Unity, Unreal)",
+      "Prototipi su carta e digitali",
+      "Analisi dei dati di gioco",
+      "Documenti di progetto"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Lavoro in squadra",
+      "Ascolto dei giocatori",
+      "Pazienza",
+      "Comunicazione"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Divertimento",
+    "Innovazione",
+    "Collaborazione"
+  ],
+  "strade": [
+    {
+      "nome": "Livelli",
+      "testo": "Mappe e sfide."
+    },
+    {
+      "nome": "Sistemi",
+      "testo": "Regole, economia, progressione."
+    },
+    {
+      "nome": "Narrativa",
+      "testo": "Storie e missioni."
+    },
+    {
+      "nome": "Giochi da tavolo",
+      "testo": "Carte e plance."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta giocare con spirito critico e iniziare a creare.",
+      "azioni": [
+        "Inventa un gioco da tavolo con gli amici",
+        "Annota cosa ti piace dei giochi che fai",
+        "Prova un programma semplice per creare giochi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Informatica, matematica e scrittura aiutano; partecipa alle game jam.",
+      "azioni": [
+        "Partecipa a una game jam",
+        "Impara le basi di un motore di gioco",
+        "Fai provare i tuoi giochi ad altri"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi di game design in accademie, università o scuole specializzate, oppure informatica.",
+      "azioni": [
+        "Costruisci un portfolio di prototipi",
+        "Lavora in gruppo con artisti e programmatori",
+        "Fai uno stage in uno studio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a lead designer o direttore creativo, oppure in uno studio tuo.",
+      "azioni": [
+        "Specializzati in livelli o sistemi",
+        "Studia i dati dei giocatori",
+        "Pubblica un gioco, anche piccolo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Programmatori, grafici e sceneggiatori passano al game design con corsi brevi e progetti personali.",
+    "azioni": [
+      "Fai un prototipo completo",
+      "Partecipa a una game jam",
+      "Frequenta un corso di game design"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo prototipo giocabile",
+      "cosa": "Vedi se l'idea funziona."
+    },
+    {
+      "quando": "Prima game jam",
+      "cosa": "Fai un gioco in pochi giorni con un gruppo."
+    },
+    {
+      "quando": "Primo gioco pubblicato",
+      "cosa": "Lo provano persone che non conosci."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da uno a cinque anni, a seconda del corso; il portfolio conta quanto il titolo.",
+  "prospettive": "Il settore cresce ma è competitivo: molti studi sono all'estero e spesso si lavora a progetto.",
+  "carriereVicine": [
+    "game-developer",
+    "sviluppatore-software",
+    "illustratore",
+    "sceneggiatore",
+    "ux-ui-designer",
+    "motion-designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Cambia molto tra piccoli studi indipendenti e grandi aziende internazionali; all'inizio spesso si lavora a progetto."
+    },
+    "costi": {
+      "testo": "Accademie e università pubbliche hanno tasse legate al reddito della famiglia; le scuole private di game design costano di più."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei esperienze per tante persone",
+      "Lavoro creativo e tecnico",
+      "Ambiente internazionale"
+    ],
+    "contro": [
+      "Settore competitivo",
+      "Periodi di lavoro intenso prima delle uscite",
+      "Molti progetti non arrivano alla fine"
+    ]
+  },
+  "stradeMigliori": [
+    "Finisci giochi, anche piccoli",
+    "Partecipa alle game jam",
+    "Impara a lavorare con i programmatori"
+  ],
+  "ai": "L'AI genera immagini, testi e prove automatiche dei livelli. Decidere che cosa rende un gioco divertente resta lavoro tuo."
+}

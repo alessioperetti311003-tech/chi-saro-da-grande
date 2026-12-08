@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-chimico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria chimica fino alla laurea magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo, settore industriale.",
+  "cosaFa": "L'ingegnere chimico progetta e gestisce impianti che trasformano materie prime in prodotti: carburanti, plastiche, farmaci, alimenti, vernici. Fa in modo che i processi siano sicuri, efficienti e meno inquinanti.",
+  "giornataTipo": "Calcoli e simulazioni dei processi, controlli in impianto, riunioni con produzione e sicurezza, progetti di miglioramento e documenti tecnici.",
+  "doveLavora": [
+    "Industria chimica e petrolchimica",
+    "Industria farmaceutica e alimentare",
+    "Società di ingegneria",
+    "Energia e idrogeno",
+    "Trattamento di acque e rifiuti"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impianti chimici",
+      "Termodinamica",
+      "Simulazione di processo",
+      "Sicurezza industriale",
+      "Norme ambientali"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Responsabilità",
+      "Lavoro in squadra",
+      "Visione d'insieme"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Innovazione",
+    "Ambiente",
+    "Efficienza"
+  ],
+  "strade": [
+    {
+      "nome": "Processo",
+      "testo": "Impianti in funzione."
+    },
+    {
+      "nome": "Progettazione",
+      "testo": "Nuovi impianti."
+    },
+    {
+      "nome": "Energia",
+      "testo": "Idrogeno e biocarburanti."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Depurazione e riciclo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico chimico preparano bene.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Fai esperimenti sicuri con un adulto",
+        "Scopri come si produce la plastica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, fisica e matematica sono la base.",
+      "azioni": [
+        "Partecipa ai Giochi della chimica",
+        "Visita un impianto industriale",
+        "Prova il test di ingegneria in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria chimica.",
+      "azioni": [
+        "Scegli corsi di processo e sicurezza",
+        "Fai la tesi in azienda",
+        "Impara un software di simulazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da ingegnere di processo a responsabile di impianto.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Studia le norme di sicurezza",
+        "Valuta l'esame di Stato"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chimici e ingegneri di altri settori possono passare all'ingegneria chimica con una magistrale, se hanno i requisiti.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Rafforza termodinamica e chimica",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima visita in impianto",
+      "cosa": "Vedi la chimica in grande."
+    },
+    {
+      "quando": "Tesi in azienda",
+      "cosa": "Migliori un processo vero."
+    },
+    {
+      "quando": "Primo impianto avviato",
+      "cosa": "Il progetto funziona."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Al Politecnico di Milano ai corsi di laurea in Ingegneria si entra con un test: il TOL del Politecnico oppure test riconosciuti come il TOLC-I. Serve anche conoscere la lingua in cui si tiene il corso.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato se serve.",
+  "prospettive": "Transizione energetica, farmaceutica e riciclo cercano ingegneri chimici.",
+  "carriereVicine": [
+    "chimico",
+    "ingegnere-materiali",
+    "ingegnere-ambientale",
+    "ingegnere-energetico",
+    "tecnologo-alimentare",
+    "tecnico-laboratorio-chimico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Test e ammissione ai corsi di laurea in Ingegneria",
+      "ente": "Politecnico di Milano",
+      "url": "https://www.polimi.it/futuri-studenti/test-e-ammissione/laurea/ingegneria"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro concreto su grande scala",
+      "Molti settori",
+      "Contribuisci alla transizione energetica"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Ambienti industriali e turni",
+      "Grande responsabilità sulla sicurezza"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai la tesi in azienda",
+    "Studia bene la sicurezza",
+    "Impara la simulazione di processo"
+  ],
+  "ai": "L'AI ottimizza i processi e prevede i guasti negli impianti. Progettare in sicurezza e decidere che cosa cambiare resta lavoro tuo."
+}

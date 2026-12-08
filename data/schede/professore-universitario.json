@@ -1,0 +1,190 @@
+{
+  "slug": "professore-universitario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Dopo la laurea magistrale servono un dottorato di ricerca, anni di ricerca con contratti a termine e pubblicazioni. Poi si diventa professore associato e ordinario con le selezioni delle università.",
+  "cosaFa": "Il professore universitario fa ricerca nella sua materia, insegna nei corsi di laurea, segue tesi e dottorandi, pubblica articoli e libri, partecipa a progetti e alla vita dell'ateneo.",
+  "giornataTipo": "Lezioni ed esami, ricevimento degli studenti, ricerca in laboratorio o in biblioteca, scrittura di articoli e progetti, riunioni e convegni, anche all'estero.",
+  "doveLavora": [
+    "Università statali",
+    "Università non statali",
+    "Atenei esteri",
+    "Scuole superiori universitarie"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Metodo di ricerca",
+      "Scrittura scientifica",
+      "Didattica",
+      "Progetti di ricerca",
+      "Lingua inglese"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Costanza",
+      "Capacità di spiegare",
+      "Autonomia",
+      "Pensiero critico"
+    ]
+  },
+  "valori": [
+    "Conoscenza",
+    "Insegnare",
+    "Scoperta",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Scienze",
+      "testo": "Laboratori e dati."
+    },
+    {
+      "nome": "Umanistica",
+      "testo": "Testi, storia, idee."
+    },
+    {
+      "nome": "Ingegneria",
+      "testo": "Tecnologie e progetti."
+    },
+    {
+      "nome": "Medicina",
+      "testo": "Ricerca e clinica."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Scegli la scuola che ti fa venire voglia di approfondire; conta la curiosità.",
+      "azioni": [
+        "Approfondisci un argomento che ti appassiona",
+        "Leggi molto",
+        "Prova a spiegare quello che sai"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Studia bene le materie della tua passione e impara l'inglese.",
+      "azioni": [
+        "Partecipa a olimpiadi o concorsi",
+        "Frequenta lezioni aperte all'università",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea magistrale, poi dottorato di ricerca di tre o quattro anni, spesso in parte all'estero.",
+      "azioni": [
+        "Scegli una tesi di ricerca",
+        "Partecipa a un convegno",
+        "Prepara un progetto per il dottorato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Contratti di ricerca, poi ricercatore in tenure track, professore associato e ordinario.",
+      "azioni": [
+        "Pubblica con regolarità",
+        "Fai esperienze all'estero",
+        "Insegna appena puoi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha lavorato fuori dall'università può tornarci con un dottorato, anche industriale.",
+    "azioni": [
+      "Parla con un docente della tua materia",
+      "Cerca dottorati con borsa",
+      "Prepara un progetto di ricerca"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima pubblicazione",
+      "cosa": "La tua ricerca è letta da altri."
+    },
+    {
+      "quando": "Dottorato",
+      "cosa": "Diventi ricercatore."
+    },
+    {
+      "quando": "Primo corso tuo",
+      "cosa": "Insegni quello che studi."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Finora per diventare professore associato o ordinario serviva l'abilitazione scientifica nazionale, rilasciata dopo una valutazione nazionale di titoli e pubblicazioni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Una legge del 2026 cambia il reclutamento: l'abilitazione è sostituita da requisiti nazionali di produttività scientifica. A luglio 2026 i decreti per applicarla erano ancora in preparazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, tre o quattro di dottorato, poi diversi anni di contratti di ricerca.",
+  "prospettive": "I posti sono pochi rispetto ai dottori di ricerca: molti lavorano all'estero o portano le loro competenze in aziende ed enti.",
+  "carriereVicine": [
+    "ricercatore-universitario",
+    "insegnante",
+    "divulgatore-scientifico",
+    "filosofo",
+    "storico",
+    "fisico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Abilitazione scientifica nazionale",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/universita/docenti-universitari-e-carriera-accademica/abilitazione-scientifica"
+    },
+    {
+      "titolo": "Contributo del CNSU alla definizione della decretazione attuativa (luglio 2026)",
+      "ente": "Consiglio nazionale degli studenti universitari",
+      "url": "https://www.cnsu.mur.gov.it/sites/cnsu/files/2026-07/Contributo%20del%20CNSU%20alla%20definizione%20della%20decretazione%20attuativa.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Durante il dottorato si riceve una borsa.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Studi quello che ti appassiona",
+      "Libertà nella ricerca",
+      "Insegni ai giovani"
+    ],
+    "contro": [
+      "Strada lunga e incerta",
+      "Anni di contratti a termine",
+      "Spesso bisogna trasferirsi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienze all'estero",
+    "Pubblica con regolarità",
+    "Tieni aperta anche la strada fuori dall'università"
+  ],
+  "ai": "L'AI aiuta a cercare articoli e ad analizzare i dati. Fare domande nuove, verificare i risultati e insegnare a pensare resta lavoro tuo."
+}

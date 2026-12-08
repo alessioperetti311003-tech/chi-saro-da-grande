@@ -1,0 +1,182 @@
+{
+  "slug": "revisore-legale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve l'iscrizione al Registro dei revisori legali: si ottiene con una laurea almeno triennale tra quelle indicate, un tirocinio di tre anni e un esame di idoneità. Molti sono anche commercialisti.",
+  "cosaFa": "Il revisore legale controlla i bilanci di aziende ed enti: verifica che i conti siano corretti e rispettino le regole, esamina documenti e procedure, scrive una relazione con il suo giudizio. Il suo lavoro protegge soci, banche e cittadini.",
+  "giornataTipo": "Visite in azienda, controllo di documenti e registri contabili, verifiche a campione delle operazioni, colloqui con gli amministratori, relazioni.",
+  "doveLavora": [
+    "Società di revisione",
+    "Studi di commercialisti",
+    "Collegi sindacali di aziende",
+    "Enti pubblici",
+    "Libera professione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Contabilità e bilancio",
+      "Principi di revisione",
+      "Diritto societario",
+      "Analisi dei rischi",
+      "Fogli di calcolo"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Indipendenza",
+      "Riservatezza",
+      "Spirito critico",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Trasparenza",
+    "Responsabilità",
+    "Precisione",
+    "Fiducia"
+  ],
+  "strade": [
+    {
+      "nome": "Società di revisione",
+      "testo": "Grandi aziende."
+    },
+    {
+      "nome": "Studio",
+      "testo": "Imprese del territorio."
+    },
+    {
+      "nome": "Sindaco",
+      "testo": "Collegi sindacali."
+    },
+    {
+      "nome": "Pubblico",
+      "testo": "Revisione negli enti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico economico preparano bene.",
+      "azioni": [
+        "Allena la matematica",
+        "Tieni i conti delle tue spese",
+        "Scopri come funziona un'azienda"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia aziendale, matematica e diritto sono la base.",
+      "azioni": [
+        "Partecipa a un'impresa simulata",
+        "Impara a leggere un bilancio semplice",
+        "Usa bene un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in economia, poi tirocinio di tre anni ed esame di idoneità.",
+      "azioni": [
+        "Scegli corsi di revisione e bilancio",
+        "Fai uno stage in una società di revisione",
+        "Informati su quando iniziare il tirocinio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a revisore e responsabile degli incarichi.",
+      "azioni": [
+        "Iscriviti al Registro",
+        "Fai la formazione continua",
+        "Specializzati in un settore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in amministrazione con una laurea economica può diventare revisore con tirocinio ed esame.",
+    "azioni": [
+      "Controlla se la tua laurea è tra quelle ammesse",
+      "Cerca un tirocinio",
+      "Prepara l'esame"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo bilancio controllato",
+      "cosa": "Capisci come lavora un'azienda."
+    },
+    {
+      "quando": "Iscrizione al Registro",
+      "cosa": "Puoi firmare."
+    },
+    {
+      "quando": "Prima relazione firmata",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per iscriversi al Registro dei revisori legali servono una laurea almeno triennale tra quelle indicate, un tirocinio di tre anni e il superamento di un esame di idoneità.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, poi tre anni di tirocinio e l'esame.",
+  "prospettive": "Aziende ed enti devono far controllare i bilanci: le società di revisione assumono laureati in economia.",
+  "carriereVicine": [
+    "commercialista",
+    "consulente-lavoro",
+    "compliance-officer",
+    "analista-finanziario",
+    "impiegato-amministrativo",
+    "risk-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto del Ministero dell'Economia e delle Finanze n. 145 del 2012 sui requisiti per l'iscrizione al Registro dei revisori legali",
+      "ente": "CONSOB",
+      "url": "https://www.consob.it/documents/1912911/1944242/mef_2012_145.pdf/e9330cf1-24ee-9997-e804-fd254377c4e8"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi aziende diverse",
+      "Lavoro richiesto",
+      "Ruolo di fiducia"
+    ],
+    "contro": [
+      "Periodi di lavoro intenso",
+      "Molti documenti",
+      "Grande responsabilità"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene il bilancio",
+    "Fai il tirocinio in una società di revisione",
+    "Cura l'inglese"
+  ],
+  "ai": "L'AI controlla tutte le operazioni e segnala quelle strane. Capire che cosa c'è dietro e firmare il giudizio resta lavoro tuo."
+}

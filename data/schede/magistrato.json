@@ -1,0 +1,194 @@
+{
+  "slug": "magistrato",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Giurisprudenza (cinque anni) e poi si supera il concorso nazionale per magistrato ordinario. Dopo il concorso c'è un periodo di formazione prima di prendere servizio.",
+  "cosaFa": "Il magistrato amministra la giustizia: il giudice decide le cause civili e penali con le sentenze, il pubblico ministero dirige le indagini e sostiene l'accusa nei processi. Studia gli atti, ascolta le parti e i testimoni, applica la legge in modo imparziale.",
+  "giornataTipo": "Studio dei fascicoli, udienze in tribunale, scrittura di sentenze o richieste, riunioni con la polizia giudiziaria per le indagini, turni di reperibilità.",
+  "doveLavora": [
+    "Tribunali",
+    "Procure della Repubblica",
+    "Corti d'appello",
+    "Corte di Cassazione",
+    "Tribunali per i minorenni"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto civile e penale",
+      "Procedura",
+      "Scrittura giuridica",
+      "Valutazione delle prove",
+      "Organizzazione del lavoro"
+    ],
+    "trasversali": [
+      "Imparzialità",
+      "Equilibrio",
+      "Ascolto",
+      "Rigore",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Giustizia",
+    "Legalità",
+    "Indipendenza",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Giudice civile",
+      "testo": "Liti tra persone e aziende."
+    },
+    {
+      "nome": "Giudice penale",
+      "testo": "Reati e pene."
+    },
+    {
+      "nome": "Pubblico ministero",
+      "testo": "Indagini e accusa."
+    },
+    {
+      "nome": "Minori",
+      "testo": "Tutela dei ragazzi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo classico o scientifico preparano bene; conta leggere e scrivere con cura.",
+      "azioni": [
+        "Leggi molto",
+        "Partecipa a dibattiti",
+        "Scopri come funziona un tribunale"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Italiano, storia, filosofia e latino allenano il ragionamento giuridico.",
+      "azioni": [
+        "Assisti a un'udienza pubblica",
+        "Partecipa a una simulazione di processo",
+        "Cura la scrittura"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Giurisprudenza, poi preparazione al concorso, spesso con una scuola di specializzazione o un tirocinio negli uffici giudiziari.",
+      "azioni": [
+        "Studia con metodo",
+        "Scegli una tesi di diritto",
+        "Valuta il tirocinio negli uffici giudiziari"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo il concorso e la formazione, le prime sedi sono spesso lontane da casa.",
+      "azioni": [
+        "Scegli tra funzioni giudicanti e requirenti",
+        "Aggiornati di continuo",
+        "Cura l'equilibrio tra lavoro e vita"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Avvocati e altri giuristi possono partecipare al concorso con i requisiti del bando.",
+    "azioni": [
+      "Leggi i requisiti dell'ultimo bando",
+      "Organizza la preparazione",
+      "Allenati con temi scritti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Laurea in giurisprudenza",
+      "cosa": "Puoi tentare il concorso."
+    },
+    {
+      "quando": "Concorso superato",
+      "cosa": "Entri in magistratura."
+    },
+    {
+      "quando": "Prima udienza",
+      "cosa": "Le tue decisioni contano."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al concorso per magistrato ordinario si partecipa con la laurea in giurisprudenza (corso di almeno quattro anni); il bando del 2025 non fissava limiti di età.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il concorso bandito il 22 ottobre 2025 aveva 450 posti: tre prove scritte (diritto civile, penale e amministrativo) e una prova orale su molte materie, con una lingua straniera.",
+      "fonte": 1
+    },
+    {
+      "testo": "All'Università di Firenze Giurisprudenza (classe LMG/01) dura cinque anni ed è ad accesso libero.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, poi la preparazione al concorso e la formazione dopo averlo vinto.",
+  "prospettive": "Il Ministero bandisce concorsi con centinaia di posti; la selezione è molto impegnativa.",
+  "carriereVicine": [
+    "avvocato",
+    "notaio",
+    "funzionario-giudiziario",
+    "giurista-impresa",
+    "criminologo",
+    "diplomatico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Decreto 22 ottobre 2025: concorso per 450 posti di magistrato ordinario",
+      "ente": "Ministero della Giustizia",
+      "url": "https://www.giustizia.it/giustizia/page/en/provvedimento_ministeriale_selezionato?contentId=SDC1476541"
+    },
+    {
+      "titolo": "Giurisprudenza, laurea magistrale a ciclo unico",
+      "ente": "Università degli Studi di Firenze",
+      "url": "https://www.unifi.it/it/studia-con-noi/corsi-di-laurea/corsi-di-laurea-triennali-e-a-ciclo-unico/giurisprudenza"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dalla legge e cresce con l'anzianità."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro al servizio della giustizia",
+      "Indipendenza",
+      "Stabilità"
+    ],
+    "contro": [
+      "Concorso difficile",
+      "Grande carico di lavoro",
+      "Decisioni pesanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia con costanza",
+    "Allenati a scrivere",
+    "Fai esperienza negli uffici giudiziari"
+  ],
+  "ai": "L'AI aiuta a cercare sentenze e a organizzare i fascicoli. Valutare le prove e decidere in modo giusto resta lavoro tuo."
+}

@@ -106,7 +106,8 @@ export function ModuloProposta({ carriere, schedaIniziale, tipoIniziale }: { car
       <div>
         <label htmlFor="tipo" className={etichetta}>Cosa vuoi fare</label>
         <select id="tipo" className={campo} value={tipo} onChange={(e) => setTipo(e.target.value as TipoProposta)}>
-          {TIPI_PROPOSTA.map((t) => (
+          {/* Tutte le carriere hanno la scheda completa: la richiesta resta solo per chi arriva da un vecchio link. */}
+          {TIPI_PROPOSTA.filter((t) => t.id !== "scheda" || tipo === "scheda").map((t) => (
             <option key={t.id} value={t.id}>{t.nome}</option>
           ))}
         </select>

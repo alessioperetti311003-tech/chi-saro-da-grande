@@ -27,16 +27,16 @@ export default function PaginaCarriere() {
             Scegli la <span className="evidenzia">meta</span>
           </h1>
           <p className="mt-4 max-w-3xl text-[18px] leading-[28px] text-ink-muted">
-            Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Le
-            schede complete hanno il percorso passo per passo e le fonti ufficiali, e crescono una alla volta.
+            Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Ogni
+            scheda ha il percorso passo per passo e le fonti ufficiali, con la data dell'ultima verifica.
           </p>
           <div className="mt-8">
             <Catalogo carriere={voci} settori={SETTORI} />
           </div>
           <div className="mt-10 flex flex-col gap-4 rounded-md border-2 border-dashed border-ink-muted p-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <h2 className="text-[20px] font-extrabold leading-[26px]">Manca un lavoro, o una scheda ti serve completa?</h2>
-              <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">Dillo a noi: le carriere e le schede più richieste arrivano per prime.</p>
+              <h2 className="text-[20px] font-extrabold leading-[26px]">Manca un lavoro, o in una scheda c'è da correggere?</h2>
+              <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">Dillo a noi: controlliamo ogni proposta sulle fonti ufficiali prima di pubblicarla.</p>
             </div>
             <Pulsante href="/contribuisci?tipo=nuova-carriera#modulo" variante="secondario">Proponi una carriera</Pulsante>
           </div>
