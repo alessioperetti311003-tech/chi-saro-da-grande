@@ -30,7 +30,8 @@
    "Anestesia e rianimazione",
    "Medicina d'emergenza-urgenza",
    "Dermatologia",
-   "Medicina dello sport"
+   "Medicina dello sport",
+   "Neuropsichiatria infantile"
   ]
  },
  {
@@ -94,7 +95,9 @@
  {
   "slug": "psicologo",
   "nome": "Psicologo",
-  "altriNomi": [],
+  "altriNomi": [
+   "psicologo clinico"
+  ],
   "settore": "salute-benessere",
   "codice": "SIA",
   "formazione": "laurea-magistrale",
@@ -359,12 +362,19 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Cerca le leggi che regolano la natura, con esperimenti, calcoli e simulazioni.",
-  "scheda": false
+  "scheda": false,
+  "specializzazioni": [
+   "Fisica teorica",
+   "Fisica sperimentale",
+   "Fisica medica (fisico medico)"
+  ]
  },
  {
   "slug": "geologo",
   "nome": "Geologo",
-  "altriNomi": [],
+  "altriNomi": [
+   "paleontologo"
+  ],
   "settore": "scienza-ricerca",
   "codice": "IRC",
   "formazione": "laurea-magistrale",
@@ -734,7 +744,10 @@
  {
   "slug": "ingegnere-informatico",
   "nome": "Ingegnere informatico",
-  "altriNomi": [],
+  "altriNomi": [
+   "ingegnere dei computer",
+   "computer engineer"
+  ],
   "settore": "tecnologia-digitale",
   "codice": "IRC",
   "formazione": "laurea-magistrale",
@@ -803,7 +816,8 @@
   "slug": "ingegnere-civile",
   "nome": "Ingegnere civile",
   "altriNomi": [
-   "ingegnere strutturista"
+   "ingegnere strutturista",
+   "ingegnere edile"
   ],
   "settore": "ingegneria-industria",
   "codice": "RIC",
@@ -832,7 +846,9 @@
  {
   "slug": "ingegnere-biomedico",
   "nome": "Ingegnere biomedico",
-  "altriNomi": [],
+  "altriNomi": [
+   "bioingegnere"
+  ],
   "settore": "ingegneria-industria",
   "codice": "IRS",
   "formazione": "laurea-magistrale",
@@ -1337,7 +1353,11 @@
  {
   "slug": "naturalista",
   "nome": "Naturalista",
-  "altriNomi": [],
+  "altriNomi": [
+   "zoologo",
+   "etologo",
+   "ecologo"
+  ],
   "settore": "ambiente-energia",
   "codice": "IRA",
   "formazione": "laurea",
@@ -1623,7 +1643,9 @@
   "slug": "hotel-manager",
   "nome": "Direttore d'albergo",
   "altriNomi": [
-   "hotel manager"
+   "hotel manager",
+   "revenue manager",
+   "direttore d'albergo"
   ],
   "settore": "ristorazione-turismo",
   "codice": "ESC",
@@ -1636,7 +1658,10 @@
  {
   "slug": "guida-turistica",
   "nome": "Guida turistica",
-  "altriNomi": [],
+  "altriNomi": [
+   "accompagnatore turistico",
+   "tour leader"
+  ],
   "settore": "ristorazione-turismo",
   "codice": "SAE",
   "formazione": "varia",
@@ -2150,7 +2175,9 @@
   "slug": "giornalista",
   "nome": "Giornalista",
   "altriNomi": [
-   "reporter"
+   "reporter",
+   "redattore",
+   "giornalista sportivo"
   ],
   "settore": "marketing-comunicazione",
   "codice": "AES",
@@ -2229,7 +2256,9 @@
   "slug": "traduttore",
   "nome": "Traduttore e interprete",
   "altriNomi": [
-   "interprete"
+   "interprete",
+   "sottotitolatore",
+   "localizzatore"
   ],
   "settore": "marketing-comunicazione",
   "codice": "ASC",
@@ -2749,7 +2778,10 @@
  {
   "slug": "funzionario-pubblico",
   "nome": "Funzionario pubblico",
-  "altriNomi": [],
+  "altriNomi": [
+   "impiegato pubblico",
+   "dipendente pubblico"
+  ],
   "settore": "diritto-istituzioni",
   "codice": "CES",
   "formazione": "laurea",
@@ -2758,7 +2790,12 @@
    "concorso"
   ],
   "inBreve": "Lavora negli enti pubblici per far funzionare servizi, regole e progetti per i cittadini.",
-  "scheda": false
+  "scheda": false,
+  "specializzazioni": [
+   "Comuni e Regioni",
+   "Ministeri e agenzie dello Stato",
+   "Segretario comunale"
+  ]
  },
  {
   "slug": "diplomatico",
@@ -2838,7 +2875,9 @@
    "professore",
    "docente",
    "professore di lettere",
-   "docente di lettere"
+   "docente di lettere",
+   "insegnante di educazione fisica",
+   "insegnante di lingue"
   ],
   "settore": "educazione-sociale",
   "codice": "SAI",
@@ -2859,9 +2898,13 @@
  },
  {
   "slug": "maestro-primaria",
-  "nome": "Maestro di scuola primaria",
+  "nome": "Maestro di scuola dell'infanzia e primaria",
   "altriNomi": [
-   "insegnante elementare"
+   "insegnante elementare",
+   "maestra d'asilo",
+   "maestra della scuola dell'infanzia",
+   "insegnante della scuola dell'infanzia",
+   "maestra"
   ],
   "settore": "educazione-sociale",
   "codice": "SAC",
@@ -2870,8 +2913,12 @@
   "etichette": [
    "concorso"
   ],
-  "inBreve": "Insegna ai bambini della primaria a leggere, scrivere, contare e stare insieme.",
-  "scheda": true
+  "inBreve": "Insegna ai bambini dai 3 agli 11 anni: nell'infanzia con il gioco e la scoperta, alla primaria a leggere, scrivere e contare.",
+  "scheda": true,
+  "specializzazioni": [
+   "Scuola dell'infanzia",
+   "Scuola primaria"
+  ]
  },
  {
   "slug": "educatore-infanzia",
@@ -3892,5 +3939,928 @@
   ],
   "inBreve": "Prepara lo studio e gli strumenti, assiste il dentista durante le cure e accoglie i pazienti.",
   "scheda": true
+ },
+ {
+  "slug": "ortottista",
+  "nome": "Ortottista",
+  "altriNomi": [
+   "ortottista assistente di oftalmologia"
+  ],
+  "settore": "salute-benessere",
+  "codice": "ISR",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Controlla come vedono e si muovono gli occhi di bambini e adulti e propone esercizi per la vista, accanto all'oculista.",
+  "scheda": false
+ },
+ {
+  "slug": "terapista-neuropsicomotricita",
+  "nome": "Terapista della neuro e psicomotricità dell'età evolutiva",
+  "altriNomi": [
+   "TNPEE",
+   "psicomotricista",
+   "neuropsicomotricista"
+  ],
+  "settore": "salute-benessere",
+  "codice": "SAI",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Aiuta i bambini con difficoltà di movimento, di linguaggio o di attenzione attraverso il gioco e il corpo.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-riabilitazione-psichiatrica",
+  "nome": "Tecnico della riabilitazione psichiatrica",
+  "altriNomi": [
+   "TeRP",
+   "riabilitatore psichiatrico"
+  ],
+  "settore": "salute-benessere",
+  "codice": "SIA",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Accompagna le persone con un disturbo psichico a ritrovare autonomia in casa, nel lavoro e nelle relazioni.",
+  "scheda": false
+ },
+ {
+  "slug": "terapista-occupazionale",
+  "nome": "Terapista occupazionale",
+  "altriNomi": [],
+  "settore": "salute-benessere",
+  "codice": "SRI",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Aiuta chi ha avuto un incidente o una malattia a tornare a fare da solo le cose di ogni giorno.",
+  "scheda": false
+ },
+ {
+  "slug": "audiometrista",
+  "nome": "Tecnico audiometrista",
+  "altriNomi": [
+   "audiometrista"
+  ],
+  "settore": "salute-benessere",
+  "codice": "IRS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Misura l'udito di adulti e bambini con esami e strumenti e aiuta il medico a capire come intervenire.",
+  "scheda": false
+ },
+ {
+  "slug": "audioprotesista",
+  "nome": "Tecnico audioprotesista",
+  "altriNomi": [
+   "audioprotesista"
+  ],
+  "settore": "salute-benessere",
+  "codice": "RIS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Sceglie, regola e adatta gli apparecchi acustici per chi sente poco e lo segue nel tempo.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-neurofisiopatologia",
+  "nome": "Tecnico di neurofisiopatologia",
+  "altriNomi": [
+   "tecnico di neurofisiologia"
+  ],
+  "settore": "salute-benessere",
+  "codice": "IRS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Registra l'attività del cervello, dei nervi e dei muscoli con esami come l'elettroencefalogramma.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-perfusionista",
+  "nome": "Tecnico di fisiopatologia cardiocircolatoria e perfusione cardiovascolare",
+  "altriNomi": [
+   "perfusionista",
+   "tecnico perfusionista"
+  ],
+  "settore": "salute-benessere",
+  "codice": "IRS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "In sala operatoria guida le macchine che fanno il lavoro di cuore e polmoni durante gli interventi al cuore.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-prevenzione",
+  "nome": "Tecnico della prevenzione nell'ambiente e nei luoghi di lavoro",
+  "altriNomi": [
+   "TPALL",
+   "ispettore sanitario"
+  ],
+  "settore": "salute-benessere",
+  "codice": "RIC",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Controlla che cibo, acqua, ambienti e luoghi di lavoro siano sicuri e fa rispettare le regole sulla salute.",
+  "scheda": false
+ },
+ {
+  "slug": "assistente-sanitario",
+  "nome": "Assistente sanitario",
+  "altriNomi": [],
+  "settore": "salute-benessere",
+  "codice": "SIC",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Organizza vaccinazioni, screening e campagne di prevenzione per la salute di scuole, aziende e comunità.",
+  "scheda": false
+ },
+ {
+  "slug": "odontotecnico",
+  "nome": "Odontotecnico",
+  "altriNomi": [
+   "tecnico odontotecnico"
+  ],
+  "settore": "salute-benessere",
+  "codice": "RAI",
+  "formazione": "diploma",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea",
+   "in-proprio"
+  ],
+  "inBreve": "Costruisce in laboratorio protesi, apparecchi e corone su misura, su indicazione del dentista.",
+  "scheda": false
+ },
+ {
+  "slug": "arteterapeuta",
+  "nome": "Arteterapeuta",
+  "altriNomi": [
+   "musicoterapeuta",
+   "danzaterapeuta",
+   "danzamovimentoterapeuta"
+  ],
+  "settore": "salute-benessere",
+  "codice": "SAI",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Usa disegno, musica o movimento per aiutare bambini, adulti e anziani a esprimersi e a stare meglio.",
+  "scheda": false,
+  "specializzazioni": [
+   "Arteterapia",
+   "Musicoterapia",
+   "Danzamovimentoterapia"
+  ]
+ },
+ {
+  "slug": "informatore-scientifico",
+  "nome": "Informatore scientifico del farmaco",
+  "altriNomi": [
+   "ISF",
+   "informatore farmaceutico"
+  ],
+  "settore": "salute-benessere",
+  "codice": "ESI",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Presenta a medici e farmacisti i farmaci di un'azienda, con dati e studi, e raccoglie le loro osservazioni.",
+  "scheda": false
+ },
+ {
+  "slug": "chimico-farmaceutico",
+  "nome": "Chimico farmaceutico",
+  "altriNomi": [
+   "CTF",
+   "chimica e tecnologia farmaceutiche"
+  ],
+  "settore": "scienza-ricerca",
+  "codice": "IRC",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Progetta, produce e controlla i farmaci nell'industria, dal laboratorio alle regole per metterli in commercio.",
+  "scheda": false,
+  "specializzazioni": [
+   "Ricerca e sviluppo",
+   "Produzione e controllo qualità",
+   "Affari regolatori"
+  ]
+ },
+ {
+  "slug": "tecnico-laboratorio-chimico",
+  "nome": "Tecnico di laboratorio chimico",
+  "altriNomi": [
+   "analista di laboratorio",
+   "perito chimico"
+  ],
+  "settore": "scienza-ricerca",
+  "codice": "RIC",
+  "formazione": "diploma",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Prepara campioni e fa analisi chimiche su acqua, cibi, farmaci e materiali per controllarne la qualità.",
+  "scheda": false
+ },
+ {
+  "slug": "professore-universitario",
+  "nome": "Professore universitario",
+  "altriNomi": [
+   "professore associato",
+   "professore ordinario",
+   "accademico",
+   "carriera accademica"
+  ],
+  "settore": "scienza-ricerca",
+  "codice": "ISA",
+  "formazione": "dottorato",
+  "tipo": "consolidata",
+  "etichette": [
+   "concorso"
+  ],
+  "inBreve": "Insegna all'università, segue tesi e dottorati e guida ricerche nel suo campo, dopo anni da ricercatore.",
+  "scheda": false
+ },
+ {
+  "slug": "economista",
+  "nome": "Economista",
+  "altriNomi": [
+   "esperto di economia",
+   "economista del lavoro"
+  ],
+  "settore": "economia-finanza",
+  "codice": "ICE",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Studia mercati, prezzi, lavoro e scelte pubbliche e scrive analisi per istituzioni, banche e imprese.",
+  "scheda": false
+ },
+ {
+  "slug": "filologo",
+  "nome": "Filologo",
+  "altriNomi": [
+   "filologo classico",
+   "filologo romanzo",
+   "esperto di lettere classiche"
+  ],
+  "settore": "cultura-pensiero",
+  "codice": "IAC",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Studia testi antichi e moderni, li confronta e ricostruisce com'erano davvero, per edizioni e ricerche.",
+  "scheda": false
+ },
+ {
+  "slug": "europrogettista",
+  "nome": "Europrogettista",
+  "altriNomi": [
+   "progettista europeo",
+   "esperto di fondi europei",
+   "grant manager"
+  ],
+  "settore": "impresa-management",
+  "codice": "ECS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Trova bandi e fondi europei e scrive i progetti per ottenerli, per enti, imprese, università e associazioni.",
+  "scheda": false
+ },
+ {
+  "slug": "ingegnere-chimico",
+  "nome": "Ingegnere chimico",
+  "altriNomi": [
+   "ingegnere di processo"
+  ],
+  "settore": "ingegneria-industria",
+  "codice": "IRC",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Progetta e migliora gli impianti che trasformano materie prime in prodotti: farmaci, plastiche, carburanti, cibi.",
+  "scheda": false
+ },
+ {
+  "slug": "ingegnere-elettrico",
+  "nome": "Ingegnere elettrico",
+  "altriNomi": [],
+  "settore": "ingegneria-industria",
+  "codice": "RIC",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Progetta reti, impianti e macchine elettriche, dalla centrale fino alle case, ai treni e alle fabbriche.",
+  "scheda": false
+ },
+ {
+  "slug": "ingegnere-energetico",
+  "nome": "Ingegnere energetico",
+  "altriNomi": [
+   "ingegnere dell'energia"
+  ],
+  "settore": "ambiente-energia",
+  "codice": "IRE",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo",
+   "green"
+  ],
+  "inBreve": "Progetta impianti e sistemi per produrre e usare l'energia senza sprechi, con fonti rinnovabili e reti intelligenti.",
+  "scheda": false
+ },
+ {
+  "slug": "ingegnere-materiali",
+  "nome": "Ingegnere dei materiali",
+  "altriNomi": [
+   "scienziato dei materiali",
+   "esperto di scienza dei materiali"
+  ],
+  "settore": "ingegneria-industria",
+  "codice": "IR",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo"
+  ],
+  "inBreve": "Studia e sviluppa materiali nuovi, più leggeri, resistenti o riciclabili, per auto, aerei, elettronica e medicina.",
+  "scheda": false
+ },
+ {
+  "slug": "ingegnere-telecomunicazioni",
+  "nome": "Ingegnere delle telecomunicazioni",
+  "altriNomi": [
+   "ingegnere TLC"
+  ],
+  "settore": "ingegneria-industria",
+  "codice": "IRC",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo",
+   "digitale"
+  ],
+  "inBreve": "Progetta le reti che portano internet, telefonia e segnali satellitari, dalla fibra al 5G.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-sicurezza-lavoro",
+  "nome": "Tecnico della sicurezza sul lavoro",
+  "altriNomi": [
+   "RSPP",
+   "HSE",
+   "responsabile della sicurezza"
+  ],
+  "settore": "ingegneria-industria",
+  "codice": "RCS",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Valuta i rischi in aziende e cantieri, organizza la formazione e controlla che si lavori in sicurezza.",
+  "scheda": false
+ },
+ {
+  "slug": "politico",
+  "nome": "Politico",
+  "altriNomi": [
+   "sindaco",
+   "parlamentare",
+   "deputato",
+   "senatore",
+   "consigliere comunale",
+   "assessore",
+   "amministratore locale"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "ESC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Rappresenta i cittadini in Comune, Regione, Parlamento o Europa: ascolta, propone leggi e decide come usare i soldi pubblici.",
+  "scheda": false
+ },
+ {
+  "slug": "assistente-parlamentare",
+  "nome": "Collaboratore parlamentare",
+  "altriNomi": [
+   "assistente parlamentare",
+   "consulente politico",
+   "portavoce"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "ECS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Affianca un parlamentare o un consigliere: studia le leggi, prepara discorsi e documenti, cura incontri e agenda.",
+  "scheda": false
+ },
+ {
+  "slug": "relazioni-istituzionali",
+  "nome": "Esperto di relazioni istituzionali",
+  "altriNomi": [
+   "public affairs",
+   "lobbista",
+   "rappresentante di interessi"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "ESC",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Rappresenta un'azienda o un'associazione davanti a governo e Parlamento e segue le leggi che la riguardano.",
+  "scheda": false
+ },
+ {
+  "slug": "sindacalista",
+  "nome": "Sindacalista",
+  "altriNomi": [
+   "delegato sindacale",
+   "rappresentante sindacale"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "SEC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Difende i diritti dei lavoratori: tratta con le aziende su contratti, salari e sicurezza e assiste chi ha un problema.",
+  "scheda": false
+ },
+ {
+  "slug": "funzionario-giudiziario",
+  "nome": "Funzionario giudiziario",
+  "altriNomi": [
+   "cancelliere",
+   "funzionario di cancelleria"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "CSE",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [
+   "concorso"
+  ],
+  "inBreve": "Lavora nei tribunali: segue i fascicoli, assiste il giudice in udienza e fa da ponte tra uffici, avvocati e cittadini.",
+  "scheda": false
+ },
+ {
+  "slug": "compliance-officer",
+  "nome": "Compliance officer",
+  "altriNomi": [
+   "esperto di compliance",
+   "responsabile della conformità"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "CEI",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Controlla che un'azienda o una banca rispetti leggi e regole interne e aiuta a prevenire multe e scandali.",
+  "scheda": false
+ },
+ {
+  "slug": "funzionario-organizzazioni-internazionali",
+  "nome": "Funzionario delle organizzazioni internazionali",
+  "altriNomi": [
+   "funzionario ONU",
+   "funzionario delle Nazioni Unite",
+   "esperto di relazioni internazionali"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "SEI",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "concorso"
+  ],
+  "inBreve": "Lavora per ONU, OCSE, NATO o altre organizzazioni su pace, sviluppo, diritti, salute ed economia.",
+  "scheda": false
+ },
+ {
+  "slug": "cooperante",
+  "nome": "Cooperante internazionale",
+  "altriNomi": [
+   "cooperante",
+   "operatore umanitario",
+   "cooperazione internazionale"
+  ],
+  "settore": "diritto-istituzioni",
+  "codice": "SER",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Lavora con ONG e agenzie su progetti di sviluppo e aiuto umanitario, spesso all'estero, insieme alle comunità locali.",
+  "scheda": false
+ },
+ {
+  "slug": "export-manager",
+  "nome": "Export manager",
+  "altriNomi": [
+   "area manager estero",
+   "responsabile export",
+   "addetto import export"
+  ],
+  "settore": "impresa-management",
+  "codice": "ECS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Porta i prodotti di un'azienda all'estero: trova clienti e distributori, tratta i contratti e segue le spedizioni.",
+  "scheda": false
+ },
+ {
+  "slug": "assistente-direzione",
+  "nome": "Assistente di direzione",
+  "altriNomi": [
+   "segretaria",
+   "segretario",
+   "executive assistant",
+   "office manager"
+  ],
+  "settore": "impresa-management",
+  "codice": "CSE",
+  "formazione": "diploma",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Organizza agenda, riunioni, viaggi e documenti di un dirigente e tiene in ordine il lavoro di un ufficio.",
+  "scheda": false
+ },
+ {
+  "slug": "compositore",
+  "nome": "Compositore",
+  "altriNomi": [
+   "direttore d'orchestra",
+   "autore di colonne sonore"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "AIE",
+  "formazione": "afam",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Scrive musica per orchestre, film, videogiochi, teatro e pubblicità, a mano o al computer.",
+  "scheda": false,
+  "specializzazioni": [
+   "Musica per film e videogiochi",
+   "Musica classica e contemporanea",
+   "Direzione d'orchestra"
+  ]
+ },
+ {
+  "slug": "doppiatore",
+  "nome": "Doppiatore",
+  "altriNomi": [
+   "doppiatrice",
+   "voice actor",
+   "speaker pubblicitario"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "AES",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Dà la voce italiana a personaggi di film, serie, cartoni e videogiochi, in sala di registrazione.",
+  "scheda": false
+ },
+ {
+  "slug": "coreografo",
+  "nome": "Coreografo",
+  "altriNomi": [
+   "coreografa"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "ASE",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Inventa e insegna passi e movimenti per spettacoli, video musicali, programmi TV e gare di danza.",
+  "scheda": false
+ },
+ {
+  "slug": "scenografo",
+  "nome": "Scenografo",
+  "altriNomi": [
+   "scenografa",
+   "set designer"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "ARE",
+  "formazione": "afam",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Progetta e fa costruire gli ambienti di teatro, cinema, TV ed eventi: spazi, arredi e atmosfere.",
+  "scheda": false
+ },
+ {
+  "slug": "costumista",
+  "nome": "Costumista",
+  "altriNomi": [],
+  "settore": "arte-design-spettacolo",
+  "codice": "ARE",
+  "formazione": "afam",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Studia, disegna e fa realizzare i costumi di film, opere, spettacoli e serie, insieme al regista.",
+  "scheda": false
+ },
+ {
+  "slug": "tecnico-luci",
+  "nome": "Tecnico luci",
+  "altriNomi": [
+   "light designer",
+   "lighting designer",
+   "elettricista di scena"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "RA",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Monta, programma e guida le luci di concerti, teatri, set ed eventi, creando l'atmosfera giusta.",
+  "scheda": false
+ },
+ {
+  "slug": "montatore",
+  "nome": "Montatore video",
+  "altriNomi": [
+   "montatore cinematografico",
+   "film editor",
+   "montaggio video"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "ARC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "digitale",
+   "in-proprio"
+  ],
+  "inBreve": "Sceglie e mette in ordine le riprese di film, serie, video e spot per raccontare la storia con il ritmo giusto.",
+  "scheda": false
+ },
+ {
+  "slug": "direttore-fotografia",
+  "nome": "Direttore della fotografia",
+  "altriNomi": [
+   "cinematographer",
+   "operatore di ripresa"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "ARE",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Decide luci, inquadrature e movimenti di macchina di film e serie e crea il look delle immagini con il regista.",
+  "scheda": false
+ },
+ {
+  "slug": "produttore-cinema-tv",
+  "nome": "Produttore cinematografico e televisivo",
+  "altriNomi": [
+   "produttore",
+   "produttore esecutivo"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "EAC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Trova soldi, persone e mezzi per realizzare film, serie e programmi e li segue fino all'uscita.",
+  "scheda": false
+ },
+ {
+  "slug": "conduttore-radio-tv",
+  "nome": "Conduttore radio e TV",
+  "altriNomi": [
+   "speaker radiofonico",
+   "presentatore",
+   "conduttore televisivo",
+   "annunciatore"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "AES",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Presenta programmi in radio, in TV e online: guida il racconto, intervista gli ospiti e tiene compagnia al pubblico.",
+  "scheda": false
+ },
+ {
+  "slug": "autore-tv",
+  "nome": "Autore televisivo e radiofonico",
+  "altriNomi": [
+   "autore TV",
+   "autore radio",
+   "autore di programmi"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "AEI",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Inventa e scrive programmi per TV, radio e piattaforme: format, scalette, giochi, interviste e testi.",
+  "scheda": false
+ },
+ {
+  "slug": "manager-artistico",
+  "nome": "Manager di artisti",
+  "altriNomi": [
+   "booking agent",
+   "manager musicale",
+   "agente di spettacolo"
+  ],
+  "settore": "arte-design-spettacolo",
+  "codice": "EAS",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "in-proprio"
+  ],
+  "inBreve": "Segue la carriera di musicisti, attori o creator: contratti, concerti, promozione e scelte importanti.",
+  "scheda": false
+ },
+ {
+  "slug": "agente-viaggio",
+  "nome": "Agente di viaggio",
+  "altriNomi": [
+   "agenzia di viaggi",
+   "tour operator",
+   "addetto agenzia viaggi"
+  ],
+  "settore": "ristorazione-turismo",
+  "codice": "ESC",
+  "formazione": "diploma",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Consiglia e organizza viaggi per famiglie, scuole e aziende: voli, hotel, assicurazioni e documenti.",
+  "scheda": false
+ },
+ {
+  "slug": "destination-manager",
+  "nome": "Destination manager",
+  "altriNomi": [
+   "esperto di marketing turistico",
+   "manager del turismo"
+  ],
+  "settore": "ristorazione-turismo",
+  "codice": "ECS",
+  "formazione": "laurea",
+  "tipo": "consolidata",
+  "etichette": [],
+  "inBreve": "Promuove una città o un territorio come meta turistica: coordina enti, imprese, eventi e comunicazione.",
+  "scheda": false
+ },
+ {
+  "slug": "guida-ambientale",
+  "nome": "Guida ambientale escursionistica",
+  "altriNomi": [
+   "guida naturalistica",
+   "guida escursionistica",
+   "accompagnatore di media montagna"
+  ],
+  "settore": "ambiente-energia",
+  "codice": "RSI",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "green",
+   "in-proprio",
+   "senza-laurea"
+  ],
+  "inBreve": "Accompagna gruppi a piedi in parchi, boschi e montagne e racconta piante, animali e paesaggi.",
+  "scheda": false
+ },
+ {
+  "slug": "dottore-forestale",
+  "nome": "Dottore forestale",
+  "altriNomi": [
+   "agronomo forestale",
+   "forestale"
+  ],
+  "settore": "ambiente-energia",
+  "codice": "RIC",
+  "formazione": "laurea-magistrale",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo",
+   "green"
+  ],
+  "inBreve": "Cura boschi e foreste: ne controlla la salute, pianifica tagli e nuovi alberi e previene incendi e frane.",
+  "scheda": false
+ },
+ {
+  "slug": "arbitro",
+  "nome": "Arbitro",
+  "altriNomi": [
+   "arbitra",
+   "direttore di gara",
+   "assistente arbitrale",
+   "guardalinee"
+  ],
+  "settore": "sport",
+  "codice": "ESC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Dirige le partite facendo rispettare le regole, con calma e decisioni rapide, dai campionati giovanili in su.",
+  "scheda": false
+ },
+ {
+  "slug": "guida-alpina",
+  "nome": "Guida alpina",
+  "altriNomi": [
+   "maestro di alpinismo",
+   "aspirante guida alpina"
+  ],
+  "settore": "sport",
+  "codice": "RSE",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "albo",
+   "in-proprio",
+   "senza-laurea"
+  ],
+  "inBreve": "Porta le persone in sicurezza su roccia, ghiaccio e alta montagna e insegna arrampicata e alpinismo.",
+  "scheda": false
+ },
+ {
+  "slug": "istruttore-sportivo",
+  "nome": "Istruttore sportivo",
+  "altriNomi": [
+   "istruttore di nuoto",
+   "istruttore di arti marziali",
+   "istruttore di tennis",
+   "maestro di nuoto"
+  ],
+  "settore": "sport",
+  "codice": "SRE",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Insegna uno sport a bambini, ragazzi e adulti: nuoto, arti marziali, tennis, ginnastica e tanti altri.",
+  "scheda": false
  }
 ]

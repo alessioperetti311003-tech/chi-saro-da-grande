@@ -202,6 +202,9 @@ for (const slug of fileSchede) {
   for (const slug of Object.keys(ab)) if (!carriere.some((c) => c.slug === slug)) errore(doveA, `${slug} non è nel catalogo`);
 }
 
+// Scelta di Alessio (8 dicembre 2026): il numero delle carriere è sempre tondo, cioè finisce per 0, 3 o 5.
+if (![0, 3, 5].includes(carriere.length % 10)) errore("carriere.json", `le carriere sono ${carriere.length}: il totale deve finire per 0, 3 o 5`);
+
 if (errori.length) {
   console.error(`\nCatalogo carriere: ${errori.length} errori\n`);
   for (const e of errori) console.error(" - " + e);

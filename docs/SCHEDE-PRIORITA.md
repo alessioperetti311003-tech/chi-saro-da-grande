@@ -1,6 +1,6 @@
 # Schede complete: ordine di lavoro
 
-Al 7 dicembre 2026: 246 carriere, 130 schede complete (lotti 1, 2, 3 e 4 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
+All'8 dicembre 2026: 300 carriere, 130 schede complete (lotti 1, 2, 3 e 4 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
 questionario, lavori vicini) e l'invito a contribuire.
 
 Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i

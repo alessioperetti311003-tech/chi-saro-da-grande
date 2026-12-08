@@ -223,6 +223,16 @@
    ]
   },
   {
+   "slug": "pol",
+   "area": "intraprendente",
+   "nome": "Politica e bene comune",
+   "duelli": [
+    "Candidarti come rappresentante d'istituto",
+    "Scrivere una proposta per migliorare il tuo quartiere",
+    "Trattare con il Comune per aprire un centro per i giovani"
+   ]
+  },
+  {
    "slug": "fin",
    "area": "convenzionale",
    "nome": "Soldi e conti",
@@ -1008,6 +1018,15 @@
        "cuc": 1
       }
      }
+    },
+    {
+     "id": "pol",
+     "testo": "Come funzionano il Comune, il Parlamento e l'Europa",
+     "effetto": {
+      "scale": {
+       "pol": 1
+      }
+     }
     }
    ]
   },
@@ -1090,6 +1109,15 @@
        "mec": 1
       }
      }
+    },
+    {
+     "id": "pol",
+     "testo": "Convincere il Comune a rendere sicura la strada davanti a una scuola",
+     "effetto": {
+      "scale": {
+       "pol": 1
+      }
+     }
     }
    ]
   },
@@ -1161,6 +1189,15 @@
      "effetto": {
       "scale": {
        "asc": 1
+      }
+     }
+    },
+    {
+     "id": "pol",
+     "testo": "Parlare a nome del gruppo davanti a chi decide",
+     "effetto": {
+      "scale": {
+       "pol": 1
       }
      }
     }
@@ -1983,6 +2020,16 @@
        "pat": 1
       }
      }
+    },
+    {
+     "id": "rappresento",
+     "testo": "Faccio il rappresentante di classe o partecipo al consiglio dei ragazzi",
+     "effetto": {
+      "scale": {
+       "pol": 1,
+       "gui": 1
+      }
+     }
     }
    ],
    "nessuna": "Nessuna di queste"
@@ -2402,6 +2449,7 @@
      "testo": "Rappresentante di classe o d'istituto",
      "effetto": {
       "scale": {
+       "pol": 1,
        "gui": 1
       }
      }
@@ -2839,6 +2887,7 @@
      "testo": "Un'associazione studentesca o la rappresentanza",
      "effetto": {
       "scale": {
+       "pol": 1,
        "gui": 1
       }
      }
@@ -3510,6 +3559,16 @@
      "effetto": {
       "scale": {
        "pat": 1
+      }
+     }
+    },
+    {
+     "id": "impegno",
+     "testo": "Impegnarti in politica, in un sindacato o in un'associazione",
+     "effetto": {
+      "scale": {
+       "pol": 1,
+       "asc": 1
       }
      }
     }

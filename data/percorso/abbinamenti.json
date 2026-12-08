@@ -5707,11 +5707,13 @@
    ],
    "interessi": [
     "org",
+    "pol",
     "reg"
    ],
    "competenze": [
     "organizzare",
-    "scrivere"
+    "parlare",
+    "negoziare"
    ],
    "luoghi": [
     "ufficio"
@@ -5741,12 +5743,12 @@
    ],
    "interessi": [
     "cul",
-    "reg",
-    "ven"
+    "pol",
+    "reg"
    ],
    "competenze": [
     "lingue",
-    "scrivere",
+    "parlare",
     "negoziare"
    ],
    "luoghi": [
@@ -5873,24 +5875,24 @@
     "storia-geografia"
    ],
    "interessi": [
+    "pol",
     "cul",
-    "reg",
     "org"
    ],
    "competenze": [
-    "lingue",
-    "scrivere",
-    "organizzare"
+    "parlare",
+    "negoziare",
+    "lingue"
    ],
    "luoghi": [
     "ufficio",
     "viaggio"
    ],
    "modo": {
-    "squadra": 0,
+    "squadra": 1,
     "mani": 1,
     "movimento": 1,
-    "regole": -1,
+    "regole": 0,
     "responsabilita": 0
    },
    "evitare": [
@@ -6311,13 +6313,13 @@
    ],
    "interessi": [
     "asc",
-    "gui",
-    "org"
+    "pol",
+    "gui"
    ],
    "competenze": [
     "ascoltare",
-    "organizzare",
-    "parlare"
+    "parlare",
+    "negoziare"
    ],
    "luoghi": [
     "ufficio",
@@ -8215,6 +8217,1846 @@
    },
    "evitare": [
     "sangue"
+   ]
+  },
+  "ortottista": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "fisica"
+   ],
+   "interessi": [
+    "sal",
+    "cur",
+    "sci"
+   ],
+   "competenze": [
+    "numeri",
+    "ascoltare"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "terapista-neuropsicomotricita": {
+   "valori": [
+    "aiutare",
+    "creativita"
+   ],
+   "materie": [
+    "scienze-umane",
+    "scienze",
+    "sport"
+   ],
+   "interessi": [
+    "cur",
+    "ins",
+    "sal"
+   ],
+   "competenze": [
+    "ascoltare",
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ospedale",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "tecnico-riabilitazione-psichiatrica": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze-umane",
+    "scienze"
+   ],
+   "interessi": [
+    "asc",
+    "cur",
+    "sal"
+   ],
+   "competenze": [
+    "ascoltare",
+    "numeri"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni"
+   ]
+  },
+  "terapista-occupazionale": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "scienze",
+    "scienze-umane",
+    "laboratori"
+   ],
+   "interessi": [
+    "cur",
+    "sal",
+    "cos"
+   ],
+   "competenze": [
+    "ascoltare",
+    "numeri",
+    "tecnico"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "audiometrista": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "fisica"
+   ],
+   "interessi": [
+    "sal",
+    "tec",
+    "cur"
+   ],
+   "competenze": [
+    "numeri",
+    "digitale",
+    "ascoltare"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "audioprotesista": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "scienze",
+    "laboratori"
+   ],
+   "interessi": [
+    "sal",
+    "tec",
+    "ven"
+   ],
+   "competenze": [
+    "numeri",
+    "digitale",
+    "negoziare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "tecnico-neurofisiopatologia": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "fisica",
+    "informatica"
+   ],
+   "interessi": [
+    "sal",
+    "tec",
+    "sci"
+   ],
+   "competenze": [
+    "numeri",
+    "digitale"
+   ],
+   "luoghi": [
+    "ospedale",
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "tecnico-perfusionista": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "fisica"
+   ],
+   "interessi": [
+    "sal",
+    "tec",
+    "cur"
+   ],
+   "competenze": [
+    "numeri",
+    "digitale",
+    "ascoltare"
+   ],
+   "luoghi": [
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "turni",
+    "sangue"
+   ]
+  },
+  "tecnico-prevenzione": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "reg",
+    "sal",
+    "nat"
+   ],
+   "competenze": [
+    "scrivere",
+    "numeri",
+    "tecnico"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "assistente-sanitario": {
+   "valori": [
+    "aiutare",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "scienze-umane"
+   ],
+   "interessi": [
+    "sal",
+    "ins",
+    "org"
+   ],
+   "competenze": [
+    "numeri",
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ospedale",
+    "scuola",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "odontotecnico": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "laboratori",
+    "scienze",
+    "arte"
+   ],
+   "interessi": [
+    "cos",
+    "sal",
+    "art"
+   ],
+   "competenze": [
+    "tecnico",
+    "numeri",
+    "creare"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "fatica",
+    "vendere"
+   ]
+  },
+  "arteterapeuta": {
+   "valori": [
+    "aiutare",
+    "creativita",
+    "autonomia"
+   ],
+   "materie": [
+    "arte",
+    "musica",
+    "scienze-umane"
+   ],
+   "interessi": [
+    "asc",
+    "art",
+    "spe"
+   ],
+   "competenze": [
+    "ascoltare",
+    "creare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ospedale",
+    "scuola",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
+   ]
+  },
+  "informatore-scientifico": {
+   "valori": [
+    "aiutare",
+    "guadagno"
+   ],
+   "materie": [
+    "scienze",
+    "chimica",
+    "italiano"
+   ],
+   "interessi": [
+    "sal",
+    "ven"
+   ],
+   "competenze": [
+    "numeri",
+    "negoziare"
+   ],
+   "luoghi": [
+    "viaggio",
+    "ospedale"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "lontano",
+    "vendere"
+   ]
+  },
+  "chimico-farmaceutico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "scienze"
+   ],
+   "interessi": [
+    "sci",
+    "sal",
+    "org"
+   ],
+   "competenze": [
+    "numeri",
+    "organizzare"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "officina",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "tecnico-laboratorio-chimico": {
+   "valori": [
+    "imparare",
+    "varieta"
+   ],
+   "materie": [
+    "chimica",
+    "laboratori"
+   ],
+   "interessi": [
+    "sci",
+    "org"
+   ],
+   "competenze": [
+    "numeri",
+    "organizzare"
+   ],
+   "luoghi": [
+    "laboratorio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "routine"
+   ]
+  },
+  "professore-universitario": {
+   "valori": [
+    "imparare",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "matematica",
+    "scienze",
+    "scienze-umane"
+   ],
+   "interessi": [
+    "pen",
+    "ins",
+    "sci"
+   ],
+   "competenze": [
+    "scrivere",
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "scuola",
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico"
+   ]
+  },
+  "economista": {
+   "valori": [
+    "imparare",
+    "guadagno"
+   ],
+   "materie": [
+    "matematica",
+    "diritto-economia",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "fin",
+    "pen",
+    "pol"
+   ],
+   "competenze": [
+    "numeri",
+    "scrivere",
+    "parlare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "scrivania"
+   ]
+  },
+  "filologo": {
+   "valori": [
+    "imparare",
+    "autonomia"
+   ],
+   "materie": [
+    "italiano",
+    "storia-geografia",
+    "lingue"
+   ],
+   "interessi": [
+    "pat",
+    "scr",
+    "pen"
+   ],
+   "competenze": [
+    "scrivere"
+   ],
+   "luoghi": [
+    "cultura",
+    "ufficio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "europrogettista": {
+   "valori": [
+    "guadagno",
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "italiano",
+    "lingue",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "scr",
+    "org",
+    "pol"
+   ],
+   "competenze": [
+    "scrivere",
+    "organizzare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "scrivania",
+    "incerto",
+    "vendere"
+   ]
+  },
+  "ingegnere-chimico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "matematica",
+    "fisica"
+   ],
+   "interessi": [
+    "sci",
+    "mec",
+    "org"
+   ],
+   "competenze": [
+    "numeri",
+    "tecnico",
+    "organizzare"
+   ],
+   "luoghi": [
+    "officina",
+    "laboratorio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": -1,
+    "responsabilita": 1
+   },
+   "evitare": []
+  },
+  "ingegnere-elettrico": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "matematica"
+   ],
+   "interessi": [
+    "sci",
+    "mec",
+    "cos"
+   ],
+   "competenze": [
+    "numeri",
+    "tecnico"
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": []
+  },
+  "ingegnere-energetico": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "fisica",
+    "matematica",
+    "scienze"
+   ],
+   "interessi": [
+    "nat",
+    "sci",
+    "mec"
+   ],
+   "competenze": [
+    "tecnico",
+    "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "fatica"
+   ]
+  },
+  "ingegnere-materiali": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "chimica",
+    "fisica",
+    "matematica"
+   ],
+   "interessi": [
+    "sci",
+    "mec",
+    "cos"
+   ],
+   "competenze": [
+    "numeri",
+    "tecnico"
+   ],
+   "luoghi": [
+    "laboratorio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": []
+  },
+  "ingegnere-telecomunicazioni": {
+   "valori": [
+    "imparare"
+   ],
+   "materie": [
+    "matematica",
+    "fisica",
+    "informatica"
+   ],
+   "interessi": [
+    "tec",
+    "sci"
+   ],
+   "competenze": [
+    "digitale",
+    "numeri"
+   ],
+   "luoghi": [
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": []
+  },
+  "tecnico-sicurezza-lavoro": {
+   "valori": [
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "laboratori",
+    "scienze"
+   ],
+   "interessi": [
+    "reg",
+    "org",
+    "cos"
+   ],
+   "competenze": [
+    "scrivere",
+    "organizzare",
+    "tecnico"
+   ],
+   "luoghi": [
+    "officina",
+    "ufficio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 1
+   },
+   "evitare": []
+  },
+  "politico": {
+   "valori": [
+    "aiutare",
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "storia-geografia",
+    "diritto-economia",
+    "italiano"
+   ],
+   "interessi": [
+    "pol",
+    "gui",
+    "asc"
+   ],
+   "competenze": [
+    "parlare",
+    "negoziare",
+    "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "pubblico",
+    "incerto"
+   ]
+  },
+  "assistente-parlamentare": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "pol",
+    "scr",
+    "reg"
+   ],
+   "competenze": [
+    "parlare",
+    "negoziare",
+    "scrivere"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "scrivania"
+   ]
+  },
+  "relazioni-istituzionali": {
+   "valori": [
+    "guadagno",
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "lingue"
+   ],
+   "interessi": [
+    "pol",
+    "ven",
+    "reg"
+   ],
+   "competenze": [
+    "parlare",
+    "negoziare",
+    "scrivere"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "vendere"
+   ]
+  },
+  "sindacalista": {
+   "valori": [
+    "aiutare",
+    "varieta"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "scienze-umane"
+   ],
+   "interessi": [
+    "pol",
+    "asc",
+    "reg"
+   ],
+   "competenze": [
+    "parlare",
+    "negoziare",
+    "ascoltare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico"
+   ]
+  },
+  "funzionario-giudiziario": {
+   "valori": [
+    "stabilita",
+    "equilibrio"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano"
+   ],
+   "interessi": [
+    "reg",
+    "org"
+   ],
+   "competenze": [
+    "scrivere",
+    "organizzare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
+   ]
+  },
+  "compliance-officer": {
+   "valori": [
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "matematica"
+   ],
+   "interessi": [
+    "reg",
+    "org",
+    "fin"
+   ],
+   "competenze": [
+    "scrivere",
+    "organizzare",
+    "numeri"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "scrivania"
+   ]
+  },
+  "funzionario-organizzazioni-internazionali": {
+   "valori": [
+    "aiutare",
+    "varieta",
+    "stabilita"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "pol",
+    "cul",
+    "org"
+   ],
+   "competenze": [
+    "parlare",
+    "negoziare",
+    "lingue"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "lontano"
+   ]
+  },
+  "cooperante": {
+   "valori": [
+    "aiutare",
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "lingue",
+    "scienze-umane",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "asc",
+    "cul",
+    "pol"
+   ],
+   "competenze": [
+    "ascoltare",
+    "lingue",
+    "parlare"
+   ],
+   "luoghi": [
+    "viaggio",
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "lontano"
+   ]
+  },
+  "export-manager": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "ven",
+    "cul",
+    "imp"
+   ],
+   "competenze": [
+    "negoziare",
+    "lingue",
+    "organizzare"
+   ],
+   "luoghi": [
+    "viaggio",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "lontano",
+    "vendere"
+   ]
+  },
+  "assistente-direzione": {
+   "valori": [
+    "stabilita",
+    "aiutare"
+   ],
+   "materie": [
+    "italiano",
+    "lingue",
+    "informatica"
+   ],
+   "interessi": [
+    "org",
+    "gui"
+   ],
+   "competenze": [
+    "organizzare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 1,
+    "movimento": -1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "routine",
+    "scrivania"
+   ]
+  },
+  "compositore": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "musica",
+    "arte"
+   ],
+   "interessi": [
+    "spe",
+    "art"
+   ],
+   "competenze": [
+    "parlare",
+    "creare"
+   ],
+   "luoghi": [
+    "studio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
+   ]
+  },
+  "doppiatore": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "musica"
+   ],
+   "interessi": [
+    "spe",
+    "scr"
+   ],
+   "competenze": [
+    "parlare",
+    "scrivere"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
+   ]
+  },
+  "coreografo": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "musica",
+    "arte"
+   ],
+   "interessi": [
+    "spe",
+    "spo",
+    "ins"
+   ],
+   "competenze": [
+    "parlare",
+    "insegnare"
+   ],
+   "luoghi": [
+    "studio",
+    "sport"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
+   ]
+  },
+  "scenografo": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "art",
+    "cos",
+    "spe"
+   ],
+   "competenze": [
+    "creare",
+    "tecnico",
+    "parlare"
+   ],
+   "luoghi": [
+    "studio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
+   ]
+  },
+  "costumista": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "laboratori",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "art",
+    "cos",
+    "spe"
+   ],
+   "competenze": [
+    "creare",
+    "tecnico",
+    "parlare"
+   ],
+   "luoghi": [
+    "studio",
+    "officina"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
+   ]
+  },
+  "tecnico-luci": {
+   "valori": [
+    "varieta",
+    "creativita"
+   ],
+   "materie": [
+    "fisica",
+    "laboratori",
+    "arte"
+   ],
+   "interessi": [
+    "spe",
+    "tec",
+    "cos"
+   ],
+   "competenze": [
+    "parlare",
+    "digitale",
+    "tecnico"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "incerto",
+    "fatica"
+   ]
+  },
+  "montatore": {
+   "valori": [
+    "autonomia",
+    "creativita",
+    "imparare"
+   ],
+   "materie": [
+    "arte",
+    "informatica"
+   ],
+   "interessi": [
+    "med",
+    "art",
+    "spe"
+   ],
+   "competenze": [
+    "creare",
+    "parlare"
+   ],
+   "luoghi": [
+    "studio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
+   ]
+  },
+  "direttore-fotografia": {
+   "valori": [
+    "autonomia",
+    "creativita"
+   ],
+   "materie": [
+    "arte",
+    "fisica",
+    "informatica"
+   ],
+   "interessi": [
+    "med",
+    "art",
+    "spe"
+   ],
+   "competenze": [
+    "creare",
+    "parlare"
+   ],
+   "luoghi": [
+    "studio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
+   ]
+  },
+  "produttore-cinema-tv": {
+   "valori": [
+    "autonomia",
+    "guadagno",
+    "creativita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "italiano",
+    "arte"
+   ],
+   "interessi": [
+    "imp",
+    "gui",
+    "spe"
+   ],
+   "competenze": [
+    "negoziare",
+    "organizzare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "studio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 1,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "incerto",
+    "vendere"
+   ]
+  },
+  "conduttore-radio-tv": {
+   "valori": [
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "lingue",
+    "musica"
+   ],
+   "interessi": [
+    "spe",
+    "scr",
+    "med"
+   ],
+   "competenze": [
+    "parlare",
+    "scrivere",
+    "creare"
+   ],
+   "luoghi": [
+    "studio"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "pubblico",
+    "incerto"
+   ]
+  },
+  "autore-tv": {
+   "valori": [
+    "creativita"
+   ],
+   "materie": [
+    "italiano",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "scr",
+    "spe",
+    "med"
+   ],
+   "competenze": [
+    "scrivere",
+    "parlare",
+    "creare"
+   ],
+   "luoghi": [
+    "studio",
+    "ufficio",
+    "casa"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 0,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "incerto"
+   ]
+  },
+  "manager-artistico": {
+   "valori": [
+    "autonomia",
+    "guadagno",
+    "creativita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "musica",
+    "lingue"
+   ],
+   "interessi": [
+    "spe",
+    "ven",
+    "gui"
+   ],
+   "competenze": [
+    "parlare",
+    "negoziare",
+    "organizzare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio",
+    "studio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "vendere"
+   ]
+  },
+  "agente-viaggio": {
+   "valori": [
+    "guadagno",
+    "aiutare"
+   ],
+   "materie": [
+    "lingue",
+    "storia-geografia",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "cul",
+    "ven",
+    "org"
+   ],
+   "competenze": [
+    "lingue",
+    "negoziare",
+    "organizzare"
+   ],
+   "luoghi": [
+    "pubblico",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 0,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "vendere"
+   ]
+  },
+  "destination-manager": {
+   "valori": [
+    "guadagno",
+    "stabilita"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "cul",
+    "gui",
+    "ven"
+   ],
+   "competenze": [
+    "lingue",
+    "organizzare",
+    "parlare"
+   ],
+   "luoghi": [
+    "ufficio",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": []
+  },
+  "guida-ambientale": {
+   "valori": [
+    "varieta",
+    "autonomia",
+    "aiutare"
+   ],
+   "materie": [
+    "scienze",
+    "storia-geografia",
+    "sport"
+   ],
+   "interessi": [
+    "nat",
+    "spo",
+    "ins"
+   ],
+   "competenze": [
+    "tecnico",
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "aperto"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico",
+    "incerto",
+    "fatica",
+    "vendere"
+   ]
+  },
+  "dottore-forestale": {
+   "valori": [
+    "varieta",
+    "imparare"
+   ],
+   "materie": [
+    "scienze",
+    "chimica"
+   ],
+   "interessi": [
+    "nat",
+    "sci"
+   ],
+   "competenze": [
+    "tecnico",
+    "numeri"
+   ],
+   "luoghi": [
+    "aperto",
+    "ufficio"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "fatica"
+   ]
+  },
+  "arbitro": {
+   "valori": [
+    "varieta",
+    "aiutare"
+   ],
+   "materie": [
+    "sport"
+   ],
+   "interessi": [
+    "spo",
+    "reg"
+   ],
+   "competenze": [
+    "scrivere"
+   ],
+   "luoghi": [
+    "sport",
+    "viaggio"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "fatica"
+   ]
+  },
+  "guida-alpina": {
+   "valori": [
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "sport",
+    "scienze",
+    "storia-geografia"
+   ],
+   "interessi": [
+    "spo",
+    "nat",
+    "ins"
+   ],
+   "competenze": [
+    "tecnico",
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "aperto",
+    "sport"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "turni",
+    "incerto",
+    "fatica",
+    "vendere"
+   ]
+  },
+  "istruttore-sportivo": {
+   "valori": [
+    "aiutare"
+   ],
+   "materie": [
+    "sport",
+    "scienze"
+   ],
+   "interessi": [
+    "spo",
+    "ins"
+   ],
+   "competenze": [
+    "insegnare",
+    "parlare"
+   ],
+   "luoghi": [
+    "sport"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico",
+    "fatica"
    ]
   }
  }

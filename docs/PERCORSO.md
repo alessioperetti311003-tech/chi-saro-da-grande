@@ -75,3 +75,19 @@ come patrimonio, di storia o di libri, e nessun luogo di lavoro era un museo o u
 Le domande restano 75 e la versione resta `2026-12-06-v4`: le opzioni nuove si aggiungono a domande esistenti, quindi le risposte già
 salvate restano valide. Prova fatta con profili di esempio (chi ama arte, storia e libri trova nei primi dieci archivista, storico,
 bibliotecario, educatore museale, storico dell'arte, curatore museale).
+
+## Aggiornamento dell'8 dicembre 2026: politica e catalogo a 300
+
+Mancavano la politica e una parte delle istituzioni: nessun interesse parlava di rappresentare gli altri o di decisioni pubbliche. Ora:
+
+- 25 interessi: il nuovo `pol` «Politica e bene comune» (area intraprendente) ha tre risposte nelle scelte multiple (corso, problemi,
+  aiuto) e tre attività per i duelli. Nella parte 3 pesano su `pol` anche la rappresentanza (medie, superiori, università) e
+  l'impegno in politica, in un sindacato o in un'associazione (lavoro);
+- 54 carriere nuove (catalogo a 300): politica e istituzioni (politico, collaboratore parlamentare, relazioni istituzionali,
+  sindacalista, funzionario giudiziario, compliance officer, organizzazioni internazionali, cooperante), accademia (professore
+  universitario, filologo, economista, europrogettista), le professioni sanitarie che mancavano, cinque ingegnerie, spettacolo e
+  media, turismo, ambiente e sport. Script: `agg_carriere_8dic.py` nella cartella dei generatori.
+
+Le domande restano 75 e la versione resta `2026-12-06-v4`. Prova con profili di esempio: chi ama politica e regole trova nei primi
+dodici funzionario giudiziario, collaboratore parlamentare, relazioni istituzionali, politico e sindacalista; chi ama lingue e
+politica trova funzionario UE, diplomatico e organizzazioni internazionali.

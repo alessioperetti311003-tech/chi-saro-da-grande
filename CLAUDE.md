@@ -16,6 +16,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
+- Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5 (oggi 300). Il controllo automatico lo verifica.
 - Le proposte di modifica degli utenti arrivano come issue in un repository privato e vanno online solo dopo la revisione: procedura in `docs/PROPOSTE.md`. Mai token o chiavi nel codice.
 
 ## Stile
