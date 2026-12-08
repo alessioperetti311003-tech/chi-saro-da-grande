@@ -6,8 +6,9 @@ import { CARRIERE, SETTORI } from "@/lib/carriere";
 import { formeFemminili } from "@/lib/femminili";
 
 export const metadata: Metadata = {
-  title: "Carriere — Chi Sarò Da Grande",
+  title: "305 lavori e come arrivarci: il catalogo delle carriere — Chi Sarò Da Grande",
   description: "Il catalogo delle carriere: dai mestieri ai lavori nati negli ultimi anni, con il percorso per arrivarci.",
+  alternates: { canonical: "/carriere" },
 };
 
 export default function PaginaCarriere() {

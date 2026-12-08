@@ -28,7 +28,15 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = carrieraDaSlug((await params).slug);
   if (!c) return {};
-  return { title: `${c.nome} — Chi Sarò Da Grande`, description: c.inBreve };
+  // Titolo come lo cerca chi vuole fare quel lavoro: «Come diventare infermiere». Le sigle restano maiuscole.
+  const nome = /^[A-Z]{2}/.test(c.nome) ? c.nome : c.nome.charAt(0).toLowerCase() + c.nome.slice(1);
+  const titolo = `Come diventare ${nome}: studi, percorso e fonti`;
+  return {
+    title: `${titolo} — Chi Sarò Da Grande`,
+    description: c.inBreve,
+    alternates: { canonical: `/carriere/${c.slug}` },
+    openGraph: { title: titolo, description: c.inBreve, url: `/carriere/${c.slug}`, type: "article" },
+  };
 }
 
 function Blocco({ titolo, id, children }: { titolo: string; id?: string; children: ReactNode }) {

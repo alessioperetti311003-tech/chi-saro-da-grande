@@ -5,7 +5,12 @@ import { DOMANDE, areeVista, carrierePercorso, primiPassi } from "@/lib/percorso
 import { accountAttivi, pagamentoObbligatorio, prezzoTesto, emailAttive } from "@/lib/servizi";
 import { supabaseSessione } from "@/lib/supabase/server";
 
-export const metadata: Metadata = { title: "Il questionario — Chi Sarò Da Grande" };
+export const metadata: Metadata = {
+  title: "Questionario di orientamento: quale lavoro fa per te — Chi Sarò Da Grande",
+  description:
+    "Cento domande su cosa ti piace fare, come vuoi lavorare e dove sei oggi. Alla fine i lavori più vicini a te, in ordine, con la strada per arrivarci.",
+  alternates: { canonical: "/questionario" },
+};
 export const dynamic = "force-dynamic";
 
 export default async function PaginaQuestionario() {

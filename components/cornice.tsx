@@ -66,7 +66,9 @@ export function PieDiPagina() {
           </nav>
         ))}
       </div>
-      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">© 2026 Chi Sarò Da Grande</p>
+      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">
+        © 2026 Chi Sarò Da Grande{SITO.partitaIva ? ` · ${SITO.titolare}, ${SITO.sede || SITO.citta} · P. IVA ${SITO.partitaIva}` : ""}
+      </p>
     </footer>
   );
 }
