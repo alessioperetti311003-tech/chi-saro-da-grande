@@ -1,0 +1,179 @@
+{
+  "slug": "pilota-droni",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Per la maggior parte dei droni serve un attestato ENAC: il primo (A1/A3) si prende con un corso e un esame online. Per lavori più complessi servono attestati superiori; molti piloti uniscono i droni a un mestiere come fotografo, geometra o agronomo.",
+  "cosaFa": "Il pilota di droni pianifica e fa voli per riprese video e foto, rilievi del territorio, ispezioni di tetti, ponti e impianti, controlli in agricoltura. Controlla regole e spazi aerei, prepara il drone, vola in sicurezza e consegna i dati elaborati.",
+  "giornataTipo": "Si studia la zona e si controllano le regole di volo, si preparano drone e batterie, si vola sul posto. Poi in ufficio si elaborano immagini e misure con software dedicati.",
+  "doveLavora": [
+    "Società di rilievi e ingegneria",
+    "Produzioni video",
+    "Aziende agricole e di servizi",
+    "Aziende di ispezioni industriali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pilotaggio",
+      "Regole e spazi aerei",
+      "Pianificazione del volo",
+      "Fotogrammetria",
+      "Manutenzione del drone"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Prudenza",
+      "Concentrazione",
+      "Autonomia",
+      "Problem solving"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Autonomia",
+    "Varietà",
+    "Precisione"
+  ],
+  "strade": [
+    {
+      "nome": "Riprese",
+      "testo": "Video e foto."
+    },
+    {
+      "nome": "Rilievi",
+      "testo": "Mappe e modelli 3D."
+    },
+    {
+      "nome": "Ispezioni",
+      "testo": "Impianti e infrastrutture."
+    },
+    {
+      "nome": "Agricoltura",
+      "testo": "Controllo delle colture."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico (geometri, aeronautico, elettronico) o un liceo vanno bene; conta l'interesse per tecnologia e regole.",
+      "azioni": [
+        "Prova un simulatore di volo",
+        "Interessati a mappe e fotografie",
+        "Cura matematica e tecnologia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Dai 16 anni, con il consenso dei genitori, si possono iniziare gli attestati ENAC.",
+      "azioni": [
+        "Studia il corso online di ENAC",
+        "Fai pratica in aree consentite",
+        "Impara le basi della fotografia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Attestati A1/A3 e A2, poi corsi per scenari più complessi e software di rilievo.",
+      "azioni": [
+        "Prendi l'attestato A2",
+        "Impara la fotogrammetria",
+        "Unisci i droni a un mestiere"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da pilota a responsabile delle operazioni o titolare di un'impresa di servizi con droni.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Aggiorna gli attestati",
+        "Assicurati e registrati come operatore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Geometri, fotografi e tecnici aggiungono i droni al loro lavoro con gli attestati ENAC.",
+    "azioni": [
+      "Prendi l'attestato A1/A3",
+      "Fai pratica con un drone piccolo",
+      "Impara un software di rilievo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo attestato",
+      "cosa": "Puoi volare in regola."
+    },
+    {
+      "quando": "Primo volo per un cliente",
+      "cosa": "Diventa un lavoro."
+    },
+    {
+      "quando": "Primo rilievo consegnato",
+      "cosa": "I dati servono davvero."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per pilotare droni da 250 grammi in su nella categoria aperta serve un attestato: per le sottocategorie A1 e A3 si ottiene superando un esame online di ENAC.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per l'attestato A2 serve già l'A1/A3; i ragazzi di 16 e 17 anni possono fare l'esame con il consenso di un genitore.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Pochi giorni per il primo attestato; alcuni mesi per quelli superiori e i software.",
+  "prospettive": "Rilievi, ispezioni e agricoltura usano sempre più droni; conta saper elaborare i dati, non solo volare.",
+  "carriereVicine": [
+    "geometra",
+    "fotografo",
+    "videomaker",
+    "agronomo",
+    "tecnico-ambientale",
+    "pilota"
+  ],
+  "fonti": [
+    {
+      "titolo": "Come si diventa pilota UAS (drone) OPEN A1/A3",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/come-si-diventa-pilota-uas-drone-open-a1a3/"
+    },
+    {
+      "titolo": "Come si diventa pilota UAS (drone) OPEN A2",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/come-si-diventa-pilota-uas-drone-open-a2/"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "In proprio si è pagati a lavoro o a giornata; da dipendente dipende dal contratto dell'azienda."
+    },
+    "costi": {
+      "testo": "Drone, batterie, assicurazione e software sono un investimento; l'esame online A1/A3 ha un piccolo costo."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro tecnico all'aperto",
+      "Settori diversi",
+      "Si inizia presto"
+    ],
+    "contro": [
+      "Regole da seguire con attenzione",
+      "Dipendi dal meteo",
+      "Attrezzatura costosa"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi gli attestati presto",
+    "Impara a elaborare i dati",
+    "Specializzati in un settore"
+  ],
+  "ai": "I droni volano sempre più da soli e l'AI analizza le immagini. Pianificare in sicurezza e capire cosa serve al cliente resta lavoro tuo."
+}

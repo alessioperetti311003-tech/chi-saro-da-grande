@@ -1,0 +1,191 @@
+{
+  "slug": "ecommerce-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Di solito si arriva con una laurea in economia, marketing o informatica, o con un ITS Academy del digitale, e con esperienza su negozi online.",
+  "cosaFa": "L'e-commerce manager gestisce un negozio online: cura catalogo, prezzi e schede prodotto, organizza promozioni e campagne, segue ordini, spedizioni e resi, analizza i dati di vendita e migliora il sito.",
+  "giornataTipo": "Controllo delle vendite del giorno, aggiornamento del catalogo, riunioni con marketing, magazzino e servizio clienti, analisi delle campagne. Nei periodi di saldi il lavoro aumenta.",
+  "doveLavora": [
+    "Aziende con negozio online",
+    "Marchi della moda e del lusso",
+    "Grande distribuzione",
+    "Agenzie digitali",
+    "Startup"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Piattaforme di e-commerce",
+      "Marketing digitale",
+      "Analisi dei dati di vendita",
+      "Logistica e resi",
+      "SEO e campagne a pagamento"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Spirito analitico",
+      "Problem solving",
+      "Comunicazione",
+      "Orientamento al cliente"
+    ]
+  },
+  "valori": [
+    "Risultati",
+    "Innovazione",
+    "Autonomia",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Marketplace",
+      "testo": "Vendita su piattaforme."
+    },
+    {
+      "nome": "Sito del marchio",
+      "testo": "Negozio proprio."
+    },
+    {
+      "nome": "Internazionale",
+      "testo": "Vendite all'estero."
+    },
+    {
+      "nome": "Dati",
+      "testo": "Analisi e ottimizzazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta la curiosità per tecnologia e commercio.",
+      "azioni": [
+        "Osserva come funziona un negozio online",
+        "Impara il foglio di calcolo",
+        "Prova a vendere qualcosa online con un adulto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia, informatica e inglese.",
+      "azioni": [
+        "Crea un piccolo negozio di prova",
+        "Impara le basi del marketing digitale",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in economia o marketing, o un ITS del digitale; stage in un e-commerce.",
+      "azioni": [
+        "Fai uno stage in un e-commerce",
+        "Impara una piattaforma",
+        "Studia l'analisi dei dati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a e-commerce manager, fino a responsabile del digitale.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara la logistica",
+        "Misura tutto"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi lavora nel commercio o nel marketing può passare all'e-commerce con corsi e un progetto pratico.",
+    "azioni": [
+      "Fai un corso sul commercio online",
+      "Proponi un progetto online nella tua azienda",
+      "Impara una piattaforma"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo negozio online lanciato",
+      "cosa": "Il progetto è vero."
+    },
+    {
+      "quando": "Primo periodo di saldi gestito",
+      "cosa": "Impari sotto pressione."
+    },
+    {
+      "quando": "Prima crescita delle vendite",
+      "cosa": "Le tue scelte funzionano."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Due anni di ITS o da tre a cinque di università.",
+  "prospettive": "Sempre più aziende vendono online e cercano chi sappia gestire il negozio e i dati.",
+  "carriereVicine": [
+    "digital-marketing",
+    "marketing-manager",
+    "supply-chain-manager",
+    "social-media-manager",
+    "buyer",
+    "commerciale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro vario",
+      "Risultati misurabili",
+      "Settore in crescita"
+    ],
+    "contro": [
+      "Picchi di lavoro nei saldi",
+      "Molti strumenti da conoscere",
+      "Pressione sui numeri"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara una piattaforma",
+    "Studia i dati",
+    "Conosci anche la logistica"
+  ],
+  "ai": "L'AI scrive schede prodotto e suggerisce prezzi e promozioni. Scegliere la strategia e curare il cliente resta lavoro tuo."
+}

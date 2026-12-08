@@ -1,0 +1,191 @@
+{
+  "slug": "project-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Di solito si arriva con una laurea e qualche anno di esperienza; le certificazioni di project management aiutano.",
+  "cosaFa": "Il project manager porta a termine un progetto: definisce obiettivi, tempi e costi, divide il lavoro, coordina le persone, controlla l'avanzamento e i rischi e tiene informati clienti e responsabili.",
+  "giornataTipo": "Riunioni con il team e con il cliente, aggiornamento del piano e dei costi, gestione di ritardi e problemi, report. Si usano software di pianificazione e molte comunicazioni.",
+  "doveLavora": [
+    "Aziende di software e digitale",
+    "Società di ingegneria e costruzioni",
+    "Società di consulenza",
+    "Industria",
+    "Enti pubblici e progetti europei"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pianificazione",
+      "Gestione dei costi",
+      "Gestione dei rischi",
+      "Metodi agili",
+      "Software di project management"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Comunicazione",
+      "Leadership",
+      "Negoziazione",
+      "Calma"
+    ]
+  },
+  "valori": [
+    "Responsabilità",
+    "Organizzazione",
+    "Risultati",
+    "Collaborazione"
+  ],
+  "strade": [
+    {
+      "nome": "IT e digitale",
+      "testo": "Software e servizi."
+    },
+    {
+      "nome": "Costruzioni",
+      "testo": "Cantieri e impianti."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Nuovi prodotti."
+    },
+    {
+      "nome": "Progetti europei",
+      "testo": "Fondi e partner."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta saper organizzare.",
+      "azioni": [
+        "Organizza una gita o un evento",
+        "Usa un'agenda per i compiti",
+        "Lavora in gruppo a un progetto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prendi ruoli di coordinamento nei progetti di classe.",
+      "azioni": [
+        "Coordina un lavoro di gruppo",
+        "Impara un'app di pianificazione",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea (ingegneria, economia o altro) e stage in progetti veri.",
+      "azioni": [
+        "Fai uno stage in un team di progetto",
+        "Studia le basi del project management",
+        "Impara i metodi agili"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente di progetto a project manager, fino a responsabile di più progetti.",
+      "azioni": [
+        "Prendi una certificazione",
+        "Gestisci progetti sempre più grandi",
+        "Cura la comunicazione con i clienti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano project manager dopo anni come tecnici o specialisti nel proprio settore.",
+    "azioni": [
+      "Proponiti per coordinare un progetto",
+      "Studia per una certificazione",
+      "Impara un software di pianificazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto coordinato",
+      "cosa": "Capisci il ruolo."
+    },
+    {
+      "quando": "Primo progetto in tempo e nel budget",
+      "cosa": "Il metodo funziona."
+    },
+    {
+      "quando": "Prima certificazione",
+      "cosa": "Il tuo lavoro è riconosciuto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "La norma UNI 11648:2022 descrive conoscenze, abilità e responsabilità del project manager; su questa base alcuni organismi di certificazione, tra cui AMiCERT dell'Aeronautica Militare, certificano i project manager.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, poi esperienza sul campo.",
+  "prospettive": "Molti settori organizzano il lavoro per progetti e cercano chi sappia coordinarli.",
+  "carriereVicine": [
+    "manager",
+    "ingegnere-gestionale",
+    "product-manager",
+    "europrogettista",
+    "business-analyst",
+    "capo-cantiere"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Schema di certificazione del project manager secondo la norma UNI 11648:2022",
+      "ente": "Aeronautica Militare, organismo di certificazione AMiCERT",
+      "url": "https://www.aeronautica.difesa.it/wp-content/uploads/2025/03/PROC-02-Schema-Certificazione-Project-Manager-rev-09.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Le certificazioni hanno costi di esame.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi i progetti arrivare in fondo",
+      "Lavori con molte persone",
+      "Utile in tanti settori"
+    ],
+    "contro": [
+      "Pressione su tempi e costi",
+      "Molte riunioni",
+      "Responsabilità sui risultati altrui"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara un metodo di lavoro",
+    "Cura la comunicazione",
+    "Fai esperienza nel settore che ti piace"
+  ],
+  "ai": "L'AI aggiorna piani, stima tempi e scrive report. Mettere d'accordo le persone e decidere cosa fare quando qualcosa va storto resta lavoro tuo."
+}

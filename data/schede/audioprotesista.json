@@ -1,0 +1,199 @@
+{
+  "slug": "audioprotesista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche audioprotesiche, ad accesso programmato, e l'iscrizione all'albo.",
+  "cosaFa": "L'audioprotesista aiuta chi sente poco: con la prescrizione del medico sceglie l'apparecchio acustico, prende l'impronta dell'orecchio, regola l'apparecchio al computer, insegna a usarlo e segue la persona nel tempo con controlli e regolazioni.",
+  "giornataTipo": "Appuntamenti con le persone: colloquio, prove di udito con gli strumenti, scelta e regolazione dell'apparecchio, controlli successivi. Una parte del tempo va a manutenzione e pratiche.",
+  "doveLavora": [
+    "Centri acustici",
+    "Ambulatori ospedalieri",
+    "Aziende produttrici di apparecchi",
+    "Come libero professionista",
+    "Studi associati"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Prove dell'udito",
+      "Presa dell'impronta",
+      "Regolazione degli apparecchi",
+      "Software di programmazione",
+      "Manutenzione"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Empatia",
+      "Comunicazione",
+      "Precisione",
+      "Orientamento al cliente"
+    ]
+  },
+  "valori": [
+    "Aiutare",
+    "Tecnologia",
+    "Relazioni",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Adulti e anziani",
+      "testo": "Il pubblico più ampio."
+    },
+    {
+      "nome": "Bambini",
+      "testo": "Udito nell'età della crescita."
+    },
+    {
+      "nome": "Impianti",
+      "testo": "Collaborazione con ospedali."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Formazione e prodotto."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Liceo scientifico o istituto tecnico biologico vanno bene; conta l'interesse per persone e tecnologia.",
+      "azioni": [
+        "Cura scienze e fisica",
+        "Informati su come funziona l'orecchio",
+        "Fai volontariato con persone anziane"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica e fisica servono per il test di ammissione.",
+      "azioni": [
+        "Prepara il test delle professioni sanitarie",
+        "Partecipa agli open day",
+        "Visita un centro acustico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con tirocinio in ambulatori e centri; la laurea abilita.",
+      "azioni": [
+        "Fai bene il tirocinio",
+        "Impara i software delle aziende",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da collaboratore in un centro a titolare di un centro proprio.",
+      "azioni": [
+        "Specializzati sui bambini o sugli impianti",
+        "Aggiornati sui nuovi apparecchi",
+        "Impara a gestire un centro"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora nel commercio o in sanità può iscriversi superando il test di ammissione.",
+    "azioni": [
+      "Informati sul test",
+      "Ripassa biologia e fisica",
+      "Parla con un audioprotesista"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di ammissione",
+      "cosa": "Si entra a numero programmato."
+    },
+    {
+      "quando": "Prima persona che torna a sentire bene",
+      "cosa": "Vedi l'effetto del tuo lavoro."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Puoi esercitare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea in Tecniche audioprotesiche dura tre anni ed è ad accesso programmato nazionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "Con una popolazione che invecchia, i centri acustici cercano audioprotesisti; i corsi hanno pochi posti.",
+  "carriereVicine": [
+    "audiometrista",
+    "logopedista",
+    "ottico",
+    "tecnico-ortopedico",
+    "tecnico-neurofisiopatologia"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche audioprotesiche, laurea triennale",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/tecniche-audioprotesiche-tdp-l/"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In un centro privato una parte può dipendere dalle vendite.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a comunicare",
+      "Rapporto lungo con i clienti",
+      "Laurea breve e abilitante"
+    ],
+    "contro": [
+      "Obiettivi di vendita in alcuni centri",
+      "Lavoro anche il sabato",
+      "Pochi posti all'università"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Sviluppa pazienza e ascolto",
+    "Aggiornati sui dispositivi"
+  ],
+  "ai": "Gli apparecchi usano l'AI per adattarsi ai rumori. Capire i bisogni della persona e regolare tutto con lei resta lavoro tuo."
+}

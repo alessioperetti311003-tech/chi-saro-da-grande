@@ -1,6 +1,6 @@
 # Schede complete: ordine di lavoro
 
-All'8 dicembre 2026: 305 carriere, 205 schede complete (lotti da 1 a 7 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
+All'8 dicembre 2026: 305 carriere, 255 schede complete (lotti da 1 a 9 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
 questionario, lavori vicini) e l'invito a contribuire.
 
 Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
@@ -65,20 +65,27 @@ commercio di Ferrara e Ravenna e Registro delle imprese (avvio d'impresa), UNI e
 nazionale di cinema (produzione, scenografia, costume), pagine dei corsi di laurea per erborista, enologo, matematico, audiometrista
 e tecnico della prevenzione, scheda dei requisiti RSPP dell'Università di Chieti-Pescara (maggio 2026).
 
-## Lotto 8 (prossimo)
+## Lotto 8 (completato l'8 dicembre 2026)
 
 Dalla simulazione dell'8 dicembre 2026 dopo il lotto 7: tecnico-audio, funzionario-giudiziario, fisico, assistente-parlamentare,
 tecnico-neurofisiopatologia, riparatore-elettronica, commerciale, compositore, dottore-forestale, game-developer,
 tecnologo-alimentare, project-manager, fumettista, tecnico-laboratorio-biomedico, statistico, consulente-lavoro, manager,
 audioprotesista, motion-designer, esperto-sostenibilita, sommelier, doppiatore, imprenditore-agricolo, designer, europrogettista.
 
-## Lotto 9 (dopo il lotto 8)
+## Lotto 9 (completato l'8 dicembre 2026)
 
 Le cinque carriere dei trasporti aggiunte l'8 dicembre 2026 (autista-autobus, istruttore-guida, tassista, corriere, capotreno) e le
 venti seguenti nella simulazione con il catalogo a 305: supply-chain-manager, ingegnere-machine-learning, illustratore,
 instructional-designer, agronomo, event-planner, copywriter, fashion-designer, astrofisico, consulente-ai, travel-designer,
 piastrellista, consulente-privacy, ecommerce-manager, chimico, pilota-droni, infermiere-pediatrico, tecnico-ortopedico,
 guida-alpina, bioinformatico.
+
+## Lotto 10 (prossimo)
+
+Dalla simulazione dell'8 dicembre 2026 dopo il lotto 9 (2.000 profili casuali): game-designer, tecnico-luci, ingegnere-robotico,
+energy-manager, ingegnere-materiali, biologo, chimico-farmaceutico, professore-universitario, attuario, business-analyst, filologo,
+conduttore-radio-tv, tecnico-radiologia, tatuatore, pizzaiolo, esperto-scienze-forensi, esperto-fintech, ballerino, urbanista,
+meteorologo, pittore-edile, linguista-computazionale, biotecnologo, giurista-impresa, ingegnere-chimico.
 
 ## Lotti successivi
 
@@ -105,3 +112,19 @@ Carriere tolte il 7 dicembre 2026 (scelta di Alessio): analista OSINT, consulent
 growth marketer, tecnico della manifattura additiva, tecnico della mobilità elettrica, tecnico dell'agricoltura di precisione,
 topografo con droni, venture capital analyst, apicoltore. I vecchi indirizzi portano alla carriera più vicina (`next.config.ts`); dove
 era lo stesso lavoro con un altro nome, il nome resta in `altriNomi` (per esempio SEO specialist nel digital marketing).
+
+Il lotto 8 è generato da `gen_lotto8.py` con i dati in `gen_lotto8_dati.py`. Fonti nuove: Conservatori di Perugia e Trento (Tecnico
+del suono, Composizione), Ministero della Giustizia (concorso del 30 luglio 2025), Camera dei deputati (collaboratori dei deputati),
+decreto del 2018 sull'albo dei chimici e dei fisici, Camera di commercio Riviere di Liguria (agenti di commercio, guida del 17 luglio
+2026), Università di Milano (titoli per gli esami di Stato 2026, tecnologo alimentare), Università di Bologna (esame di Stato per
+agronomi e forestali), Università di Brescia (tirocinio dei consulenti del lavoro), Accademia di Belle Arti di Bologna, Commissione
+europea (portale Funding and Tenders), schema UNI 11648:2022 di AMiCERT, pagine dei corsi di Pisa, Firenze e Milano.
+Da ricontrollare: il funzionario giudiziario cita il concorso del 2025 e va aggiornato al bando successivo.
+
+Il lotto 9 è generato da `gen_lotto9.py` con i dati in `gen_lotto9_dati.py`. Fonti nuove: Ministero delle Infrastrutture e dei
+Trasporti (patente D, CQC, CAP), Camera di commercio di Salerno (ruolo dei conducenti), Provincia autonoma di Trento e decreto 17/2011
+(istruttori di autoscuola), Trenord (selezione capitreno 2026) e nota ANSFISA sui requisiti sanitari, ENAC (attestati per droni A1/A3
+e A2), EDPB e Garante (RPD), Commissione europea (prime norme dell'AI Act), Regione Lombardia e legge 6/1989 (guide alpine),
+Università di Roma Tor Vergata, Ferrara, Bari, Bologna e Sapienza. Da ricontrollare: istruttore di guida (regole regionali), capotreno
+(requisiti delle singole aziende), AI Act (le regole sono state modificate nel 2026).
+

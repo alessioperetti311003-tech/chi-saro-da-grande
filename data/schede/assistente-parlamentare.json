@@ -1,0 +1,181 @@
+{
+  "slug": "assistente-parlamentare",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio: il parlamentare sceglie i suoi collaboratori di fiducia. Di solito si arriva con una laurea (giurisprudenza, scienze politiche, economia) e l'esperienza in politica o in associazioni.",
+  "cosaFa": "Il collaboratore parlamentare affianca un deputato, un senatore o un consigliere regionale: studia i testi di legge, prepara emendamenti, interventi e comunicati, segue le commissioni, gestisce agenda, incontri e rapporti con il territorio.",
+  "giornataTipo": "Lettura di documenti e dossier, ricerca di dati, scrittura di testi, riunioni con il parlamentare e con altri staff, telefonate con associazioni e cittadini. Nei giorni di voto il ritmo è serrato.",
+  "doveLavora": [
+    "Camera dei deputati e Senato",
+    "Consigli regionali",
+    "Parlamento europeo",
+    "Gruppi politici",
+    "Uffici di comunicazione politica"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Procedura legislativa",
+      "Scrittura di testi e discorsi",
+      "Analisi delle politiche",
+      "Comunicazione e social media",
+      "Ricerca di dati"
+    ],
+    "trasversali": [
+      "Discrezione",
+      "Scrittura chiara",
+      "Resistenza allo stress",
+      "Capacità di relazione",
+      "Flessibilità"
+    ]
+  },
+  "valori": [
+    "Bene comune",
+    "Influenza",
+    "Relazioni",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Legislativo",
+      "testo": "Leggi ed emendamenti."
+    },
+    {
+      "nome": "Comunicazione",
+      "testo": "Discorsi e social."
+    },
+    {
+      "nome": "Territorio",
+      "testo": "Rapporti con il collegio."
+    },
+    {
+      "nome": "Europa",
+      "testo": "Parlamento europeo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; contano curiosità per la politica e scrittura.",
+      "azioni": [
+        "Segui le notizie ogni giorno",
+        "Partecipa al consiglio studentesco",
+        "Scrivi testi argomentativi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto, storia e lingue; partecipa a simulazioni del Parlamento.",
+      "azioni": [
+        "Fai il rappresentante d'istituto",
+        "Partecipa a una simulazione parlamentare",
+        "Leggi un disegno di legge"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in giurisprudenza, scienze politiche o economia; tirocini nelle istituzioni.",
+      "azioni": [
+        "Cerca tirocini presso le istituzioni",
+        "Impegnati in un'associazione o in un partito",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da collaboratore a capo staff, consulente politico o portavoce.",
+      "azioni": [
+        "Costruisci una rete di contatti",
+        "Specializzati in un tema",
+        "Cura la scrittura"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi viene da giornalismo, associazioni o consulenza può entrare in uno staff politico per competenze su un tema.",
+    "azioni": [
+      "Specializzati in un tema",
+      "Fatti conoscere nelle associazioni",
+      "Offri analisi e testi chiari"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo tirocinio in un'istituzione",
+      "cosa": "Vedi come nascono le leggi."
+    },
+    {
+      "quando": "Primo emendamento scritto",
+      "cosa": "Il tuo testo entra nel processo."
+    },
+    {
+      "quando": "Primo incarico fisso",
+      "cosa": "Diventa un lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla Camera un deputato può usare il rimborso per l'esercizio del mandato per assumere fino a tre collaboratori; il rapporto di lavoro è di fiducia e la retribuzione è pagata dalla Camera.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea; poi conta l'esperienza.",
+  "prospettive": "Il lavoro dipende dalle elezioni e dalla fiducia del parlamentare: i contratti durano spesso quanto il mandato.",
+  "carriereVicine": [
+    "politico",
+    "relazioni-istituzionali",
+    "ufficio-stampa",
+    "funzionario-pubblico",
+    "giornalista",
+    "sindacalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il trattamento economico dei deputati",
+      "ente": "Camera dei deputati",
+      "url": "https://www.camera.it/leg19/383?conoscerelacamera=4"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Il compenso dipende dal contratto con il parlamentare e dall'istituzione."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Vedi da vicino come si fanno le leggi",
+      "Lavoro vario",
+      "Contatti con molte persone"
+    ],
+    "contro": [
+      "Lavoro legato al mandato",
+      "Orari imprevedibili",
+      "Ambiente competitivo"
+    ]
+  },
+  "stradeMigliori": [
+    "Impegnati presto in politica o associazioni",
+    "Cura la scrittura",
+    "Specializzati in un tema"
+  ],
+  "ai": "L'AI riassume dossier e prepara bozze. Capire gli equilibri politici e scegliere le parole giuste resta lavoro tuo."
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "commerciale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio per lavorare nelle vendite. Diploma o laurea in economia aiutano; per fare l'agente di commercio in proprio servono requisiti di legge.",
+  "cosaFa": "Il commerciale trova nuovi clienti, presenta prodotti o servizi, capisce cosa serve, tratta prezzi e condizioni e segue il cliente nel tempo. Lavora da dipendente in azienda o come agente di commercio per una o più imprese.",
+  "giornataTipo": "Telefonate e messaggi, visite ai clienti, presentazioni, offerte e trattative. Poi si aggiornano il gestionale e gli obiettivi con il responsabile. Si viaggia spesso nella propria zona.",
+  "doveLavora": [
+    "Aziende di ogni settore",
+    "Come agente di commercio",
+    "Distributori e grossisti",
+    "Società di software e servizi",
+    "Concessionarie"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche di vendita",
+      "Trattativa",
+      "Conoscenza del prodotto",
+      "CRM e gestionali",
+      "Preparazione delle offerte"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Ascolto",
+      "Resilienza",
+      "Intraprendenza",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Relazioni",
+    "Guadagno",
+    "Autonomia",
+    "Sfida"
+  ],
+  "strade": [
+    {
+      "nome": "Vendita ad aziende",
+      "testo": "Trattative lunghe."
+    },
+    {
+      "nome": "Agente di commercio",
+      "testo": "In proprio, a provvigione."
+    },
+    {
+      "nome": "Account manager",
+      "testo": "Clienti già acquisiti."
+    },
+    {
+      "nome": "Export",
+      "testo": "Clienti esteri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico economico o un liceo vanno bene; conta stare bene con le persone.",
+      "azioni": [
+        "Prova a vendere a un mercatino",
+        "Allena il parlare in pubblico",
+        "Cura italiano e lingue"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia, lingue e un lavoretto a contatto con il pubblico.",
+      "azioni": [
+        "Fai un lavoro estivo in negozio",
+        "Partecipa a progetti di impresa a scuola",
+        "Impara a fare una presentazione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Si può lavorare dopo il diploma; una laurea in economia apre ruoli più alti.",
+      "azioni": [
+        "Fai un corso di tecniche di vendita",
+        "Impara un CRM",
+        "Valuta un ITS del marketing"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior, fino a responsabile vendite o agente in proprio.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Costruisci una rete di clienti",
+        "Valuta i requisiti per fare l'agente"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi ha lavorato con il pubblico può passare alle vendite in poco tempo.",
+    "azioni": [
+      "Candidati come commerciale junior",
+      "Fai un corso di vendita",
+      "Scegli un settore che conosci"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo contratto chiuso",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo cliente fidelizzato",
+      "cosa": "La relazione dura."
+    },
+    {
+      "quando": "Primo mandato da agente",
+      "cosa": "Lavori in proprio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per fare l'agente di commercio serve uno di questi requisiti: un diploma commerciale o una laurea in materie commerciali o giuridiche, un corso riconosciuto dalla Regione, oppure almeno due anni di lavoro nelle vendite negli ultimi cinque.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'attività di agente di commercio non si può fare da dipendente né insieme alla mediazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Dal diploma si può iniziare subito; con la laurea servono tre o cinque anni in più.",
+  "prospettive": "Le aziende cercano spesso commerciali capaci. Il guadagno cresce con i risultati.",
+  "carriereVicine": [
+    "agente-immobiliare",
+    "agente-assicurativo",
+    "export-manager",
+    "buyer",
+    "marketing-manager",
+    "commesso"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida per agenti e rappresentanti di commercio, versione del 17 luglio 2026",
+      "ente": "Camera di commercio Riviere di Liguria",
+      "url": "https://www.rivlig.camcom.gov.it/sites/default/files/contenuto_redazione/SERVIZI%20ALLE%20IMPRESE/Registro%20imprese/Agenti%20di%20commercio/GUIDA%20%20AGENTI%20E%20RAPPRESENTANTI%20DI%20COMMERCIO%2017.7.2026.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente c'è uno stipendio con premi; da agente si guadagna a provvigione sulle vendite."
+    },
+    "costi": {
+      "testo": "Per l'agente in proprio ci sono costi di auto, contributi e iscrizioni."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Guadagno legato ai risultati",
+      "Molta autonomia",
+      "Sempre a contatto con persone"
+    ],
+    "contro": [
+      "Obiettivi da raggiungere",
+      "Molti spostamenti",
+      "Rifiuti frequenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli un prodotto in cui credi",
+    "Impara ad ascoltare",
+    "Tieni ordinato il tuo CRM"
+  ],
+  "ai": "L'AI trova contatti, scrive email e prevede chi comprerà. Costruire fiducia con un cliente resta lavoro tuo."
+}

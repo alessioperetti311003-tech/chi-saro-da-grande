@@ -1,0 +1,188 @@
+{
+  "slug": "tecnico-audio",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in un conservatorio (corso di Tecnico del suono), in un ITS Academy, alla Scuola nazionale di cinema o facendo pratica in studio e sui palchi.",
+  "cosaFa": "Il tecnico del suono registra, mixa e diffonde l'audio. In studio cattura voci e strumenti e li mette in equilibrio; ai concerti regola casse e microfoni; nel cinema e nei podcast registra la presa diretta e cura la post produzione.",
+  "giornataTipo": "Si montano microfoni e cavi, si fanno le prove con musicisti o attori, si registra o si segue lo spettacolo dal mixer. Dopo, al computer, si pulisce e si mixa il materiale. Gli orari seguono prove e serate.",
+  "doveLavora": [
+    "Studi di registrazione",
+    "Concerti e teatri",
+    "Produzioni di cinema e serie",
+    "Radio, TV e podcast",
+    "Service audio per eventi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Microfoni e microfonaggio",
+      "Mixer analogici e digitali",
+      "Software di registrazione (DAW)",
+      "Acustica",
+      "Montaggio e mix"
+    ],
+    "trasversali": [
+      "Orecchio attento",
+      "Calma sotto pressione",
+      "Precisione",
+      "Lavoro in squadra",
+      "Flessibilità"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Tecnologia",
+    "Musica",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Studio",
+      "testo": "Registrazione e mix di dischi."
+    },
+    {
+      "nome": "Live",
+      "testo": "Concerti, teatri, eventi."
+    },
+    {
+      "nome": "Cinema e serie",
+      "testo": "Presa diretta e post produzione."
+    },
+    {
+      "nome": "Radio e podcast",
+      "testo": "Voce e montaggio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Conta la passione per musica e tecnologia: qualsiasi scuola va bene, un liceo musicale o un istituto tecnico aiutano.",
+      "azioni": [
+        "Registra la tua musica o quella di amici",
+        "Prova un programma gratuito di registrazione",
+        "Ascolta con attenzione come suonano i dischi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fai pratica con band, teatro della scuola, radio o podcast.",
+      "azioni": [
+        "Offriti per l'audio di uno spettacolo",
+        "Impara a usare un piccolo mixer",
+        "Studia le basi dell'acustica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso di Tecnico del suono in conservatorio, un ITS o la Scuola nazionale di cinema.",
+      "azioni": [
+        "Prepara l'esame di ammissione",
+        "Fai tirocini in studio e nei service",
+        "Costruisci un portfolio di registrazioni"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte come assistente e si cresce fino a fonico, mixer o responsabile tecnico.",
+      "azioni": [
+        "Specializzati: live, studio o cinema",
+        "Impara più software",
+        "Cura i contatti con artisti e produzioni"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti come assistenti in un service o in uno studio.",
+    "azioni": [
+      "Offriti come assistente in un service audio",
+      "Fai un corso breve sui mixer digitali",
+      "Registra progetti piccoli per farti conoscere"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima registrazione completa",
+      "cosa": "Capisci tutto il processo."
+    },
+    {
+      "quando": "Primo concerto al mixer",
+      "cosa": "La responsabilità è tua."
+    },
+    {
+      "quando": "Primo lavoro pagato",
+      "cosa": "Il tuo orecchio vale."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al conservatorio il diploma accademico di primo livello in Tecnico del suono (DCPL61) si ottiene dopo un esame di ammissione con prove pratiche e orali.",
+      "fonte": 1
+    },
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel bando 2025-2028 il corso di Suono a Roma aveva 9 posti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di conservatorio, di ITS o di Scuola nazionale di cinema; poi molta pratica.",
+  "prospettive": "Il lavoro c'è nei concerti, negli eventi, nei podcast e nelle produzioni video. Spesso si lavora a progetto e i primi anni il guadagno è variabile.",
+  "carriereVicine": [
+    "producer-musicale",
+    "musicista",
+    "tecnico-luci",
+    "montatore",
+    "podcaster",
+    "compositore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Diploma accademico di primo livello in Tecnico del suono (DCPL61): programma dell'esame di ammissione",
+      "ente": "Conservatorio di musica di Perugia",
+      "url": "https://www.conservatorioperugia.it/wp-content/uploads/2023/08/Programma-di-Ammissione-I-Livello-Tecnico-del-Suono.pdf"
+    },
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore; a progetto il compenso dipende da date e produzioni."
+    },
+    "costi": {
+      "testo": "Conservatori e ITS statali hanno contributi legati all'ISEE; corsi privati e attrezzatura costano di più."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con la musica e le storie",
+      "Ogni progetto è diverso",
+      "Si impara molto sul campo"
+    ],
+    "contro": [
+      "Orari di sera e nel fine settimana",
+      "Lavoro a progetto all'inizio",
+      "Molto tempo in piedi ai concerti"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica il prima possibile",
+    "Costruisci un portfolio",
+    "Impara bene un software"
+  ],
+  "ai": "L'AI pulisce i rumori, separa le tracce e propone un primo mix. Scegliere come deve suonare un brano e gestire un concerto dal vivo resta lavoro tuo."
+}

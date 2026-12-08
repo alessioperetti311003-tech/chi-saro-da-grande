@@ -1,0 +1,190 @@
+{
+  "slug": "consulente-ai",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva da informatica, ingegneria, economia o dal settore in cui si lavora, con corsi sull'AI e molta pratica con gli strumenti.",
+  "cosaFa": "Il consulente di intelligenza artificiale aiuta aziende ed enti a capire dove l'AI è utile, sceglie gli strumenti, prepara progetti pilota, forma le persone e controlla che l'uso sia sicuro, utile e rispettoso delle regole.",
+  "giornataTipo": "Incontri con i clienti per capire processi e problemi, prove con strumenti di AI, preparazione di proposte e corsi, misura dei risultati. Molto tempo va ad aggiornarsi.",
+  "doveLavora": [
+    "Società di consulenza",
+    "Aziende di software",
+    "Uffici innovazione delle aziende",
+    "Enti pubblici",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Strumenti di AI generativa",
+      "Analisi dei processi",
+      "Gestione dei dati",
+      "Formazione degli utenti",
+      "Regole su AI e privacy"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Curiosità",
+      "Spirito critico",
+      "Problem solving",
+      "Capacità di spiegare"
+    ]
+  },
+  "valori": [
+    "Innovazione",
+    "Utilità",
+    "Imparare",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Strategia",
+      "testo": "Dove usare l'AI."
+    },
+    {
+      "nome": "Progetti",
+      "testo": "Prove e introduzione."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Corsi per le persone."
+    },
+    {
+      "nome": "Regole",
+      "testo": "Uso sicuro e conforme."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta la curiosità per la tecnologia e per come lavorano le persone.",
+      "azioni": [
+        "Prova gli strumenti di AI con spirito critico",
+        "Impara a programmare un po'",
+        "Cura italiano e inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Informatica, matematica ed economia aiutano.",
+      "azioni": [
+        "Fai un progetto che usa l'AI per un problema vero",
+        "Impara le basi dei dati",
+        "Leggi notizie sull'AI ogni settimana"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea o un ITS del digitale, più corsi sull'AI e sulle regole europee.",
+      "azioni": [
+        "Segui corsi sull'AI",
+        "Fai uno stage in una società di consulenza",
+        "Costruisci casi di studio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista a consulente senior o responsabile dell'innovazione.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Aggiornati di continuo",
+        "Misura sempre i risultati"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi conosce bene un settore può diventare il riferimento sull'AI per quel settore.",
+    "azioni": [
+      "Introduci l'AI in un processo del tuo lavoro",
+      "Segui un corso specifico",
+      "Racconta i risultati ottenuti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto pilota",
+      "cosa": "Vedi cosa funziona davvero."
+    },
+    {
+      "quando": "Primo corso tenuto",
+      "cosa": "Aiuti altri a imparare."
+    },
+    {
+      "quando": "Primo progetto adottato",
+      "cosa": "Il lavoro cambia per le persone."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2 febbraio 2025 si applicano le prime regole del regolamento europeo sull'intelligenza artificiale, tra cui quelle sull'alfabetizzazione in materia di IA e il divieto di alcuni usi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due a cinque anni tra ITS o laurea, più corsi continui.",
+  "prospettive": "Molte organizzazioni vogliono usare l'AI ma non sanno come: la domanda di consulenza è alta e cambia in fretta.",
+  "carriereVicine": [
+    "ingegnere-machine-learning",
+    "consulente-aziendale",
+    "eticista-ai",
+    "data-scientist",
+    "formatore-aziendale",
+    "business-analyst"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Si applicano le prime norme della legge sull'intelligenza artificiale",
+      "ente": "Commissione europea",
+      "url": "https://digital-strategy.ec.europa.eu/it/news/first-rules-artificial-intelligence-act-are-now-applicable"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'azienda; da libero professionista il compenso è a giornata o a progetto."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Settore nuovo e richiesto",
+      "Lavori con settori diversi",
+      "Aiuti le persone a lavorare meglio"
+    ],
+    "contro": [
+      "Tutto cambia in fretta",
+      "Aspettative a volte eccessive",
+      "Responsabilità sui rischi"
+    ]
+  },
+  "stradeMigliori": [
+    "Prova gli strumenti ogni giorno",
+    "Impara le regole europee",
+    "Misura i risultati"
+  ],
+  "ai": "L'AI è lo strumento del tuo lavoro. Capire quando non serve e dire la verità ai clienti resta tuo."
+}

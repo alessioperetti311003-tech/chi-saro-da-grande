@@ -1,0 +1,191 @@
+{
+  "slug": "agronomo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia agraria: laurea triennale e magistrale. Per firmare progetti e perizie servono l'esame di Stato e l'iscrizione all'albo dei dottori agronomi e dottori forestali.",
+  "cosaFa": "L'agronomo consiglia le aziende agricole su coltivazioni, terreni, concimi, irrigazione, difesa delle piante e sostenibilità. Fa perizie e stime, progetta impianti e piani aziendali e aiuta a ottenere i contributi.",
+  "giornataTipo": "Sopralluoghi in campo, analisi del terreno e delle colture, riunioni con agricoltori, poi in ufficio relazioni, progetti e pratiche per bandi e contributi.",
+  "doveLavora": [
+    "Come libero professionista",
+    "Organizzazioni agricole",
+    "Aziende di sementi e fertilizzanti",
+    "Enti pubblici e Regioni",
+    "Cooperative e consorzi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Agronomia e coltivazioni",
+      "Analisi del suolo",
+      "Difesa delle piante",
+      "Estimo e perizie",
+      "Bandi e politica agricola"
+    ],
+    "trasversali": [
+      "Spirito di osservazione",
+      "Comunicazione",
+      "Autonomia",
+      "Problem solving",
+      "Pianificazione"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Utilità",
+    "Ambiente",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Consulenza",
+      "testo": "Aziende agricole."
+    },
+    {
+      "nome": "Agricoltura di precisione",
+      "testo": "Sensori e dati."
+    },
+    {
+      "nome": "Perizie",
+      "testo": "Stime e danni."
+    },
+    {
+      "nome": "Pubblico",
+      "testo": "Controlli e programmi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Liceo scientifico o istituto tecnico agrario vanno bene; conta l'interesse per piante e territorio.",
+      "azioni": [
+        "Coltiva un orto",
+        "Osserva come cambiano i campi con le stagioni",
+        "Cura scienze e matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica ed economia sono la base.",
+      "azioni": [
+        "Fai uno stage in un'azienda agricola",
+        "Impara a leggere un'analisi del terreno",
+        "Visita una fiera agricola"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in scienze agrarie, poi magistrale (per esempio LM-69) per l'esame di Stato.",
+      "azioni": [
+        "Fai tirocini in aziende e studi",
+        "Impara il GIS e i dati da satellite",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Libera professione, aziende del settore o enti pubblici.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Specializzati in una coltura",
+        "Aggiornati sui bandi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea triennale agraria può passare alla magistrale; con la sola triennale c'è la sezione B dell'albo.",
+    "azioni": [
+      "Valuta la magistrale",
+      "Fai esperienza in un'azienda",
+      "Informati sull'esame per agronomo iunior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo sopralluogo in campo",
+      "cosa": "Capisci il lavoro vero."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Puoi firmare."
+    },
+    {
+      "quando": "Primo raccolto migliorato",
+      "cosa": "Il consiglio ha funzionato."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per dottore agronomo e dottore forestale (sezione A) si accede con alcune lauree magistrali, tra cui LM-69 (scienze agrarie) e LM-73 (scienze forestali).",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel settore agronomico la prova pratica dell'esame di Stato chiede un progetto di pianificazione del territorio o di un semplice edificio rurale, con le stime economiche.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "Clima, acqua e sostenibilità rendono necessari consulenti preparati; molti lavorano in libera professione.",
+  "carriereVicine": [
+    "dottore-forestale",
+    "imprenditore-agricolo",
+    "enologo",
+    "tecnologo-alimentare",
+    "paesaggista",
+    "pilota-droni"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esami di Stato 2026: titoli di accesso richiesti",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/sites/default/files/2026-06/Titoli%20di%20accesso%20richiesti__0.pdf"
+    },
+    {
+      "titolo": "Esame di Stato per dottore agronomo e dottore forestale (sezione A)",
+      "ente": "Università di Bologna",
+      "url": "https://www.unibo.it/it/studiare/verso-il-mondo-del-lavoro/esami-di-stato/dottore-agronomo-e-dottore-forestale-sezione-a-1"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro all'aperto e in ufficio",
+      "Utile per cibo e ambiente",
+      "Libera professione possibile"
+    ],
+    "contro": [
+      "Molti spostamenti",
+      "Clienti con margini stretti",
+      "Burocrazia dei contributi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica sul campo",
+    "Impara i dati da satellite",
+    "Prendi l'abilitazione"
+  ],
+  "ai": "Sensori, satelliti e AI misurano le colture. Interpretare i dati con l'agricoltore e decidere cosa fare resta lavoro tuo."
+}

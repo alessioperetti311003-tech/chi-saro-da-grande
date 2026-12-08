@@ -1,0 +1,181 @@
+{
+  "slug": "istruttore-guida",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Servono almeno 21 anni, un diploma di scuola superiore, le patenti delle categorie che si insegnano, un corso di formazione e l'esame di abilitazione. Per insegnare solo la teoria bastano 18 anni, il diploma e la patente B, oltre al corso e all'esame.",
+  "cosaFa": "L'istruttore di scuola guida insegna a guidare: accompagna gli allievi nelle lezioni pratiche con l'auto a doppi comandi, spiega le manovre, corregge gli errori e li prepara all'esame. L'insegnante di teoria spiega in aula il codice della strada e prepara al quiz.",
+  "giornataTipo": "Una lezione dopo l'altra in strada, con allievi di livelli diversi; poi lezioni di teoria in aula e accompagnamento agli esami alla Motorizzazione. Gli orari seguono quelli degli allievi.",
+  "doveLavora": [
+    "Autoscuole",
+    "Centri di istruzione per patenti professionali",
+    "Corsi di guida sicura",
+    "Autoscuola propria"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Codice della strada",
+      "Didattica della guida",
+      "Guida di diverse categorie di veicoli",
+      "Primo soccorso",
+      "Preparazione agli esami"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Calma",
+      "Chiarezza",
+      "Attenzione",
+      "Capacità di incoraggiare"
+    ]
+  },
+  "valori": [
+    "Insegnare",
+    "Sicurezza",
+    "Relazioni",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Istruttore di guida",
+      "testo": "Lezioni pratiche."
+    },
+    {
+      "nome": "Insegnante di teoria",
+      "testo": "Lezioni in aula."
+    },
+    {
+      "nome": "Patenti superiori",
+      "testo": "Camion e autobus."
+    },
+    {
+      "nome": "Titolare",
+      "testo": "Autoscuola propria."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene, purché porti al diploma; conta la pazienza.",
+      "azioni": [
+        "Aiuta un compagno a capire un argomento",
+        "Impara il codice della strada",
+        "Osserva come spiegano i bravi insegnanti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Patente B appena possibile e tanta esperienza di guida.",
+      "azioni": [
+        "Prendi la patente B",
+        "Guida in condizioni diverse",
+        "Fai un corso di primo soccorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso per insegnante o istruttore e esame di abilitazione; servono le patenti delle categorie da insegnare.",
+      "azioni": [
+        "Informati sul corso nella tua regione",
+        "Prendi le patenti necessarie",
+        "Prepara l'esame"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da istruttore a insegnante, fino a titolare di autoscuola.",
+      "azioni": [
+        "Prendi entrambe le abilitazioni",
+        "Aggiungi le patenti superiori",
+        "Valuta l'apertura di un'autoscuola"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano istruttori da adulti, dopo anni di guida e un corso di abilitazione.",
+    "azioni": [
+      "Controlla i requisiti nella tua provincia",
+      "Iscriviti al corso",
+      "Fai pratica come assistente in un'autoscuola"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Abilitazione",
+      "cosa": "Puoi insegnare."
+    },
+    {
+      "quando": "Primo allievo promosso",
+      "cosa": "Vedi il risultato del tuo lavoro."
+    },
+    {
+      "quando": "Prima classe di teoria",
+      "cosa": "Impari a spiegare a molti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In provincia di Trento, dove gli esami li organizza la Provincia, per l'abilitazione di istruttore servono almeno 21 anni, un diploma di scuola superiore di cinque anni, le patenti delle categorie da insegnare e un corso con 90 ore di teoria più le ore di pratica.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per l'abilitazione di insegnante di teoria servono almeno 18 anni, lo stesso diploma, la patente B e un corso di 160 ore.",
+      "fonte": 1
+    },
+    {
+      "testo": "Le regole nazionali su corsi e abilitazione sono nel decreto 17 del 2011 del Ministero delle Infrastrutture e dei Trasporti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Pochi mesi tra corso ed esame, dopo il diploma e le patenti.",
+  "prospettive": "Le autoscuole cercano istruttori, soprattutto con le patenti per camion e autobus.",
+  "carriereVicine": [
+    "autista-autobus",
+    "insegnante",
+    "autotrasportatore",
+    "formatore-aziendale",
+    "tassista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Autoscuola: abilitazione di insegnante e istruttore",
+      "ente": "Provincia autonoma di Trento",
+      "url": "https://www.provincia.tn.it/Servizi/Autoscuola-Abilitazione-di-insegnante-ed-istruttore"
+    },
+    {
+      "titolo": "Decreto 26 gennaio 2011, n. 17, sull'abilitazione di insegnanti e istruttori di autoscuola (testo vigente)",
+      "ente": "Normattiva",
+      "url": "https://www.normattiva.it/eli/id/2011/03/10/011G0056/CONSOLIDATED"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto delle autoscuole; da titolare dipende dagli allievi."
+    },
+    "costi": {
+      "testo": "Corso e patenti superiori hanno un costo; le tariffe dipendono dall'ente e dall'autoscuola."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a diventare autonome",
+      "Lavoro con tante persone diverse",
+      "Si inizia senza laurea"
+    ],
+    "contro": [
+      "Molte ore in auto",
+      "Allievi agitati",
+      "Orari spezzati e serali"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi più patenti possibili",
+    "Allena la pazienza",
+    "Prendi anche l'abilitazione di teoria"
+  ],
+  "ai": "Simulatori e app aiutano con il quiz e la teoria. Stare accanto a un allievo in strada e insegnargli a guidare resta lavoro tuo."
+}

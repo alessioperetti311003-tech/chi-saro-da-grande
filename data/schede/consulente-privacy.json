@@ -1,0 +1,191 @@
+{
+  "slug": "consulente-privacy",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio né un albo. Di solito si arriva con una laurea in giurisprudenza, informatica o economia e corsi specifici sulla protezione dei dati.",
+  "cosaFa": "Il consulente privacy aiuta aziende ed enti a trattare i dati personali nel rispetto del regolamento europeo (GDPR): analizza come vengono usati i dati, prepara informative e registri, valuta i rischi, forma il personale e gestisce le violazioni. Può essere nominato responsabile della protezione dei dati (RPD o DPO).",
+  "giornataTipo": "Riunioni con i reparti per capire come girano i dati, scrittura di documenti, risposte a richieste di clienti e cittadini, controlli su sistemi informatici e fornitori. A volte si gestiscono incidenti urgenti.",
+  "doveLavora": [
+    "Società di consulenza",
+    "Studi legali",
+    "Aziende private",
+    "Enti pubblici e scuole",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "GDPR e codice privacy",
+      "Valutazione dei rischi",
+      "Sicurezza informatica di base",
+      "Redazione di documenti",
+      "Formazione del personale"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Riservatezza",
+      "Comunicazione",
+      "Spirito critico",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Etica",
+    "Precisione",
+    "Tutela delle persone",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Legale",
+      "testo": "Contratti e documenti."
+    },
+    {
+      "nome": "Tecnica",
+      "testo": "Sicurezza dei sistemi."
+    },
+    {
+      "nome": "RPD",
+      "testo": "Responsabile per un ente."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Corsi al personale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta l'interesse per regole e tecnologia.",
+      "azioni": [
+        "Leggi come le app usano i tuoi dati",
+        "Cura italiano e informatica",
+        "Interessati ai diritti online"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto, informatica e inglese sono utili.",
+      "azioni": [
+        "Leggi l'informativa di un'app",
+        "Impara le basi della sicurezza informatica",
+        "Partecipa a un progetto sulla cittadinanza digitale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in giurisprudenza, informatica o economia, poi corsi o master sulla protezione dei dati.",
+      "azioni": [
+        "Segui un corso sul GDPR",
+        "Fai uno stage in uno studio o in un ufficio privacy",
+        "Impara la valutazione dei rischi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da consulente junior a RPD di uno o più enti.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Aggiornati sulle decisioni del Garante",
+        "Unisci diritto e tecnica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Avvocati, informatici e impiegati amministrativi passano alla privacy con un corso specifico.",
+    "azioni": [
+      "Segui un corso sul GDPR",
+      "Proponiti per la privacy nella tua azienda",
+      "Studia i provvedimenti del Garante"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo registro dei trattamenti",
+      "cosa": "Capisci come girano i dati."
+    },
+    {
+      "quando": "Prima violazione gestita",
+      "cosa": "La pressione è vera."
+    },
+    {
+      "quando": "Prima nomina a RPD",
+      "cosa": "Diventi il riferimento."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per diventare responsabile della protezione dei dati (RPD) non è necessaria una certificazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Enti pubblici e aziende devono comunicare al Garante per la protezione dei dati personali il nome del loro RPD, se lo hanno designato.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più corsi specifici.",
+  "prospettive": "Ogni organizzazione tratta dati personali: la domanda è stabile e cresce con le regole sull'AI e sulla sicurezza.",
+  "carriereVicine": [
+    "avvocato",
+    "esperto-cybersecurity",
+    "compliance-officer",
+    "giurista-impresa",
+    "consulente-ai",
+    "risk-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Devo essere certificato per diventare un responsabile della protezione dei dati (RPD)?",
+      "ente": "Comitato europeo per la protezione dei dati (EDPB)",
+      "url": "https://www.edpb.europa.eu/sme-data-protection-guide/faq-frequently-asked-questions/answer/do-i-need-be-certified-become-data_it"
+    },
+    {
+      "titolo": "Il responsabile della protezione dei dati (RPD)",
+      "ente": "Garante per la protezione dei dati personali",
+      "url": "https://www.garanteprivacy.it/regolamentoue/rpd"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da consulente il compenso dipende dal numero e dalla dimensione dei clienti.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I corsi sulla privacy hanno costi diversi.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Proteggi i diritti delle persone",
+      "Lavoro richiesto",
+      "Unisci diritto e tecnologia"
+    ],
+    "contro": [
+      "Molta documentazione",
+      "Regole complesse",
+      "Urgenze quando ci sono violazioni"
+    ]
+  },
+  "stradeMigliori": [
+    "Unisci basi legali e tecniche",
+    "Aggiornati sul Garante",
+    "Scrivi documenti chiari"
+  ],
+  "ai": "L'AI aiuta a scrivere documenti e a trovare dati sensibili nei sistemi. Valutare i rischi e consigliare chi decide resta lavoro tuo."
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "doppiatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si studia recitazione in una scuola o accademia e poi dizione e doppiaggio; si entra in sala facendo provini e piccoli turni.",
+  "cosaFa": "Il doppiatore dà la voce italiana a personaggi di film, serie, cartoni e videogiochi. Guarda la scena in lingua originale, recita le battute adattate seguendo il movimento delle labbra e le emozioni dell'attore, sotto la guida del direttore del doppiaggio.",
+  "giornataTipo": "Si lavora a turni in sala di registrazione: si vede la scena, si prova la battuta, si registra più volte finché tempo ed emozione sono giusti. Tra un turno e l'altro si fanno provini e lavori come speaker.",
+  "doveLavora": [
+    "Società di doppiaggio",
+    "Studi di registrazione",
+    "Produzioni di videogiochi",
+    "Pubblicità e audiolibri",
+    "Radio e podcast"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Dizione",
+      "Recitazione",
+      "Sincronismo labiale",
+      "Uso della voce",
+      "Lettura a prima vista"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Concentrazione",
+      "Versatilità",
+      "Puntualità",
+      "Gestione dello stress"
+    ]
+  },
+  "valori": [
+    "Espressione",
+    "Creatività",
+    "Varietà",
+    "Collaborazione"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema e serie",
+      "testo": "Personaggi in carne e ossa."
+    },
+    {
+      "nome": "Animazione",
+      "testo": "Cartoni e film animati."
+    },
+    {
+      "nome": "Videogiochi",
+      "testo": "Personaggi interattivi."
+    },
+    {
+      "nome": "Speaker",
+      "testo": "Pubblicità, documentari, audiolibri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Teatro a scuola, lettura ad alta voce e ascolto di film doppiati sono un buon inizio.",
+      "azioni": [
+        "Partecipa al laboratorio teatrale",
+        "Leggi ad alta voce ogni giorno",
+        "Registra la tua voce e riascoltati"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Corsi di dizione e teatro; impara a usare bene la voce.",
+      "azioni": [
+        "Fai un corso di dizione",
+        "Recita in uno spettacolo",
+        "Prova a doppiare una scena per gioco"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una scuola di recitazione e poi un corso di doppiaggio con professionisti.",
+      "azioni": [
+        "Prepara un provino",
+        "Costruisci un demo vocale",
+        "Frequenta le sale come uditore se possibile"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dai brusii e piccole parti fino ai ruoli principali.",
+      "azioni": [
+        "Sii puntuale e preparato",
+        "Allarga il repertorio di voci",
+        "Lavora anche come speaker"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi viene dal teatro o dalla radio può passare al doppiaggio con un corso specifico e provini.",
+    "azioni": [
+      "Fai un corso di doppiaggio",
+      "Prepara un demo vocale",
+      "Contatta le società di doppiaggio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo provino",
+      "cosa": "Capisci come funziona la sala."
+    },
+    {
+      "quando": "Primo turno pagato",
+      "cosa": "Entri nel giro."
+    },
+    {
+      "quando": "Primo ruolo con un nome",
+      "cosa": "La tua voce diventa riconoscibile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due a tre anni tra recitazione e doppiaggio, poi tanta pratica.",
+  "prospettive": "Serie, videogiochi e audiolibri chiedono molte voci. Il lavoro è a turni e all'inizio è irregolare.",
+  "carriereVicine": [
+    "attore",
+    "conduttore-radio-tv",
+    "podcaster",
+    "musicista",
+    "tecnico-audio"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati a turno o a progetto; il guadagno cresce con il numero di turni e di ruoli."
+    },
+    "costi": {
+      "testo": "Scuole di recitazione e corsi di doppiaggio privati hanno costi diversi: confronta programmi e docenti."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con la voce e la recitazione",
+      "Personaggi sempre diversi",
+      "Ambienti creativi"
+    ],
+    "contro": [
+      "Lavoro irregolare all'inizio",
+      "Settore con pochi ingressi",
+      "Turni brevi e veloci"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura la dizione",
+    "Fai teatro",
+    "Prepara un buon demo vocale"
+  ],
+  "ai": "Le voci sintetiche e la traduzione automatica cambiano il settore e le regole sono in discussione. Interpretare un personaggio con verità resta un lavoro umano."
+}

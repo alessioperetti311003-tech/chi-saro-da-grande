@@ -1,0 +1,179 @@
+{
+  "slug": "illustratore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si studia in un'accademia di belle arti, in una scuola di illustrazione o in un ISIA, ma conta soprattutto il portfolio.",
+  "cosaFa": "L'illustratore disegna immagini per libri, giornali, pubblicità, giochi, app e packaging. Legge il testo o il brief, propone bozze, sceglie stile e colori e consegna immagini pronte per la stampa o lo schermo.",
+  "giornataTipo": "Molte ore al tavolo o alla tavoletta grafica: ricerche, schizzi, bozze per il cliente, correzioni e versione finale. Si gestiscono preventivi, contratti e social.",
+  "doveLavora": [
+    "Case editrici",
+    "Agenzie di comunicazione",
+    "Giornali e riviste",
+    "Studi di giochi e animazione",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno",
+      "Colore e composizione",
+      "Software di grafica e disegno digitale",
+      "Tecniche tradizionali",
+      "Preparazione dei file per la stampa"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Costanza",
+      "Ascolto del cliente",
+      "Organizzazione",
+      "Capacità di ricevere critiche"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Espressione",
+    "Autonomia",
+    "Bellezza"
+  ],
+  "strade": [
+    {
+      "nome": "Editoria per ragazzi",
+      "testo": "Albi illustrati e libri."
+    },
+    {
+      "nome": "Editoriale",
+      "testo": "Giornali e riviste."
+    },
+    {
+      "nome": "Pubblicità",
+      "testo": "Campagne e packaging."
+    },
+    {
+      "nome": "Giochi",
+      "testo": "Personaggi e ambienti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo artistico è una strada diretta, ma conta disegnare ogni giorno.",
+      "azioni": [
+        "Tieni un quaderno di schizzi",
+        "Illustra un racconto che ami",
+        "Studia i tuoi illustratori preferiti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno dal vero, colore e storia dell'arte; partecipa a concorsi.",
+      "azioni": [
+        "Partecipa a un concorso di illustrazione",
+        "Prova il disegno digitale",
+        "Pubblica i tuoi lavori online"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia di belle arti (per esempio Fumetto e illustrazione o Grafica), ISIA o scuola di illustrazione.",
+      "azioni": [
+        "Costruisci un portfolio mirato",
+        "Vai a una fiera del libro per ragazzi",
+        "Fai uno stage in un'agenzia"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Primi incarichi piccoli, poi libri, campagne e clienti fissi.",
+      "azioni": [
+        "Diversifica i clienti",
+        "Impara a fare preventivi",
+        "Cura un profilo pubblico"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi disegna da adulto può iniziare con un portfolio mirato e piccoli incarichi.",
+    "azioni": [
+      "Prepara dieci immagini per un settore",
+      "Contatta editori e agenzie",
+      "Partecipa a concorsi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo portfolio",
+      "cosa": "Hai qualcosa da mostrare."
+    },
+    {
+      "quando": "Primo incarico pagato",
+      "cosa": "Diventa un lavoro."
+    },
+    {
+      "quando": "Primo libro illustrato",
+      "cosa": "Il tuo nome in copertina."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Accademia di Belle Arti di Bologna il corso di Fumetto e illustrazione (DAPL06) dura tre anni e vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di accademia o di scuola, poi molta pratica.",
+  "prospettive": "Editoria, pubblicità e digitale usano illustrazioni; il lavoro è spesso a progetto e serve farsi conoscere.",
+  "carriereVicine": [
+    "fumettista",
+    "graphic-designer",
+    "motion-designer",
+    "game-designer",
+    "fashion-designer",
+    "tatuatore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Manifesto degli studi 2025/2026",
+      "ente": "Accademia di Belle Arti di Bologna",
+      "url": "https://assets.ababo.it/3d712152-3a38-4dcb-a69d-d9f84b52b278-manifesto-degli-studi-a-a-2025-2026-231025-3.pdf"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati a immagine o a progetto, a volte con diritti d'autore: il guadagno varia molto."
+    },
+    "costi": {
+      "testo": "Le accademie statali hanno contributi legati all'ISEE; tavoletta e software sono un investimento."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Puoi lavorare da dove vuoi",
+      "Settori diversi"
+    ],
+    "contro": [
+      "Guadagno incerto all'inizio",
+      "Clienti con molte richieste",
+      "Molte ore seduto"
+    ]
+  },
+  "stradeMigliori": [
+    "Disegna ogni giorno",
+    "Costruisci un portfolio mirato",
+    "Impara a gestire i clienti"
+  ],
+  "ai": "L'AI genera immagini in pochi secondi e cambia il mercato. Uno stile personale e la capacità di capire una storia restano tuoi."
+}

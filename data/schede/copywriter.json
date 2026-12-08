@@ -1,0 +1,170 @@
+{
+  "slug": "copywriter",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva con studi di comunicazione, lettere o marketing, corsi di scrittura e un portfolio di testi.",
+  "cosaFa": "Il copywriter scrive testi che fanno agire: slogan, annunci, siti, email, post, script per video e radio. Lavora con art director e clienti per capire a chi si parla e cosa si vuole ottenere, e misura se i testi funzionano.",
+  "giornataTipo": "Lettura del brief, ricerca sul prodotto e sul pubblico, scrittura di più versioni, revisioni con il team e il cliente. Si lavora su più progetti nella stessa settimana.",
+  "doveLavora": [
+    "Agenzie di pubblicità",
+    "Agenzie digitali",
+    "Uffici marketing delle aziende",
+    "Case editrici e media",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura persuasiva",
+      "Scrittura per il web e SEO",
+      "Tono di voce del marchio",
+      "Script per video",
+      "Analisi dei risultati"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Sintesi",
+      "Ascolto",
+      "Capacità di ricevere critiche",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Espressione",
+    "Varietà",
+    "Comunicazione"
+  ],
+  "strade": [
+    {
+      "nome": "Pubblicità",
+      "testo": "Campagne e slogan."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Siti, email, social."
+    },
+    {
+      "nome": "Contenuti",
+      "testo": "Articoli e guide."
+    },
+    {
+      "nome": "Video",
+      "testo": "Script e spot."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta leggere e scrivere tanto.",
+      "azioni": [
+        "Leggi libri e pubblicità con occhio critico",
+        "Scrivi ogni giorno",
+        "Inventa slogan per oggetti di casa"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Italiano, lingue e un giornalino o un blog.",
+      "azioni": [
+        "Scrivi per il giornalino della scuola",
+        "Apri un blog o una newsletter",
+        "Riscrivi pubblicità che non ti convincono"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in comunicazione, lettere o marketing, o corsi di copywriting; costruisci un portfolio.",
+      "azioni": [
+        "Fai uno stage in un'agenzia",
+        "Partecipa a concorsi per giovani creativi",
+        "Impara le basi della SEO"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior, fino a direttore creativo.",
+      "azioni": [
+        "Lavora con art director",
+        "Specializzati in un tipo di testo",
+        "Misura i risultati dei tuoi testi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi scrive per lavoro in altri ambiti può passare al copywriting con un portfolio mirato.",
+    "azioni": [
+      "Prepara dieci testi di esempio",
+      "Fai un corso breve",
+      "Proponiti a piccole aziende"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo testo pubblicato",
+      "cosa": "Qualcuno lo legge."
+    },
+    {
+      "quando": "Prima campagna",
+      "cosa": "Lavori in squadra."
+    },
+    {
+      "quando": "Primo risultato misurato",
+      "cosa": "Vedi se le parole funzionano."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da pochi mesi di corso a tre o cinque anni di università.",
+  "prospettive": "Aziende e agenzie hanno sempre bisogno di testi, ma l'AI cambia il lavoro: conta saper pensare la strategia.",
+  "carriereVicine": [
+    "content-creator",
+    "digital-marketing",
+    "giornalista",
+    "social-media-manager",
+    "sceneggiatore",
+    "ufficio-stampa"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'agenzia; da libero professionista il compenso è a progetto o a testo."
+    },
+    "costi": {
+      "testo": "Corsi di scrittura e master hanno costi diversi; l'università statale costa meno."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con le parole",
+      "Progetti sempre diversi",
+      "Puoi lavorare da remoto"
+    ],
+    "contro": [
+      "Molte revisioni",
+      "Scadenze strette",
+      "Concorrenza dell'AI sui testi semplici"
+    ]
+  },
+  "stradeMigliori": [
+    "Scrivi ogni giorno",
+    "Studia il pubblico",
+    "Misura i risultati"
+  ],
+  "ai": "L'AI scrive bozze in pochi secondi. Trovare l'idea giusta e la voce di un marchio resta lavoro tuo."
+}

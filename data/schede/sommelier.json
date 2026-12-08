@@ -1,0 +1,188 @@
+{
+  "slug": "sommelier",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva con l'istituto alberghiero e corsi di sommelier delle associazioni di categoria, poi con la pratica in sala.",
+  "cosaFa": "Il sommelier conosce i vini e le altre bevande, li sceglie per la carta del ristorante, li conserva bene, li consiglia ai clienti e li abbina ai piatti. Serve il vino con le regole giuste e racconta da dove viene.",
+  "giornataTipo": "Prima del servizio si controlla la cantina, si preparano bicchieri e vini, si parla con la cucina dei piatti del giorno. Durante il servizio si consiglia e si serve. Si fanno ordini e degustazioni con i produttori.",
+  "doveLavora": [
+    "Ristoranti",
+    "Enoteche e wine bar",
+    "Hotel",
+    "Cantine e aziende vinicole",
+    "Distributori di vino"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Degustazione",
+      "Enologia di base",
+      "Abbinamento cibo e vino",
+      "Gestione della cantina",
+      "Servizio in sala"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Ascolto",
+      "Memoria",
+      "Cortesia",
+      "Calma"
+    ]
+  },
+  "valori": [
+    "Relazioni",
+    "Cultura",
+    "Piacere del gusto",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Ristorante",
+      "testo": "Carta dei vini e sala."
+    },
+    {
+      "nome": "Enoteca",
+      "testo": "Vendita e consiglio."
+    },
+    {
+      "nome": "Cantina",
+      "testo": "Accoglienza e vendita."
+    },
+    {
+      "nome": "Commerciale",
+      "testo": "Distribuzione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "L'istituto alberghiero (sala e vendita) è la strada più diretta.",
+      "azioni": [
+        "Interessati a cibo e territori",
+        "Visita un mercato e scopri i prodotti locali",
+        "Cura le lingue"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Servizio di sala, cultura enogastronomica e stage nei ristoranti.",
+      "azioni": [
+        "Fai stage in un ristorante",
+        "Studia le zone del vino italiane",
+        "Impara il servizio al tavolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi di sommelier su più livelli; l'assaggio di alcolici è per maggiorenni.",
+      "azioni": [
+        "Iscriviti a un corso dopo i 18 anni",
+        "Visita cantine",
+        "Tieni un quaderno di degustazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da commis di sala a sommelier e responsabile della cantina.",
+      "azioni": [
+        "Cura una carta dei vini",
+        "Impara le lingue per i turisti",
+        "Partecipa a concorsi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi lavora in sala può specializzarsi con un corso di sommelier e la pratica.",
+    "azioni": [
+      "Fai un corso di primo livello",
+      "Proponi abbinamenti nel tuo locale",
+      "Visita cantine"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo servizio di vino",
+      "cosa": "Capisci il ritmo della sala."
+    },
+    {
+      "quando": "Diploma del corso",
+      "cosa": "Hai una base solida."
+    },
+    {
+      "quando": "Prima carta dei vini tua",
+      "cosa": "Le scelte sono tue."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di alberghiero o meno con IeFP; i corsi di sommelier durano di solito uno o due anni.",
+  "prospettive": "Ristoranti, enoteche e cantine cercano persone che sappiano consigliare. In sala si lavora la sera e nei festivi.",
+  "carriereVicine": [
+    "enologo",
+    "addetto-sala",
+    "barman",
+    "cuoco",
+    "hotel-manager",
+    "commerciale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del turismo; mance ed esperienza cambiano il totale."
+    },
+    "costi": {
+      "testo": "I corsi delle associazioni hanno quote di iscrizione per ogni livello."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con il gusto e la cultura",
+      "Rapporto con le persone",
+      "Puoi lavorare anche all'estero"
+    ],
+    "contro": [
+      "Orari serali e festivi",
+      "Molte ore in piedi",
+      "Contatto con l'alcol"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia i territori",
+    "Impara le lingue",
+    "Assaggia con metodo"
+  ],
+  "ai": "Le app suggeriscono abbinamenti e gestiscono la cantina. Leggere il cliente al tavolo e consigliarlo resta lavoro tuo."
+}

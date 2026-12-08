@@ -1,0 +1,182 @@
+{
+  "slug": "instructional-designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Di solito si arriva con una laurea in scienze della formazione, psicologia, comunicazione o informatica e corsi sulla progettazione didattica.",
+  "cosaFa": "L'instructional designer progetta corsi online e materiali didattici: capisce cosa devono imparare le persone, sceglie obiettivi e attività, scrive testi e quiz, prepara video e moduli interattivi con piattaforme di e-learning e misura i risultati.",
+  "giornataTipo": "Riunioni con esperti della materia, progettazione del percorso, scrittura di contenuti, montaggio dei moduli su piattaforma, prove con gli utenti e correzioni.",
+  "doveLavora": [
+    "Uffici formazione delle aziende",
+    "Società di e-learning",
+    "Università",
+    "Scuole e enti di formazione",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione didattica",
+      "Piattaforme e-learning",
+      "Strumenti di creazione di corsi",
+      "Scrittura chiara",
+      "Valutazione degli apprendimenti"
+    ],
+    "trasversali": [
+      "Empatia con chi impara",
+      "Chiarezza",
+      "Organizzazione",
+      "Creatività",
+      "Ascolto"
+    ]
+  },
+  "valori": [
+    "Insegnare",
+    "Creatività",
+    "Utilità",
+    "Tecnologia"
+  ],
+  "strade": [
+    {
+      "nome": "Aziende",
+      "testo": "Formazione del personale."
+    },
+    {
+      "nome": "Scuola e università",
+      "testo": "Corsi per studenti."
+    },
+    {
+      "nome": "Sanità",
+      "testo": "Formazione per professionisti."
+    },
+    {
+      "nome": "Prodotto",
+      "testo": "Piattaforme educative."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta il piacere di spiegare.",
+      "azioni": [
+        "Aiuta un compagno a studiare",
+        "Crea una presentazione chiara",
+        "Prova un'app per fare quiz"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Italiano, informatica e scienze umane aiutano.",
+      "azioni": [
+        "Prepara una lezione per la classe",
+        "Impara a montare un video",
+        "Fai il tutor a ragazzi più piccoli"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in scienze della formazione, psicologia o comunicazione, poi corsi o master sull'e-learning.",
+      "azioni": [
+        "Impara una piattaforma e-learning",
+        "Crea un corso breve completo",
+        "Fai uno stage in un ufficio formazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da progettista junior a responsabile della formazione digitale.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Misura cosa imparano davvero le persone",
+        "Aggiornati sugli strumenti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Insegnanti e formatori passano spesso all'instructional design con un corso specifico.",
+    "azioni": [
+      "Fai un corso di progettazione e-learning",
+      "Trasforma una tua lezione in un corso online",
+      "Prepara un portfolio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo corso online pubblicato",
+      "cosa": "Qualcuno impara da te."
+    },
+    {
+      "quando": "Primi risultati misurati",
+      "cosa": "Vedi cosa funziona."
+    },
+    {
+      "quando": "Primo progetto per un'azienda",
+      "cosa": "Diventa un lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più corsi specifici.",
+  "prospettive": "Aziende, università e scuole usano sempre più la formazione online e cercano chi sappia progettarla bene.",
+  "carriereVicine": [
+    "formatore-aziendale",
+    "insegnante",
+    "pedagogista",
+    "ux-ui-designer",
+    "tutor-apprendimento",
+    "videomaker"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a imparare",
+      "Unisci didattica e tecnologia",
+      "Puoi lavorare da remoto"
+    ],
+    "contro": [
+      "Molte revisioni con gli esperti",
+      "Scadenze strette",
+      "Strumenti da aggiornare"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara una piattaforma",
+    "Crea un portfolio di corsi",
+    "Misura gli apprendimenti"
+  ],
+  "ai": "L'AI genera testi, quiz e video in fretta. Capire come imparano le persone e progettare il percorso resta lavoro tuo."
+}

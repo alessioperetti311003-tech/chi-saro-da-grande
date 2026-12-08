@@ -1,0 +1,178 @@
+{
+  "slug": "tassista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Servono la patente B, il certificato di abilitazione professionale (CAP KB) e l'iscrizione al ruolo dei conducenti della Camera di commercio. Per lavorare in proprio servono poi una licenza taxi o un'autorizzazione NCC del Comune.",
+  "cosaFa": "Il tassista e l'autista NCC portano i clienti dove devono andare con un'auto o un minivan. Il taxi lavora in città, ai posteggi o su chiamata, con tariffe fissate dal Comune; il noleggio con conducente lavora su prenotazione, per aziende, turisti ed eventi.",
+  "giornataTipo": "Turni in auto tra corse, attese e prenotazioni. Si cura il mezzo, si scelgono i percorsi, si gestiscono pagamenti e richieste dei clienti. Molti lavorano anche di notte e nei festivi.",
+  "doveLavora": [
+    "In proprio con licenza taxi",
+    "Cooperative di taxi",
+    "Aziende di noleggio con conducente",
+    "Hotel e servizi turistici",
+    "Come sostituto di un titolare"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Guida sicura",
+      "Conoscenza della città",
+      "Navigatori e app di prenotazione",
+      "Tariffe e pagamenti",
+      "Lingue straniere di base"
+    ],
+    "trasversali": [
+      "Cortesia",
+      "Calma",
+      "Orientamento",
+      "Affidabilità",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Autonomia",
+    "Servizio",
+    "Indipendenza",
+    "Relazioni"
+  ],
+  "strade": [
+    {
+      "nome": "Taxi",
+      "testo": "Servizio pubblico in città."
+    },
+    {
+      "nome": "NCC",
+      "testo": "Su prenotazione."
+    },
+    {
+      "nome": "Turismo",
+      "testo": "Transfer e tour."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Autista per manager ed eventi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; contano affidabilità e cortesia.",
+      "azioni": [
+        "Impara a orientarti con le mappe",
+        "Cura le lingue straniere",
+        "Impara il codice della strada"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Patente B appena possibile e tanta esperienza di guida.",
+      "azioni": [
+        "Prendi la patente B",
+        "Fai un corso di primo soccorso",
+        "Conosci bene la tua città"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "CAP KB alla Motorizzazione, poi l'esame per il ruolo dei conducenti.",
+      "azioni": [
+        "Prepara l'esame del CAP",
+        "Studia il regolamento del ruolo",
+        "Informati sulle licenze del tuo Comune"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da sostituto o dipendente a titolare di licenza o di un'impresa NCC.",
+      "azioni": [
+        "Lavora come sostituto per imparare",
+        "Valuta i bandi comunali per le licenze",
+        "Impara le lingue dei turisti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti dopo altri lavori, come sostituti di un titolare o dipendenti di un NCC.",
+    "azioni": [
+      "Prendi il CAP KB",
+      "Iscriviti al ruolo dei conducenti",
+      "Contatta cooperative e aziende NCC"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "CAP KB",
+      "cosa": "Puoi guidare per lavoro."
+    },
+    {
+      "quando": "Iscrizione al ruolo",
+      "cosa": "Hai il titolo per licenza o autorizzazione."
+    },
+    {
+      "quando": "Prima licenza o autorizzazione",
+      "cosa": "Lavori in proprio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il CAP di tipo KB si prende alla Motorizzazione dopo i 21 anni, con la patente B e un corso di primo soccorso.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'iscrizione nel ruolo dei conducenti della Camera di commercio serve per avere la licenza taxi o l'autorizzazione NCC dal Comune e per lavorare come dipendente o sostituto alla guida.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Pochi mesi tra CAP ed esame del ruolo, dopo la patente B.",
+  "prospettive": "Città turistiche e aeroporti chiedono servizi di trasporto; le licenze taxi sono limitate e si ottengono con bandi o trasferimenti.",
+  "carriereVicine": [
+    "autista-autobus",
+    "corriere",
+    "autotrasportatore",
+    "guida-turistica",
+    "receptionist"
+  ],
+  "fonti": [
+    {
+      "titolo": "Certificato di abilitazione professionale (CAP)",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://mit.gov.it/node/2712"
+    },
+    {
+      "titolo": "Ruolo dei conducenti di veicoli o natanti adibiti ad autoservizi pubblici non di linea",
+      "ente": "Camera di commercio di Salerno",
+      "url": "https://sa.camcom.it/print/3394"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "In proprio il guadagno dipende da corse, turni e costi del mezzo; da dipendente segue il contratto del settore."
+    },
+    "costi": {
+      "testo": "Servono un'auto adatta, assicurazione e, per il taxi, una licenza che può costare molto."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori in autonomia",
+      "Incontri persone diverse",
+      "Si inizia senza laurea"
+    ],
+    "contro": [
+      "Turni lunghi, notti e festivi",
+      "Traffico",
+      "Costi del mezzo e della licenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Conosci la città a fondo",
+    "Impara le lingue",
+    "Lavora prima come sostituto"
+  ],
+  "ai": "App e AI gestiscono prenotazioni e percorsi. La guida sicura e il rapporto con il cliente restano tuoi."
+}

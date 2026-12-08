@@ -1,0 +1,191 @@
+{
+  "slug": "bioinformatico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con una laurea in biologia, biotecnologie o informatica e poi una laurea magistrale in bioinformatica. Per la ricerca si aggiunge un dottorato.",
+  "cosaFa": "Il bioinformatico usa la programmazione e la statistica per analizzare dati biologici: sequenze di DNA, geni, proteine, dati clinici. Costruisce programmi e procedure di analisi e aiuta biologi e medici a capire i risultati.",
+  "giornataTipo": "Molto lavoro al computer: si preparano i dati, si scrivono e si lanciano programmi su server potenti, si controllano i risultati e si discutono con il gruppo di ricerca.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Ospedali e laboratori di genetica",
+    "Aziende farmaceutiche e biotecnologiche",
+    "Aziende di software per la salute",
+    "Istituti zooprofilattici e agrari"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmazione (Python, R)",
+      "Statistica",
+      "Analisi di sequenze",
+      "Database biologici",
+      "Calcolo ad alte prestazioni"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Rigore",
+      "Lavoro in squadra",
+      "Autonomia",
+      "Comunicazione"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Tecnologia",
+    "Scoperta",
+    "Salute"
+  ],
+  "strade": [
+    {
+      "nome": "Genomica",
+      "testo": "DNA e geni."
+    },
+    {
+      "nome": "Medicina",
+      "testo": "Dati clinici e test genetici."
+    },
+    {
+      "nome": "Farmaci",
+      "testo": "Ricerca di nuove molecole."
+    },
+    {
+      "nome": "Agricoltura",
+      "testo": "Piante e animali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico preparano bene; contano biologia e informatica.",
+      "azioni": [
+        "Prova a programmare",
+        "Leggi di DNA e genetica",
+        "Cura matematica e scienze"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, matematica e informatica; prova progetti con dati veri.",
+      "azioni": [
+        "Impara le basi di Python",
+        "Partecipa alle Olimpiadi di scienze",
+        "Esplora un database pubblico di geni"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in biologia, biotecnologie o informatica, poi magistrale in bioinformatica.",
+      "azioni": [
+        "Unisci corsi di biologia e programmazione",
+        "Fai la tesi in un laboratorio",
+        "Impara a usare un server di calcolo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca, ospedali o aziende; spesso con un dottorato.",
+      "azioni": [
+        "Specializzati in un tipo di dati",
+        "Pubblica i tuoi strumenti",
+        "Cura l'inglese"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Biologi e informatici passano alla bioinformatica con una magistrale o un master.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Impara Python o R",
+      "Fai un progetto su dati pubblici"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima analisi di un genoma",
+      "cosa": "Vedi la biologia nei dati."
+    },
+    {
+      "quando": "Tesi in un laboratorio",
+      "cosa": "Lavori su un progetto vero."
+    },
+    {
+      "quando": "Primo risultato usato dai medici",
+      "cosa": "Il tuo lavoro aiuta."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Università di Bari alla magistrale in Bioinformatica si accede con una laurea triennale e un numero minimo di crediti in alcune materie.",
+      "fonte": 1
+    },
+    {
+      "testo": "All'Università di Bologna la magistrale in Bioinformatics (classe LM-6) è in inglese.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "Genetica e medicina producono sempre più dati: chi sa analizzarli è richiesto.",
+  "carriereVicine": [
+    "biologo",
+    "data-scientist",
+    "biotecnologo",
+    "statistico",
+    "ricercatore-universitario",
+    "ingegnere-machine-learning"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bioinformatica, laurea magistrale: requisiti per l'accesso",
+      "ente": "Università degli Studi di Bari Aldo Moro",
+      "url": "https://www.uniba.it/it/corsi/bioinformatica/iscriversi/requisiti-di-accesso"
+    },
+    {
+      "titolo": "Laurea magistrale in Bioinformatics",
+      "ente": "Università di Bologna",
+      "url": "https://www.unibo.it/en/study/second-cycle-degree/programme/2025/6767"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci biologia e informatica",
+      "Settore in crescita",
+      "Contribuisci alla salute"
+    ],
+    "contro": [
+      "Molte ore al computer",
+      "Dati difficili",
+      "Ricerca con contratti a termine"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a programmare presto",
+    "Studia statistica",
+    "Fai la tesi in un laboratorio"
+  ],
+  "ai": "L'AI predice la forma delle proteine e trova schemi nei dati. Scegliere le domande giuste e controllare i risultati resta lavoro tuo."
+}

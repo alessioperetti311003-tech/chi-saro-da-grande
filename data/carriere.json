@@ -216,7 +216,7 @@
    "albo"
   ],
   "inBreve": "Analizza campioni di sangue e tessuti: i suoi risultati aiutano i medici a capire cosa succede.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "psicoterapeuta",
@@ -350,7 +350,7 @@
    "albo"
   ],
   "inBreve": "Studia la materia e le sue trasformazioni per creare materiali, farmaci o processi nuovi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "fisico",
@@ -362,7 +362,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Cerca le leggi che regolano la natura, con esperimenti, calcoli e simulazioni.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Fisica teorica",
    "Fisica sperimentale",
@@ -408,7 +408,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Raccoglie e interpreta dati per capire fenomeni sociali, economici o sanitari.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "astrofisico",
@@ -422,7 +422,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia stelle, galassie e l'origine dell'universo, con telescopi e satelliti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "biotecnologo",
@@ -480,7 +480,7 @@
    "digitale"
   ],
   "inBreve": "Usa la programmazione per analizzare dati biologici, come il DNA.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "astronauta",
@@ -616,7 +616,7 @@
    "digitale"
   ],
   "inBreve": "Progetta, addestra e mette in funzione sistemi di intelligenza artificiale.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "consulente-ai",
@@ -635,7 +635,7 @@
    "in-proprio"
   ],
   "inBreve": "Aiuta aziende ed enti a capire dove l'AI è utile e a introdurla nel modo giusto.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "esperto-cybersecurity",
@@ -703,7 +703,7 @@
    "digitale"
   ],
   "inBreve": "Programma le meccaniche, la grafica e la fisica dei videogiochi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-informatico",
@@ -1147,7 +1147,7 @@
    "in-proprio"
   ],
   "inBreve": "Posa piastrelle e pavimenti con precisione, curando finiture e geometrie.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "pittore-edile",
@@ -1235,7 +1235,7 @@
    "in-proprio"
   ],
   "inBreve": "Ripara smartphone, computer ed elettrodomestici, dando una seconda vita agli oggetti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sarto",
@@ -1348,7 +1348,7 @@
    "green"
   ],
   "inBreve": "Aiuta le aziende a ridurre il loro impatto e a raccontarlo con dati verificabili.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "naturalista",
@@ -1422,7 +1422,7 @@
    "green"
   ],
   "inBreve": "Consiglia le aziende agricole su coltivazioni, terreni e sostenibilità.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "imprenditore-agricolo",
@@ -1440,7 +1440,7 @@
    "green"
   ],
   "inBreve": "Gestisce un'azienda agricola: coltiva, alleva, vende e spesso accoglie visitatori.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "allevatore",
@@ -1481,7 +1481,7 @@
    "albo"
   ],
   "inBreve": "Progetta e controlla la produzione degli alimenti perché siano sicuri e buoni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "educatore-cinofilo",
@@ -1621,7 +1621,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Conosce i vini, li consiglia ai clienti e li abbina ai piatti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "receptionist",
@@ -1685,7 +1685,7 @@
    "in-proprio"
   ],
   "inBreve": "Progetta e coordina eventi, matrimoni e congressi in ogni dettaglio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "animatore-turistico",
@@ -1718,7 +1718,7 @@
    "in-proprio"
   ],
   "inBreve": "Crea viaggi su misura, seguendo i desideri di ogni cliente.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "consulente-finanziario",
@@ -1767,7 +1767,7 @@
    "in-proprio"
   ],
   "inBreve": "Gestisce contratti, buste paga e rapporti di lavoro per conto delle aziende.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "revisore-legale",
@@ -1944,7 +1944,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Guida un team o un'area di un'azienda, fissa obiettivi e prende decisioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "project-manager",
@@ -1956,7 +1956,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Pianifica un progetto, coordina le persone e lo porta a termine nei tempi e nel budget.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "risorse-umane",
@@ -2066,7 +2066,7 @@
    "in-proprio"
   ],
   "inBreve": "Trova clienti, presenta prodotti o servizi, tratta le condizioni e segue il rapporto nel tempo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "buyer",
@@ -2154,7 +2154,7 @@
    "in-proprio"
   ],
   "inBreve": "Scrive testi brevi ed efficaci per pubblicità, siti, social e campagne.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ufficio-stampa",
@@ -2250,7 +2250,7 @@
    "digitale"
   ],
   "inBreve": "Gestisce un negozio online: catalogo, vendite, spedizioni e campagne.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "traduttore",
@@ -2285,7 +2285,7 @@
    "in-proprio"
   ],
   "inBreve": "Progetta oggetti, spazi o comunicazioni unendo funzione, estetica e produzione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "graphic-designer",
@@ -2318,7 +2318,7 @@
    "in-proprio"
   ],
   "inBreve": "Disegna collezioni di abiti e accessori, dalla ricerca alla sfilata.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "illustratore",
@@ -2332,7 +2332,7 @@
    "in-proprio"
   ],
   "inBreve": "Disegna immagini per libri, giornali, pubblicità e app.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "fotografo",
@@ -2380,7 +2380,7 @@
    "digitale"
   ],
   "inBreve": "Dà movimento a grafiche, personaggi e oggetti per film, giochi e pubblicità.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "attore",
@@ -2466,7 +2466,7 @@
    "in-proprio"
   ],
   "inBreve": "Inventa storie e personaggi e li disegna in forma di fumetto.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-audio",
@@ -2483,7 +2483,7 @@
    "senza-laurea"
   ],
   "inBreve": "Registra, mixa e gestisce l'audio di concerti, film, podcast e studi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ballerino",
@@ -2852,7 +2852,7 @@
    "digitale"
   ],
   "inBreve": "Aiuta aziende ed enti a proteggere i dati personali e a rispettare le regole sulla privacy.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "funzionario-ue",
@@ -3065,7 +3065,7 @@
    "digitale"
   ],
   "inBreve": "Progetta corsi online e materiali didattici digitali che funzionano davvero.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "operatore-terzo-settore",
@@ -3327,7 +3327,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Organizza il viaggio delle merci dal fornitore al cliente, riducendo tempi e costi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "magazziniere",
@@ -3390,7 +3390,7 @@
    "digitale"
   ],
   "inBreve": "Fa volare droni per riprese, rilievi, ispezioni e consegne.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "filosofo",
@@ -3794,7 +3794,7 @@
    "albo"
   ],
   "inBreve": "Progetta e costruisce protesi, tutori e plantari su prescrizione del medico.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "infermiere-pediatrico",
@@ -3810,7 +3810,7 @@
    "albo"
   ],
   "inBreve": "Assiste neonati, bambini e ragazzi in ospedale e sul territorio, insieme alle loro famiglie.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "erborista",
@@ -4035,7 +4035,7 @@
    "albo"
   ],
   "inBreve": "Sceglie, regola e adatta gli apparecchi acustici per chi sente poco e lo segue nel tempo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-neurofisiopatologia",
@@ -4051,7 +4051,7 @@
    "albo"
   ],
   "inBreve": "Registra l'attività del cervello, dei nervi e dei muscoli con esami come l'elettroencefalogramma.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-perfusionista",
@@ -4259,7 +4259,7 @@
    "in-proprio"
   ],
   "inBreve": "Trova bandi e fondi europei e scrive i progetti per ottenerli, per enti, imprese, università e associazioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-chimico",
@@ -4392,7 +4392,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Affianca un parlamentare o un consigliere: studia le leggi, prepara discorsi e documenti, cura incontri e agenda.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "relazioni-istituzionali",
@@ -4440,7 +4440,7 @@
    "concorso"
   ],
   "inBreve": "Lavora nei tribunali: segue i fascicoli, assiste il giudice in udienza e fa da ponte tra uffici, avvocati e cittadini.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "compliance-officer",
@@ -4541,7 +4541,7 @@
    "in-proprio"
   ],
   "inBreve": "Scrive musica per orchestre, film, videogiochi, teatro e pubblicità, a mano o al computer.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Musica per film e videogiochi",
    "Musica classica e contemporanea",
@@ -4564,7 +4564,7 @@
    "in-proprio"
   ],
   "inBreve": "Dà la voce italiana a personaggi di film, serie, cartoni e videogiochi, in sala di registrazione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "coreografo",
@@ -4804,7 +4804,7 @@
    "green"
   ],
   "inBreve": "Cura boschi e foreste: ne controlla la salute, pianifica tagli e nuovi alberi e previene incendi e frane.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "arbitro",
@@ -4842,7 +4842,7 @@
    "senza-laurea"
   ],
   "inBreve": "Porta le persone in sicurezza su roccia, ghiaccio e alta montagna e insegna arrampicata e alpinismo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "istruttore-sportivo",
@@ -4880,7 +4880,7 @@
    "senza-laurea"
   ],
   "inBreve": "Guida autobus di città, di linea o turistici e porta le persone a destinazione in sicurezza e in orario.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "istruttore-guida",
@@ -4899,7 +4899,7 @@
    "senza-laurea"
   ],
   "inBreve": "Insegna a guidare e prepara agli esami della patente: la teoria in aula e le lezioni pratiche in strada.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tassista",
@@ -4920,7 +4920,7 @@
    "in-proprio"
   ],
   "inBreve": "Accompagna i clienti in auto in città o su prenotazione, con una licenza o un'autorizzazione del Comune, spesso in proprio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "corriere",
@@ -4940,7 +4940,7 @@
    "senza-laurea"
   ],
   "inBreve": "Consegna pacchi e merci a case e aziende, organizzando il giro e i tempi di ogni consegna.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "capotreno",
@@ -4958,6 +4958,6 @@
    "senza-laurea"
   ],
   "inBreve": "A bordo del treno cura la sicurezza del viaggio e dei passeggeri, controlla i biglietti e dà informazioni.",
-  "scheda": false
+  "scheda": true
  }
 ]

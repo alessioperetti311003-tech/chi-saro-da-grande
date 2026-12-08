@@ -1,0 +1,178 @@
+{
+  "slug": "game-developer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva con informatica all'università, con un ITS Academy del digitale o con corsi specifici, ma conta soprattutto un portfolio di giochi.",
+  "cosaFa": "Lo sviluppatore di videogiochi programma il funzionamento del gioco: movimenti, regole, fisica, intelligenza dei personaggi, interfacce, rete. Lavora con game designer, artisti e tester in un motore di gioco.",
+  "giornataTipo": "Si scrive e si prova il codice, si correggono errori, si integrano grafica e suoni, si discute con il team su cosa migliorare. Prima delle uscite il ritmo aumenta.",
+  "doveLavora": [
+    "Studi di videogiochi",
+    "Team indipendenti",
+    "Aziende di simulazione e formazione",
+    "Studi di realtà virtuale",
+    "Come freelance"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmazione (C#, C++)",
+      "Motori di gioco",
+      "Matematica e fisica di base",
+      "Ottimizzazione",
+      "Controllo di versione"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Lavoro in squadra",
+      "Pazienza",
+      "Creatività",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Tecnologia",
+    "Gioco",
+    "Collaborazione"
+  ],
+  "strade": [
+    {
+      "nome": "Gameplay",
+      "testo": "Regole e controlli."
+    },
+    {
+      "nome": "Motore e grafica",
+      "testo": "Prestazioni e render."
+    },
+    {
+      "nome": "Rete",
+      "testo": "Giochi online."
+    },
+    {
+      "nome": "Strumenti",
+      "testo": "Software per il team."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo scientifico o un istituto tecnico informatico preparano bene; conta iniziare a programmare.",
+      "azioni": [
+        "Crea un gioco semplice con uno strumento gratuito",
+        "Impara le basi della programmazione",
+        "Analizza i giochi che ti piacciono"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e informatica; partecipa a game jam.",
+      "azioni": [
+        "Partecipa a una game jam",
+        "Impara un motore di gioco",
+        "Pubblica un piccolo gioco online"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in informatica, ITS o scuola specifica; costruisci un portfolio.",
+      "azioni": [
+        "Lavora a progetti di gruppo",
+        "Fai uno stage in uno studio",
+        "Pubblica i tuoi giochi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior, lead programmer o fondatore di uno studio.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Studia nuove piattaforme",
+        "Cura la rete di contatti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi programma già in altri settori può passare ai giochi con progetti personali e game jam.",
+    "azioni": [
+      "Impara un motore di gioco",
+      "Partecipa a una game jam",
+      "Prepara un piccolo portfolio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo gioco funzionante",
+      "cosa": "Vedi le tue regole prendere vita."
+    },
+    {
+      "quando": "Prima game jam",
+      "cosa": "Lavori in squadra con scadenze."
+    },
+    {
+      "quando": "Primo gioco pubblicato",
+      "cosa": "Qualcuno ci gioca davvero."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di università; il portfolio conta quanto il titolo.",
+  "prospettive": "Il settore è internazionale e competitivo; le competenze servono anche in simulazioni, formazione e realtà virtuale.",
+  "carriereVicine": [
+    "game-designer",
+    "sviluppatore-software",
+    "motion-designer",
+    "sviluppatore-app",
+    "ingegnere-informatico"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'azienda; nei piccoli studi indipendenti il guadagno dipende dalle vendite dei giochi."
+    },
+    "costi": {
+      "testo": "ITS e università statali hanno costi contenuti; molti strumenti sono gratuiti per iniziare."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e tecnico",
+      "Settore internazionale",
+      "Puoi creare giochi tuoi"
+    ],
+    "contro": [
+      "Settore competitivo",
+      "Periodi di lavoro intenso prima delle uscite",
+      "Molti progetti non escono"
+    ]
+  },
+  "stradeMigliori": [
+    "Finisci piccoli giochi",
+    "Partecipa alle game jam",
+    "Impara bene un motore"
+  ],
+  "ai": "L'AI scrive pezzi di codice e genera contenuti di prova. Rendere un gioco divertente e stabile resta lavoro tuo e del team."
+}

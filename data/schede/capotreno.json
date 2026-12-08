@@ -1,0 +1,177 @@
+{
+  "slug": "capotreno",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Le aziende ferroviarie selezionano diplomati o laureati e li formano con un corso, esami e tirocinio per ottenere l'abilitazione a capotreno. Servono anche requisiti fisici controllati con una visita medica.",
+  "cosaFa": "Il capotreno è responsabile del treno durante il viaggio insieme al macchinista: controlla che il treno sia pronto a partire, cura la sicurezza dei passeggeri e gestisce le emergenze, controlla i biglietti, dà informazioni e assistenza.",
+  "giornataTipo": "Si prende servizio in stazione, si controllano il treno e i documenti, si fanno le corse del turno tra partenze, annunci, controlli e assistenza. I turni coprono mattina presto, sera e festivi.",
+  "doveLavora": [
+    "Imprese ferroviarie regionali",
+    "Treni a lunga percorrenza",
+    "Alta velocità",
+    "Treni aeroportuali e turistici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Regole di sicurezza ferroviaria",
+      "Gestione delle emergenze",
+      "Controllo dei titoli di viaggio",
+      "Comunicazione con la sala operativa",
+      "Lingue straniere"
+    ],
+    "trasversali": [
+      "Calma",
+      "Cortesia",
+      "Responsabilità",
+      "Puntualità",
+      "Fermezza"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Servizio",
+    "Stabilità",
+    "Relazioni"
+  ],
+  "strade": [
+    {
+      "nome": "Regionale",
+      "testo": "Pendolari e studenti."
+    },
+    {
+      "nome": "Lunga percorrenza",
+      "testo": "Viaggi più lunghi."
+    },
+    {
+      "nome": "Alta velocità",
+      "testo": "Treni veloci tra grandi città."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Istruttore interno."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene, purché porti al diploma; contano lingue e calma.",
+      "azioni": [
+        "Cura l'inglese",
+        "Viaggia in treno e osserva il personale",
+        "Impara a parlare con persone diverse"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diploma, inglese e una buona forma fisica.",
+      "azioni": [
+        "Ottieni una certificazione di inglese",
+        "Fai volontariato con il pubblico",
+        "Segui gli annunci delle aziende ferroviarie"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Selezione, corso aziendale, esami e tirocinio per l'abilitazione.",
+      "azioni": [
+        "Prepara i test di selezione",
+        "Supera la visita medica",
+        "Studia bene le regole di sicurezza"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da capotreno a capotreno senior, istruttore o ruoli di coordinamento.",
+      "azioni": [
+        "Impara più linee",
+        "Migliora le lingue",
+        "Valuta i ruoli di coordinamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Le selezioni sono aperte a chi ha il diploma, anche dopo altri lavori, nei limiti indicati dagli annunci.",
+    "azioni": [
+      "Segui le selezioni delle aziende ferroviarie",
+      "Migliora l'inglese",
+      "Prepara i test di selezione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Superamento della selezione",
+      "cosa": "Entri nel corso."
+    },
+    {
+      "quando": "Abilitazione a capotreno",
+      "cosa": "Puoi guidare il servizio a bordo."
+    },
+    {
+      "quando": "Prima emergenza gestita",
+      "cosa": "La responsabilità è vera."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Nella selezione di Trenord del 2026 servivano il diploma o la laurea, un'ottima conoscenza dell'italiano e un buon inglese; i selezionati seguono un corso di circa sei mesi, poi esami teorici e pratici e un tirocinio per l'abilitazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'accompagnamento dei treni è un'attività di sicurezza: chi la svolge deve avere requisiti sanitari specifici, controllati con visite mediche.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Circa sei mesi di corso più il tirocinio, dopo il diploma.",
+  "prospettive": "Le imprese ferroviarie fanno selezioni frequenti per capitreno, soprattutto nel trasporto regionale.",
+  "carriereVicine": [
+    "macchinista",
+    "assistente-volo",
+    "autista-autobus",
+    "receptionist",
+    "polizia-locale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Trenord cerca futuri capitreno: candidature dal 2 aprile 2026",
+      "ente": "Trenord",
+      "url": "https://www.trenord.it/news/trenord-informa/comunicati-stampa/trenord-cerca-futuri-capitreno-possibile-candidarsi-da-giovedi-2-aprile-alle-ore-10/"
+    },
+    {
+      "titolo": "Nota ANSFISA sui requisiti sanitari per le attività di sicurezza ferroviaria",
+      "ente": "Gruppo FS Italiane",
+      "url": "https://www.fsitaliane.it/content/dam/fsi-lavora-con-noi/Requisiti-%20DISPOSIZIONE55-2006-Nota-ANSFISA-n0059345%2023_12_22.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio segue il contratto delle attività ferroviarie; turni, notti e festivi aggiungono indennità."
+    },
+    "costi": {
+      "testo": "La formazione è organizzata e pagata dall'azienda che assume."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Formazione pagata dall'azienda",
+      "Lavoro stabile",
+      "Sempre in movimento"
+    ],
+    "contro": [
+      "Turni presto la mattina, sera e festivi",
+      "Passeggeri difficili",
+      "Molte ore in piedi"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura l'inglese",
+    "Segui gli annunci delle aziende",
+    "Allena la calma"
+  ],
+  "ai": "App e sistemi digitali vendono e controllano i biglietti. La sicurezza a bordo e l'aiuto alle persone restano lavoro tuo."
+}

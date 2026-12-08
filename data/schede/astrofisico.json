@@ -1,0 +1,191 @@
+{
+  "slug": "astrofisico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Fisica o Astronomia: triennale, magistrale con indirizzo in astrofisica, poi un dottorato di ricerca.",
+  "cosaFa": "L'astrofisico studia stelle, pianeti, galassie e l'origine dell'universo. Usa dati di telescopi e satelliti, scrive programmi e modelli, confronta teoria e osservazioni, pubblica i risultati e collabora con gruppi di tutto il mondo.",
+  "giornataTipo": "Gran parte del tempo al computer: analisi di dati, simulazioni, programmi, articoli. Ci sono riunioni con collaboratori internazionali, conferenze e, a volte, turni di osservazione ai telescopi.",
+  "doveLavora": [
+    "Università",
+    "Istituti di ricerca astronomica",
+    "Agenzie spaziali",
+    "Osservatori",
+    "Aziende di dati e aerospazio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Fisica e matematica avanzate",
+      "Programmazione",
+      "Analisi di grandi dati",
+      "Simulazioni",
+      "Strumenti astronomici"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Pazienza",
+      "Rigore",
+      "Lavoro in squadra internazionale",
+      "Inglese"
+    ]
+  },
+  "valori": [
+    "Scoperta",
+    "Scienza",
+    "Imparare",
+    "Curiosità"
+  ],
+  "strade": [
+    {
+      "nome": "Osservativa",
+      "testo": "Telescopi e dati."
+    },
+    {
+      "nome": "Teorica",
+      "testo": "Modelli e simulazioni."
+    },
+    {
+      "nome": "Spazio",
+      "testo": "Missioni e strumenti."
+    },
+    {
+      "nome": "Dati",
+      "testo": "Competenze usate anche nelle aziende."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico è la strada più comune; conta la passione per il cielo e la matematica.",
+      "azioni": [
+        "Osserva il cielo con un binocolo",
+        "Visita un planetario",
+        "Allena la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Fisica, matematica e informatica; partecipa alle Olimpiadi di astronomia.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di astronomia",
+        "Impara a programmare",
+        "Unisciti a un gruppo di astrofili"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Fisica (anche con curriculum di astrofisica), magistrale in astrofisica, poi dottorato.",
+      "azioni": [
+        "Scegli l'indirizzo di astrofisica",
+        "Fai la tesi in un istituto di ricerca",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo il dottorato, contratti di ricerca in Italia o all'estero; molte competenze servono anche nelle aziende.",
+      "azioni": [
+        "Fai esperienza all'estero",
+        "Pubblica i tuoi risultati",
+        "Tieni aperta anche la strada delle aziende"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea in fisica, matematica o ingegneria può avvicinarsi con una magistrale in astrofisica.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Rafforza fisica e programmazione",
+      "Parla con un ricercatore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima osservazione al telescopio",
+      "cosa": "Il cielo diventa dati."
+    },
+    {
+      "quando": "Tesi in un istituto",
+      "cosa": "Lavori su un problema vero."
+    },
+    {
+      "quando": "Dottorato",
+      "cosa": "Diventi ricercatore."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al corso di laurea in Fisica (L-30) si accede liberamente, dopo un test di verifica non selettivo (TOLC).",
+      "fonte": 1
+    },
+    {
+      "testo": "Alla Sapienza la laurea triennale in Fisica ha tre curricula: Fisica, Astrofisica e Fisica applicata.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, poi tre o quattro di dottorato.",
+  "prospettive": "I posti nella ricerca sono pochi e spesso all'estero; chi sa analizzare dati trova lavoro anche fuori dalla ricerca.",
+  "carriereVicine": [
+    "fisico",
+    "astronauta",
+    "ricercatore-universitario",
+    "ingegnere-aerospaziale",
+    "data-scientist",
+    "divulgatore-scientifico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Fisica, laurea triennale (L-30)",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/it/corsi/laurea-triennale/fisica"
+    },
+    {
+      "titolo": "Fisica, laurea triennale (L-30): presentazione",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://corsidilaurea.uniroma1.it/it/archive/2024/30046/presentation"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Durante il dottorato si riceve una borsa.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Studi l'universo",
+      "Ambienti internazionali",
+      "Competenze utili ovunque"
+    ],
+    "contro": [
+      "Pochi posti stabili",
+      "Contratti a termine per anni",
+      "Molta matematica"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a programmare presto",
+    "Cura l'inglese",
+    "Fai esperienze all'estero"
+  ],
+  "ai": "L'AI cerca segnali in enormi quantità di dati astronomici. Fare domande nuove e capire cosa significano i risultati resta lavoro tuo."
+}

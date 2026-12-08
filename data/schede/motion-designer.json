@@ -1,0 +1,179 @@
+{
+  "slug": "motion-designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si studia in un'accademia di belle arti, in un ITS Academy o con corsi di animazione, e si lavora con un portfolio (showreel).",
+  "cosaFa": "L'animatore 3D e motion designer dà movimento a grafiche, testi, personaggi e oggetti: crea animazioni per pubblicità, video, film, videogiochi e app. Modella in 3D, anima, illumina e prepara le immagini finali.",
+  "giornataTipo": "Si parte dal brief del cliente o del regista, si fa uno storyboard, si anima al computer e si mostra il lavoro per le correzioni. Si prepara il render e si consegna nei formati richiesti.",
+  "doveLavora": [
+    "Studi di animazione",
+    "Agenzie di comunicazione",
+    "Case di produzione video",
+    "Studi di videogiochi",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Animazione 2D e 3D",
+      "Software di motion graphics",
+      "Modellazione 3D",
+      "Illuminazione e render",
+      "Montaggio video"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Pazienza",
+      "Precisione",
+      "Ascolto del cliente",
+      "Gestione del tempo"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Tecnologia",
+    "Espressione",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Motion graphics",
+      "testo": "Titoli, loghi, spot."
+    },
+    {
+      "nome": "Animazione 3D",
+      "testo": "Personaggi e oggetti."
+    },
+    {
+      "nome": "Videogiochi",
+      "testo": "Animazioni nel gioco."
+    },
+    {
+      "nome": "Effetti visivi",
+      "testo": "Cinema e serie."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Disegno, informatica e video sono una buona base; il liceo artistico o un istituto tecnico grafico aiutano.",
+      "azioni": [
+        "Prova un programma di animazione gratuito",
+        "Anima un breve logo o personaggio",
+        "Guarda come sono fatti i titoli dei film"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impara le basi del 3D e del montaggio; costruisci i primi lavori.",
+      "azioni": [
+        "Segui tutorial di animazione",
+        "Partecipa a un contest",
+        "Crea un breve video animato"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia di belle arti, ITS o scuola di animazione, con molti progetti pratici.",
+      "azioni": [
+        "Prepara uno showreel di un minuto",
+        "Fai uno stage in uno studio",
+        "Specializzati in un software"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior, fino a direttore dell'animazione o direttore creativo.",
+      "azioni": [
+        "Aggiorna lo showreel",
+        "Impara anche il compositing",
+        "Coltiva i contatti con le agenzie"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Grafici e videomaker passano spesso all'animazione con corsi intensivi.",
+    "azioni": [
+      "Fai un corso di motion graphics",
+      "Anima lavori grafici che hai già",
+      "Prepara uno showreel breve"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima animazione finita",
+      "cosa": "Vedi il movimento che hai creato."
+    },
+    {
+      "quando": "Primo showreel",
+      "cosa": "Hai qualcosa da mostrare."
+    },
+    {
+      "quando": "Primo progetto per un cliente",
+      "cosa": "Il lavoro inizia davvero."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due a tre anni di formazione, poi aggiornamento continuo sui software.",
+  "prospettive": "Video, social, pubblicità e giochi chiedono animazioni. Il lavoro è spesso a progetto e i software cambiano in fretta.",
+  "carriereVicine": [
+    "graphic-designer",
+    "videomaker",
+    "game-designer",
+    "illustratore",
+    "fumettista",
+    "montatore"
+  ],
+  "fonti": [
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'azienda; da libero professionista il compenso è a progetto."
+    },
+    "costi": {
+      "testo": "ITS e accademie statali hanno costi contenuti; computer e licenze sono un investimento."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo e tecnico",
+      "Richiesto da molti settori",
+      "Puoi lavorare da remoto"
+    ],
+    "contro": [
+      "Molte ore al computer",
+      "Correzioni continue",
+      "Software da aggiornare"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci presto uno showreel",
+    "Impara bene un software",
+    "Studia anche il disegno"
+  ],
+  "ai": "L'AI genera movimenti, sfondi e bozze in fretta. Dare ritmo, stile e senso a un'animazione resta lavoro tuo."
+}

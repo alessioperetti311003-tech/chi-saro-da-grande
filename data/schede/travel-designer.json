@@ -1,0 +1,187 @@
+{
+  "slug": "travel-designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio per progettare viaggi, ma per vendere pacchetti serve lavorare con un'agenzia di viaggio con direttore tecnico. Aiutano studi di turismo e lingue.",
+  "cosaFa": "Il travel designer crea viaggi su misura: ascolta i desideri del cliente, studia destinazioni, sceglie voli, alloggi, esperienze e guide, costruisce l'itinerario e segue il cliente prima e durante il viaggio.",
+  "giornataTipo": "Colloqui con i clienti, ricerca di destinazioni e fornitori, preventivi, prenotazioni, risposte a richieste durante i viaggi. Si lavora molto online e al telefono.",
+  "doveLavora": [
+    "Agenzie di viaggio",
+    "Tour operator",
+    "Network di consulenti di viaggio",
+    "Come libero professionista con un'agenzia",
+    "Strutture di lusso"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Geografia turistica",
+      "Sistemi di prenotazione",
+      "Costruzione di itinerari",
+      "Lingue straniere",
+      "Marketing online"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Creatività",
+      "Organizzazione",
+      "Cortesia",
+      "Problem solving"
+    ]
+  },
+  "valori": [
+    "Viaggi",
+    "Creatività",
+    "Relazioni",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Lusso",
+      "testo": "Viaggi esclusivi."
+    },
+    {
+      "nome": "Avventura",
+      "testo": "Natura e sport."
+    },
+    {
+      "nome": "Nozze",
+      "testo": "Viaggi di nozze."
+    },
+    {
+      "nome": "Gruppi",
+      "testo": "Viaggi tematici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico per il turismo o un liceo linguistico sono strade dirette.",
+      "azioni": [
+        "Pianifica una gita con la famiglia",
+        "Studia geografia e lingue",
+        "Leggi guide di viaggio"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, geografia ed economia turistica; stage in agenzia.",
+      "azioni": [
+        "Fai uno stage in agenzia",
+        "Costruisci un itinerario completo",
+        "Impara una terza lingua"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS del turismo o laurea in turismo; corsi sui sistemi di prenotazione.",
+      "azioni": [
+        "Impara un sistema di prenotazione",
+        "Viaggia e annota tutto",
+        "Informati sull'abilitazione a direttore tecnico"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da consulente in agenzia a travel designer con clienti propri.",
+      "azioni": [
+        "Specializzati in una nicchia",
+        "Cura un profilo online",
+        "Costruisci una rete di fornitori"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi ama viaggiare e ha lavorato con il pubblico può iniziare in un network di consulenti di viaggio.",
+    "azioni": [
+      "Fai un corso sui sistemi di prenotazione",
+      "Scegli una nicchia",
+      "Appoggiati a un'agenzia"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo itinerario venduto",
+      "cosa": "Qualcuno si fida di te."
+    },
+    {
+      "quando": "Primo cliente soddisfatto al ritorno",
+      "cosa": "Il lavoro ha funzionato."
+    },
+    {
+      "quando": "Prima nicchia riconosciuta",
+      "cosa": "Ti cercano per quello."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Piemonte un'agenzia apre con una SCIA al Comune e deve avere un direttore tecnico che conosca amministrazione, tecnica turistica, legislazione, geografia e almeno due lingue straniere.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel Lazio il direttore tecnico si abilita con un esame, dopo un corso oppure con accesso diretto.",
+      "fonte": 2
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola superiore; due o tre in più con ITS o laurea.",
+  "prospettive": "I viaggi su misura sono richiesti; la concorrenza delle piattaforme online spinge a specializzarsi.",
+  "carriereVicine": [
+    "agente-viaggio",
+    "destination-manager",
+    "event-planner",
+    "guida-turistica",
+    "hotel-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Agenzie di viaggio",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/cultura-turismo-sport/turismo/sistema-turistico/agenzie-viaggio"
+    },
+    {
+      "titolo": "Agenzie di viaggio e turismo",
+      "ente": "Regione Lazio",
+      "url": "https://www.regione.lazio.it/cittadini/turismo/agenzie-viaggio-turismo"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna spesso con commissioni sui viaggi venduti o con un compenso per la progettazione."
+    },
+    "costi": {
+      "testo": "ITS e scuola statale costano poco; in proprio servono strumenti e l'appoggio di un'agenzia."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con i viaggi",
+      "Creatività",
+      "Autonomia"
+    ],
+    "contro": [
+      "Guadagno variabile",
+      "Imprevisti durante i viaggi",
+      "Concorrenza online"
+    ]
+  },
+  "stradeMigliori": [
+    "Specializzati in una nicchia",
+    "Viaggia e studia",
+    "Cura i fornitori"
+  ],
+  "ai": "L'AI costruisce itinerari in un attimo. Capire il cliente e garantire che tutto funzioni resta lavoro tuo."
+}

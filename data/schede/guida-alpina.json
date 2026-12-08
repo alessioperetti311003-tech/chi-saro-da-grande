@@ -1,0 +1,182 @@
+{
+  "slug": "guida-alpina",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si diventa guida alpina con un percorso regionale: prova di selezione, un lungo corso, esame di abilitazione e iscrizione all'albo del Collegio regionale. Prima si diventa aspirante guida, poi guida alpina-maestro di alpinismo.",
+  "cosaFa": "La guida alpina accompagna le persone in montagna in sicurezza: arrampicate su roccia, ghiaccio, scialpinismo, salite in alta quota. Insegna le tecniche di alpinismo, valuta meteo e neve, sceglie i percorsi e decide quando rinunciare.",
+  "giornataTipo": "Partenze all'alba, salite con i clienti, controllo continuo di condizioni e persone. Fuori stagione si preparano itinerari, si fa formazione e aggiornamento e si cura l'attività.",
+  "doveLavora": [
+    "In proprio",
+    "Scuole di alpinismo",
+    "Rifugi e località turistiche",
+    "Soccorso alpino",
+    "Aziende di attrezzatura e film di montagna"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Arrampicata su roccia e ghiaccio",
+      "Sci alpinismo",
+      "Nodi e manovre di corda",
+      "Valutazione del rischio valanghe",
+      "Soccorso in montagna"
+    ],
+    "trasversali": [
+      "Prudenza",
+      "Resistenza",
+      "Calma",
+      "Capacità di guidare un gruppo",
+      "Decisione"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Avventura",
+    "Autonomia",
+    "Sicurezza"
+  ],
+  "strade": [
+    {
+      "nome": "Alpinismo",
+      "testo": "Vette e vie classiche."
+    },
+    {
+      "nome": "Arrampicata",
+      "testo": "Falesie e pareti."
+    },
+    {
+      "nome": "Sci alpinismo",
+      "testo": "Montagna d'inverno."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Corsi e scuole."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta andare in montagna con persone esperte.",
+      "azioni": [
+        "Fai escursioni con un gruppo o il CAI",
+        "Prova l'arrampicata in palestra",
+        "Impara a leggere le carte"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Arrampica, scia e costruisci un curriculum di salite.",
+      "azioni": [
+        "Segui corsi di alpinismo",
+        "Tieni un diario delle salite",
+        "Studia meteo e neve"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Prova di selezione, corso regionale di aspirante guida, esame e iscrizione all'albo.",
+      "azioni": [
+        "Prepara la prova di selezione",
+        "Allena tutte le discipline",
+        "Studia primo soccorso e valanghe"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aspirante guida a guida alpina-maestro di alpinismo, dopo anni di attività e un altro corso.",
+      "azioni": [
+        "Accumula esperienza con clienti",
+        "Fai l'aggiornamento obbligatorio",
+        "Specializzati"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Alpinisti esperti possono tentare la prova di selezione anche da adulti, se hanno il curriculum richiesto.",
+    "azioni": [
+      "Controlla il bando della tua regione",
+      "Prepara il curriculum alpinistico",
+      "Allenati con una guida"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima via in cordata",
+      "cosa": "Capisci la responsabilità della corda."
+    },
+    {
+      "quando": "Prova di selezione",
+      "cosa": "Il percorso inizia davvero."
+    },
+    {
+      "quando": "Abilitazione",
+      "cosa": "Puoi guidare clienti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Lombardia per diventare aspirante guida alpina di primo livello servono una prova di selezione pratica e teorica, un corso di 800 ore e un esame finale; poi l'iscrizione all'albo del Collegio regionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo almeno due anni di attività da aspirante e un corso di almeno 25 giorni si può sostenere l'esame per guida alpina-maestro di alpinismo.",
+      "fonte": 1
+    },
+    {
+      "testo": "La legge 6 del 1989 stabilisce che guide alpine e aspiranti guida fanno un corso di aggiornamento almeno ogni tre anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Diversi anni tra curriculum alpinistico, corso da aspirante (800 ore in Lombardia) e passaggio a guida alpina.",
+  "prospettive": "Turismo di montagna e scuole di alpinismo chiedono guide; il lavoro è stagionale e dipende dalle condizioni della montagna.",
+  "carriereVicine": [
+    "maestro-sci",
+    "guida-ambientale",
+    "istruttore-sportivo",
+    "vigile-del-fuoco",
+    "personal-trainer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Aspiranti guide alpine",
+      "ente": "Regione Lombardia",
+      "url": "https://www.regione.lombardia.it/cultura-turismo-e-sport/professioni-della-montagna/aspiranti-guide-alpine"
+    },
+    {
+      "titolo": "Legge 2 gennaio 1989, n. 6: ordinamento della professione di guida alpina",
+      "ente": "Regione Emilia-Romagna, formazione regolamentata",
+      "url": "https://formazionelavoro.regione.emilia-romagna.it/formazione-regolamentata/allegati/legge_6_89.pdf/@@download/file"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna a giornata o a corso, in proprio: il reddito dipende dalle stagioni e dai clienti."
+    },
+    "costi": {
+      "testo": "Corso di formazione, attrezzatura e assicurazioni sono un investimento importante."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori in montagna",
+      "Aiuti le persone a vivere esperienze forti",
+      "Autonomia"
+    ],
+    "contro": [
+      "Rischio e responsabilità",
+      "Lavoro stagionale",
+      "Percorso di formazione lungo"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci un curriculum di salite",
+    "Allena tutte le discipline",
+    "Studia neve e meteo"
+  ],
+  "ai": "Previsioni meteo e app di valanghe sono più precise. Leggere la montagna sul posto e decidere quando tornare indietro resta lavoro tuo."
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "piastrellista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso IeFP dell'edilizia o con l'apprendistato in un'impresa. Prima di entrare in cantiere serve la formazione sulla sicurezza.",
+  "cosaFa": "Il piastrellista posa piastrelle, pavimenti e rivestimenti in case, bagni, cucine, negozi ed esterni. Prepara il fondo, prende misure, taglia, posa con colle e livelli, cura fughe e finiture.",
+  "giornataTipo": "Si arriva in cantiere, si controlla il fondo, si tracciano le linee, si tagliano e posano le piastrelle. A fine giornata si pulisce e si controlla il lavoro. Spesso si lavora in ginocchio.",
+  "doveLavora": [
+    "Imprese edili",
+    "Imprese di ristrutturazione",
+    "In proprio come artigiano",
+    "Negozi di ceramiche con posa",
+    "Cantieri di grandi opere"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Preparazione dei fondi",
+      "Taglio delle piastrelle",
+      "Posa e livellamento",
+      "Lettura del progetto",
+      "Sicurezza in cantiere"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Resistenza fisica",
+      "Affidabilità",
+      "Gusto estetico"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale",
+    "Precisione",
+    "Autonomia",
+    "Concretezza"
+  ],
+  "strade": [
+    {
+      "nome": "Bagni e cucine",
+      "testo": "Ristrutturazioni."
+    },
+    {
+      "nome": "Pavimenti",
+      "testo": "Grandi superfici."
+    },
+    {
+      "nome": "Esterni",
+      "testo": "Terrazzi e piscine."
+    },
+    {
+      "nome": "Mosaico",
+      "testo": "Lavori decorativi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP dell'edilizia è la strada più diretta.",
+      "azioni": [
+        "Aiuta in piccoli lavori di casa",
+        "Allena precisione e geometria",
+        "Visita un cantiere con un adulto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Pratica nei laboratori e stage in imprese.",
+      "azioni": [
+        "Fai uno stage in un'impresa edile",
+        "Impara a usare la livella e il taglierino",
+        "Studia i materiali ceramici"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica o apprendistato, corsi sulla sicurezza e sui nuovi materiali.",
+      "azioni": [
+        "Fai la formazione sulla sicurezza",
+        "Impara la posa di grandi formati",
+        "Affiancati a un posatore esperto"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aiutante a posatore esperto, fino ad artigiano in proprio.",
+      "azioni": [
+        "Specializzati in un tipo di posa",
+        "Cura la qualità delle finiture",
+        "Valuta la partita IVA"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti come aiutanti posatori e imparano sul campo.",
+    "azioni": [
+      "Cerca un posatore che ti affianchi",
+      "Fai la formazione sulla sicurezza",
+      "Impara le basi in un corso regionale"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo pavimento posato",
+      "cosa": "Vedi il risultato."
+    },
+    {
+      "quando": "Primo bagno completo",
+      "cosa": "Gestisci tutto il lavoro."
+    },
+    {
+      "quando": "Prima ditta tua",
+      "cosa": "Lavori in proprio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP o di apprendistato; poi esperienza in cantiere.",
+  "prospettive": "Ristrutturazioni e lavori in casa chiedono posatori capaci; un buon artigiano ha spesso lavoro per mesi.",
+  "carriereVicine": [
+    "muratore",
+    "pittore-edile",
+    "carpentiere",
+    "idraulico",
+    "capo-cantiere",
+    "interior-designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'edilizia; in proprio dipende dai lavori e dai metri posati."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP non hanno rette; in proprio servono attrezzi e furgone."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro concreto e visibile",
+      "Richiesto",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Fatica per schiena e ginocchia",
+      "Polvere e rumore",
+      "Ritmi di cantiere"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara da un posatore esperto",
+    "Cura le finiture",
+    "Proteggi ginocchia e schiena"
+  ],
+  "ai": "App e laser aiutano a misurare e a progettare la posa. Mani precise e occhio per le finiture restano tue."
+}

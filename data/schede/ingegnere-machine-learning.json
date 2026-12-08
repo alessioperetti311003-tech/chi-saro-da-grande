@@ -1,0 +1,191 @@
+{
+  "slug": "ingegnere-machine-learning",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia ingegneria informatica, informatica, matematica o fisica, di solito fino alla magistrale. Per le attività riservate all'ingegnere servono l'esame di Stato e l'iscrizione all'albo, settore dell'informazione.",
+  "cosaFa": "L'ingegnere di machine learning progetta, addestra e mette in funzione sistemi di intelligenza artificiale: prepara i dati, sceglie e allena i modelli, misura quanto funzionano, li integra nei prodotti e li controlla nel tempo.",
+  "giornataTipo": "Si scrive codice, si preparano dati, si lanciano addestramenti su server con molte schede grafiche, si analizzano i risultati e si discute con il team. Si leggono articoli scientifici per restare aggiornati.",
+  "doveLavora": [
+    "Aziende tecnologiche",
+    "Startup di AI",
+    "Banche e assicurazioni",
+    "Industria e manifattura",
+    "Centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmazione (Python)",
+      "Matematica e statistica",
+      "Reti neurali",
+      "Gestione dei dati",
+      "Messa in produzione dei modelli"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Rigore",
+      "Problem solving",
+      "Lavoro in squadra",
+      "Aggiornamento continuo"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Innovazione",
+    "Imparare",
+    "Risolvere problemi"
+  ],
+  "strade": [
+    {
+      "nome": "Visione artificiale",
+      "testo": "Immagini e video."
+    },
+    {
+      "nome": "Linguaggio",
+      "testo": "Testi e assistenti."
+    },
+    {
+      "nome": "Dati aziendali",
+      "testo": "Previsioni e raccomandazioni."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Nuovi modelli."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico informatico preparano bene.",
+      "azioni": [
+        "Impara a programmare",
+        "Allena la matematica",
+        "Prova un progetto semplice di AI"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, informatica e inglese; partecipa a gare.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di informatica",
+        "Impara Python",
+        "Fai un piccolo progetto su dati veri"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale e magistrale in ingegneria informatica, informatica o affini, con corsi di machine learning.",
+      "azioni": [
+        "Fai progetti e competizioni sui dati",
+        "Scegli una tesi in AI",
+        "Fai uno stage in azienda"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior, fino a responsabile di team o ricercatore.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Pubblica i tuoi progetti",
+        "Studia l'uso responsabile dell'AI"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Sviluppatori e analisti di dati passano al machine learning con corsi avanzati e progetti.",
+    "azioni": [
+      "Rafforza matematica e statistica",
+      "Fai un progetto completo",
+      "Valuta un master"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo modello addestrato",
+      "cosa": "Capisci come impara una macchina."
+    },
+    {
+      "quando": "Primo modello in produzione",
+      "cosa": "Lo usano persone vere."
+    },
+    {
+      "quando": "Primo problema di qualità risolto",
+      "cosa": "Impari la responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'albo degli ingegneri ha due sezioni: alla B si accede con la laurea triennale e l'esame di Stato, alla A con la laurea magistrale e l'esame di Stato. Ognuna ha tre settori: civile e ambientale, industriale, dell'informazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dal 2 febbraio 2025 si applicano le prime regole del regolamento europeo sull'intelligenza artificiale, tra cui quelle sull'alfabetizzazione in materia di IA e il divieto di alcuni usi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; per la ricerca un dottorato.",
+  "prospettive": "Le aziende cercano chi sappia costruire e far funzionare sistemi di AI; il settore cambia in fretta.",
+  "carriereVicine": [
+    "data-scientist",
+    "ingegnere-informatico",
+    "consulente-ai",
+    "sviluppatore-software",
+    "bioinformatico",
+    "eticista-ai"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di abilitazione: ingegnere e ingegnere junior",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/segreterie/esame-di-abilitazione/ingegnere-e-ingegnere-junior"
+    },
+    {
+      "titolo": "Si applicano le prime norme della legge sull'intelligenza artificiale",
+      "ente": "Commissione europea",
+      "url": "https://digital-strategy.ec.europa.eu/it/news/first-rules-artificial-intelligence-act-are-now-applicable"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Settore richiesto",
+      "Problemi nuovi ogni giorno",
+      "Ambienti internazionali"
+    ],
+    "contro": [
+      "Aggiornamento continuo",
+      "Molta matematica",
+      "Responsabilità sugli errori dei modelli"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene matematica e statistica",
+    "Fai progetti completi",
+    "Impara anche le regole sull'AI"
+  ],
+  "ai": "L'AI scrive parte del codice e automatizza gli esperimenti. Scegliere cosa costruire e controllare che sia corretto e sicuro resta lavoro tuo."
+}

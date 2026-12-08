@@ -1,0 +1,179 @@
+{
+  "slug": "fashion-designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si studia moda in un'accademia, in un ISIA, all'università o in un ITS Academy della moda; conta molto il portfolio.",
+  "cosaFa": "Il fashion designer crea collezioni di abiti e accessori: fa ricerca su tendenze e materiali, disegna i capi, sceglie tessuti e colori, segue prototipi e prove con modellisti e sarti fino alla produzione e alla presentazione.",
+  "giornataTipo": "Ricerca di immagini e materiali, schizzi e disegni tecnici, riunioni con modellisti, fornitori e ufficio commerciale, prove sui manichini o sulle modelle. Prima delle presentazioni il ritmo è intenso.",
+  "doveLavora": [
+    "Case di moda",
+    "Aziende di abbigliamento",
+    "Uffici stile",
+    "Marchi di accessori",
+    "Marchio proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno di moda",
+      "Modellistica di base",
+      "Conoscenza dei tessuti",
+      "Software di grafica e 3D",
+      "Storia della moda"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Gusto estetico",
+      "Lavoro in squadra",
+      "Resistenza allo stress",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Bellezza",
+    "Espressione",
+    "Innovazione"
+  ],
+  "strade": [
+    {
+      "nome": "Abbigliamento",
+      "testo": "Collezioni di capi."
+    },
+    {
+      "nome": "Accessori",
+      "testo": "Borse, scarpe, gioielli."
+    },
+    {
+      "nome": "Tessuti",
+      "testo": "Disegni e materiali."
+    },
+    {
+      "nome": "Moda sostenibile",
+      "testo": "Materiali e processi nuovi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo artistico o un istituto professionale della moda sono strade dirette.",
+      "azioni": [
+        "Disegna figurini",
+        "Impara a cucire le basi",
+        "Osserva come sono fatti i vestiti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno, storia dell'arte e laboratorio di sartoria.",
+      "azioni": [
+        "Crea un piccolo capo da solo",
+        "Visita una mostra di moda",
+        "Prova un software di grafica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia, ISIA, laurea in design della moda o ITS della moda.",
+      "azioni": [
+        "Costruisci un portfolio di collezioni",
+        "Fai stage in un ufficio stile",
+        "Impara la modellistica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente in ufficio stile a designer, fino a direttore creativo.",
+      "azioni": [
+        "Specializzati in una categoria",
+        "Cura i rapporti con i laboratori",
+        "Segui il mercato internazionale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in sartoria o nel commercio di moda può passare alla progettazione con corsi specifici.",
+    "azioni": [
+      "Fai un corso di disegno di moda",
+      "Prepara un portfolio",
+      "Cerca uno stage in un ufficio stile"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo capo realizzato",
+      "cosa": "L'idea diventa vestito."
+    },
+    {
+      "quando": "Primo stage in ufficio stile",
+      "cosa": "Vedi come lavora un marchio."
+    },
+    {
+      "quando": "Prima collezione presentata",
+      "cosa": "Il tuo nome entra nel settore."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a tre o cinque di accademia o università.",
+  "prospettive": "L'Italia ha molte aziende di moda che cercano designer e tecnici; la concorrenza nei marchi noti è alta.",
+  "carriereVicine": [
+    "sarto",
+    "costumista",
+    "designer",
+    "illustratore",
+    "make-up-artist",
+    "buyer"
+  ],
+  "fonti": [
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del tessile e abbigliamento; con un marchio tuo dipende dalle vendite."
+    },
+    "costi": {
+      "testo": "Accademie e università statali costano meno delle scuole private di moda, che hanno rette alte."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Settore importante in Italia",
+      "Collabori con artigiani"
+    ],
+    "contro": [
+      "Concorrenza alta",
+      "Ritmi intensi prima delle sfilate",
+      "Stage lunghi all'inizio"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara anche la modellistica",
+    "Cura il portfolio",
+    "Fai stage nelle aziende"
+  ],
+  "ai": "L'AI genera varianti e prevede le tendenze. Scegliere materiali, proporzioni e un'identità resta lavoro tuo."
+}

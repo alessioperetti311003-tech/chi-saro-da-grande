@@ -1,0 +1,191 @@
+{
+  "slug": "fisico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea in Fisica: triennale e poi magistrale. Per la ricerca si aggiunge un dottorato.",
+  "cosaFa": "Il fisico studia le leggi della natura con esperimenti, calcoli e simulazioni. Lavora nella ricerca (particelle, materia, spazio, clima), negli ospedali con le radiazioni, nell'industria con sensori e materiali, nell'informatica e nella finanza con i modelli.",
+  "giornataTipo": "Si progetta un esperimento o una simulazione, si raccolgono e analizzano dati al computer, si discute con il gruppo e si scrivono articoli o relazioni. In laboratorio si montano e tarano strumenti.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Ospedali (fisica medica)",
+    "Industria e aerospazio",
+    "Aziende di software e dati",
+    "Scuola"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Matematica avanzata",
+      "Programmazione",
+      "Analisi dei dati",
+      "Strumentazione di laboratorio",
+      "Simulazioni numeriche"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Logica",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Rigore"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Imparare",
+    "Scoperta",
+    "Risolvere problemi"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca",
+      "testo": "Particelle, materia, astrofisica."
+    },
+    {
+      "nome": "Fisica medica",
+      "testo": "Radiazioni in ospedale."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Sensori, materiali, energia."
+    },
+    {
+      "nome": "Dati e modelli",
+      "testo": "Software e finanza."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico è la strada più comune; conta la curiosità per come funzionano le cose.",
+      "azioni": [
+        "Fai piccoli esperimenti a casa",
+        "Leggi divulgazione scientifica",
+        "Allena la matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e fisica sono la base; gare e laboratori aiutano.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di fisica",
+        "Impara a programmare",
+        "Prova il test TOLC in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Fisica, magistrale in un indirizzo; per la ricerca un dottorato.",
+      "azioni": [
+        "Fai la tesi in un laboratorio",
+        "Impara l'analisi dei dati",
+        "Valuta un periodo all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca, ospedali, aziende o scuola partono dalla stessa laurea.",
+      "azioni": [
+        "Scegli presto ricerca o azienda",
+        "Cura la programmazione",
+        "Valuta l'esame di Stato se ti serve"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea scientifica o in ingegneria può passare a una magistrale in fisica se ha i requisiti.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Rafforza matematica e programmazione",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo esperimento riuscito",
+      "cosa": "Capisci il metodo."
+    },
+    {
+      "quando": "Tesi in laboratorio",
+      "cosa": "Lavori su un problema vero."
+    },
+    {
+      "quando": "Primo risultato pubblicato",
+      "cosa": "Contribuisci alla scienza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al corso di laurea in Fisica (L-30) si accede liberamente, dopo un test di verifica non selettivo (TOLC).",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo professionale dei chimici e dei fisici ha due sezioni, A e B, ognuna con i settori chimica e fisica; si tiene presso gli Ordini dei chimici e dei fisici.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "Chi unisce fisica, programmazione e analisi dei dati trova lavoro in molti settori. La carriera nella ricerca è competitiva.",
+  "carriereVicine": [
+    "astrofisico",
+    "matematico",
+    "ingegnere-energetico",
+    "data-scientist",
+    "ricercatore-universitario",
+    "meteorologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Fisica, laurea triennale (L-30)",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/it/corsi/laurea-triennale/fisica"
+    },
+    {
+      "titolo": "Decreto 23 marzo 2018 sull'ordinamento delle professioni di chimico e di fisico",
+      "ente": "Ministero della Salute (testo pubblicato dalla Società Chimica Italiana)",
+      "url": "https://www.soc.chim.it/sites/default/files/2018_03_23_DM_Ordinamento_professione_di_chimico_e_fisico.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Problemi affascinanti",
+      "Competenze utili ovunque",
+      "Ambienti internazionali"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Ricerca con contratti precari",
+      "Molta matematica"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a programmare presto",
+    "Fai la tesi in un laboratorio",
+    "Cura l'inglese"
+  ],
+  "ai": "L'AI analizza grandi quantità di dati e aiuta nelle simulazioni. Fare le domande giuste e capire se un risultato ha senso resta lavoro tuo."
+}

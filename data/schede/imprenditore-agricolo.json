@@ -1,0 +1,184 @@
+{
+  "slug": "imprenditore-agricolo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio per avere un'azienda agricola. Un istituto agrario, un ITS o una laurea in agraria aiutano; per lo status di imprenditore agricolo professionale contano tempo e reddito dedicati all'agricoltura.",
+  "cosaFa": "L'imprenditore agricolo gestisce un'azienda che coltiva, alleva o trasforma prodotti della terra. Decide cosa produrre, segue lavori e macchine, vende ai mercati o direttamente ai clienti e spesso fa anche agriturismo o fattoria didattica.",
+  "giornataTipo": "Lavori nei campi o con gli animali secondo la stagione, controlli sulle colture, manutenzione delle macchine. Poi conti, documenti, vendite e rapporti con clienti e fornitori.",
+  "doveLavora": [
+    "Azienda agricola propria",
+    "Agriturismo",
+    "Cooperative agricole",
+    "Aziende vitivinicole",
+    "Fattorie didattiche"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Coltivazione e allevamento",
+      "Uso delle macchine agricole",
+      "Gestione aziendale",
+      "Vendita diretta",
+      "Bandi e contributi"
+    ],
+    "trasversali": [
+      "Resistenza",
+      "Intraprendenza",
+      "Pianificazione",
+      "Problem solving",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Autonomia",
+    "Lavoro manuale",
+    "Indipendenza"
+  ],
+  "strade": [
+    {
+      "nome": "Coltivazioni",
+      "testo": "Ortaggi, cereali, frutta."
+    },
+    {
+      "nome": "Allevamento",
+      "testo": "Animali e latte."
+    },
+    {
+      "nome": "Vino e olio",
+      "testo": "Trasformazione."
+    },
+    {
+      "nome": "Agriturismo",
+      "testo": "Accoglienza e cibo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico agrario o un percorso professionale agricolo sono strade dirette.",
+      "azioni": [
+        "Aiuta in un orto o in una fattoria",
+        "Osserva il ciclo delle stagioni",
+        "Visita un mercato contadino"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Agronomia, economia e pratica in azienda.",
+      "azioni": [
+        "Fai stage in aziende agricole",
+        "Impara a guidare i mezzi in sicurezza",
+        "Studia i costi di una piccola produzione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Puoi lavorare dopo il diploma, fare un ITS dell'agroalimentare o una laurea in agraria.",
+      "azioni": [
+        "Valuta un ITS del settore",
+        "Informati sui contributi per i giovani agricoltori",
+        "Fai esperienza in un'azienda simile alla tua idea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte con un'azienda piccola o in quella di famiglia e si cresce con nuove attività.",
+      "azioni": [
+        "Prova la vendita diretta",
+        "Valuta la certificazione biologica",
+        "Unisciti a una cooperativa"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti, con corsi brevi e un periodo in un'azienda già avviata.",
+    "azioni": [
+      "Lavora una stagione in un'azienda",
+      "Fai un corso per giovani agricoltori",
+      "Informati sui bandi regionali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo raccolto venduto",
+      "cosa": "Capisci il ciclo completo."
+    },
+    {
+      "quando": "Apertura della partita IVA agricola",
+      "cosa": "L'azienda è tua."
+    },
+    {
+      "quando": "Primo cliente fisso",
+      "cosa": "La vendita diventa stabile."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'imprenditore agricolo professionale (decreto legislativo 99 del 2004) dedica all'agricoltura almeno il 50% del suo tempo di lavoro e ne ricava almeno il 50% del reddito; nelle zone svantaggiate bastano il 25%.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per costituire un'impresa bisogna iscriverla al Registro delle imprese delle Camere di commercio, con la Comunicazione Unica d'impresa.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da cinque anni di scuola superiore a cinque di università; si impara molto lavorando.",
+  "prospettive": "L'agricoltura cerca giovani che subentrino nelle aziende; le Regioni hanno bandi per l'insediamento dei giovani agricoltori.",
+  "carriereVicine": [
+    "agronomo",
+    "allevatore",
+    "enologo",
+    "giardiniere",
+    "tecnologo-alimentare",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Imprenditore agricolo professionale",
+      "ente": "Regione del Veneto",
+      "url": "https://www.regione.veneto.it/web/agricoltura-e-foreste/imprenditore-agricolo-professionale"
+    },
+    {
+      "titolo": "Avvia l'impresa: nascita di un'impresa",
+      "ente": "Camera di commercio di Ferrara e Ravenna",
+      "url": "https://fe.camcom.it/print/pdf/node/465"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Il reddito dipende da raccolti, prezzi e vendite: varia da anno ad anno."
+    },
+    "costi": {
+      "testo": "Terreni, macchine e animali richiedono investimenti; esistono contributi regionali ed europei."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori all'aperto e per te",
+      "Prodotti concreti",
+      "Molte attività possibili"
+    ],
+    "contro": [
+      "Dipendi dal meteo",
+      "Investimenti iniziali",
+      "Fatica e orari lunghi"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza prima di aprire",
+    "Informati sui contributi",
+    "Prova la vendita diretta"
+  ],
+  "ai": "Sensori, droni e AI aiutano a irrigare e a prevedere malattie delle piante. Decidere cosa coltivare e come vendere resta lavoro tuo."
+}

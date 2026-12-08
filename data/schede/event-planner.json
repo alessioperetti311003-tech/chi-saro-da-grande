@@ -1,0 +1,179 @@
+{
+  "slug": "event-planner",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva con studi di turismo, comunicazione o economia, un ITS del turismo o corsi di organizzazione eventi, e molta pratica.",
+  "cosaFa": "L'organizzatore di eventi progetta e coordina matrimoni, congressi, fiere, feste aziendali e concerti: capisce cosa vuole il cliente, trova luoghi e fornitori, gestisce budget, permessi e tempi, e il giorno dell'evento coordina tutto.",
+  "giornataTipo": "Riunioni con clienti, sopralluoghi, telefonate con fornitori, preventivi e piani di lavoro. Il giorno dell'evento si è sul posto dalla mattina presto alla fine.",
+  "doveLavora": [
+    "Agenzie di eventi",
+    "Hotel e centri congressi",
+    "Aziende (eventi interni)",
+    "Wedding planner in proprio",
+    "Enti culturali e sportivi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pianificazione",
+      "Gestione del budget",
+      "Rapporto con i fornitori",
+      "Permessi e sicurezza degli eventi",
+      "Comunicazione"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Calma sotto pressione",
+      "Creatività",
+      "Negoziazione",
+      "Problem solving"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Relazioni",
+    "Varietà",
+    "Risultati"
+  ],
+  "strade": [
+    {
+      "nome": "Matrimoni",
+      "testo": "Wedding planner."
+    },
+    {
+      "nome": "Congressi",
+      "testo": "Eventi di lavoro."
+    },
+    {
+      "nome": "Spettacoli",
+      "testo": "Concerti e festival."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Lanci e feste."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta saper organizzare.",
+      "azioni": [
+        "Organizza una festa di classe",
+        "Tieni un'agenda ordinata",
+        "Cura le lingue"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Turismo, lingue ed economia aiutano; fai volontariato agli eventi.",
+      "azioni": [
+        "Fai il volontario a un festival",
+        "Organizza un evento della scuola",
+        "Impara a fare un budget"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS del turismo, laurea in turismo o comunicazione, o corsi di organizzazione eventi.",
+      "azioni": [
+        "Fai uno stage in un'agenzia di eventi",
+        "Impara le regole su sicurezza e permessi",
+        "Costruisci una rete di fornitori"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a event manager, fino a un'agenzia tua.",
+      "azioni": [
+        "Specializzati in un tipo di evento",
+        "Cura un portfolio di eventi",
+        "Impara a negoziare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi ha lavorato in hotel, ristoranti o comunicazione passa spesso agli eventi.",
+    "azioni": [
+      "Offriti come assistente a un evento",
+      "Fai un corso breve",
+      "Costruisci contatti con i fornitori"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo evento da volontario",
+      "cosa": "Vedi cosa succede dietro le quinte."
+    },
+    {
+      "quando": "Primo evento coordinato",
+      "cosa": "La responsabilità è tua."
+    },
+    {
+      "quando": "Primo cliente che ti richiama",
+      "cosa": "Il lavoro funziona."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da pochi mesi di corso a tre anni di ITS o università.",
+  "prospettive": "Matrimoni, congressi e turismo creano molti eventi; il lavoro è stagionale e spesso nel fine settimana.",
+  "carriereVicine": [
+    "hotel-manager",
+    "travel-designer",
+    "animatore-turistico",
+    "ufficio-stampa",
+    "destination-manager",
+    "manager-artistico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'agenzia o del turismo; in proprio il compenso è a evento."
+    },
+    "costi": {
+      "testo": "ITS e università statali costano poco; i corsi privati hanno costi diversi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro vario e creativo",
+      "Vedi il risultato in un giorno",
+      "Incontri tante persone"
+    ],
+    "contro": [
+      "Fine settimana e serate",
+      "Imprevisti all'ultimo",
+      "Stress il giorno dell'evento"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza come volontario",
+    "Costruisci una rete di fornitori",
+    "Impara a gestire il budget"
+  ],
+  "ai": "L'AI aiuta con piani, inviti e budget. Gestire le persone e gli imprevisti il giorno dell'evento resta lavoro tuo."
+}

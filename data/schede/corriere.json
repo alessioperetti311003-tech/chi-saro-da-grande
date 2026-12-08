@@ -1,0 +1,178 @@
+{
+  "slug": "corriere",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Per i furgoni basta di solito la patente B; per i camion servono la patente C e la carta di qualificazione del conducente. Molti iniziano con aziende di consegne o come fattorini in bici o scooter.",
+  "cosaFa": "Il corriere consegna pacchi e merci a case, negozi e aziende. Carica il mezzo, organizza il giro, consegna rispettando gli orari, raccoglie firme e pagamenti, ritira resi e segnala problemi con l'app aziendale.",
+  "giornataTipo": "Al mattino si carica il furgone in magazzino seguendo l'ordine del giro; poi consegne una dopo l'altra, con telefonate ai clienti e soste brevi. Nei periodi di festa il lavoro aumenta.",
+  "doveLavora": [
+    "Corrieri espressi",
+    "Aziende di logistica",
+    "Piattaforme di consegna di cibo e spesa",
+    "Grande distribuzione",
+    "In proprio con un furgone"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Guida in città",
+      "Organizzazione del giro",
+      "App di consegna e scanner",
+      "Carico e scarico sicuro",
+      "Gestione di pagamenti e resi"
+    ],
+    "trasversali": [
+      "Puntualità",
+      "Resistenza fisica",
+      "Orientamento",
+      "Cortesia",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Autonomia",
+    "Movimento",
+    "Stabilità",
+    "Concretezza"
+  ],
+  "strade": [
+    {
+      "nome": "Pacchi",
+      "testo": "Corrieri espressi."
+    },
+    {
+      "nome": "Cibo e spesa",
+      "testo": "Consegne veloci."
+    },
+    {
+      "nome": "Merci pesanti",
+      "testo": "Con il camion."
+    },
+    {
+      "nome": "In proprio",
+      "testo": "Padroncino con furgone."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; contano affidabilità e orientamento.",
+      "azioni": [
+        "Impara a leggere le mappe",
+        "Cura la forma fisica",
+        "Impara il codice della strada"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Patente B appena possibile; un lavoretto da fattorino insegna molto, nel rispetto delle regole per i minori.",
+      "azioni": [
+        "Prendi la patente B",
+        "Fai un lavoro estivo di consegne",
+        "Impara a organizzare un percorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Per i camion patente C e CQC; molte aziende formano sul posto.",
+      "azioni": [
+        "Valuta la patente C e la CQC",
+        "Fai un corso sulla movimentazione dei carichi",
+        "Impara le app più usate"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da autista a capo zona, coordinatore di magazzino o padroncino.",
+      "azioni": [
+        "Impara bene la tua zona",
+        "Valuta un mezzo tuo",
+        "Cresci verso la logistica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Le aziende di consegne assumono spesso adulti senza esperienza.",
+    "azioni": [
+      "Candidati presso corrieri e logistica",
+      "Prendi la patente C se vuoi i mezzi pesanti",
+      "Impara le app di consegna"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo giro completo",
+      "cosa": "Capisci il ritmo."
+    },
+    {
+      "quando": "Prima zona tua",
+      "cosa": "Conosci clienti e strade."
+    },
+    {
+      "quando": "Primo mezzo tuo",
+      "cosa": "Lavori in proprio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi guida autobus o camion per lavoro deve avere la carta di qualificazione del conducente (CQC), che si ottiene con un corso e un esame alla Motorizzazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Si inizia in pochi giorni con la patente B; patente C e CQC richiedono alcuni mesi.",
+  "prospettive": "Il commercio online fa crescere le consegne e le aziende cercano corrieri; i ritmi sono intensi.",
+  "carriereVicine": [
+    "magazziniere",
+    "autotrasportatore",
+    "tassista",
+    "supply-chain-manager",
+    "autista-autobus"
+  ],
+  "fonti": [
+    {
+      "titolo": "Carta di qualificazione del conducente (CQC): informazioni generali",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://mit.gov.it/node/3008"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto della logistica e trasporto merci; in proprio dipende dalle consegne e dai costi del mezzo."
+    },
+    "costi": {
+      "testo": "La patente B basta per iniziare; patente C e CQC hanno un costo."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro in movimento",
+      "Si inizia subito",
+      "Autonomia durante il giro"
+    ],
+    "contro": [
+      "Ritmi alti",
+      "Fatica fisica",
+      "Traffico e meteo"
+    ]
+  },
+  "stradeMigliori": [
+    "Organizza bene il giro",
+    "Cura la sicurezza nel carico",
+    "Valuta la patente C"
+  ],
+  "ai": "Algoritmi e AI decidono l'ordine delle consegne e i percorsi. Guidare in sicurezza e gestire i clienti resta lavoro tuo."
+}

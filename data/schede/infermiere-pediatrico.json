@@ -1,0 +1,199 @@
+{
+  "slug": "infermiere-pediatrico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Infermieristica pediatrica, ad accesso programmato, e l'iscrizione all'Ordine delle professioni infermieristiche.",
+  "cosaFa": "L'infermiere pediatrico assiste neonati, bambini e ragazzi fino ai 18 anni: somministra terapie, controlla parametri, aiuta durante esami e interventi, insegna alle famiglie come curare a casa e collabora con medici e altri professionisti.",
+  "giornataTipo": "Turni in reparto: passaggio di consegne, giro dei pazienti, terapie, medicazioni, colloqui con i genitori, compilazione della cartella. In terapia intensiva neonatale l'attenzione è continua.",
+  "doveLavora": [
+    "Reparti di pediatria",
+    "Terapie intensive neonatali",
+    "Pronto soccorso pediatrico",
+    "Ambulatori e consultori",
+    "Assistenza domiciliare"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Assistenza infermieristica pediatrica",
+      "Somministrazione di farmaci",
+      "Rilevazione dei parametri",
+      "Primo soccorso pediatrico",
+      "Educazione alla salute"
+    ],
+    "trasversali": [
+      "Empatia",
+      "Pazienza",
+      "Calma",
+      "Comunicazione con i genitori",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Aiutare",
+    "Cura",
+    "Responsabilità",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Neonati",
+      "testo": "Terapia intensiva neonatale."
+    },
+    {
+      "nome": "Reparto",
+      "testo": "Pediatria e chirurgia pediatrica."
+    },
+    {
+      "nome": "Urgenze",
+      "testo": "Pronto soccorso."
+    },
+    {
+      "nome": "Territorio",
+      "testo": "Ambulatori e domicilio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico, delle scienze umane o un istituto tecnico biologico preparano bene.",
+      "azioni": [
+        "Fai volontariato con bambini",
+        "Cura scienze e biologia",
+        "Impara le basi del primo soccorso"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia e chimica servono per il test; l'esperienza con i bambini aiuta a capire se fa per te.",
+      "azioni": [
+        "Prepara il test delle professioni sanitarie",
+        "Fai l'animatore o l'educatore estivo",
+        "Partecipa agli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con molte ore di tirocinio nei reparti; la laurea abilita.",
+      "azioni": [
+        "Sfrutta il tirocinio in reparti diversi",
+        "Impara bene le tecniche",
+        "Iscriviti all'Ordine dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ospedali pubblici con concorso, strutture private, poi master e coordinamento.",
+      "azioni": [
+        "Valuta un master in area critica",
+        "Aggiornati con la formazione continua",
+        "Cresci verso il coordinamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in sanità o con i bambini può iscriversi superando il test di ammissione.",
+    "azioni": [
+      "Informati sul test",
+      "Ripassa biologia e chimica",
+      "Parla con un infermiere pediatrico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di ammissione",
+      "cosa": "Si entra a numero programmato."
+    },
+    {
+      "quando": "Primo turno di tirocinio",
+      "cosa": "Capisci se è la tua strada."
+    },
+    {
+      "quando": "Iscrizione all'Ordine",
+      "cosa": "Puoi esercitare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea in Infermieristica pediatrica dura tre anni, è a numero programmato nazionale e abilita alla professione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per esercitare come infermiere o infermiere pediatrico è obbligatoria l'iscrizione all'Ordine delle professioni infermieristiche.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "Ospedali e servizi per l'infanzia cercano infermieri pediatrici; i posti nei corsi sono pochi.",
+  "carriereVicine": [
+    "infermiere",
+    "ostetrico",
+    "educatore-infanzia",
+    "terapista-neuropsicomotricita",
+    "assistente-sanitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Infermieristica pediatrica, corso di laurea",
+      "ente": "Università degli Studi di Roma Tor Vergata",
+      "url": "https://web.uniroma2.it/it/contenuto/infermieristica_pediatrica-57659"
+    },
+    {
+      "titolo": "Orientamento al lavoro: iscrizione all'Ordine delle professioni infermieristiche",
+      "ente": "Università degli Studi di Ferrara",
+      "url": "https://www.unife.it/medicina/ostetricia/unife-lavoro/ORIENTAMENTOALLAVORO.pdf/at_download/file"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti bambini e famiglie",
+      "Lavoro richiesto",
+      "Laurea breve e abilitante"
+    ],
+    "contro": [
+      "Turni, notti e festivi",
+      "Situazioni emotivamente pesanti",
+      "Responsabilità alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza con i bambini",
+    "Prepara bene il test",
+    "Cura la comunicazione con i genitori"
+  ],
+  "ai": "Sistemi digitali controllano dosi e parametri. Rassicurare un bambino e la sua famiglia resta lavoro tuo."
+}

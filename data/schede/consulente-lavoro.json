@@ -1,0 +1,182 @@
+{
+  "slug": "consulente-lavoro",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve una laurea tra quelle ammesse (per esempio in giurisprudenza o in materie economiche), 18 mesi di praticantato e l'esame di Stato per l'iscrizione all'albo.",
+  "cosaFa": "Il consulente del lavoro gestisce per le aziende tutto quello che riguarda i dipendenti: assunzioni, contratti, buste paga, contributi, ferie, licenziamenti. Consiglia imprenditori e lavoratori sulle regole e li assiste nelle controversie e con gli enti.",
+  "giornataTipo": "In studio: buste paga, pratiche con INPS e INAIL, contratti da preparare, telefonate con i clienti sulle novità di legge. A fine mese il lavoro si concentra sulle scadenze.",
+  "doveLavora": [
+    "Studi di consulenza del lavoro",
+    "Uffici del personale delle aziende",
+    "Associazioni di categoria",
+    "Società di servizi",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto del lavoro",
+      "Contratti collettivi",
+      "Elaborazione delle buste paga",
+      "Previdenza e fisco",
+      "Gestionali paghe"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Riservatezza",
+      "Organizzazione",
+      "Comunicazione",
+      "Aggiornamento continuo"
+    ]
+  },
+  "valori": [
+    "Precisione",
+    "Stabilità",
+    "Aiutare",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Paghe e contributi",
+      "testo": "Il cuore del lavoro."
+    },
+    {
+      "nome": "Consulenza alle imprese",
+      "testo": "Organizzazione del personale."
+    },
+    {
+      "nome": "Contenzioso",
+      "testo": "Assistenza nelle cause."
+    },
+    {
+      "nome": "Welfare aziendale",
+      "testo": "Benefit e piani per i dipendenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo o un istituto tecnico economico vanno bene; conta la precisione.",
+      "azioni": [
+        "Cura matematica e italiano",
+        "Interessati a come funziona il lavoro",
+        "Leggi una busta paga con un familiare"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto ed economia sono un buon inizio.",
+      "azioni": [
+        "Informati sulle lauree ammesse",
+        "Fai uno stage in uno studio",
+        "Impara bene il foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea ammessa; i primi sei mesi di praticantato si possono fare durante gli studi.",
+      "azioni": [
+        "Valuta il tirocinio anticipato",
+        "Studia diritto del lavoro",
+        "Scegli lo studio per il praticantato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Praticantato, esame di Stato, poi studio proprio o in associazione.",
+      "azioni": [
+        "Iscriviti all'albo",
+        "Aggiornati con la formazione continua",
+        "Specializzati in un settore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora già nelle paghe può laurearsi in un corso ammesso e fare il praticantato.",
+    "azioni": [
+      "Controlla le lauree ammesse",
+      "Cerca uno studio per il praticantato",
+      "Prepara l'esame di Stato"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima busta paga elaborata",
+      "cosa": "Capisci il cuore del lavoro."
+    },
+    {
+      "quando": "Fine del praticantato",
+      "cosa": "Puoi fare l'esame."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Puoi firmare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'esame di Stato da consulente del lavoro servono 18 mesi di tirocinio; i primi sei si possono fare durante l'ultimo anno di alcune lauree, grazie a convenzioni con gli Ordini.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, 18 mesi di praticantato e l'esame di Stato.",
+  "prospettive": "Ogni azienda con dipendenti ha bisogno di paghe e consulenza sul lavoro: la domanda è stabile.",
+  "carriereVicine": [
+    "commercialista",
+    "risorse-umane",
+    "avvocato",
+    "impiegato-amministrativo",
+    "giurista-impresa",
+    "sindacalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tirocinio anticipato abilitante alla professione di consulente del lavoro",
+      "ente": "Università degli Studi di Brescia",
+      "url": "https://www.unibs.it/node/1253"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai clienti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Durante il praticantato il compenso può essere basso.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto e stabile",
+      "Aiuti aziende e lavoratori",
+      "Libera professione possibile"
+    ],
+    "contro": [
+      "Scadenze mensili strette",
+      "Regole che cambiano spesso",
+      "Molta precisione"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una laurea ammessa",
+    "Valuta il tirocinio anticipato",
+    "Aggiornati sempre"
+  ],
+  "ai": "I software calcolano buste paga e scadenze in automatico. Interpretare le regole e consigliare le persone resta lavoro tuo."
+}

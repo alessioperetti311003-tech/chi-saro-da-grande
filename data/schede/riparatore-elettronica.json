@@ -1,0 +1,187 @@
+{
+  "slug": "riparatore-elettronica",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con una qualifica o un diploma di elettronica ed elettrotecnica, poi si impara in un laboratorio. Molti iniziano con corsi brevi sulla riparazione di smartphone e computer.",
+  "cosaFa": "Il tecnico riparatore trova i guasti di smartphone, computer, console ed elettrodomestici e li ripara: sostituisce schermi, batterie e componenti, salda, aggiorna software e recupera dati. Spiega al cliente costi e tempi.",
+  "giornataTipo": "Accettazione dei dispositivi, ricerca del guasto con strumenti di misura, smontaggio, sostituzione dei pezzi, prove finali. Si ordinano ricambi e si parla con i clienti al banco.",
+  "doveLavora": [
+    "Laboratori di riparazione",
+    "Centri di assistenza autorizzati",
+    "Negozi di elettronica",
+    "Aziende di ricondizionamento",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Elettronica di base",
+      "Uso del multimetro e del saldatore",
+      "Smontaggio dei dispositivi",
+      "Ricerca dei guasti",
+      "Software e recupero dati"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Problem solving",
+      "Cortesia con i clienti",
+      "Manualità fine"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale",
+    "Tecnologia",
+    "Riuso",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Smartphone e tablet",
+      "testo": "Il lavoro più frequente."
+    },
+    {
+      "nome": "Computer e console",
+      "testo": "Hardware e software."
+    },
+    {
+      "nome": "Elettrodomestici",
+      "testo": "Assistenza a domicilio."
+    },
+    {
+      "nome": "Ricondizionamento",
+      "testo": "Seconda vita agli oggetti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP elettrico o elettronico o un istituto tecnico sono strade dirette.",
+      "azioni": [
+        "Smonta un vecchio apparecchio con un adulto",
+        "Impara le basi dell'elettricità",
+        "Monta un piccolo kit elettronico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di elettronica e stage in un centro di assistenza.",
+      "azioni": [
+        "Fai uno stage in un laboratorio",
+        "Impara a saldare in sicurezza",
+        "Ripara oggetti di casa"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica o diploma, poi corsi specifici sulle marche e sui dispositivi.",
+      "azioni": [
+        "Fai un corso sulla riparazione di smartphone",
+        "Valuta un ITS dell'elettronica",
+        "Impara il recupero dati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a responsabile di laboratorio o titolare di un negozio.",
+      "azioni": [
+        "Specializzati in un tipo di dispositivo",
+        "Ottieni le autorizzazioni delle marche",
+        "Valuta un'attività tua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti con un corso breve e un periodo in un laboratorio.",
+    "azioni": [
+      "Fai un corso di riparazione",
+      "Lavora come assistente in un laboratorio",
+      "Ripara dispositivi di amici per fare pratica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo dispositivo riparato",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo guasto difficile risolto",
+      "cosa": "Cresce la fiducia."
+    },
+    {
+      "quando": "Apertura di un laboratorio tuo",
+      "cosa": "Lavori in proprio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di scuola superiore; i corsi specifici durano poche settimane.",
+  "prospettive": "Riparare costa spesso meno che ricomprare e l'Europa spinge per il diritto alla riparazione: il lavoro c'è.",
+  "carriereVicine": [
+    "tecnico-informatico",
+    "elettricista",
+    "tecnico-reti",
+    "tecnico-domotica",
+    "tecnico-manutenzione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del commercio o dell'artigianato; in proprio dipende dal lavoro."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP e la scuola statale non hanno rette; strumenti e corsi brevi sono un piccolo investimento."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro manuale e tecnico",
+      "Aiuti a ridurre i rifiuti",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Pezzi piccoli e delicati",
+      "Clienti con fretta",
+      "Dispositivi difficili da aprire"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a saldare bene",
+    "Specializzati in pochi dispositivi",
+    "Sii chiaro con i clienti su costi e tempi"
+  ],
+  "ai": "Software e AI aiutano a trovare i guasti. Le mani esperte che smontano e riparano restano tue."
+}

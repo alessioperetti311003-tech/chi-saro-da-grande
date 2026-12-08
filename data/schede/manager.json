@@ -1,0 +1,182 @@
+{
+  "slug": "manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un titolo obbligatorio. Di solito si arriva con una laurea (economia, ingegneria, giurisprudenza o altro) e anni di esperienza, crescendo dentro un'azienda.",
+  "cosaFa": "Il manager guida un gruppo di persone o un'area di un'azienda: fissa obiettivi, organizza il lavoro, gestisce budget e risorse, prende decisioni e risponde dei risultati. Fa da ponte tra la direzione e chi lavora ogni giorno.",
+  "giornataTipo": "Riunioni con il team e con altri responsabili, analisi di numeri e risultati, decisioni su priorità e persone, colloqui individuali. Molte email e problemi da risolvere al volo.",
+  "doveLavora": [
+    "Aziende private di ogni dimensione",
+    "Multinazionali",
+    "Enti pubblici",
+    "Organizzazioni non profit",
+    "Società di consulenza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pianificazione e budget",
+      "Gestione delle persone",
+      "Analisi dei dati",
+      "Organizzazione dei processi",
+      "Negoziazione"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Comunicazione",
+      "Decisione",
+      "Gestione dei conflitti",
+      "Visione d'insieme"
+    ]
+  },
+  "valori": [
+    "Responsabilità",
+    "Guadagno",
+    "Crescita",
+    "Influenza"
+  ],
+  "strade": [
+    {
+      "nome": "Operations",
+      "testo": "Produzione e processi."
+    },
+    {
+      "nome": "Vendite e marketing",
+      "testo": "Clienti e mercati."
+    },
+    {
+      "nome": "Finanza",
+      "testo": "Numeri e investimenti."
+    },
+    {
+      "nome": "Persone",
+      "testo": "Risorse umane."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi liceo o istituto tecnico va bene; conta prendersi responsabilità.",
+      "azioni": [
+        "Organizza un'attività di gruppo",
+        "Fai il rappresentante di classe",
+        "Allena il parlare in pubblico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Impara a lavorare in gruppo e a guidarlo.",
+      "azioni": [
+        "Partecipa a progetti di impresa a scuola",
+        "Fai volontariato con ruoli di coordinamento",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Una laurea in economia, ingegneria gestionale o altra; stage in azienda.",
+      "azioni": [
+        "Fai stage in aziende diverse",
+        "Cura l'inglese",
+        "Partecipa a progetti di gruppo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da specialista a responsabile di team, poi di area; a volte con un master.",
+      "azioni": [
+        "Chiedi responsabilità presto",
+        "Trova un mentore",
+        "Valuta un master quando hai esperienza"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi è bravo nel suo campo può passare alla gestione di un team con formazione sulla leadership.",
+    "azioni": [
+      "Proponiti per coordinare un progetto",
+      "Fai un corso di gestione delle persone",
+      "Chiedi un riscontro al tuo responsabile"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo team da guidare",
+      "cosa": "Capisci cosa significa decidere per altri."
+    },
+    {
+      "quando": "Prima decisione difficile",
+      "cosa": "La responsabilità è tua."
+    },
+    {
+      "quando": "Primo obiettivo raggiunto con il team",
+      "cosa": "Il gruppo funziona."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, poi diversi anni di esperienza.",
+  "prospettive": "Ogni organizzazione ha bisogno di persone che sappiano guidare gruppi. Si arriva al ruolo con l'esperienza.",
+  "carriereVicine": [
+    "imprenditore",
+    "project-manager",
+    "ingegnere-gestionale",
+    "risorse-umane",
+    "consulente-aziendale",
+    "hotel-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Per i ruoli dirigenziali lo stipendio segue i contratti dei dirigenti e cresce con le responsabilità.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Influenzi decisioni importanti",
+      "Guadagno che cresce",
+      "Lavori con molte persone"
+    ],
+    "contro": [
+      "Responsabilità e stress",
+      "Orari lunghi",
+      "Decisioni impopolari"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a gestire le persone",
+    "Cerca responsabilità presto",
+    "Cura l'inglese"
+  ],
+  "ai": "L'AI prepara analisi e riassunti per decidere più in fretta. Motivare le persone e scegliere la direzione resta lavoro tuo."
+}

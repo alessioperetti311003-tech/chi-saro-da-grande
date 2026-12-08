@@ -1,0 +1,199 @@
+{
+  "slug": "tecnico-laboratorio-biomedico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche di laboratorio biomedico, ad accesso programmato, e l'iscrizione all'albo.",
+  "cosaFa": "Il tecnico di laboratorio biomedico analizza campioni di sangue, urine, tessuti e altri materiali biologici. Usa strumenti automatici e tecniche manuali, controlla la qualità dei risultati e li prepara per i medici. Lavora anche nella ricerca e nell'industria farmaceutica.",
+  "giornataTipo": "Si ricevono i campioni, si preparano, si fanno le analisi con gli strumenti, si controllano i valori e si validano i risultati. Si curano manutenzione e controlli di qualità. Spesso si lavora su turni.",
+  "doveLavora": [
+    "Laboratori di ospedali",
+    "Laboratori di analisi privati",
+    "Centri trasfusionali",
+    "Istituti di ricerca",
+    "Industria farmaceutica e biotecnologica"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Biochimica clinica",
+      "Microbiologia",
+      "Ematologia",
+      "Istologia",
+      "Biologia molecolare"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Responsabilità",
+      "Organizzazione",
+      "Concentrazione",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Precisione",
+    "Aiutare",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Analisi cliniche",
+      "testo": "Sangue e urine."
+    },
+    {
+      "nome": "Anatomia patologica",
+      "testo": "Tessuti."
+    },
+    {
+      "nome": "Microbiologia",
+      "testo": "Batteri e virus."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Università e industria."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico chimico-biologico preparano bene.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Guarda come funziona un laboratorio",
+        "Leggi divulgazione sulla medicina"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, chimica e fisica servono per il test di ammissione.",
+      "azioni": [
+        "Prepara il test delle professioni sanitarie",
+        "Fai uno stage in laboratorio se possibile",
+        "Partecipa agli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con molte ore di tirocinio nei laboratori; la laurea abilita.",
+      "azioni": [
+        "Impara bene le tecniche di base",
+        "Scegli una tesi sperimentale",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ospedali pubblici con concorso, laboratori privati, ricerca o industria.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Valuta una magistrale o un master",
+        "Segui la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha un diploma tecnico o lavora in laboratorio può iscriversi superando il test.",
+    "azioni": [
+      "Informati sul test",
+      "Ripassa biologia e chimica",
+      "Parla con chi lavora in un laboratorio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di ammissione",
+      "cosa": "Si entra a numero programmato."
+    },
+    {
+      "quando": "Primo risultato validato",
+      "cosa": "La responsabilità è tua."
+    },
+    {
+      "quando": "Iscrizione all'albo",
+      "cosa": "Puoi esercitare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea in Tecniche di laboratorio biomedico dura tre anni ed è ad accesso programmato nazionale, con un test a risposta multipla.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "Ospedali, laboratori privati e industria cercano tecnici di laboratorio; i turni sono frequenti.",
+  "carriereVicine": [
+    "biologo",
+    "tecnico-laboratorio-chimico",
+    "biotecnologo",
+    "tecnico-radiologia",
+    "tecnico-neurofisiopatologia"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche di laboratorio biomedico, laurea triennale",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/tecniche-di-laboratorio-biomedico-tlb-l/"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro scientifico e utile",
+      "Laurea breve e abilitante",
+      "Molti ambienti possibili"
+    ],
+    "contro": [
+      "Turni anche di notte",
+      "Lavoro ripetitivo in alcune fasi",
+      "Pochi posti all'università"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara bene il test",
+    "Impara molte tecniche nel tirocinio",
+    "Valuta una specializzazione"
+  ],
+  "ai": "Strumenti automatici e AI fanno parte delle analisi e segnalano valori anomali. Controllare la qualità e capire quando un risultato non torna resta lavoro tuo."
+}

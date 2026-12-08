@@ -1,0 +1,182 @@
+{
+  "slug": "tecnologo-alimentare",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Scienze e tecnologie alimentari: laurea triennale e poi magistrale. Per il titolo di tecnologo alimentare servono l'esame di Stato e l'iscrizione all'albo.",
+  "cosaFa": "Il tecnologo alimentare progetta e controlla come si producono e si conservano gli alimenti perché siano sicuri, buoni e conformi alle regole. Sviluppa nuovi prodotti, segue la produzione, i controlli di qualità e le etichette.",
+  "giornataTipo": "Tra laboratorio e reparto: analisi, prove di nuove ricette, controlli sulle linee, verifiche con i fornitori, documenti di qualità e sicurezza. Si incontrano ispettori e clienti.",
+  "doveLavora": [
+    "Industria alimentare",
+    "Laboratori di analisi",
+    "Grande distribuzione",
+    "Enti di controllo",
+    "Come consulente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnologie alimentari",
+      "Microbiologia",
+      "Sicurezza alimentare (HACCP)",
+      "Analisi sensoriale",
+      "Normativa ed etichettatura"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Organizzazione",
+      "Problem solving",
+      "Comunicazione",
+      "Responsabilità"
+    ]
+  },
+  "valori": [
+    "Sicurezza",
+    "Qualità",
+    "Scienza",
+    "Utilità"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca e sviluppo",
+      "testo": "Nuovi prodotti."
+    },
+    {
+      "nome": "Qualità",
+      "testo": "Controlli e certificazioni."
+    },
+    {
+      "nome": "Produzione",
+      "testo": "Gestione delle linee."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Aziende e ristorazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Liceo scientifico, istituto tecnico agrario o chimico vanno bene; conta l'interesse per scienza e cibo.",
+      "azioni": [
+        "Cucina seguendo le ricette con attenzione",
+        "Leggi le etichette dei prodotti",
+        "Cura scienze e chimica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica e biologia sono la base; visita un'azienda alimentare.",
+      "azioni": [
+        "Fai uno stage in un'azienda alimentare",
+        "Partecipa agli open day",
+        "Informati sui corsi di tecnologie alimentari"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Scienze e tecnologie alimentari, poi magistrale (LM-70) per l'esame di Stato.",
+      "azioni": [
+        "Fai il tirocinio in azienda",
+        "Scegli una tesi sperimentale",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico della qualità a responsabile di produzione o di ricerca e sviluppo.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Aggiornati sulle norme",
+        "Valuta la consulenza"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea scientifica affine può passare alla magistrale se ha i requisiti.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai esperienza nella qualità",
+      "Studia la normativa alimentare"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in azienda",
+      "cosa": "Vedi la produzione vera."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Ottieni il titolo."
+    },
+    {
+      "quando": "Primo prodotto lanciato",
+      "cosa": "Il tuo lavoro arriva sugli scaffali."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per tecnologo alimentare si accede con la laurea magistrale in Scienze e tecnologie alimentari (classe LM-70) o titoli equivalenti.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato.",
+  "prospettive": "L'industria alimentare italiana è grande e cerca tecnici di qualità e sviluppo prodotto.",
+  "carriereVicine": [
+    "enologo",
+    "agronomo",
+    "biologo",
+    "controllo-qualita",
+    "nutrizionista",
+    "chimico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esame di Stato per tecnologo alimentare",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/it/corsi/esami-di-stato/tecnologo-alimentare"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro concreto e scientifico",
+      "Settore stabile",
+      "Molte strade"
+    ],
+    "contro": [
+      "Turni in produzione",
+      "Molte norme da seguire",
+      "Responsabilità sulla sicurezza"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage in azienda",
+    "Studia la normativa",
+    "Prendi l'abilitazione"
+  ],
+  "ai": "L'AI aiuta a prevedere la durata dei prodotti e a controllare le linee. Decidere se un alimento è sicuro e buono resta lavoro tuo."
+}

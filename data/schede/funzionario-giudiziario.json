@@ -1,0 +1,190 @@
+{
+  "slug": "funzionario-giudiziario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si entra con un concorso pubblico del Ministero della Giustizia per l'area dei funzionari, di solito riservato a chi ha una laurea. I bandi indicano le classi di laurea ammesse.",
+  "cosaFa": "Il funzionario giudiziario lavora negli uffici dei tribunali e delle procure: gestisce fascicoli e atti, assiste il giudice in udienza e redige i verbali, cura le cancellerie, coordina il personale e risponde ad avvocati e cittadini.",
+  "giornataTipo": "Udienze da preparare e assistere, atti da registrare nei sistemi informatici, scadenze da controllare, richieste allo sportello. Si lavora in ufficio con orari regolari.",
+  "doveLavora": [
+    "Tribunali",
+    "Corti d'appello",
+    "Procure",
+    "Uffici del giudice di pace",
+    "Uffici del Ministero della Giustizia"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Procedura civile e penale",
+      "Processo telematico",
+      "Redazione di verbali e atti",
+      "Gestione dei fascicoli",
+      "Organizzazione dell'ufficio"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Riservatezza",
+      "Organizzazione",
+      "Pazienza",
+      "Senso del dovere"
+    ]
+  },
+  "valori": [
+    "Stabilità",
+    "Giustizia",
+    "Servizio pubblico",
+    "Precisione"
+  ],
+  "strade": [
+    {
+      "nome": "Civile",
+      "testo": "Cause tra privati."
+    },
+    {
+      "nome": "Penale",
+      "testo": "Processi e procure."
+    },
+    {
+      "nome": "Ufficiali giudiziari",
+      "testo": "Notifiche ed esecuzioni (UNEP)."
+    },
+    {
+      "nome": "Organizzazione",
+      "testo": "Coordinamento degli uffici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo o un istituto tecnico economico vanno bene; contano precisione e scrittura.",
+      "azioni": [
+        "Cura italiano ed educazione civica",
+        "Assisti a un'udienza pubblica con la scuola",
+        "Leggi come funzionano i tribunali"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto ed economia sono utili; informati sui concorsi pubblici.",
+      "azioni": [
+        "Studia diritto se la scuola lo offre",
+        "Allena la scrittura di testi chiari",
+        "Visita un tribunale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Una laurea in giurisprudenza, scienze politiche o economia, poi la preparazione al concorso.",
+      "azioni": [
+        "Studia diritto amministrativo e processuale",
+        "Segui i bandi sul portale inPA",
+        "Fai simulazioni di quiz"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo il concorso si cresce con l'anzianità e i concorsi interni.",
+      "azioni": [
+        "Impara il processo telematico",
+        "Aggiornati sulle riforme",
+        "Valuta incarichi di coordinamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi è già assistente giudiziario o lavora nella pubblica amministrazione può passare all'area dei funzionari con concorsi e progressioni.",
+    "azioni": [
+      "Controlla i bandi per le progressioni",
+      "Studia le materie del concorso",
+      "Prepara le prove a quiz"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Superamento del concorso",
+      "cosa": "Entri nell'amministrazione."
+    },
+    {
+      "quando": "Prima udienza assistita",
+      "cosa": "Capisci il processo dal vivo."
+    },
+    {
+      "quando": "Primo ufficio coordinato",
+      "cosa": "Le responsabilità crescono."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La Costituzione stabilisce che agli impieghi nelle pubbliche amministrazioni si accede mediante concorso, salvo i casi stabiliti dalla legge.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il concorso del 30 luglio 2025 del Ministero della Giustizia cercava 2.970 persone, tra cui 370 funzionari per gli uffici notificazioni, esecuzioni e protesti (UNEP).",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più la preparazione al concorso.",
+  "prospettive": "Il Ministero della Giustizia bandisce concorsi frequenti per coprire i posti vacanti negli uffici giudiziari.",
+  "carriereVicine": [
+    "funzionario-pubblico",
+    "avvocato",
+    "magistrato",
+    "notaio",
+    "giurista-impresa",
+    "criminologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Costituzione, articolo 97",
+      "ente": "Senato della Repubblica",
+      "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-iii/sezione-ii/articolo-97"
+    },
+    {
+      "titolo": "Concorso pubblico 30 luglio 2025, per titoli ed esami, per 2.970 unità di personale",
+      "ente": "Ministero della Giustizia",
+      "url": "https://www.giustizia.it/cmsresources/cms/documents/dog_2970_corcorso30lug2025.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio segue il contratto nazionale del comparto Funzioni centrali e cresce con anzianità e incarichi."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Al centro della giustizia",
+      "Orari regolari"
+    ],
+    "contro": [
+      "Uffici con carichi di lavoro alti",
+      "Molta burocrazia",
+      "Sede assegnata dal concorso"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia diritto processuale",
+    "Segui i bandi inPA",
+    "Allenati con i quiz"
+  ],
+  "ai": "I sistemi digitali gestiscono fascicoli e scadenze. Controllare gli atti e assistere giudici e cittadini resta lavoro tuo."
+}

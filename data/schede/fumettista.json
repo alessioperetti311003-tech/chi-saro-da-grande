@@ -1,0 +1,179 @@
+{
+  "slug": "fumettista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si studia in un'accademia di belle arti o in una scuola di fumetto, ma conta soprattutto un portfolio di tavole.",
+  "cosaFa": "Il fumettista inventa e disegna storie a fumetti: scrive o riceve la sceneggiatura, progetta personaggi e ambienti, divide la pagina in vignette, disegna, inchiostra e colora, a mano o al computer.",
+  "giornataTipo": "Molte ore al tavolo o alla tavoletta grafica: schizzi, matite, chine e colori. Si discute con editor e sceneggiatori, si rispettano le consegne, si pubblicano lavori sui social o alle fiere.",
+  "doveLavora": [
+    "Case editrici di fumetti",
+    "Come libero professionista",
+    "Webcomic e piattaforme online",
+    "Studi di animazione e giochi",
+    "Pubblicità e editoria scolastica"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno anatomico",
+      "Prospettiva",
+      "Narrazione per immagini",
+      "Inchiostrazione e colore",
+      "Software di disegno digitale"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Costanza",
+      "Disciplina",
+      "Capacità di ricevere critiche",
+      "Organizzazione del tempo"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Espressione",
+    "Autonomia",
+    "Storie"
+  ],
+  "strade": [
+    {
+      "nome": "Disegnatore",
+      "testo": "Matite e chine."
+    },
+    {
+      "nome": "Sceneggiatore",
+      "testo": "Scrive le storie."
+    },
+    {
+      "nome": "Colorista",
+      "testo": "Dà colore alle tavole."
+    },
+    {
+      "nome": "Autore completo",
+      "testo": "Storia e disegni insieme."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo artistico è una strada diretta, ma conta disegnare ogni giorno.",
+      "azioni": [
+        "Disegna un fumetto breve",
+        "Copia e studia i tuoi autori preferiti",
+        "Tieni un quaderno di schizzi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Anatomia, prospettiva e narrazione; partecipa a concorsi per giovani autori.",
+      "azioni": [
+        "Pubblica brevi storie online",
+        "Vai a una fiera del fumetto",
+        "Prova il disegno digitale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia di belle arti (corso di Fumetto e illustrazione) o scuola di fumetto.",
+      "azioni": [
+        "Costruisci un portfolio di tavole",
+        "Mostra i tuoi lavori agli editor",
+        "Collabora con uno sceneggiatore"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Prime storie brevi, poi serie e graphic novel; spesso si lavora anche in illustrazione.",
+      "azioni": [
+        "Rispetta sempre le consegne",
+        "Cura un profilo pubblico",
+        "Diversifica i clienti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi disegna da adulto può iniziare con storie brevi online e un portfolio mirato.",
+    "azioni": [
+      "Pubblica una storia breve online",
+      "Partecipa a una fiera",
+      "Contatta editori piccoli"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima storia finita",
+      "cosa": "Capisci il lavoro completo."
+    },
+    {
+      "quando": "Prima pubblicazione",
+      "cosa": "Qualcuno crede in te."
+    },
+    {
+      "quando": "Primo contratto con un editore",
+      "cosa": "Diventa un lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'Accademia di Belle Arti di Bologna il corso di Fumetto e illustrazione (DAPL06) dura tre anni e vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di accademia o di scuola, poi molta pratica.",
+  "prospettive": "Editoria, webcomic e illustrazione offrono lavoro, spesso a progetto. Molti autori uniscono più attività.",
+  "carriereVicine": [
+    "illustratore",
+    "sceneggiatore",
+    "graphic-designer",
+    "motion-designer",
+    "game-designer",
+    "scrittore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Manifesto degli studi 2025/2026",
+      "ente": "Accademia di Belle Arti di Bologna",
+      "url": "https://assets.ababo.it/3d712152-3a38-4dcb-a69d-d9f84b52b278-manifesto-degli-studi-a-a-2025-2026-231025-3.pdf"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati a tavola o a progetto, a volte con una percentuale sulle vendite: il guadagno varia molto."
+    },
+    "costi": {
+      "testo": "Le accademie statali hanno contributi legati all'ISEE; le scuole private costano di più."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Racconti storie tue",
+      "Lavoro creativo",
+      "Puoi lavorare da dove vuoi"
+    ],
+    "contro": [
+      "Guadagno incerto all'inizio",
+      "Molte ore seduto",
+      "Scadenze strette"
+    ]
+  },
+  "stradeMigliori": [
+    "Disegna ogni giorno",
+    "Finisci le storie che inizi",
+    "Mostra spesso il tuo lavoro"
+  ],
+  "ai": "L'AI genera immagini e aiuta con colori e sfondi. Uno stile riconoscibile e una storia che funziona restano lavoro tuo."
+}

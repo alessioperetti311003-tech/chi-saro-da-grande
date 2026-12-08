@@ -1,0 +1,200 @@
+{
+  "slug": "tecnico-ortopedico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche ortopediche, ad accesso programmato, e l'iscrizione all'albo.",
+  "cosaFa": "Il tecnico ortopedico progetta, costruisce e adatta, su prescrizione del medico, protesi per arti, tutori, busti, plantari e ausili. Prende misure e calchi, lavora i materiali in laboratorio, prova il dispositivo sulla persona e lo regola nel tempo.",
+  "giornataTipo": "Visite con le persone per misure e prove, lavoro in laboratorio con resine, metalli, plastiche e scanner 3D, regolazioni finali. Si collabora con medici e fisioterapisti.",
+  "doveLavora": [
+    "Officine ortopediche",
+    "Sanitarie e negozi ortopedici",
+    "Centri di riabilitazione",
+    "Ospedali",
+    "Aziende produttrici di ausili"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Anatomia e biomeccanica",
+      "Presa di misure e calchi",
+      "Lavorazione dei materiali",
+      "Scansione e stampa 3D",
+      "Regolazione dei dispositivi"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Empatia",
+      "Precisione",
+      "Problem solving",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Aiutare",
+    "Lavoro manuale",
+    "Tecnologia",
+    "Precisione"
+  ],
+  "strade": [
+    {
+      "nome": "Protesi",
+      "testo": "Arti artificiali."
+    },
+    {
+      "nome": "Tutori e busti",
+      "testo": "Sostegno e correzione."
+    },
+    {
+      "nome": "Plantari",
+      "testo": "Piedi e postura."
+    },
+    {
+      "nome": "Sport",
+      "testo": "Ausili per atleti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico preparano bene; conta unire manualità e scienza.",
+      "azioni": [
+        "Costruisci oggetti con materiali diversi",
+        "Cura scienze e tecnologia",
+        "Interessati a come funziona il corpo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Biologia, fisica e chimica per il test; un'officina ortopedica da visitare.",
+      "azioni": [
+        "Prepara il test delle professioni sanitarie",
+        "Visita un'officina ortopedica",
+        "Prova la modellazione 3D"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con tirocinio nei laboratori ortopedici; la laurea abilita.",
+      "azioni": [
+        "Fai bene il tirocinio",
+        "Impara la stampa 3D",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico in officina a responsabile di laboratorio o titolare.",
+      "azioni": [
+        "Specializzati in un tipo di dispositivo",
+        "Aggiornati sui materiali",
+        "Valuta un'attività tua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in un'officina o in una sanitaria può laurearsi superando il test.",
+    "azioni": [
+      "Informati sul test",
+      "Ripassa biologia e fisica",
+      "Parla con un tecnico ortopedico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di ammissione",
+      "cosa": "Si entra a numero programmato."
+    },
+    {
+      "quando": "Primo tutore costruito",
+      "cosa": "Unisci mani e scienza."
+    },
+    {
+      "quando": "Prima persona che torna a camminare meglio",
+      "cosa": "Vedi l'effetto del tuo lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea in Tecniche ortopediche dura tre anni, è a numero programmato nazionale e abilita alla professione.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "Con una popolazione che invecchia e nuove tecnologie come la stampa 3D, servono tecnici ortopedici.",
+  "carriereVicine": [
+    "podologo",
+    "fisioterapista",
+    "ingegnere-biomedico",
+    "audioprotesista",
+    "odontotecnico",
+    "ottico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche ortopediche, corso di laurea",
+      "ente": "Università degli Studi di Roma Tor Vergata",
+      "url": "https://web.uniroma2.it/it/percorso/didattica/sezione/tecniche_ortopediche"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Aiuti le persone a muoversi",
+      "Lavoro manuale e tecnico",
+      "Laurea breve e abilitante"
+    ],
+    "contro": [
+      "Lavoro con polveri e materiali",
+      "Persone con dolore o disabilità",
+      "Pochi posti all'università"
+    ]
+  },
+  "stradeMigliori": [
+    "Allena la manualità",
+    "Impara la stampa 3D",
+    "Sfrutta il tirocinio"
+  ],
+  "ai": "Scanner e AI aiutano a progettare dispositivi su misura. Adattarli alla persona e ascoltarla resta lavoro tuo."
+}

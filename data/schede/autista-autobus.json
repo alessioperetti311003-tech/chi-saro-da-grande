@@ -1,0 +1,179 @@
+{
+  "slug": "autista-autobus",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Servono la patente D e la carta di qualificazione del conducente (CQC) per il trasporto di persone. Le aziende di trasporto assumono con selezioni e spesso formano i nuovi autisti.",
+  "cosaFa": "L'autista di autobus guida mezzi di linea in città, autobus extraurbani o pullman turistici. Rispetta orari e percorsi, controlla il mezzo prima di partire, aiuta i passeggeri, gestisce imprevisti come traffico, guasti o persone che si sentono male.",
+  "giornataTipo": "Si prende servizio in deposito, si controlla il mezzo, si fanno le corse secondo il turno con le pause previste. Nei viaggi turistici si sta fuori anche più giorni con il gruppo.",
+  "doveLavora": [
+    "Aziende di trasporto pubblico locale",
+    "Aziende di autolinee extraurbane",
+    "Noleggi di pullman turistici",
+    "Trasporto scolastico",
+    "Aziende private con navette"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Guida di mezzi pesanti",
+      "Codice della strada",
+      "Controlli del veicolo",
+      "Uso del cronotachigrafo",
+      "Primo soccorso"
+    ],
+    "trasversali": [
+      "Calma",
+      "Puntualità",
+      "Responsabilità",
+      "Cortesia",
+      "Attenzione costante"
+    ]
+  },
+  "valori": [
+    "Stabilità",
+    "Servizio",
+    "Sicurezza",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Linea urbana",
+      "testo": "Autobus in città."
+    },
+    {
+      "nome": "Extraurbano",
+      "testo": "Collegamenti tra paesi e città."
+    },
+    {
+      "nome": "Turistico",
+      "testo": "Gite e viaggi."
+    },
+    {
+      "nome": "Scolastico",
+      "testo": "Studenti ogni giorno."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; conta essere affidabili e calmi.",
+      "azioni": [
+        "Impara il codice della strada",
+        "Osserva come lavorano gli autisti",
+        "Cura la puntualità"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prendi la patente B appena possibile e fai esperienza di guida.",
+      "azioni": [
+        "Prendi la patente B",
+        "Fai un corso di primo soccorso",
+        "Informati sulle aziende di trasporto della tua zona"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Patente D e CQC persone in autoscuola; alcune aziende pagano il percorso.",
+      "azioni": [
+        "Cerca aziende che formano i nuovi autisti",
+        "Fai il corso CQC",
+        "Supera la prova pratica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da autista a capo deposito, istruttore interno o noleggio in proprio.",
+      "azioni": [
+        "Impara più linee e mezzi",
+        "Fai l'aggiornamento CQC",
+        "Valuta i viaggi turistici"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano autisti da adulti: le aziende di trasporto cercano personale e a volte pagano patente e CQC.",
+    "azioni": [
+      "Informati sulle selezioni aperte",
+      "Iscriviti a un corso CQC",
+      "Prepara la prova pratica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Patente D e CQC",
+      "cosa": "Puoi guidare per lavoro."
+    },
+    {
+      "quando": "Prima corsa da solo",
+      "cosa": "La responsabilità è tua."
+    },
+    {
+      "quando": "Primo viaggio turistico",
+      "cosa": "Scopri un altro modo di lavorare."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per la patente D servono 24 anni; bastano 21 se nello stesso tempo si fa e si conclude il corso CQC per il trasporto di persone.",
+      "fonte": 1
+    },
+    {
+      "testo": "Chi guida autobus o camion per lavoro deve avere la carta di qualificazione del conducente (CQC), che si ottiene con un corso e un esame alla Motorizzazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Alcuni mesi tra patente D e corso CQC, dopo la patente B.",
+  "prospettive": "Le aziende di trasporto pubblico e i noleggi cercano autisti in molte città.",
+  "carriereVicine": [
+    "autotrasportatore",
+    "tassista",
+    "macchinista",
+    "capotreno",
+    "istruttore-guida",
+    "corriere"
+  ],
+  "fonti": [
+    {
+      "titolo": "Conseguimento patente D1 - D",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://mit.gov.it/node/3210"
+    },
+    {
+      "titolo": "Carta di qualificazione del conducente (CQC): informazioni generali",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://mit.gov.it/node/3008"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto degli autoferrotranvieri o del settore; turni e straordinari cambiano il totale."
+    },
+    "costi": {
+      "testo": "Patente D e corso CQC costano qualche migliaio di euro; alcune aziende li pagano a chi assumono."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto",
+      "Contatto con le persone",
+      "Si inizia senza laurea"
+    ],
+    "contro": [
+      "Turni, festivi e notti",
+      "Traffico e stress",
+      "Molte ore seduto"
+    ]
+  },
+  "stradeMigliori": [
+    "Cerca aziende che pagano la formazione",
+    "Cura la calma alla guida",
+    "Impara bene i mezzi"
+  ],
+  "ai": "Sistemi di assistenza alla guida e AI aiutano a frenare e a pianificare le corse. Guidare in sicurezza in mezzo al traffico e gestire i passeggeri resta lavoro tuo."
+}

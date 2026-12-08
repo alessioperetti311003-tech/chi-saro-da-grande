@@ -1,0 +1,178 @@
+{
+  "slug": "compositore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia composizione al conservatorio: triennio e poi biennio. Serve una buona base di teoria e di uno strumento, di solito il pianoforte.",
+  "cosaFa": "Il compositore scrive musica nuova: per orchestre e gruppi, per film, serie e videogiochi, per teatro, danza e pubblicità. Lavora con la partitura e con il computer, prepara le parti per i musicisti e segue le prove o la registrazione.",
+  "giornataTipo": "Molte ore al pianoforte o al computer per scrivere e orchestrare. Si discute con registi o committenti, si fanno prove con i musicisti, si sistemano le partiture. Spesso si insegna in parallelo.",
+  "doveLavora": [
+    "Come libero professionista",
+    "Produzioni di cinema, serie e videogiochi",
+    "Teatri e orchestre",
+    "Agenzie di pubblicità",
+    "Scuole di musica e conservatori"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Armonia e contrappunto",
+      "Orchestrazione",
+      "Software di notazione",
+      "Produzione al computer",
+      "Lettura della partitura"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Disciplina",
+      "Ascolto",
+      "Pazienza",
+      "Capacità di lavorare con le scadenze"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Musica",
+    "Autonomia",
+    "Espressione"
+  ],
+  "strade": [
+    {
+      "nome": "Musica per immagini",
+      "testo": "Film, serie, videogiochi."
+    },
+    {
+      "nome": "Musica da concerto",
+      "testo": "Orchestre e gruppi."
+    },
+    {
+      "nome": "Teatro e danza",
+      "testo": "Musiche di scena."
+    },
+    {
+      "nome": "Insegnamento",
+      "testo": "Scuole e conservatori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Studia uno strumento con costanza; il liceo musicale è una strada diretta, ma non l'unica.",
+      "azioni": [
+        "Suona ogni giorno",
+        "Prova a scrivere piccoli brani",
+        "Ascolta generi diversi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Teoria, armonia e i corsi propedeutici del conservatorio preparano all'ammissione.",
+      "azioni": [
+        "Iscriviti a un corso propedeutico",
+        "Impara un software di notazione",
+        "Scrivi musica per un video o uno spettacolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Il conservatorio",
+      "testo": "Triennio di Composizione, poi biennio; si sperimenta con ensemble e produzioni.",
+      "azioni": [
+        "Fai eseguire i tuoi brani",
+        "Partecipa a concorsi di composizione",
+        "Collabora con studenti di cinema"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Commissioni, colonne sonore, insegnamento: spesso più attività insieme.",
+      "azioni": [
+        "Crea un portfolio online",
+        "Cura i rapporti con registi e produttori",
+        "Valuta l'abilitazione all'insegnamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha già studiato musica può entrare al triennio o al biennio di composizione superando l'esame di ammissione.",
+    "azioni": [
+      "Prepara l'esame di ammissione",
+      "Scrivi due o tre brani originali",
+      "Studia orchestrazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo brano eseguito da altri",
+      "cosa": "Senti la tua musica dal vivo."
+    },
+    {
+      "quando": "Ammissione al conservatorio",
+      "cosa": "Il percorso si fa serio."
+    },
+    {
+      "quando": "Prima commissione pagata",
+      "cosa": "La musica diventa lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al triennio di Composizione (DCPL15) si accede con il diploma di scuola superiore e superando le prove di ammissione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di triennio e due di biennio, dopo anni di studio dello strumento.",
+  "prospettive": "La musica per video, giochi e pubblicità offre lavoro, ma a progetto. Molti compositori uniscono scrittura e insegnamento.",
+  "carriereVicine": [
+    "musicista",
+    "producer-musicale",
+    "tecnico-audio",
+    "regista",
+    "insegnante"
+  ],
+  "fonti": [
+    {
+      "titolo": "Diploma accademico di primo livello in Composizione (DCPL15): regolamento del corso",
+      "ente": "Conservatorio di musica di Trento",
+      "url": "https://conts.it/media/documents/DCPL15_-_Composizone_-_Regolamento.pdf"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Il guadagno dipende da commissioni, diritti d'autore e insegnamento: varia molto da persona a persona."
+    },
+    "costi": {
+      "testo": "I conservatori statali hanno contributi legati all'ISEE; servono anche strumento e software."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei qualcosa di nuovo",
+      "Lavori con artisti diversi",
+      "Molte strade possibili"
+    ],
+    "contro": [
+      "Guadagno incerto all'inizio",
+      "Molte ore da solo",
+      "Scadenze strette"
+    ]
+  },
+  "stradeMigliori": [
+    "Scrivi tanto e fatti eseguire",
+    "Collabora con chi fa video e giochi",
+    "Impara sia la carta sia il computer"
+  ],
+  "ai": "L'AI genera brani e accompagnamenti in pochi secondi. Un'idea musicale personale e il lavoro con registi e musicisti restano tuoi."
+}

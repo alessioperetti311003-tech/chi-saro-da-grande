@@ -1,0 +1,191 @@
+{
+  "slug": "supply-chain-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito serve una laurea (ingegneria gestionale, economia) o un ITS Academy della logistica, poi esperienza in magazzino, acquisti o pianificazione.",
+  "cosaFa": "Il supply chain manager organizza il viaggio delle merci dal fornitore al cliente: pianifica acquisti, produzione, scorte, magazzini e trasporti per avere i prodotti giusti al momento giusto e al costo giusto. Gestisce imprevisti come ritardi e rotture di stock.",
+  "giornataTipo": "Si controllano numeri su ordini, scorte e consegne, si parla con fornitori, trasportatori e produzione, si risolvono ritardi e si migliorano i processi. Molto lavoro con gestionali e fogli di calcolo.",
+  "doveLavora": [
+    "Aziende industriali",
+    "Grande distribuzione",
+    "Aziende di logistica",
+    "E-commerce",
+    "Società di consulenza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Pianificazione della domanda",
+      "Gestione delle scorte",
+      "Logistica e trasporti",
+      "Gestionali (ERP)",
+      "Analisi dei dati"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Problem solving",
+      "Negoziazione",
+      "Visione d'insieme",
+      "Calma sotto pressione"
+    ]
+  },
+  "valori": [
+    "Organizzazione",
+    "Risultati",
+    "Responsabilità",
+    "Efficienza"
+  ],
+  "strade": [
+    {
+      "nome": "Acquisti",
+      "testo": "Fornitori e costi."
+    },
+    {
+      "nome": "Pianificazione",
+      "testo": "Produzione e scorte."
+    },
+    {
+      "nome": "Logistica",
+      "testo": "Magazzini e trasporti."
+    },
+    {
+      "nome": "Distribuzione",
+      "testo": "Consegne ai clienti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o un liceo vanno bene; conta l'interesse per numeri e organizzazione.",
+      "azioni": [
+        "Organizza una raccolta o un evento",
+        "Impara il foglio di calcolo",
+        "Osserva come arrivano i prodotti al supermercato"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, economia e inglese; uno stage in magazzino aiuta.",
+      "azioni": [
+        "Fai uno stage in un magazzino",
+        "Impara bene il foglio di calcolo",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in ingegneria gestionale o economia, oppure un ITS della logistica.",
+      "azioni": [
+        "Valuta un ITS della logistica",
+        "Impara un gestionale",
+        "Fai uno stage in un'azienda"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista o pianificatore a responsabile della catena di fornitura.",
+      "azioni": [
+        "Impara l'analisi dei dati",
+        "Cura i rapporti con i fornitori",
+        "Valuta una certificazione di settore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi lavora in magazzino, acquisti o trasporti può crescere verso la supply chain con corsi e un master.",
+    "azioni": [
+      "Chiedi di seguire la pianificazione",
+      "Impara un gestionale",
+      "Valuta un master"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in logistica",
+      "cosa": "Vedi le merci muoversi."
+    },
+    {
+      "quando": "Prima crisi risolta",
+      "cosa": "Capisci il valore del ruolo."
+    },
+    {
+      "quando": "Primo processo migliorato",
+      "cosa": "Costi e tempi scendono."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Due anni di ITS o da tre a cinque anni di università.",
+  "prospettive": "E-commerce e catene di fornitura globali rendono il ruolo molto richiesto.",
+  "carriereVicine": [
+    "magazziniere",
+    "buyer",
+    "ingegnere-gestionale",
+    "corriere",
+    "project-manager",
+    "export-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Ruolo richiesto",
+      "Vedi l'effetto delle tue scelte",
+      "Lavoro vario"
+    ],
+    "contro": [
+      "Imprevisti continui",
+      "Pressione su tempi e costi",
+      "Molte telefonate"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara un gestionale",
+    "Studia l'analisi dei dati",
+    "Fai esperienza sul campo"
+  ],
+  "ai": "L'AI prevede la domanda e ottimizza i percorsi. Decidere cosa fare quando la catena si rompe e trattare con i fornitori resta lavoro tuo."
+}

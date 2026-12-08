@@ -1,0 +1,191 @@
+{
+  "slug": "europrogettista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Di solito si arriva con una laurea (scienze politiche, economia, relazioni internazionali o altro), l'inglese e corsi di progettazione europea.",
+  "cosaFa": "L'europrogettista cerca bandi e fondi europei adatti a un ente, un'impresa, un'università o un'associazione, costruisce il progetto con i partner, scrive la proposta e il budget e, se il progetto vince, segue la gestione e la rendicontazione.",
+  "giornataTipo": "Si leggono bandi e regole, si fanno riunioni online con partner di altri Paesi, si scrivono parti del progetto e del budget, si caricano documenti sul portale della Commissione. Le scadenze dettano il ritmo.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Enti pubblici e Regioni",
+    "Associazioni e cooperative",
+    "Società di consulenza",
+    "Imprese"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmi di finanziamento UE",
+      "Scrittura di progetti",
+      "Budget e rendicontazione",
+      "Gestione dei partner",
+      "Inglese"
+    ],
+    "trasversali": [
+      "Scrittura chiara",
+      "Organizzazione",
+      "Lavoro in squadra",
+      "Precisione",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Utilità",
+    "Collaborazione",
+    "Internazionalità",
+    "Organizzazione"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca",
+      "testo": "Programmi per la ricerca."
+    },
+    {
+      "nome": "Sociale e cultura",
+      "testo": "Progetti per comunità."
+    },
+    {
+      "nome": "Formazione",
+      "testo": "Scambi e scuole."
+    },
+    {
+      "nome": "Imprese",
+      "testo": "Innovazione e sviluppo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo linguistico o delle scienze umane va bene; contano lingue e scrittura.",
+      "azioni": [
+        "Studia bene l'inglese",
+        "Partecipa a uno scambio europeo se puoi",
+        "Scrivi testi chiari"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, diritto ed economia sono utili; i progetti europei della scuola sono una palestra.",
+      "azioni": [
+        "Partecipa a un progetto europeo della scuola",
+        "Fai volontariato in un'associazione",
+        "Prova una certificazione di inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea, un periodo all'estero e corsi di progettazione europea.",
+      "azioni": [
+        "Fai un'esperienza all'estero",
+        "Segui un corso sui fondi europei",
+        "Fai uno stage in un ufficio progetti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a progettista, fino a responsabile di un ufficio progetti.",
+      "azioni": [
+        "Specializzati in un programma",
+        "Costruisci una rete di partner",
+        "Impara bene la rendicontazione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora in un ente o in un'associazione può specializzarsi con corsi brevi e progetti piccoli.",
+    "azioni": [
+      "Segui un corso sui fondi europei",
+      "Partecipa alla scrittura di un progetto",
+      "Studia un bando dall'inizio alla fine"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo bando letto tutto",
+      "cosa": "Capisci le regole."
+    },
+    {
+      "quando": "Prima proposta inviata",
+      "cosa": "Il lavoro è concreto."
+    },
+    {
+      "quando": "Primo progetto finanziato",
+      "cosa": "Il tuo lavoro porta risorse."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per i fondi europei gestiti direttamente dalla Commissione la domanda passa dal portale Funding and Tenders.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più corsi specifici.",
+  "prospettive": "Enti, università e imprese cercano chi sappia scrivere progetti e gestirli; molti lavorano a progetto.",
+  "carriereVicine": [
+    "funzionario-ue",
+    "project-manager",
+    "progettista-culturale",
+    "cooperante",
+    "consulente-aziendale",
+    "operatore-terzo-settore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Procedura di domanda per i finanziamenti dell'UE",
+      "ente": "Commissione europea",
+      "url": "https://commission.europa.eu/funding-tenders/how-apply/application-process_it"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In consulenza il compenso può dipendere dai progetti scritti e vinti.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I corsi di progettazione europea hanno costi diversi.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro internazionale",
+      "Porti risorse a progetti utili",
+      "Puoi lavorare da remoto"
+    ],
+    "contro": [
+      "Scadenze strette",
+      "Molte proposte non vincono",
+      "Burocrazia nella rendicontazione"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura l'inglese",
+    "Studia un programma a fondo",
+    "Impara la rendicontazione"
+  ],
+  "ai": "L'AI riassume bandi e aiuta a scrivere bozze. Costruire un progetto credibile con partner veri resta lavoro tuo."
+}

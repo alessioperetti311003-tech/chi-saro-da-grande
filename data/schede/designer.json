@@ -1,0 +1,185 @@
+{
+  "slug": "designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia design all'università, in un'accademia o in un ISIA (istituti dell'alta formazione artistica). Conta molto il portfolio di progetti.",
+  "cosaFa": "Il designer progetta oggetti, arredi, prodotti, spazi o servizi pensando a chi li userà, a come saranno prodotti e a quanto costeranno. Disegna, fa modelli e prototipi, lavora con ingegneri, aziende e artigiani.",
+  "giornataTipo": "Ricerca, schizzi, modelli 3D al computer e prototipi. Riunioni con clienti e produttori per scegliere materiali e costi. Molte versioni prima del progetto finale.",
+  "doveLavora": [
+    "Studi di design",
+    "Aziende di arredo e prodotto",
+    "Uffici tecnici industriali",
+    "Agenzie di innovazione",
+    "Come libero professionista"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno a mano",
+      "Modellazione 3D",
+      "Materiali e processi produttivi",
+      "Prototipazione",
+      "Ricerca sugli utenti"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Spirito critico",
+      "Comunicazione",
+      "Problem solving",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Utilità",
+    "Estetica",
+    "Innovazione"
+  ],
+  "strade": [
+    {
+      "nome": "Prodotto",
+      "testo": "Oggetti di uso quotidiano."
+    },
+    {
+      "nome": "Arredo",
+      "testo": "Mobili e luci."
+    },
+    {
+      "nome": "Servizi",
+      "testo": "Esperienze e processi."
+    },
+    {
+      "nome": "Materiali",
+      "testo": "Sostenibilità e innovazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Liceo artistico, istituto tecnico o liceo scientifico vanno bene: conta disegnare e osservare.",
+      "azioni": [
+        "Disegna oggetti che usi ogni giorno",
+        "Smonta e ridisegna un oggetto",
+        "Prova un programma 3D gratuito"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno, storia dell'arte e tecnologia sono la base del portfolio.",
+      "azioni": [
+        "Raccogli i tuoi progetti",
+        "Visita una fiera del design",
+        "Prepara il test o l'ammissione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in design, accademia o ISIA, con laboratori e progetti con aziende.",
+      "azioni": [
+        "Fai stage in uno studio",
+        "Partecipa a concorsi di design",
+        "Impara la prototipazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior designer, fino a direttore creativo o studio proprio.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Cura il portfolio online",
+        "Impara a presentare i progetti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha studi tecnici o artistici può passare al design con una magistrale o un master.",
+    "azioni": [
+      "Valuta una magistrale in design",
+      "Prepara un portfolio di progetti",
+      "Fai uno stage in uno studio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo prototipo",
+      "cosa": "L'idea diventa oggetto."
+    },
+    {
+      "quando": "Primo concorso",
+      "cosa": "Il tuo lavoro si confronta con altri."
+    },
+    {
+      "quando": "Primo prodotto in vendita",
+      "cosa": "Qualcuno lo usa davvero."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni tra laurea o diploma accademico e magistrale.",
+  "prospettive": "Le aziende italiane del design e dell'arredo cercano progettisti. La concorrenza è alta: portfolio e stage contano molto.",
+  "carriereVicine": [
+    "interior-designer",
+    "architetto",
+    "graphic-designer",
+    "ux-ui-designer",
+    "ingegnere-materiali",
+    "fashion-designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto dell'azienda; in proprio il guadagno dipende dai progetti e dalle royalty."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Progetti cose che le persone usano",
+      "Lavoro creativo e concreto",
+      "Molti settori diversi"
+    ],
+    "contro": [
+      "Concorrenza alta",
+      "Molte revisioni",
+      "Inizio spesso con stage"
+    ]
+  },
+  "stradeMigliori": [
+    "Disegna e costruisci prototipi",
+    "Fai stage presto",
+    "Cura il portfolio"
+  ],
+  "ai": "L'AI genera varianti e immagini di prodotto in fretta. Capire chi userà l'oggetto e renderlo producibile resta lavoro tuo."
+}

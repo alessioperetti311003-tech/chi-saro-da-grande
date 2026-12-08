@@ -1,0 +1,191 @@
+{
+  "slug": "chimico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia Chimica: laurea triennale e magistrale. Per il titolo di chimico servono l'esame di Stato e l'iscrizione all'albo dei chimici e dei fisici; per la ricerca un dottorato.",
+  "cosaFa": "Il chimico studia la materia e le sue trasformazioni: analizza sostanze, crea materiali, farmaci e processi nuovi, controlla la qualità di prodotti e ambiente. Lavora in laboratorio, in produzione e nella ricerca.",
+  "giornataTipo": "Esperimenti e analisi in laboratorio con strumenti complessi, interpretazione dei dati, relazioni e riunioni. Nell'industria si segue anche la produzione e la sicurezza.",
+  "doveLavora": [
+    "Industria chimica e farmaceutica",
+    "Laboratori di analisi",
+    "Università e centri di ricerca",
+    "Agenzie per l'ambiente",
+    "Industria alimentare e cosmetica"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Chimica analitica",
+      "Sintesi",
+      "Strumenti di laboratorio",
+      "Sicurezza chimica",
+      "Analisi dei dati"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Curiosità",
+      "Pazienza",
+      "Lavoro in squadra",
+      "Rigore"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Scoperta",
+    "Sicurezza",
+    "Utilità"
+  ],
+  "strade": [
+    {
+      "nome": "Analisi",
+      "testo": "Controlli e qualità."
+    },
+    {
+      "nome": "Sintesi",
+      "testo": "Nuove molecole."
+    },
+    {
+      "nome": "Materiali",
+      "testo": "Plastiche, batterie, vernici."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Acqua, aria, suolo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico o un istituto tecnico chimico preparano bene.",
+      "azioni": [
+        "Fai esperimenti sicuri con un adulto",
+        "Cura scienze e matematica",
+        "Leggi divulgazione scientifica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, matematica e fisica sono la base; i giochi della chimica aiutano.",
+      "azioni": [
+        "Partecipa ai Giochi della chimica",
+        "Fai uno stage in laboratorio",
+        "Prova il test di ingresso in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Chimica, magistrale (per esempio LM-54); per la ricerca un dottorato.",
+      "azioni": [
+        "Scegli una tesi sperimentale",
+        "Impara bene gli strumenti",
+        "Prepara l'esame di Stato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Laboratorio, produzione, ricerca o controlli ambientali.",
+      "azioni": [
+        "Iscriviti all'albo se ti serve firmare",
+        "Specializzati in un settore",
+        "Cura la sicurezza in laboratorio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea scientifica affine può passare a una magistrale in chimica se ha i requisiti.",
+    "azioni": [
+      "Controlla i requisiti",
+      "Fai pratica di laboratorio",
+      "Parla con un docente"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima sintesi riuscita",
+      "cosa": "La chimica diventa concreta."
+    },
+    {
+      "quando": "Esame di Stato",
+      "cosa": "Ottieni il titolo."
+    },
+    {
+      "quando": "Primo prodotto o analisi che conta",
+      "cosa": "Il tuo lavoro serve."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "All'esame di Stato per chimico (sezione A) si accede con una laurea magistrale in Farmacia, Scienze chimiche o Chimica industriale (classi LM-13, LM-54, LM-71).",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo professionale dei chimici e dei fisici ha due sezioni, A e B, ognuna con i settori chimica e fisica.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale, più l'esame di Stato; tre in più per il dottorato.",
+  "prospettive": "Industria, farmaceutica e controlli ambientali cercano chimici; la ricerca è competitiva.",
+  "carriereVicine": [
+    "chimico-farmaceutico",
+    "tecnico-laboratorio-chimico",
+    "ingegnere-chimico",
+    "biologo",
+    "tecnologo-alimentare",
+    "ingegnere-materiali"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esami di Stato 2026: titoli di accesso richiesti",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/sites/default/files/2026-06/Titoli%20di%20accesso%20richiesti__0.pdf"
+    },
+    {
+      "titolo": "Decreto 23 marzo 2018 sull'ordinamento delle professioni di chimico e di fisico",
+      "ente": "Ministero della Salute (testo pubblicato dalla Società Chimica Italiana)",
+      "url": "https://www.soc.chim.it/sites/default/files/2018_03_23_DM_Ordinamento_professione_di_chimico_e_fisico.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro scientifico e concreto",
+      "Molti settori",
+      "Contribuisci a prodotti utili"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Rischi in laboratorio da gestire",
+      "Ricerca con contratti precari"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai molta pratica di laboratorio",
+    "Scegli una tesi sperimentale",
+    "Prendi l'abilitazione se ti serve"
+  ],
+  "ai": "L'AI propone molecole e prevede reazioni. Fare gli esperimenti e capire i risultati resta lavoro tuo."
+}
