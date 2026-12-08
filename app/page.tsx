@@ -18,7 +18,7 @@ const TAPPE = [
 const PASSI = [
   {
     titolo: "Rispondi al questionario",
-    testo: "Quattro parti. Le domande cambiano se sei alle medie, alle superiori, all'università o al lavoro.",
+    testo: "Cento domande in quattro parti. Alcune cambiano se sei alle medie, alle superiori, all'università o al lavoro.",
     omini: ["omino-guida"],
   },
   {
@@ -38,16 +38,16 @@ const TINTE = ["bg-area-sociale-soft", "bg-area-investigativa-soft", "bg-area-in
 
 const MISURA = [
   { icona: "cuore", titolo: "Cosa ti piace fare", testo: "Le attività che ti attirano: aggiustare un motore, risolvere un problema di logica, disegnare, ascoltare qualcuno." },
-  { icona: "cursori", titolo: "Come vuoi lavorare", testo: "In ufficio o all'aperto, in squadra o da solo, con le mani o al computer, e quanta responsabilità vuoi." },
+  { icona: "cursori", titolo: "Come vuoi lavorare", testo: "In ufficio o all'aperto, con persone, animali o macchine, in squadra o da solo, e quanta responsabilità vuoi." },
   { icona: "bilancia", titolo: "Cosa conta per te", testo: "Quando non puoi avere tutto, cosa metti prima tra guadagno, stabilità, tempo libero, autonomia e aiutare gli altri." },
   { icona: "segnaposto", titolo: "Dove sei oggi", testo: "La scuola o l'università che fai, le materie o le competenze in cui vai bene, quanti anni vuoi ancora studiare." },
 ];
 
 const PARTI = [
-  { nome: "Cosa ti piace fare", testo: "Scegli le attività che senti tue e dai un voto a quelle che ti incuriosiscono." },
-  { nome: "Come vuoi lavorare", testo: "Cursori, coppie e classifiche: dove, con chi e per cosa ti piacerebbe lavorare." },
+  { nome: "Cosa ti piace fare", testo: "Scegli le attività che senti tue e dai un voto a quelle che ti incuriosiscono: 44 interessi, dai motori alla politica." },
+  { nome: "Come vuoi lavorare", testo: "Dove, con chi e in quale settore ti piacerebbe lavorare, e cosa scegli quando non puoi avere tutto." },
   { nome: "Dove sei oggi", testo: "Domande diverse per medie, superiori, università o lavoro, più i lavori che hai già in mente." },
-  { nome: "Questo o quello", testo: "Sfide tra due attività, poi tra due lavori scelti a partire dalle tue risposte." },
+  { nome: "Questo o quello", testo: "Nove sfide tra le attività che ti piacciono di più, poi sedici tra lavori scelti a partire dalle tue risposte." },
 ];
 
 export default function Home() {
@@ -183,7 +183,7 @@ export default function Home() {
           <Testata
             occhiello="Gli interessi"
             titolo="Sei aree"
-            testo="Le attività che ti piacciono si raggruppano in sei aree. Quasi tutti ne hanno due o tre forti: il risultato guarda la tua combinazione, non solo l'area più alta."
+            testo="Il questionario misura 44 interessi, raggruppati in sei aree. Quasi tutti hanno due o tre aree forti: il risultato guarda la tua combinazione di interessi, non solo l'area più alta."
           />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {AREE.map((a) => (
@@ -205,7 +205,7 @@ export default function Home() {
           <Testata
             occhiello="Il questionario"
             titolo="Com'è fatto, parte per parte"
-            testo="Domande di otto tipi diversi, divise in quattro parti uguali. Mentre rispondi, le risposte restano sul tuo dispositivo: puoi fermarti e riprendere quando vuoi."
+            testo="Cento domande in quattro parti da 25, con modi diversi di rispondere: scelte, cerchi, cursori, coppie, classifiche e duelli. Mentre rispondi, le risposte restano sul tuo dispositivo: puoi fermarti e riprendere quando vuoi."
           />
           <ol className="grid gap-6 md:grid-cols-4 md:gap-3">
             {PARTI.map((p, i) => (

@@ -3,27 +3,32 @@
 Sul sito si chiama **questionario** (/questionario). Il questionario è gratuito; con `PAGAMENTO_ATTIVO=1` il profilo completo si
 sblocca a pagamento alla fine (vedi «Flusso» e `docs/SERVIZI.md`).
 
-## Come è fatto: quattro fasce da 75 domande, quattro parti uguali
+## Come è fatto: quattro fasce da 100 domande, quattro parti da 25
 
 Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le parti coincidono con i quarti: l'omino guida compare al 25,
-50, 75 e 100%. Generatore: `gen_percorso_v4.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-06-v4`.
+50, 75 e 100%. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
 
 | Parte | Domande | Com'è fatta |
 |---|---|---|
-| 1. Cosa ti piace fare | 19 | 7 scelte multiple e 12 cerchi: ogni interesse ha esattamente 3 risposte |
-| 2. Come vuoi lavorare | 19 | luoghi, 5 cursori (squadra, mani, movimento, regole, responsabilità), ruolo, cose da evitare, 8 coppie di valori, classifica, offerte |
-| 3. Dove sei oggi | 19 | cambia per fascia: materie o competenze, classifica, esperienze, tempi, fino a 3 lavori che hai in mente |
-| 4. Questo o quello | 18 | 6 duelli tra i 4 interessi più forti, poi 12 sfide tra lavori in 3 turni (5, 5, 2) |
+| 1. Cosa ti piace fare | 25 | 13 scelte multiple e 12 cerchi su 44 interessi: ogni interesse ha esattamente 3 risposte |
+| 2. Come vuoi lavorare | 25 | luoghi, mondi (settori), con chi o con cosa, 5 cursori (squadra, mani, movimento, regole, responsabilità), ruolo, cose da evitare, 12 coppie di valori, classifica, 2 offerte |
+| 3. Dove sei oggi | 25 | cambia per fascia: materie (medie 11, superiori 14) o competenze (14), classifica, esperienze, punti di forza, tempi, lontano da casa, fino a 3 lavori che hai in mente |
+| 4. Questo o quello | 25 | 9 duelli tra i 6 interessi più forti (ognuno gioca 3 volte), poi 16 sfide tra lavori in 4 turni (6, 5, 3, 2) |
 
-Le sfide tra lavori sono adattive. Candidati (`candidatiSfide`): i lavori indicati da chi risponde, poi quote 3/3/2/2 di lavori il cui
-interesse principale è uno dei 4 più forti, fino a 10. Turno 1: il primo contro il sesto, e così via; turno 2: abbinamento svizzero
-senza rivincite; turno 3: i primi 4. Le coppie si fissano nelle risposte, così non cambiano tornando indietro.
+I 44 interessi (sigle in `gen_percorso_v5.py`, carriere in `interessi_v5.py`): realistica mec, ele, cos, amb, ani, ver, cuc, spo,
+mez, dif; investigativa sal, lab, mat, fis, tec, dat, ing, pen, men; artistica art, spa, sti, scr, mus, sce, med, pat; sociale ins,
+bam, cur, ria, asc, lin, tur; intraprendente imp, ven, gui, reg, pol, com; convenzionale fin, org, log, ctr.
+
+Le sfide tra lavori sono adattive. Candidati (`candidatiSfide`): i lavori indicati da chi risponde, poi quote 3/3/2/2/2 di lavori il cui
+interesse principale è uno dei 5 più forti, fino a 12. Turno 1: il primo contro il settimo, e così via; turni 2 e 3: abbinamento
+svizzero senza rivincite; turno 4: i primi 4. Le coppie si fissano nelle risposte, così non cambiano tornando indietro.
 
 ## Come si calcola (`lib/percorso.ts`)
 
 Ogni carriera, in `data/percorso/abbinamenti.json`, ha interessi (1-3, in ordine), valori, materie, competenze, luoghi (1-3), modo di
 lavorare (squadra, mani, movimento, regole, responsabilità: -1, 0, 1) e cose che capitano spesso (`evitare`).
-Generatori: `gen_abbinamenti.py` e poi `gen_ambiente.py`.
+Generatori: `gen_abbinamenti.py` e poi `gen_ambiente.py` (modo di lavorare e cose da evitare restano calcolati dalla tabella degli
+interessi della versione 4, `interessi_v4.py`, per non cambiarli).
 
 | Parte | Peso |
 |---|---|
@@ -34,15 +39,25 @@ Generatori: `gen_abbinamenti.py` e poi `gen_ambiente.py`.
 | Materie o competenze | 14% |
 | Percorso: anni di studio, tipo di scuola, settori | 14% |
 
+Interessi: media pesata (1; 0,6; 0,35) dei punteggi z dei tre interessi della carriera, portata su 0-1 in modo lineare fino a z = 2;
+oltre cresce a metà velocità, senza tetto, così chi coincide su tre interessi su tre resta davanti a chi coincide su due.
 Penalità: anni di formazione oltre quelli indicati; ogni cosa da evitare −0,05, fino a −0,15. Sfide tra lavori: +0,05 per ogni
-vittoria, −0,03 per ogni sconfitta («Nessuno dei due» conta come sconfitta per entrambi). Pallini: 5 da 0,85, 4 da 0,77, 3 da 0,69,
-2 da 0,61. Provvisori: da tarare con le risposte vere. La spiegazione pubblica, in breve, è in /trasparenza#calcolo.
+vittoria, −0,03 per ogni sconfitta («Nessuno dei due» conta come sconfitta per entrambi). Lavori con la scheda completa: +0,004, solo
+per gli ex aequo. Pallini: 5 da 0,85, 4 da 0,77, 3 da 0,69, 2 da 0,61. Provvisori: da tarare con le risposte vere. La spiegazione
+pubblica, in breve, è in /trasparenza#calcolo.
+
+## Prova: ogni carriera può essere la prima
+
+Scelta di Alessio dell'8 dicembre 2026: tutte le 300 carriere devono poter uscire al primo posto, a seconda delle risposte. La prova
+(`prove/reach.ts` nella cartella dei generatori, da rifare dopo ogni modifica a domande o abbinamenti) costruisce per ogni carriera le risposte che le somigliano di
+più e poi le migliora domanda per domanda; cerca il primo posto senza lavori indicati come idea e senza sfide tra lavori, poi con le
+sfide giocate a favore della carriera. Esito dell'8 dicembre 2026 nella sezione «Versione 5» qui sotto.
 
 ## Flusso
 
 1. Con gli account attivi, prima di iniziare si chiede l'email con la conferma «almeno 14 anni, oppure un genitore è d'accordo» e,
    se il pagamento è attivo, il prezzo.
-2. Le risposte restano nel browser (`csdg-questionario-v4`) fino alla fine.
+2. Le risposte restano nel browser (chiave `csdg-questionario-v4`, con la versione dentro) fino alla fine.
 3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
    `/profilo/[id]?k=chiave`.
 4. Se `PAGAMENTO_ATTIVO=1` il profilo è bloccato e non si vede nessun risultato (nemmeno il primo lavoro o gli interessi): la pagina
@@ -91,3 +106,28 @@ Mancavano la politica e una parte delle istituzioni: nessun interesse parlava di
 Le domande restano 75 e la versione resta `2026-12-06-v4`. Prova con profili di esempio: chi ama politica e regole trova nei primi
 dodici funzionario giudiziario, collaboratore parlamentare, relazioni istituzionali, politico e sindacalista; chi ama lingue e
 politica trova funzionario UE, diplomatico e organizzazioni internazionali.
+
+## Versione 5, 8 dicembre 2026: 100 domande, 44 interessi, catalogo definitivo
+
+Richiesta di Alessio: le 300 carriere sono definitive, il questionario arriva a 100 domande e ogni carriera deve poter uscire prima.
+Con 25 interessi molte carriere avevano gli stessi tre interessi (per esempio fisico, matematico e astrofisico; meccanico e gommista)
+e non potevano distinguersi. Cosa è cambiato:
+
+- 44 interessi invece di 25. Divisi: natura in animali, piante e ambiente; scienze in laboratorio, matematica, fisica e pianeta;
+  tecnologia in programmare, dati e AI, progettare; spettacolo in musica e palco; arte in disegno, spazi e architettura, moda e
+  bellezza. Nuovi: impianti ed elettronica, guidare mezzi, sicurezza e soccorso, mente e società, bambini e ragazzi, aiutare a
+  recuperare, viaggi e ospitalità, comunicazione e pubblicità, logistica, controlli e verifiche. Ogni carriera ha da uno a tre
+  interessi nuovi, scelti a mano (`interessi_v5.py`); nessuna coppia di carriere ha gli stessi interessi nello stesso ordine.
+- Parte 2: domande nuove «In quali mondi» (i 19 settori), «Con chi o con cosa» e 12 coppie di valori invece di 8.
+- Parte 3: tre punti di forza (medie e superiori), tre competenze nuove (cercare informazioni, prendersi cura, progettare), «lontano
+  da casa» in tutte le fasce, quanto vuoi ancora studiare (università), tipo di posto e risultato concreto (università e lavoro).
+- Parte 4: 9 duelli tra attività (6 interessi, 3 a testa) e 16 sfide tra lavori (12 candidati).
+- Calcolo: il punteggio degli interessi non ha più il tetto a 1 (vedi sopra); vantaggio delle schede complete da 0,01 a 0,004.
+
+Esito della prova del primo posto: 300 carriere su 300 al primo posto in tutte e quattro le fasce, senza lavori indicati come idea e
+senza sfide tra lavori. Con le sfide giocate a favore della carriera, ancora 300 su 300.
+Profili casuali (`prove/sim5.ts`, 2.000 profili): 229 carriere escono almeno una volta prime e 299 almeno una volta tra le prime dieci;
+il lavoro più frequente al primo posto esce nel 3% dei casi (con la versione 4 un lavoro finiva tra i primi dieci in un caso su tre).
+`prove/flusso.ts` percorre il questionario come la pagina, in tutte le fasce, e controlla risposte, duelli, sfide e report.
+
+I profili salvati con la versione 4 restano leggibili: la pagina del profilo mostra i lavori di allora e invita a rifare il questionario.

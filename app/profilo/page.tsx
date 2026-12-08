@@ -102,7 +102,7 @@ export default async function PaginaMioProfilo() {
                   <section className="rounded-md border-2 border-ink bg-surface-raised p-6">
                     <h2 className="text-[22px] font-extrabold">Non hai ancora un profilo qui</h2>
                     <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
-                      Il profilo nasce dal questionario: 75 domande in quattro parti. Se l&apos;hai già fatto, entra con la tua email qui sotto oppure apri il
+                      Il profilo nasce dal questionario: 100 domande in quattro parti. Se l&apos;hai già fatto, entra con la tua email qui sotto oppure apri il
                       link che ti è arrivato per posta.
                     </p>
                     <a href="/questionario" className="mt-4 inline-block rounded-pill border-2 border-ink bg-highlight px-5 py-2.5 text-[16px] font-extrabold">

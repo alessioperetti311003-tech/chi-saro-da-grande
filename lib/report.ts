@@ -30,7 +30,7 @@ export function reportParti(d: Domande, r: Risposte, ris: Risultato): ParteRepor
   // Parte 1: cosa ti piace fare
   const uno: string[] = [];
   const primi = p.scale.slice(0, 3);
-  uno.push(`Le attività che ti attirano di più sono legate a ${elenco(primi.map((s) => `${nomeScala(s.slug)} (${s.punteggio} su 100)`))}.`);
+  uno.push(`I tuoi interessi più forti sono ${elenco(primi.map((s) => `«${scala[s.slug]?.nome ?? s.slug}» (${s.punteggio} su 100)`))}.`);
   const forti = new Set(p.scale.slice(0, 2).map((s) => s.slug));
   const esempi = idsParte(1)
     .filter((id) => D[id].tipo === "multipla")
@@ -42,8 +42,15 @@ export function reportParti(d: Domande, r: Risposte, ris: Risultato): ParteRepor
   const massimo = Math.max(0, ...likert.map((id) => v[id] as number));
   const alti = likert.filter((id) => v[id] === massimo).map((id) => citazione((D[id] as { testo: string }).testo));
   if (alti.length && massimo >= 4) uno.push(`Tra le attività da valutare, il voto più alto l'hai dato a ${elenco(alti.slice(0, 2))}.`);
-  const ultimi = p.scale.slice(-2).map((s) => `«${scala[s.slug]?.nome ?? s.slug}»`);
-  uno.push(`Per ora ti attirano meno: ${elenco(ultimi)}.`);
+  // Con 44 interessi molti restano a zero: in quel caso si dice quanti sono e se ne citano due dell'area più lontana.
+  const minimo = p.scale[p.scale.length - 1]?.punteggio ?? 0;
+  const inFondo = p.scale.filter((s) => s.punteggio === minimo);
+  const lontana = p.aree[p.aree.length - 1]?.area;
+  const esempiFondo = [...inFondo.filter((s) => scala[s.slug]?.area === lontana), ...inFondo.filter((s) => scala[s.slug]?.area !== lontana)]
+    .slice(0, 2)
+    .map((s) => `«${scala[s.slug]?.nome ?? s.slug}»`);
+  if (inFondo.length > 2) uno.push(`Per ora non ti attirano ${inFondo.length} interessi su ${p.scale.length}, per esempio ${elenco(esempiFondo)}.`);
+  else uno.push(`Per ora ti attirano meno: ${elenco(p.scale.slice(-2).map((s) => `«${scala[s.slug]?.nome ?? s.slug}»`))}.`);
   if (p.aree.length >= 2)
     uno.push(
       `Nelle sei aree prevale «${nomiAree[p.aree[0].area]}», seguita da «${nomiAree[p.aree[1].area]}»; la più lontana da te è «${nomiAree[p.aree[p.aree.length - 1].area]}».`,
@@ -53,6 +60,10 @@ export function reportParti(d: Domande, r: Risposte, ris: Risultato): ParteRepor
   // Parte 2: come vuoi lavorare
   const due: string[] = [];
   if (p.luoghi.length) due.push(`Ti vedi a lavorare ${elenco(p.luoghi.map((l) => LUOGO_BREVE[l] ?? l))}.`);
+  const mondi = scelte("mondi");
+  if (mondi.length) due.push(`I mondi che ti attirano: ${elenco(mondi.map((o) => citazione(o.testo)))}.`);
+  const conChi = scelte("con-chi");
+  if (conChi.length) due.push(`Ogni giorno ti piacerebbe avere a che fare con ${elenco(conChi.map((o) => minuscola(o.testo)))}.`);
   const dim = Object.keys(MODO_BREVE) as (keyof typeof MODO_BREVE)[];
   const frase = (k: keyof typeof MODO_BREVE) => MODO_BREVE[k][p.modo[k]! > 0 ? 1 : 0];
   const nette = dim.filter((k) => Math.abs(p.modo[k] ?? 0) === 2).map(frase);

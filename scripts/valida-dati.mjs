@@ -115,7 +115,7 @@ for (const slug of fileSchede) {
   controllaTesto(dove, s);
 }
 
-// Questionario: quattro fasce da 75 domande in quattro parti, abbinamenti con le carriere.
+// Questionario: quattro fasce da 100 domande in quattro parti da 25, abbinamenti con le carriere.
 {
   const dove = "percorso/domande.json";
   const d = JSON.parse(readFileSync(join(DATI, "percorso", "domande.json"), "utf8"));
@@ -166,18 +166,21 @@ for (const slug of fileSchede) {
   }
   const volte = {};
   for (const q of Object.values(d.domande).filter((q) => q.tipo === "coppia")) for (const v of [q.a, q.b]) volte[v] = (volte[v] ?? 0) + 1;
-  for (const v of valori) if (volte[v] !== 2) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 2`);
+  for (const v of valori) if (volte[v] !== 3) errore(dove, `il valore ${v} compare ${volte[v] ?? 0} volte nelle coppie invece di 3`);
   for (const o of d.offerte) for (const v of [...o.pro, ...o.contro]) if (!valori.has(v)) errore(dove, `offerta ${o.id}: valore sconosciuto ${v}`);
   if (d.schemaDuelli.length !== Object.values(d.domande).filter((q) => q.tipo === "duello").length) errore(dove, "duelli e schema non corrispondono");
+  const giocate = {};
+  for (const c of d.schemaDuelli) for (const x of c) giocate[x] = (giocate[x] ?? 0) + 1;
+  if (Object.values(giocate).some((n) => n > 3)) errore(dove, "nello schema dei duelli un interesse gioca più di tre volte: le attività per i duelli sono tre");
   if (d.turniSfide.reduce((a, b) => a + b, 0) !== Object.values(d.domande).filter((q) => q.tipo === "sfida").length) errore(dove, "duelli tra lavori e turni non corrispondono");
   for (const [nome, f] of Object.entries(d.fasce)) {
     if (!FASI.includes(f.fase)) errore(dove, `fascia ${nome}: fase sconosciuta ${f.fase}`);
     const pagine = [...d.comuni, ...f.pagine, ...d.finali];
     const ids = pagine.flatMap((p) => p.domande);
-    if (ids.length !== 75) errore(dove, `fascia ${nome}: ${ids.length} domande invece di 75`);
+    if (ids.length !== 100) errore(dove, `fascia ${nome}: ${ids.length} domande invece di 100`);
     for (const n of [1, 2, 3, 4]) {
       const quante = pagine.filter((p) => p.parte === n).flatMap((p) => p.domande).length;
-      if (quante < 18 || quante > 19) errore(dove, `fascia ${nome}: la parte ${n} ha ${quante} domande, ne servono 18 o 19`);
+      if (quante !== 25) errore(dove, `fascia ${nome}: la parte ${n} ha ${quante} domande, ne servono 25`);
     }
     if (new Set(ids).size !== ids.length) errore(dove, `fascia ${nome}: domande ripetute`);
     for (const id of ids) if (!d.domande[id]) errore(dove, `fascia ${nome}: domanda ${id} non esiste`);

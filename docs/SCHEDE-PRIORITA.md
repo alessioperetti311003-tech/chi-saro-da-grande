@@ -53,7 +53,11 @@ odontotecnico, ufficiale-marina-mercantile, carrozziere, destination-manager, po
 
 ## Lotto 7 (prossimo)
 
-L'elenco si fissa con la simulazione del nuovo questionario a 100 domande (sotto, quando è pronto).
+Dalla simulazione del questionario a 100 domande (8 dicembre 2026, 2.000 profili casuali), le carriere senza scheda che escono più
+spesso tra le prime dieci: operatore-cnc, erborista, tecnico-sicurezza-lavoro, gommista, imprenditore, produttore-cinema-tv,
+tecnico-manutenzione-aeronautica, product-manager, falegname, matematico, producer-musicale, compliance-officer,
+relazioni-istituzionali, scenografo, enologo, tecnico-automazione, bim-specialist, controllore-volo, audiometrista,
+tecnico-prevenzione, funzionario-pubblico, export-manager, sviluppatore-app, tecnico-ambientale, costumista.
 
 ## Lotti successivi
 

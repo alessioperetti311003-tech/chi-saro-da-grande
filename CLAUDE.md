@@ -16,7 +16,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
-- Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5 (oggi 300). Il controllo automatico lo verifica.
+- Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5. Le 300 carriere di oggi sono definitive (scelta di Alessio dell'8 dicembre 2026): non se ne aggiungono, salvo eventi eccezionali. Il controllo automatico verifica il numero.
 - Le proposte di modifica degli utenti arrivano come issue in un repository privato e vanno online solo dopo la revisione: procedura in `docs/PROPOSTE.md`. Mai token o chiavi nel codice.
 
 ## Stile
@@ -30,7 +30,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 
 ## Percorso, servizi e pagine legali
 
-- Il questionario (/questionario, 75 domande in quattro parti) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere.
+- Il questionario (/questionario, 100 domande in quattro parti da 25, 44 interessi) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere e ogni carriera deve poter uscire al primo posto: dopo ogni modifica si rifà la prova descritta lì.
 - «Il mio profilo» (/profilo, voce fissa nel menu) raccoglie profili, report, PDF e consulenze: con l'email da ogni dispositivo, senza accesso i profili aperti su questo browser.
 - Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo è a pagamento solo con `PAGAMENTO_ATTIVO=1`: prima del pagamento non si mostra nessun risultato. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
 - Dopo il profilo si offre, facoltativa, la consulenza individuale (29,99 €, 45 minuti su Google Meet, orari in `data/consulenze.json`). Non è una consulenza psicologica. In home i due servizi si presentano in ordine: prima il profilo (9,99 €), poi, se non basta, la consulenza.

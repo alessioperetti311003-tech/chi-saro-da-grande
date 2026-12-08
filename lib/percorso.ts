@@ -1,5 +1,5 @@
-// Il questionario, versione 4: 75 domande per fascia in quattro parti uguali, un solo calcolo e un solo tipo
-// di risultato. Ogni risposta è collegata alle carriere; l'ultima parte mette a confronto i lavori candidati.
+// Il questionario, versione 5: 100 domande per fascia in quattro parti da 25, su 44 interessi; un solo calcolo e un solo
+// tipo di risultato. Ogni risposta è collegata alle carriere; l'ultima parte mette a confronto i lavori candidati.
 // Funzioni pure, senza accesso a file: le usa il browser mentre si risponde e il server quando salva.
 // Pesi e soglie sono provvisori fino alla taratura con le prime risposte.
 
@@ -158,8 +158,12 @@ const PESI = { interessi: 0.38, aree: 0.06, valori: 0.15, ambiente: 0.13, studi:
 // Duelli tra lavori: ogni scelta vale +0,05, ogni volta che un lavoro perde (o «nessuno dei due») -0,03.
 const SFIDA_VINTA = 0.05;
 const SFIDA_PERSA = 0.03;
-export const BONUS_SCHEDA = 0.01;
+// Piccolo vantaggio, solo per gli ex aequo, ai lavori con la scheda completa.
+export const BONUS_SCHEDA = 0.004;
 const PESI_POSIZIONE = [1, 0.6, 0.35];
+// Duelli tra lavori: dodici candidati, presi dai cinque interessi più forti.
+const POOL_SFIDE = 12;
+const QUOTE_SFIDE = [3, 3, 2, 2, 2];
 
 // Anni di studio dopo la licenza media richiesti, di solito, da ogni livello di formazione.
 const ANNI_FORMAZIONE: Record<string, number | null> = {
@@ -354,13 +358,14 @@ function interessiGrezzi(d: Domande, r: Risposte): Grezzi {
   });
 }
 
-// I quattro interessi più forti prima dei duelli, e le coppie da mettere a confronto.
+// Gli interessi più forti prima dei duelli (tanti quanti ne usa lo schema), e le coppie da mettere a confronto.
 export function coppieDuelli(d: Domande, r: Risposte): [string, string][] {
   if (r.duelli?.length === d.schemaDuelli.length) return r.duelli;
   const ordine = Object.fromEntries(d.scale.map((s, i) => [s.slug, i]));
+  const quanti = Math.max(...d.schemaDuelli.flat()) + 1;
   const primi = interessiGrezzi(d, r)
     .sort((a, b) => b.base - a.base || b.scelte - a.scelte || ordine[a.slug] - ordine[b.slug])
-    .slice(0, 4)
+    .slice(0, quanti)
     .map((x) => x.slug);
   return d.schemaDuelli.map(([a, b]) => [primi[a], primi[b]]);
 }
@@ -370,7 +375,7 @@ export function testiDuello(d: Domande, coppie: [string, string][], indice: numb
   const scala = Object.fromEntries(d.scale.map((s) => [s.slug, s]));
   const volta = (slug: string) => coppie.slice(0, indice).filter((c) => c.includes(slug)).length;
   const [a, b] = coppie[indice];
-  return [scala[a].duelli[volta(a) % 3], scala[b].duelli[volta(b) % 3]];
+  return [scala[a].duelli[volta(a) % scala[a].duelli.length], scala[b].duelli[volta(b) % scala[b].duelli.length]];
 }
 
 // --- Profilo -------------------------------------------------------------------------------------
@@ -495,6 +500,14 @@ export function profilo(d: Domande, r: Risposte): Profilo {
   return { scale, aree, simili, valori, classificaValori, luoghi, modo, evita: [...evita], materie, competenze };
 }
 
+// Da punteggio z medio degli interessi della carriera a 0-1 e oltre: lineare fino a 1 (z = 2), poi cresce a metà velocità.
+// Con 44 interessi chi ha gusti molto netti arriva a z alti: senza il tetto, chi coincide su tre interessi su tre resta davanti
+// a chi coincide su due.
+function scalaInteressi(z: number): number {
+  const x = (z + 1.5) / 3.5;
+  return x <= 1 ? Math.max(0, x) : 1 + (x - 1) / 2;
+}
+
 // Si guarda la forma del profilo (cosa spicca rispetto al resto), non il livello assoluto.
 function punteggiZ(valori: { chiave: string; punteggio: number }[]): Record<string, number> {
   const m = media(valori.map((v) => v.punteggio));
@@ -562,7 +575,7 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
     // 1. Interessi specifici: il cuore del calcolo. Un codice con meno voci non parte avvantaggiato.
     let somma = 0;
     c.interessi.slice(0, 3).forEach((s, i) => (somma += PESI_POSIZIONE[i] * (zScale[s] ?? 0)));
-    const interessi = limita((somma / sommaPesi + 1.5) / 3.5);
+    const interessi = scalaInteressi(somma / sommaPesi);
     let sommaAree = 0;
     [...c.codice].slice(0, 3).forEach((l, i) => (sommaAree += [3, 2, 1][i] * (zAree[LETTERE[l]] ?? 0)));
     const aree = limita((sommaAree / 6 + 2) / 4);
@@ -670,7 +683,7 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
         candidati.push({ chiave: `m${x.scala}${x.testo}`, testo: `Hai scelto «${minuscola(x.testo)}»` });
 
     const parti: Parti = {
-      interessi: Math.round(((PESI.interessi * interessi + PESI.aree * aree) / (PESI.interessi + PESI.aree)) * 100),
+      interessi: Math.round(limita((PESI.interessi * interessi + PESI.aree * aree) / (PESI.interessi + PESI.aree)) * 100),
       valori: Math.round(valori * 100),
       ambiente: Math.round(ambiente * 100),
       studi: Math.round(studi * 100),
@@ -719,16 +732,16 @@ export function calcola(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso
 
 // --- Duelli tra lavori --------------------------------------------------------------------------
 
-// Dieci candidati: le idee della persona, poi le carriere migliori per i quattro interessi più forti (3, 3, 2, 2),
+// Dodici candidati: le idee della persona, poi le carriere migliori per i cinque interessi più forti (3, 3, 2, 2, 2),
 // poi le prime in classifica. Si guarda il punteggio prima delle penalità: se un lavoro ha i turni di notte ma ti piace
 // tutto il resto, nel duello decidi tu. Così si sfidano strade diverse tra loro, non dieci varianti dello stesso lavoro.
 export function candidatiSfide(d: Domande, r: Risposte, carriere: CarrieraPerIlPercorso[]): string[] {
   const calcolo = calcola(d, r, carriere, true);
   const perBase = [...calcolo.tutte].sort((a, b) => b.base - a.base);
   const pool: string[] = idee(r).filter((s) => carriere.some((c) => c.slug === s));
-  const aggiungi = (slug: string) => pool.length < 10 && !pool.includes(slug) && pool.push(slug);
-  calcolo.profilo.scale.slice(0, 4).forEach((x, k) => {
-    const quanti = [3, 3, 2, 2][k];
+  const aggiungi = (slug: string) => pool.length < POOL_SFIDE && !pool.includes(slug) && pool.push(slug);
+  calcolo.profilo.scale.slice(0, QUOTE_SFIDE.length).forEach((x, k) => {
+    const quanti = QUOTE_SFIDE[k];
     const lista = perBase.filter((a) => a.carriera.interessi[0] === x.slug && !pool.includes(a.carriera.slug));
     const riserva = perBase.filter((a) => a.carriera.interessi.slice(0, 2).includes(x.slug) && !pool.includes(a.carriera.slug));
     for (const a of (lista.length >= quanti ? lista : [...lista, ...riserva]).slice(0, quanti)) aggiungi(a.carriera.slug);
