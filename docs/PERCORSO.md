@@ -48,10 +48,10 @@ pubblica, in breve, è in /trasparenza#calcolo.
 
 ## Prova: ogni carriera può essere la prima
 
-Scelta di Alessio dell'8 dicembre 2026: tutte le 300 carriere devono poter uscire al primo posto, a seconda delle risposte. La prova
+Scelta di Alessio dell'8 dicembre 2026: tutte le carriere (305 dalla sera dell'8 dicembre) devono poter uscire al primo posto, a seconda delle risposte. La prova
 (`prove/reach.ts` nella cartella dei generatori, da rifare dopo ogni modifica a domande o abbinamenti) costruisce per ogni carriera le risposte che le somigliano di
 più e poi le migliora domanda per domanda; cerca il primo posto senza lavori indicati come idea e senza sfide tra lavori, poi con le
-sfide giocate a favore della carriera. Esito dell'8 dicembre 2026 nella sezione «Versione 5» qui sotto.
+sfide giocate a favore della carriera. Esiti dell'8 dicembre 2026 nelle ultime due sezioni qui sotto.
 
 ## Flusso
 
@@ -131,3 +131,15 @@ il lavoro più frequente al primo posto esce nel 3% dei casi (con la versione 4 
 `prove/flusso.ts` percorre il questionario come la pagina, in tutte le fasce, e controlla risposte, duelli, sfide e report.
 
 I profili salvati con la versione 4 restano leggibili: la pagina del profilo mostra i lavori di allora e invita a rifare il questionario.
+
+## Aggiornamento dell'8 dicembre 2026, sera: cinque carriere dei trasporti (catalogo a 305)
+
+Alessio ha notato che mancavano autisti di autobus e istruttori di scuola guida e ha scelto di aggiungere cinque carriere per
+rispettare il numero tondo: autista di autobus (con autista di pullman tra gli altri nomi), istruttore di scuola guida, tassista e
+autista NCC, corriere (con fattorino e rider), capotreno. Il magazziniere c'era già. Interessi principali: guidare mezzi, con viaggi
+e ospitalità, bambini e ragazzi o logistica a seconda del lavoro (`interessi_v5.py`). Domande e versione non cambiano.
+
+Esito della prova del primo posto: 305 carriere su 305 in tutte e quattro le fasce, con e senza le sfide tra lavori. Profili casuali
+(2.000): 227 carriere escono almeno una volta prime e 304 almeno una volta tra le prime dieci. `prove/flusso.ts` passa in tutte le
+fasce.
+

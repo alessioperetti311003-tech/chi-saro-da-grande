@@ -16,7 +16,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
-- Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5. Le 300 carriere di oggi sono definitive (scelta di Alessio dell'8 dicembre 2026): non se ne aggiungono, salvo eventi eccezionali. Il controllo automatico verifica il numero.
+- Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5. Le 305 carriere di oggi sono definitive: il catalogo è stato chiuso a 300 l'8 dicembre 2026 e lo stesso giorno Alessio ha aggiunto cinque lavori dei trasporti (autista di autobus, istruttore di scuola guida, tassista e NCC, corriere, capotreno). Non se ne aggiungono, salvo eventi eccezionali. Il controllo automatico verifica il numero.
 - Le proposte di modifica degli utenti arrivano come issue in un repository privato e vanno online solo dopo la revisione: procedura in `docs/PROPOSTE.md`. Mai token o chiavi nel codice.
 
 ## Stile

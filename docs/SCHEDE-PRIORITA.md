@@ -1,6 +1,6 @@
 # Schede complete: ordine di lavoro
 
-All'8 dicembre 2026: 300 carriere, 205 schede complete (lotti da 1 a 7 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
+All'8 dicembre 2026: 305 carriere, 205 schede complete (lotti da 1 a 7 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
 questionario, lavori vicini) e l'invito a contribuire.
 
 Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
@@ -71,6 +71,14 @@ Dalla simulazione dell'8 dicembre 2026 dopo il lotto 7: tecnico-audio, funzionar
 tecnico-neurofisiopatologia, riparatore-elettronica, commerciale, compositore, dottore-forestale, game-developer,
 tecnologo-alimentare, project-manager, fumettista, tecnico-laboratorio-biomedico, statistico, consulente-lavoro, manager,
 audioprotesista, motion-designer, esperto-sostenibilita, sommelier, doppiatore, imprenditore-agricolo, designer, europrogettista.
+
+## Lotto 9 (dopo il lotto 8)
+
+Le cinque carriere dei trasporti aggiunte l'8 dicembre 2026 (autista-autobus, istruttore-guida, tassista, corriere, capotreno) e le
+venti seguenti nella simulazione con il catalogo a 305: supply-chain-manager, ingegnere-machine-learning, illustratore,
+instructional-designer, agronomo, event-planner, copywriter, fashion-designer, astrofisico, consulente-ai, travel-designer,
+piastrellista, consulente-privacy, ecommerce-manager, chimico, pilota-droni, infermiere-pediatrico, tecnico-ortopedico,
+guida-alpina, bioinformatico.
 
 ## Lotti successivi
 

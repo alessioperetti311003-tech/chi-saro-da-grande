@@ -4862,5 +4862,102 @@
   ],
   "inBreve": "Insegna uno sport a bambini, ragazzi e adulti: nuoto, arti marziali, tennis, ginnastica e tanti altri.",
   "scheda": true
+ },
+ {
+  "slug": "autista-autobus",
+  "nome": "Autista di autobus",
+  "altriNomi": [
+   "autista di pullman",
+   "conducente di autobus",
+   "autista di linea",
+   "autista di bus turistici"
+  ],
+  "settore": "trasporti-logistica",
+  "codice": "RCS",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Guida autobus di città, di linea o turistici e porta le persone a destinazione in sicurezza e in orario.",
+  "scheda": false
+ },
+ {
+  "slug": "istruttore-guida",
+  "nome": "Istruttore di scuola guida",
+  "altriNomi": [
+   "istruttore di guida",
+   "insegnante di scuola guida",
+   "insegnante di teoria",
+   "istruttore di autoscuola"
+  ],
+  "settore": "trasporti-logistica",
+  "codice": "SRC",
+  "formazione": "diploma",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Insegna a guidare e prepara agli esami della patente: la teoria in aula e le lezioni pratiche in strada.",
+  "scheda": false
+ },
+ {
+  "slug": "tassista",
+  "nome": "Tassista e autista NCC",
+  "altriNomi": [
+   "taxi",
+   "autista di taxi",
+   "autista NCC",
+   "noleggio con conducente",
+   "autista privato"
+  ],
+  "settore": "trasporti-logistica",
+  "codice": "RES",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea",
+   "in-proprio"
+  ],
+  "inBreve": "Accompagna i clienti in auto in città o su prenotazione, con una licenza o un'autorizzazione del Comune, spesso in proprio.",
+  "scheda": false
+ },
+ {
+  "slug": "corriere",
+  "nome": "Corriere",
+  "altriNomi": [
+   "autista corriere",
+   "driver delle consegne",
+   "addetto alle consegne",
+   "fattorino",
+   "rider"
+  ],
+  "settore": "trasporti-logistica",
+  "codice": "RC",
+  "formazione": "varia",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "Consegna pacchi e merci a case e aziende, organizzando il giro e i tempi di ogni consegna.",
+  "scheda": false
+ },
+ {
+  "slug": "capotreno",
+  "nome": "Capotreno",
+  "altriNomi": [
+   "capo treno",
+   "personale di bordo dei treni",
+   "addetto all'accompagnamento dei treni"
+  ],
+  "settore": "trasporti-logistica",
+  "codice": "SCR",
+  "formazione": "diploma",
+  "tipo": "consolidata",
+  "etichette": [
+   "senza-laurea"
+  ],
+  "inBreve": "A bordo del treno cura la sicurezza del viaggio e dei passeggeri, controlla i biglietti e dà informazioni.",
+  "scheda": false
  }
 ]

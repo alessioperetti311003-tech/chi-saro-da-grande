@@ -10214,6 +10214,180 @@
     "pubblico",
     "fatica"
    ]
+  },
+  "autista-autobus": {
+   "valori": [
+    "stabilita",
+    "aiutare"
+   ],
+   "materie": [
+    "storia-geografia",
+    "laboratori"
+   ],
+   "interessi": [
+    "mez",
+    "tur",
+    "org"
+   ],
+   "competenze": [
+    "tecnico",
+    "lingue",
+    "parlare"
+   ],
+   "luoghi": [
+    "viaggio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "routine",
+    "turni"
+   ]
+  },
+  "istruttore-guida": {
+   "valori": [
+    "aiutare",
+    "stabilita"
+   ],
+   "materie": [
+    "diritto-economia",
+    "fisica",
+    "laboratori"
+   ],
+   "interessi": [
+    "ins",
+    "mez",
+    "reg"
+   ],
+   "competenze": [
+    "insegnare",
+    "parlare",
+    "tecnico"
+   ],
+   "luoghi": [
+    "viaggio",
+    "scuola"
+   ],
+   "modo": {
+    "squadra": 0,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "pubblico"
+   ]
+  },
+  "tassista": {
+   "valori": [
+    "varieta",
+    "autonomia"
+   ],
+   "materie": [
+    "storia-geografia",
+    "lingue"
+   ],
+   "interessi": [
+    "mez",
+    "tur",
+    "imp"
+   ],
+   "competenze": [
+    "tecnico",
+    "lingue",
+    "parlare"
+   ],
+   "luoghi": [
+    "viaggio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": 0,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "turni",
+    "incerto",
+    "vendere"
+   ]
+  },
+  "corriere": {
+   "valori": [
+    "autonomia",
+    "stabilita"
+   ],
+   "materie": [
+    "storia-geografia",
+    "laboratori"
+   ],
+   "interessi": [
+    "log",
+    "mez",
+    "spo"
+   ],
+   "competenze": [
+    "organizzare",
+    "tecnico"
+   ],
+   "luoghi": [
+    "viaggio",
+    "aperto"
+   ],
+   "modo": {
+    "squadra": -1,
+    "mani": -1,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 0
+   },
+   "evitare": [
+    "routine",
+    "fatica"
+   ]
+  },
+  "capotreno": {
+   "valori": [
+    "aiutare",
+    "stabilita"
+   ],
+   "materie": [
+    "lingue",
+    "diritto-economia"
+   ],
+   "interessi": [
+    "tur",
+    "ctr",
+    "mez"
+   ],
+   "competenze": [
+    "lingue",
+    "parlare",
+    "numeri"
+   ],
+   "luoghi": [
+    "viaggio",
+    "pubblico"
+   ],
+   "modo": {
+    "squadra": 1,
+    "mani": 0,
+    "movimento": 1,
+    "regole": -1,
+    "responsabilita": 1
+   },
+   "evitare": [
+    "turni"
+   ]
   }
  }
 }
