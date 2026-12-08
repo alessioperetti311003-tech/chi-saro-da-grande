@@ -1,6 +1,6 @@
 # Schede complete: ordine di lavoro
 
-All'8 dicembre 2026: 300 carriere, 180 schede complete (lotti da 1 a 6 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
+All'8 dicembre 2026: 300 carriere, 205 schede complete (lotti da 1 a 7 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
 questionario, lavori vicini) e l'invito a contribuire.
 
 Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
@@ -51,13 +51,26 @@ informatore-scientifico, arteterapeuta, sindacalista, ortottista, direttore-foto
 montatore, guida-ambientale, terapista-neuropsicomotricita, tecnico-riabilitazione-psichiatrica, autore-tv, manager-artistico,
 odontotecnico, ufficiale-marina-mercantile, carrozziere, destination-manager, politico
 
-## Lotto 7 (prossimo)
+## Lotto 7 (completato l'8 dicembre 2026)
 
 Dalla simulazione del questionario a 100 domande (8 dicembre 2026, 2.000 profili casuali), le carriere senza scheda che escono più
 spesso tra le prime dieci: operatore-cnc, erborista, tecnico-sicurezza-lavoro, gommista, imprenditore, produttore-cinema-tv,
 tecnico-manutenzione-aeronautica, product-manager, falegname, matematico, producer-musicale, compliance-officer,
 relazioni-istituzionali, scenografo, enologo, tecnico-automazione, bim-specialist, controllore-volo, audiometrista,
 tecnico-prevenzione, funzionario-pubblico, export-manager, sviluppatore-app, tecnico-ambientale, costumista.
+
+Generato da `gen_lotto7.py` con i dati in `gen_lotto7_dati.py`. Fonti nuove: ENAC (licenza di manutenzione aeronautica, controllore
+del traffico aereo), Camera dei deputati (registro della rappresentanza di interessi), Costituzione art. 97 sul Senato, Camera di
+commercio di Ferrara e Ravenna e Registro delle imprese (avvio d'impresa), UNI e Accredia (BIM), bando 2025-2028 della Scuola
+nazionale di cinema (produzione, scenografia, costume), pagine dei corsi di laurea per erborista, enologo, matematico, audiometrista
+e tecnico della prevenzione, scheda dei requisiti RSPP dell'Università di Chieti-Pescara (maggio 2026).
+
+## Lotto 8 (prossimo)
+
+Dalla simulazione dell'8 dicembre 2026 dopo il lotto 7: tecnico-audio, funzionario-giudiziario, fisico, assistente-parlamentare,
+tecnico-neurofisiopatologia, riparatore-elettronica, commerciale, compositore, dottore-forestale, game-developer,
+tecnologo-alimentare, project-manager, fumettista, tecnico-laboratorio-biomedico, statistico, consulente-lavoro, manager,
+audioprotesista, motion-designer, esperto-sostenibilita, sommelier, doppiatore, imprenditore-agricolo, designer, europrogettista.
 
 ## Lotti successivi
 

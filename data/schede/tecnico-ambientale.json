@@ -1,0 +1,191 @@
+{
+  "slug": "tecnico-ambientale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con una laurea in scienze ambientali, chimica, biologia o ingegneria ambientale, oppure con un diploma tecnico e un ITS Academy del settore.",
+  "cosaFa": "Il tecnico ambientale misura l'inquinamento di aria, acqua e suolo e controlla che le aziende rispettino le regole. Fa campionamenti, analisi e monitoraggi, prepara relazioni e aiuta a gestire rifiuti, bonifiche e autorizzazioni.",
+  "giornataTipo": "Uscite per campionare acqua, aria e terreni, lavoro in laboratorio, lettura dei dati, scrittura di relazioni e contatti con enti e aziende.",
+  "doveLavora": [
+    "Agenzie regionali per l'ambiente",
+    "Società di consulenza ambientale",
+    "Aziende, nell'ufficio ambiente",
+    "Laboratori di analisi",
+    "Gestori di rifiuti e acque"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Campionamento",
+      "Analisi ambientali",
+      "Norme ambientali",
+      "Lettura dei dati",
+      "Scrittura di relazioni"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Rigore",
+      "Organizzazione",
+      "Comunicazione",
+      "Resistenza all'aperto"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Bene comune",
+    "Scienza",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Controlli",
+      "testo": "Agenzie per l'ambiente."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Autorizzazioni e pratiche."
+    },
+    {
+      "nome": "Rifiuti",
+      "testo": "Gestione e recupero."
+    },
+    {
+      "nome": "Bonifiche",
+      "testo": "Terreni e falde."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo scientifico o un istituto tecnico chimico o ambientale preparano bene.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Partecipa a un progetto sull'ambiente",
+        "Informati su come si misura l'inquinamento"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, biologia e laboratorio.",
+      "azioni": [
+        "Fai uno stage in un laboratorio",
+        "Partecipa a monitoraggi con associazioni",
+        "Impara a usare i fogli di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in scienze ambientali o simili, oppure un ITS del settore.",
+      "azioni": [
+        "Scegli un corso con tirocinio",
+        "Impara le norme ambientali",
+        "Studia i sistemi informativi geografici"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a responsabile ambientale, fino alla consulenza.",
+      "azioni": [
+        "Specializzati",
+        "Segui i concorsi delle agenzie",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha un diploma tecnico può specializzarsi con un ITS o con corsi sulle norme ambientali.",
+    "azioni": [
+      "Cerca un ITS dell'ambiente",
+      "Fai un corso sulle norme",
+      "Candidati in un laboratorio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo campionamento",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Prima relazione firmata",
+      "cosa": "Diventa responsabilità."
+    },
+    {
+      "quando": "Primo problema risolto per un'azienda",
+      "cosa": "Vedi l'effetto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di laurea.",
+  "prospettive": "Regole ambientali sempre più severe fanno crescere la richiesta di tecnici nelle aziende e nella consulenza.",
+  "carriereVicine": [
+    "tecnico-prevenzione",
+    "ingegnere-ambientale",
+    "tecnico-economia-circolare",
+    "chimico",
+    "esperto-sostenibilita",
+    "geologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nelle agenzie pubbliche lo stipendio segue i contratti pubblici.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Proteggi l'ambiente",
+      "Lavoro dentro e fuori",
+      "Richiesto"
+    ],
+    "contro": [
+      "Molta burocrazia",
+      "Uscite con ogni tempo",
+      "Norme che cambiano"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene chimica",
+    "Impara le norme",
+    "Fai tirocinio sul campo"
+  ],
+  "ai": "Sensori e AI raccolgono dati in continuo. Campionare bene e capire cosa dicono i numeri resta lavoro tuo."
+}

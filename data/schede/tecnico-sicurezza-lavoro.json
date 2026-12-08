@@ -1,0 +1,179 @@
+{
+  "slug": "tecnico-sicurezza-lavoro",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Per fare il responsabile del servizio di prevenzione e protezione (RSPP) serve almeno il diploma e un percorso di formazione a moduli. Alcune lauree esonerano da una parte dei corsi.",
+  "cosaFa": "Il tecnico della sicurezza sul lavoro aiuta le aziende a lavorare senza incidenti. Valuta i rischi di macchine, cantieri e uffici, scrive i documenti richiesti dalla legge, organizza la formazione dei lavoratori e controlla che le misure di sicurezza siano rispettate.",
+  "giornataTipo": "Sopralluoghi in reparti e cantieri, incontri con datori di lavoro e lavoratori, scrittura del documento di valutazione dei rischi, corsi di formazione, verifiche dopo un incidente.",
+  "doveLavora": [
+    "Aziende di ogni settore",
+    "Società di consulenza",
+    "Cantieri e imprese edili",
+    "Enti pubblici",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione dei rischi",
+      "Norme sulla sicurezza (decreto 81 del 2008)",
+      "Formazione degli adulti",
+      "Dispositivi di protezione",
+      "Gestione delle emergenze"
+    ],
+    "trasversali": [
+      "Rigore",
+      "Comunicazione",
+      "Capacità di convincere",
+      "Osservazione",
+      "Equilibrio"
+    ]
+  },
+  "valori": [
+    "Sicurezza delle persone",
+    "Responsabilità",
+    "Stabilità",
+    "Aiutare"
+  ],
+  "strade": [
+    {
+      "nome": "RSPP",
+      "testo": "Responsabile in un'azienda."
+    },
+    {
+      "nome": "Consulente",
+      "testo": "Più aziende."
+    },
+    {
+      "nome": "Cantieri",
+      "testo": "Coordinamento della sicurezza."
+    },
+    {
+      "nome": "Formatore",
+      "testo": "Corsi per i lavoratori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; un istituto tecnico aiuta a capire macchine e cantieri.",
+      "azioni": [
+        "Cura scienze e tecnologia",
+        "Osserva i cartelli di sicurezza",
+        "Allena il parlare in pubblico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Serve il diploma; materie tecniche e diritto sono utili.",
+      "azioni": [
+        "Fai uno stage in un'azienda",
+        "Studia le basi del diritto",
+        "Fai un corso di primo soccorso"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Moduli A, B e C per RSPP, oppure una laurea che esonera dai primi due; poi aggiornamento ogni cinque anni.",
+      "azioni": [
+        "Scegli i moduli adatti al tuo settore",
+        "Valuta la laurea in Tecniche della prevenzione o in ingegneria",
+        "Impara a fare formazione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da addetto a responsabile del servizio, fino alla consulenza per più aziende.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Aggiorna i moduli",
+        "Costruisci una rete di clienti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano da lavori tecnici o di cantiere e fanno i moduli da adulti.",
+    "azioni": [
+      "Controlla il tuo titolo di studio",
+      "Iscriviti ai moduli",
+      "Proponiti in un'azienda come addetto"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo sopralluogo",
+      "cosa": "Capisci cosa guardare."
+    },
+    {
+      "quando": "Moduli completati",
+      "cosa": "Puoi avere l'incarico."
+    },
+    {
+      "quando": "Primo documento dei rischi firmato",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'incarico di responsabile del servizio di prevenzione e protezione serve un titolo di studio non inferiore al diploma di scuola superiore.",
+      "fonte": 1
+    },
+    {
+      "testo": "La formazione è a moduli: il modulo B dura 48 ore più eventuali moduli di settore, il modulo C 24 ore ed è obbligatorio per tutti; alcune lauree esonerano dai moduli A e B e resta l'aggiornamento ogni cinque anni.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da qualche mese di moduli, dopo il diploma, a tre anni di laurea.",
+  "prospettive": "Ogni azienda deve occuparsi di sicurezza: la richiesta di tecnici è costante, soprattutto in edilizia e industria.",
+  "carriereVicine": [
+    "tecnico-prevenzione",
+    "capo-cantiere",
+    "controllo-qualita",
+    "consulente-lavoro",
+    "formatore-aziendale",
+    "vigile-del-fuoco"
+  ],
+  "fonti": [
+    {
+      "titolo": "Scheda dei requisiti per l'incarico di responsabile del servizio di prevenzione e protezione",
+      "ente": "Università degli Studi «G. d'Annunzio» Chieti-Pescara",
+      "url": "https://www.unich.it/sites/default/files/2026-05/prot.n.%2040548%20del%2026.5.26%20Allegato%20C%20-%20Scheda%20requisiti.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto dell'azienda; in consulenza dipende dai clienti."
+    },
+    "costi": {
+      "testo": "I moduli di formazione hanno costi diversi a seconda dell'ente."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Proteggi le persone",
+      "Lavoro richiesto in ogni settore",
+      "Si può iniziare dopo il diploma"
+    ],
+    "contro": [
+      "Responsabilità alta",
+      "Molta burocrazia",
+      "A volte poco ascoltato"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a parlare con i lavoratori",
+    "Specializzati in un settore",
+    "Aggiornati con costanza"
+  ],
+  "ai": "L'AI aiuta a scrivere documenti e a cercare norme. Vedere i rischi sul posto e convincere le persone resta lavoro tuo."
+}

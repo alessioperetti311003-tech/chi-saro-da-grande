@@ -1,0 +1,178 @@
+{
+  "slug": "falegname",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso IeFP del legno o con l'apprendistato in una falegnameria. Chi vuole progettare mobili può continuare con corsi di design.",
+  "cosaFa": "Il falegname lavora il legno per costruire o restaurare mobili, porte, finestre, scale e arredi su misura. Prende le misure, disegna, taglia, incolla, monta e rifinisce, usando attrezzi a mano e macchine.",
+  "giornataTipo": "Si lavora in laboratorio tra seghe, pialle e levigatrici, oppure a casa dei clienti per misurare e montare. Si preparano preventivi, si scelgono i legni e si curano le finiture.",
+  "doveLavora": [
+    "Falegnamerie artigiane",
+    "Aziende del mobile",
+    "Cantieri e ristrutturazioni",
+    "Laboratori di restauro",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lavorazione del legno",
+      "Disegno e misure",
+      "Uso di macchine per il legno",
+      "Finiture e vernici",
+      "Montaggio"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Precisione",
+      "Pazienza",
+      "Senso estetico",
+      "Rapporto con i clienti"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale",
+    "Creatività",
+    "Vedere il risultato",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Arredo su misura",
+      "testo": "Cucine, armadi, librerie."
+    },
+    {
+      "nome": "Serramenti",
+      "testo": "Porte e finestre."
+    },
+    {
+      "nome": "Restauro",
+      "testo": "Mobili antichi."
+    },
+    {
+      "nome": "Strutture",
+      "testo": "Scale, tetti, case in legno."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP del legno è la strada più diretta.",
+      "azioni": [
+        "Costruisci piccoli oggetti in legno",
+        "Visita una falegnameria",
+        "Allena il disegno"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratorio e stage in bottega ti danno il mestiere.",
+      "azioni": [
+        "Fai uno stage in falegnameria",
+        "Impara le regole di sicurezza con le macchine",
+        "Prova un programma di disegno 3D"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica, poi corsi su macchine a controllo numerico, finiture e restauro.",
+      "azioni": [
+        "Prendi la qualifica",
+        "Impara una macchina CNC per il legno",
+        "Fai un corso di restauro"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da apprendista a falegname esperto, fino ad aprire un laboratorio tuo.",
+      "azioni": [
+        "Costruisci un portfolio di lavori",
+        "Specializzati",
+        "Impara a fare preventivi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti con l'apprendistato o un corso regionale.",
+    "azioni": [
+      "Cerca un corso regionale del legno",
+      "Entra come aiutante in una falegnameria",
+      "Costruisci un primo mobile tuo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo mobile finito",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Qualifica",
+      "cosa": "Ti apre le assunzioni."
+    },
+    {
+      "quando": "Primo cliente tuo",
+      "cosa": "Il lavoro diventa tuo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure l'apprendistato.",
+  "prospettive": "Le falegnamerie cercano giovani, anche perché molti artigiani vanno in pensione. Il lavoro su misura e il restauro sono richiesti.",
+  "carriereVicine": [
+    "carpentiere",
+    "restauratore",
+    "interior-designer",
+    "designer",
+    "tecnico-manutenzione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del legno e dell'arredo; con un laboratorio tuo dipende dai clienti."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP sono gratuiti; aprire un laboratorio richiede macchine costose."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei oggetti che durano",
+      "Lavoro manuale e creativo",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Polveri e rumore",
+      "Lavoro fisico",
+      "Macchine costose"
+    ]
+  },
+  "stradeMigliori": [
+    "Allena la manualità presto",
+    "Impara il disegno 3D",
+    "Specializzati in un tipo di lavoro"
+  ],
+  "ai": "Software e AI aiutano a progettare e a calcolare i tagli. Scegliere il legno e lavorarlo bene resta lavoro delle tue mani."
+}

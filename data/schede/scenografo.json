@@ -1,0 +1,183 @@
+{
+  "slug": "scenografo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia in un'accademia di belle arti o in una scuola di cinema, per esempio al corso di scenografia della Scuola nazionale di cinema. Si impara molto in laboratorio e sui set.",
+  "cosaFa": "Lo scenografo progetta gli ambienti di spettacoli teatrali, film, serie, programmi TV, concerti ed eventi. Disegna, prepara modellini e progetti, sceglie materiali e arredi, segue chi costruisce e dipinge la scena.",
+  "giornataTipo": "Studio del copione con il regista, disegni e modelli, sopralluoghi, ricerca di oggetti, lavoro con falegnami e pittori di scena, allestimento e smontaggio.",
+  "doveLavora": [
+    "Teatri",
+    "Produzioni di cinema e serie",
+    "Televisione",
+    "Eventi e concerti",
+    "Musei e mostre"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno e progettazione",
+      "Modellini",
+      "Software 3D",
+      "Storia dell'arte e dell'architettura",
+      "Materiali e costruzione"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Visione spaziale",
+      "Organizzazione",
+      "Lavoro di squadra",
+      "Problem solving"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Arte",
+    "Lavoro di squadra",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Teatro e opera",
+      "testo": "Scene dal vivo."
+    },
+    {
+      "nome": "Cinema e serie",
+      "testo": "Ambienti per le riprese."
+    },
+    {
+      "nome": "TV",
+      "testo": "Studi televisivi."
+    },
+    {
+      "nome": "Eventi",
+      "testo": "Allestimenti e mostre."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo artistico è una buona strada.",
+      "azioni": [
+        "Disegna ambienti e stanze",
+        "Costruisci modellini",
+        "Guarda spettacoli e film facendo caso alle scene"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno, storia dell'arte e laboratorio.",
+      "azioni": [
+        "Partecipa alle scene di uno spettacolo scolastico",
+        "Impara un software 3D",
+        "Visita un teatro dietro le quinte"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia di belle arti o scuola di cinema, con progetti e tirocini.",
+      "azioni": [
+        "Valuta il corso di scenografia della Scuola nazionale di cinema",
+        "Fai l'assistente di uno scenografo",
+        "Costruisci un portfolio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a scenografo, progetto dopo progetto.",
+      "azioni": [
+        "Specializzati in teatro, cinema o eventi",
+        "Costruisci una rete con registi",
+        "Aggiorna il portfolio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano da architettura, design o pittura.",
+    "azioni": [
+      "Prepara un portfolio di ambienti",
+      "Proponiti come assistente",
+      "Fai un corso di scenografia"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima scena costruita",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Primo progetto da assistente",
+      "cosa": "Impari il mestiere."
+    },
+    {
+      "quando": "Prima scena tua in uno spettacolo",
+      "cosa": "Il lavoro è tuo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel bando 2025-2028 il corso di Scenografia a Roma aveva 6 posti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di accademia o di scuola di cinema, più l'esperienza.",
+  "prospettive": "Il lavoro c'è tra teatro, cinema, serie ed eventi, ma è spesso a progetto.",
+  "carriereVicine": [
+    "costumista",
+    "architetto",
+    "interior-designer",
+    "regista",
+    "direttore-fotografia",
+    "tecnico-luci"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati spesso a progetto; le entrate cambiano con il tipo di produzione."
+    },
+    "costi": {
+      "testo": "Le accademie statali hanno contributi; le scuole private costano di più."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei mondi",
+      "Lavori con artisti e artigiani",
+      "Ogni progetto è diverso"
+    ],
+    "contro": [
+      "Lavoro a progetto",
+      "Scadenze strette",
+      "Orari irregolari"
+    ]
+  },
+  "stradeMigliori": [
+    "Disegna tanto",
+    "Impara un software 3D",
+    "Fai l'assistente sui set"
+  ],
+  "ai": "L'AI aiuta a creare bozzetti e visualizzazioni. Progettare uno spazio che si costruisce davvero resta lavoro tuo."
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "gommista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso IeFP per la riparazione dei veicoli o con l'apprendistato. Per aprire un'officina serve un responsabile tecnico con i requisiti di legge.",
+  "cosaFa": "Il gommista monta, ripara e sostituisce pneumatici e cerchi di auto, moto e mezzi pesanti. Controlla usura e pressione, fa equilibratura e convergenza, consiglia il cliente e cura la sicurezza su strada.",
+  "giornataTipo": "Si accolgono i clienti, si smontano le ruote, si controllano gomme e cerchi, si montano i pneumatici nuovi e si equilibrano. In primavera e in autunno, con il cambio stagionale, il lavoro aumenta molto.",
+  "doveLavora": [
+    "Officine di gommisti",
+    "Centri per mezzi pesanti",
+    "Concessionarie",
+    "Soccorso stradale",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Montaggio e smontaggio",
+      "Equilibratura",
+      "Convergenza",
+      "Riparazione di pneumatici",
+      "Sicurezza in officina"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Rapidità",
+      "Rapporto con i clienti",
+      "Precisione",
+      "Resistenza fisica"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale",
+    "Stabilità",
+    "Sicurezza delle persone",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Auto e moto",
+      "testo": "Clienti privati."
+    },
+    {
+      "nome": "Mezzi pesanti",
+      "testo": "Camion e bus."
+    },
+    {
+      "nome": "Agricoltura",
+      "testo": "Trattori e macchine."
+    },
+    {
+      "nome": "Soccorso",
+      "testo": "Interventi su strada."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP per la riparazione dei veicoli è la strada più diretta.",
+      "azioni": [
+        "Guarda come lavora un gommista",
+        "Allena la manualità",
+        "Visita un centro di formazione professionale"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratorio e stage in officina.",
+      "azioni": [
+        "Fai uno stage da un gommista",
+        "Impara le regole di sicurezza",
+        "Prova anche la meccanica di base"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica, poi corsi sulle attrezzature e sui nuovi pneumatici.",
+      "azioni": [
+        "Prendi la qualifica",
+        "Impara equilibratura e convergenza",
+        "Studia i pneumatici per auto elettriche"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aiutante a gommista esperto, fino ad aprire un'officina tua.",
+      "azioni": [
+        "Impara a gestire i clienti",
+        "Accumula gli anni di esperienza che servono per fare il responsabile tecnico",
+        "Valuta i mezzi pesanti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può iniziare da adulti come aiutante in officina.",
+    "azioni": [
+      "Cerca un corso regionale",
+      "Entra come aiutante da un gommista",
+      "Impara una specializzazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in officina",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Prima stagione del cambio gomme",
+      "cosa": "Impari a reggere i ritmi."
+    },
+    {
+      "quando": "Officina tua",
+      "cosa": "Serve il responsabile tecnico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La legge 122 del 1992 divide l'autoriparazione in tre sezioni: meccatronica, carrozzeria e gommista.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ogni officina deve avere un responsabile tecnico: per esempio con un diploma tecnico, oppure con un corso regionale e un anno di lavoro nel settore, oppure con tre anni di lavoro nel settore negli ultimi cinque.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure l'apprendistato.",
+  "prospettive": "Il lavoro c'è tutto l'anno, con picchi stagionali. I pneumatici per auto elettriche e i sensori richiedono aggiornamento.",
+  "carriereVicine": [
+    "meccanico",
+    "carrozziere",
+    "autotrasportatore",
+    "tecnico-manutenzione",
+    "commesso"
+  ],
+  "fonti": [
+    {
+      "titolo": "Autoriparazione (legge 122/1992)",
+      "ente": "Camera di Commercio di Bologna",
+      "url": "https://www.bo.camcom.it/it/albi-ruoli-elenchi-e-registri/autoriparazione"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto collettivo del settore; con un'officina tua dipende dai clienti."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP sono gratuiti; aprire un'officina richiede attrezzature."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro concreto",
+      "Si impara in fretta",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Lavoro fisico",
+      "Picchi stagionali",
+      "Sporco e rumore"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica in officina",
+    "Impara anche la meccanica di base",
+    "Cura il rapporto con i clienti"
+  ],
+  "ai": "Sensori e AI segnalano usura e pressione delle gomme. Smontare, riparare e montare bene resta lavoro tuo."
+}

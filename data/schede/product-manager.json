@@ -1,0 +1,182 @@
+{
+  "slug": "product-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva spesso da ingegneria, informatica, economia o design, dopo esperienze nello sviluppo, nel marketing o nell'assistenza clienti.",
+  "cosaFa": "Il product manager decide cosa deve fare un prodotto digitale, come un'app o una piattaforma, e in che ordine. Ascolta utenti e clienti, studia i dati, scrive le priorità e coordina sviluppatori, designer e marketing fino al rilascio.",
+  "giornataTipo": "Riunioni con il team, colloqui con utenti, analisi di dati, scrittura delle specifiche, decisioni sulle priorità, presentazioni alla direzione.",
+  "doveLavora": [
+    "Aziende di software",
+    "Startup",
+    "Banche e assicurazioni digitali",
+    "E-commerce",
+    "Aziende di servizi online"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ricerca con gli utenti",
+      "Analisi dei dati",
+      "Metodi agili",
+      "Scrittura di requisiti",
+      "Basi di tecnologia e design"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Decisione",
+      "Ascolto",
+      "Capacità di mediare",
+      "Visione d'insieme"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Guidare",
+    "Creatività",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "Prodotti per utenti",
+      "testo": "App e servizi."
+    },
+    {
+      "nome": "Prodotti per aziende",
+      "testo": "Software gestionali."
+    },
+    {
+      "nome": "Dati e AI",
+      "testo": "Prodotti basati sui dati."
+    },
+    {
+      "nome": "Crescita",
+      "testo": "Acquisire e tenere utenti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Coltiva tecnologia e capacità di organizzare.",
+      "azioni": [
+        "Organizza un progetto con amici",
+        "Prova a creare un sito o un'app",
+        "Chiedi alle persone cosa usano e perché"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica, informatica ed economia aiutano.",
+      "azioni": [
+        "Partecipa a un hackathon",
+        "Impara a usare i fogli di calcolo",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea in ingegneria, informatica, economia o design; poi corsi di product management.",
+      "azioni": [
+        "Fai uno stage in un'azienda digitale",
+        "Impara a leggere i dati",
+        "Studia i metodi agili"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte spesso da ruoli vicini e si diventa product manager, poi responsabile di più prodotti.",
+      "azioni": [
+        "Lavora vicino agli sviluppatori",
+        "Parla spesso con gli utenti",
+        "Costruisci casi concreti da raccontare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano da sviluppo, design, marketing o assistenza clienti.",
+    "azioni": [
+      "Proponiti per un progetto interno",
+      "Fai un corso di product management",
+      "Impara le basi tecniche"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto coordinato",
+      "cosa": "Capisci il ruolo."
+    },
+    {
+      "quando": "Primo rilascio",
+      "cosa": "Il prodotto arriva agli utenti."
+    },
+    {
+      "quando": "Prima decisione presa con i dati",
+      "cosa": "Impari a scegliere."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più l'esperienza.",
+  "prospettive": "Le aziende digitali cercano product manager con esperienza; per entrare serve spesso passare da ruoli vicini.",
+  "carriereVicine": [
+    "project-manager",
+    "ux-ui-designer",
+    "sviluppatore-software",
+    "business-analyst",
+    "founder-startup",
+    "data-analyst"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nelle aziende digitali lo stipendio cresce con l'esperienza.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Decidi cosa costruire",
+      "Lavori con persone diverse",
+      "Ruolo richiesto"
+    ],
+    "contro": [
+      "Molte riunioni",
+      "Responsabilità senza autorità diretta",
+      "Difficile entrare da junior"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara le basi tecniche",
+    "Parla con gli utenti",
+    "Fai esperienza in un ruolo vicino"
+  ],
+  "ai": "L'AI aiuta a riassumere i dati e le opinioni degli utenti. Scegliere le priorità e mettere d'accordo il team resta lavoro tuo."
+}

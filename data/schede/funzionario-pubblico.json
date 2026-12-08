@@ -1,0 +1,189 @@
+{
+  "slug": "funzionario-pubblico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si entra con un concorso pubblico; per l'area dei funzionari di solito serve una laurea. I bandi si pubblicano sul portale inPA.",
+  "cosaFa": "Il funzionario pubblico lavora in ministeri, Regioni, Comuni e altri enti per far funzionare servizi e regole: prepara atti, gestisce procedure e gare, segue progetti e fondi, risponde a cittadini e imprese, coordina altri colleghi.",
+  "giornataTipo": "Lavoro d'ufficio con documenti, sistemi informatici e scadenze; riunioni con altri uffici ed enti; a volte sportello o sopralluoghi.",
+  "doveLavora": [
+    "Ministeri",
+    "Regioni e Comuni",
+    "Agenzie e autorità pubbliche",
+    "Enti previdenziali",
+    "Università e scuole, nell'amministrazione"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto amministrativo",
+      "Procedure e atti",
+      "Contratti pubblici",
+      "Gestione di fondi",
+      "Strumenti digitali"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Imparzialità",
+      "Organizzazione",
+      "Comunicazione",
+      "Senso del servizio"
+    ]
+  },
+  "valori": [
+    "Bene comune",
+    "Stabilità",
+    "Equilibrio",
+    "Giustizia"
+  ],
+  "strade": [
+    {
+      "nome": "Amministrazione generale",
+      "testo": "Atti e procedure."
+    },
+    {
+      "nome": "Contabilità",
+      "testo": "Bilanci e fondi."
+    },
+    {
+      "nome": "Tecnico",
+      "testo": "Lavori pubblici, ambiente."
+    },
+    {
+      "nome": "Cultura e servizi",
+      "testo": "Musei, scuole, sociale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Impara a scrivere bene e a ragionare con ordine.",
+      "azioni": [
+        "Allena la scrittura",
+        "Informati su come funziona il tuo Comune",
+        "Leggi la Costituzione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto, economia e italiano sono utili.",
+      "azioni": [
+        "Studia l'educazione civica",
+        "Partecipa a un consiglio dei giovani",
+        "Impara bene il computer"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea in giurisprudenza, economia, scienze politiche o in un ambito tecnico, a seconda del concorso.",
+      "azioni": [
+        "Scegli la laurea in base agli enti che ti interessano",
+        "Fai un tirocinio in un ente",
+        "Preparati sui quiz di logica e diritto"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo il concorso si cresce per aree e incarichi; alcuni arrivano alla dirigenza con un altro concorso.",
+      "azioni": [
+        "Segui i bandi su inPA",
+        "Specializzati",
+        "Fai formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "I concorsi sono aperti a qualsiasi età, con i requisiti del bando.",
+    "azioni": [
+      "Iscriviti al portale inPA",
+      "Scegli concorsi adatti al tuo titolo",
+      "Preparati con le banche dati dei quiz"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo concorso tentato",
+      "cosa": "Capisci come funziona."
+    },
+    {
+      "quando": "Concorso vinto",
+      "cosa": "Entri nell'ente."
+    },
+    {
+      "quando": "Primo progetto seguito da te",
+      "cosa": "Vedi l'effetto per i cittadini."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La Costituzione stabilisce che agli impieghi nelle pubbliche amministrazioni si accede mediante concorso, salvo i casi stabiliti dalla legge.",
+      "fonte": 1
+    },
+    {
+      "testo": "I bandi sono pubblicati sul portale inPA: per esempio il concorso per 577 posti nell'area dei funzionari del Ministero della cultura.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più la preparazione al concorso.",
+  "prospettive": "Gli enti pubblici bandiscono concorsi ogni anno; servono anche profili tecnici e digitali.",
+  "carriereVicine": [
+    "funzionario-ue",
+    "funzionario-giudiziario",
+    "funzionario-beni-culturali",
+    "europrogettista",
+    "impiegato-amministrativo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Costituzione, articolo 97",
+      "ente": "Senato della Repubblica",
+      "url": "https://www.senato.it/istituzione/la-costituzione/parte-ii/titolo-iii/sezione-ii/articolo-97"
+    },
+    {
+      "titolo": "Concorso pubblico per 577 unità nell'Area funzionari del Ministero della cultura, tutela e valorizzazione del patrimonio culturale",
+      "ente": "Portale inPA, Dipartimento della Funzione Pubblica",
+      "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=615f3662753e434c9e681172b83c263f"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio segue il contratto nazionale del comparto e cresce con anzianità e incarichi."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. La partecipazione ai concorsi a volte prevede un piccolo contributo.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Orari spesso regolari",
+      "Lavori per i cittadini"
+    ],
+    "contro": [
+      "Concorsi competitivi",
+      "Procedure lente",
+      "Poca libertà di scelta"
+    ]
+  },
+  "stradeMigliori": [
+    "Segui i bandi con costanza",
+    "Preparati sui quiz",
+    "Scegli una laurea richiesta dagli enti"
+  ],
+  "ai": "L'AI aiuta a scrivere atti e a gestire pratiche. Decidere con imparzialità e rispondere ai cittadini resta compito tuo."
+}

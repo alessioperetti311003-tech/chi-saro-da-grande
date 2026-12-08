@@ -1,0 +1,182 @@
+{
+  "slug": "costumista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia in un'accademia di belle arti, in una scuola di moda o in una scuola di cinema, per esempio al corso di costume della Scuola nazionale di cinema.",
+  "cosaFa": "Il costumista studia, disegna e fa realizzare i costumi di film, serie, opere, spettacoli e programmi. Lavora con il regista sui personaggi, fa ricerche storiche, sceglie tessuti, segue sartorie e prove e cura i costumi durante le riprese o le repliche.",
+  "giornataTipo": "Ricerca e bozzetti, prove con gli attori, visite a sartorie e magazzini, acquisti, lavoro sul set o in teatro per vestire e sistemare i costumi.",
+  "doveLavora": [
+    "Produzioni di cinema e serie",
+    "Teatri e opere",
+    "Televisione",
+    "Sartorie teatrali",
+    "Musei e rievocazioni"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Disegno di figurino",
+      "Storia del costume",
+      "Tessuti e materiali",
+      "Taglio e cucito",
+      "Organizzazione del guardaroba"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Precisione",
+      "Lavoro di squadra",
+      "Organizzazione",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Arte",
+    "Lavoro di squadra",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema e serie",
+      "testo": "Costumi per le riprese."
+    },
+    {
+      "nome": "Teatro e opera",
+      "testo": "Costumi dal vivo."
+    },
+    {
+      "nome": "Storico",
+      "testo": "Ricostruzioni d'epoca."
+    },
+    {
+      "nome": "TV e spettacolo",
+      "testo": "Show e programmi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo artistico o un istituto della moda sono buone strade.",
+      "azioni": [
+        "Disegna personaggi e vestiti",
+        "Impara a cucire",
+        "Guarda film in costume"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno, storia dell'arte e laboratorio di sartoria.",
+      "azioni": [
+        "Partecipa ai costumi di uno spettacolo scolastico",
+        "Studia la storia della moda",
+        "Visita una sartoria teatrale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia, scuola di moda o di cinema, con tirocini nelle produzioni.",
+      "azioni": [
+        "Valuta il corso di costume della Scuola nazionale di cinema",
+        "Fai l'assistente di un costumista",
+        "Costruisci un portfolio di figurini"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a costumista, fino alla direzione dei costumi.",
+      "azioni": [
+        "Specializzati",
+        "Costruisci una rete con sartorie e registi",
+        "Aggiorna il portfolio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano dalla moda o dalla sartoria.",
+    "azioni": [
+      "Prepara un portfolio",
+      "Proponiti come assistente costumista",
+      "Studia la storia del costume"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo costume realizzato",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Primo set da assistente",
+      "cosa": "Impari i ritmi."
+    },
+    {
+      "quando": "Primi costumi tuoi in scena",
+      "cosa": "Il lavoro è tuo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel bando 2025-2028 il corso di Costume a Roma aveva 6 posti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di accademia o di scuola, più l'esperienza.",
+  "prospettive": "Serie e cinema richiedono costumisti, ma il lavoro è a progetto e si entra spesso da assistente.",
+  "carriereVicine": [
+    "sarto",
+    "fashion-designer",
+    "scenografo",
+    "make-up-artist",
+    "regista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati spesso a progetto; le entrate cambiano con il tipo di produzione."
+    },
+    "costi": {
+      "testo": "Le accademie statali hanno contributi; le scuole private costano di più."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei personaggi con i vestiti",
+      "Unisci arte e storia",
+      "Ogni progetto è diverso"
+    ],
+    "contro": [
+      "Lavoro a progetto",
+      "Giornate lunghe sul set",
+      "Budget spesso stretti"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a cucire",
+    "Studia la storia del costume",
+    "Fai l'assistente nelle produzioni"
+  ],
+  "ai": "L'AI aiuta con ricerche e bozzetti. Scegliere i tessuti e far vivere un personaggio sul corpo di un attore resta lavoro tuo."
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "tecnico-automazione",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con un diploma tecnico in elettronica, elettrotecnica o meccatronica, spesso seguito da un ITS Academy. Si impara molto in azienda.",
+  "cosaFa": "Il tecnico di automazione programma e mantiene le linee automatiche e i robot delle fabbriche. Installa sensori e quadri, scrive i programmi dei controllori (PLC), mette in funzione gli impianti e interviene quando si fermano.",
+  "giornataTipo": "Si lavora in fabbrica o presso i clienti: si collegano e si provano gli impianti, si correggono i programmi, si cercano le cause dei guasti. Alcuni periodi richiedono trasferte per avviare impianti.",
+  "doveLavora": [
+    "Aziende di automazione",
+    "Fabbriche di ogni settore",
+    "Produttori di macchine",
+    "Aziende di robotica",
+    "Manutenzione industriale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmazione PLC",
+      "Elettronica ed elettrotecnica",
+      "Sensori e attuatori",
+      "Robot industriali",
+      "Ricerca dei guasti"
+    ],
+    "trasversali": [
+      "Logica",
+      "Precisione",
+      "Problem solving",
+      "Calma sotto pressione",
+      "Lavoro di squadra"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Risolvere problemi",
+    "Stabilità",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "Programmazione",
+      "testo": "PLC e robot."
+    },
+    {
+      "nome": "Avviamento",
+      "testo": "Messa in funzione presso i clienti."
+    },
+    {
+      "nome": "Manutenzione",
+      "testo": "Impianti in fabbrica."
+    },
+    {
+      "nome": "Progettazione",
+      "testo": "Ufficio tecnico."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico di elettronica, elettrotecnica o meccatronica è la strada più diretta.",
+      "azioni": [
+        "Prova kit di elettronica",
+        "Cura matematica e tecnologia",
+        "Visita un istituto tecnico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di automazione e stage in azienda.",
+      "azioni": [
+        "Fai uno stage in un'azienda di automazione",
+        "Impara le basi dei PLC",
+        "Partecipa a gare di robotica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Dopo il diploma un ITS Academy della meccatronica o dell'automazione.",
+      "azioni": [
+        "Scegli un ITS con stage lunghi",
+        "Impara un linguaggio PLC",
+        "Studia l'inglese tecnico"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a programmatore esperto, fino a responsabile di commessa.",
+      "azioni": [
+        "Specializzati in robot o in un tipo di impianto",
+        "Fai esperienza di avviamento",
+        "Aggiornati sulle reti industriali"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha un diploma tecnico può specializzarsi con un ITS o con corsi sui PLC.",
+    "azioni": [
+      "Cerca un ITS dell'automazione",
+      "Fai un corso PLC",
+      "Candidati come tecnico junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo programma che fa muovere una macchina",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo avviamento presso un cliente",
+      "cosa": "Impari a reggere la pressione."
+    },
+    {
+      "quando": "Prima linea seguita da solo",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola superiore, più due di ITS se lo scegli.",
+  "prospettive": "L'automazione delle fabbriche cresce e i tecnici sono molto cercati. Le trasferte sono frequenti in alcune aziende.",
+  "carriereVicine": [
+    "specialista-automazione",
+    "ingegnere-robotico",
+    "elettricista",
+    "tecnico-manutenzione",
+    "operatore-cnc",
+    "ingegnere-elettronico"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto metalmeccanico; le trasferte aggiungono indennità."
+    },
+    "costi": {
+      "testo": "La scuola statale non ha rette; gli ITS hanno costi bassi o nulli."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro richiesto",
+      "Tecnologia sempre nuova",
+      "Fai funzionare impianti interi"
+    ],
+    "contro": [
+      "Trasferte",
+      "Fermi impianto stressanti",
+      "Aggiornamento continuo"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara presto i PLC",
+    "Fai stage lunghi",
+    "Studia l'inglese tecnico"
+  ],
+  "ai": "L'AI aiuta a scrivere codice e a prevedere i guasti. Mettere in funzione un impianto vero e capire cosa non va resta lavoro tuo."
+}

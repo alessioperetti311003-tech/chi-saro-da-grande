@@ -1,0 +1,178 @@
+{
+  "slug": "producer-musicale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si impara con lo studio della musica e della produzione al computer, in un conservatorio (per esempio nei corsi di musica elettronica), in scuole private o da autodidatta, ma conta il portfolio di brani.",
+  "cosaFa": "Il producer musicale crea basi e arrangiamenti al computer, lavora con cantanti e musicisti, registra, sceglie i suoni e cura il suono finale delle canzoni con mix e master, oppure lo affida ai tecnici.",
+  "giornataTipo": "Ore in studio o a casa davanti al computer: si compongono basi, si registrano voci e strumenti, si provano versioni diverse, si ascolta e si corregge con gli artisti.",
+  "doveLavora": [
+    "Studi di registrazione",
+    "Etichette discografiche",
+    "Pubblicità e video",
+    "Videogiochi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Software di produzione musicale",
+      "Armonia e arrangiamento",
+      "Registrazione",
+      "Mix e master",
+      "Sintesi del suono"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Orecchio",
+      "Pazienza",
+      "Lavoro con gli artisti",
+      "Costanza"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Arte",
+    "Autonomia",
+    "Riconoscimento"
+  ],
+  "strade": [
+    {
+      "nome": "Pop e urban",
+      "testo": "Brani per artisti."
+    },
+    {
+      "nome": "Elettronica",
+      "testo": "Musica da club e da ascolto."
+    },
+    {
+      "nome": "Musica per immagini",
+      "testo": "Pubblicità, video, giochi."
+    },
+    {
+      "nome": "Studio",
+      "testo": "Mix e master."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; un liceo musicale aiuta. Inizia a creare basi.",
+      "azioni": [
+        "Prova un programma gratuito di produzione",
+        "Studia uno strumento",
+        "Ascolta con attenzione come sono fatte le canzoni"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Produci con costanza e collabora con chi canta o suona.",
+      "azioni": [
+        "Pubblica i tuoi brani",
+        "Collabora con artisti della tua città",
+        "Impara le basi dell'armonia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Conservatorio, scuole di produzione o corsi di tecnica del suono; tanta pratica.",
+      "azioni": [
+        "Valuta i corsi di musica elettronica in conservatorio",
+        "Impara mix e master",
+        "Costruisci un portfolio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora a progetto con artisti, etichette e aziende.",
+      "azioni": [
+        "Costruisci una rete di artisti",
+        "Specializzati in un genere",
+        "Impara diritti e contratti della musica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano dal suonare in band o dal lavoro di tecnico del suono.",
+    "azioni": [
+      "Studia un software professionale",
+      "Produci brani per altri",
+      "Fai l'assistente in uno studio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima base completa",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo brano pubblicato con un artista",
+      "cosa": "Il lavoro arriva al pubblico."
+    },
+    {
+      "quando": "Primo lavoro pagato",
+      "cosa": "Diventa una professione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa; i corsi accademici durano tre anni.",
+  "prospettive": "Le canzoni si producono sempre più al computer e i producer sono richiesti, ma la concorrenza è alta e le entrate sono variabili.",
+  "carriereVicine": [
+    "tecnico-audio",
+    "musicista",
+    "compositore",
+    "manager-artistico",
+    "content-creator"
+  ],
+  "fonti": [
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna a progetto, con diritti sui brani o con lavori per pubblicità e video: le entrate cambiano molto."
+    },
+    "costi": {
+      "testo": "Servono computer, software e strumenti; i conservatori statali hanno contributi, le scuole private costano di più."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei musica",
+      "Puoi iniziare con poco",
+      "Lavori con artisti"
+    ],
+    "contro": [
+      "Entrate incerte",
+      "Molta concorrenza",
+      "Molte ore al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Produci ogni giorno",
+    "Collabora con artisti",
+    "Impara mix e master"
+  ],
+  "ai": "L'AI genera suoni e aiuta nel mix. Le scelte artistiche e il rapporto con gli artisti restano tuoi."
+}

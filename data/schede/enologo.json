@@ -1,0 +1,181 @@
+{
+  "slug": "enologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Viticoltura ed enologia, che dà il titolo di enologo previsto dalla legge 129 del 1991.",
+  "cosaFa": "L'enologo segue la produzione del vino: dalla vigna alla vendemmia, dalla fermentazione all'affinamento, fino all'imbottigliamento. Fa analisi, decide i tempi, assaggia, controlla la qualità e lavora con chi vende il vino.",
+  "giornataTipo": "Cambia con le stagioni: in vigna si controlla la maturazione, in vendemmia si lavora a ritmi intensi in cantina, il resto dell'anno si fanno analisi, assaggi, tagli e controlli.",
+  "doveLavora": [
+    "Cantine e aziende vitivinicole",
+    "Cooperative del vino",
+    "Laboratori di analisi",
+    "Aziende di prodotti per l'enologia",
+    "Consulenza in proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Viticoltura",
+      "Chimica e microbiologia del vino",
+      "Analisi di laboratorio",
+      "Degustazione",
+      "Gestione della cantina"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Senso del gusto",
+      "Pazienza",
+      "Decisione",
+      "Lavoro di squadra"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Creatività",
+    "Scienza",
+    "Territorio"
+  ],
+  "strade": [
+    {
+      "nome": "Cantina",
+      "testo": "Produzione del vino."
+    },
+    {
+      "nome": "Vigna",
+      "testo": "Viticoltura."
+    },
+    {
+      "nome": "Laboratorio",
+      "testo": "Analisi e controlli."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Più aziende insieme."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico agrario o un liceo scientifico preparano bene.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Visita una cantina",
+        "Informati sulla vendemmia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, biologia e agraria sono la base.",
+      "azioni": [
+        "Fai un'esperienza in vendemmia",
+        "Ripassa chimica",
+        "Visita un laboratorio di analisi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni di Viticoltura ed enologia, con tirocinio in cantina.",
+      "azioni": [
+        "Scegli un tirocinio in una cantina",
+        "Impara la degustazione",
+        "Studia le lingue per l'export"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente in cantina a enologo responsabile, fino alla consulenza.",
+      "azioni": [
+        "Fai vendemmie in zone diverse",
+        "Specializzati",
+        "Costruisci una rete di aziende"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare con la laurea anche da adulti, magari dopo lavori in agricoltura o nella ristorazione.",
+    "azioni": [
+      "Informati sui corsi di Viticoltura ed enologia",
+      "Fai una vendemmia",
+      "Studia chimica di base"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima vendemmia",
+      "cosa": "Capisci i ritmi del lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti dà il titolo di enologo."
+    },
+    {
+      "quando": "Primo vino seguito dall'inizio",
+      "cosa": "Il lavoro è tuo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Con la laurea in Viticoltura ed enologia si consegue il titolo di enologo previsto dalla legge 129 del 1991.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "Il vino italiano esporta molto e le cantine cercano enologi preparati. Clima e mercati che cambiano chiedono aggiornamento continuo.",
+  "carriereVicine": [
+    "sommelier",
+    "agronomo",
+    "tecnologo-alimentare",
+    "imprenditore-agricolo",
+    "chimico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Laurea in Viticoltura ed enologia: esplora il corso",
+      "ente": "Università di Bologna",
+      "url": "https://corsi.unibo.it/laurea/ViticolturaEnologia/esplora-il-corso"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In consulenza il guadagno dipende dalle aziende clienti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci scienza e natura",
+      "Lavoro che cambia con le stagioni",
+      "Prodotto che si fa conoscere nel mondo"
+    ],
+    "contro": [
+      "Vendemmia molto intensa",
+      "Dipende dal clima",
+      "Spesso lontano dalle città"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai vendemmie diverse",
+    "Studia bene chimica",
+    "Impara le lingue"
+  ],
+  "ai": "Sensori e AI aiutano a seguire vigna e fermentazioni. Assaggiare e decidere il carattere del vino resta lavoro tuo."
+}

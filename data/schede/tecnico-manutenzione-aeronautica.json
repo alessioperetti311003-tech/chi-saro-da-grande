@@ -1,0 +1,182 @@
+{
+  "slug": "tecnico-manutenzione-aeronautica",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la licenza di manutenzione aeronautica (LMA) rilasciata da ENAC: si ottiene con esami sui moduli teorici ed esperienza di lavoro, più breve se si fa un corso approvato. Si parte spesso da un istituto tecnico aeronautico o da un ITS.",
+  "cosaFa": "Il tecnico di manutenzione aeronautica controlla, ripara e certifica aerei ed elicotteri. Segue manuali e procedure precise, ispeziona motori, strutture e impianti, sostituisce componenti e firma che l'aereo può volare in sicurezza.",
+  "giornataTipo": "Si lavora in hangar o sulla pista, spesso su turni anche di notte: ispezioni tra un volo e l'altro, manutenzioni programmate, compilazione dei documenti di lavoro.",
+  "doveLavora": [
+    "Compagnie aeree",
+    "Imprese di manutenzione approvate",
+    "Aeroporti",
+    "Costruttori di aerei ed elicotteri",
+    "Elisoccorso e aviazione generale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Strutture e motori aeronautici",
+      "Impianti elettrici e avionica",
+      "Lettura dei manuali tecnici",
+      "Normativa aeronautica",
+      "Inglese tecnico"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Senso di responsabilità",
+      "Rispetto delle procedure",
+      "Lavoro di squadra",
+      "Calma"
+    ]
+  },
+  "valori": [
+    "Sicurezza delle persone",
+    "Tecnologia",
+    "Precisione",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Linea",
+      "testo": "Controlli tra un volo e l'altro."
+    },
+    {
+      "nome": "Base",
+      "testo": "Grandi manutenzioni in hangar."
+    },
+    {
+      "nome": "Motori",
+      "testo": "Officine specializzate."
+    },
+    {
+      "nome": "Avionica",
+      "testo": "Impianti elettronici di bordo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico trasporti e logistica con indirizzo aeronautico è una buona strada.",
+      "azioni": [
+        "Cura matematica, fisica e inglese",
+        "Visita un aeroporto o un museo dell'aria",
+        "Costruisci modelli"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Materie aeronautiche, inglese tecnico e stage.",
+      "azioni": [
+        "Fai uno stage in un'impresa di manutenzione",
+        "Impara l'inglese tecnico",
+        "Informati sui corsi approvati"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso approvato o ITS aerospaziale, esami dei moduli teorici, esperienza in hangar.",
+      "azioni": [
+        "Scegli un corso approvato",
+        "Prepara i moduli d'esame",
+        "Tieni un registro della tua esperienza"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con la licenza si diventa tecnico certificatore; poi si aggiungono abilitazioni per i singoli aerei.",
+      "azioni": [
+        "Ottieni la licenza",
+        "Aggiungi abilitazioni per tipo di aereo",
+        "Specializzati in motori o avionica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha esperienza meccanica o elettrica può arrivare alla licenza con un corso approvato.",
+    "azioni": [
+      "Cerca un corso approvato",
+      "Studia l'inglese tecnico",
+      "Candidati in un'impresa di manutenzione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo giorno in hangar",
+      "cosa": "Capisci il livello di precisione."
+    },
+    {
+      "quando": "Licenza LMA",
+      "cosa": "Ti certifica."
+    },
+    {
+      "quando": "Prima firma su un aereo",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per la licenza di manutenzione aeronautica servono almeno 6 mesi di esperienza nella manutenzione aeronautica civile per la categoria A e 12 mesi per le categorie B1, B2, B2L o B3.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'esperienza richiesta si riduce per chi ha superato un corso di formazione di base approvato secondo la parte 147.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due a cinque anni tra corsi, esami ed esperienza.",
+  "prospettive": "Il traffico aereo cresce e i tecnici certificati sono molto richiesti, anche all'estero.",
+  "carriereVicine": [
+    "ingegnere-aerospaziale",
+    "tecnico-manutenzione",
+    "meccanico",
+    "pilota",
+    "tecnico-automazione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Esperienza basica per l'ottenimento della licenza di manutenzione aeronautica (LMA)",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/personale-manutentore/la-licenza-di-manutenzione-aeronautica-lma/esperienza-basica-per-lottenimento-della-lma-aml-criteri-di-valutazione-durate-e-possibili-riduzioni-casistica-dello-skilled-worker/"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Gli stipendi seguono i contratti del trasporto aereo e crescono con la licenza e le abilitazioni."
+    },
+    "costi": {
+      "testo": "I corsi approvati hanno costi propri; gli ITS hanno costi bassi o nulli."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori sugli aerei",
+      "Licenza valida in Europa",
+      "Lavoro molto richiesto"
+    ],
+    "contro": [
+      "Turni anche di notte",
+      "Responsabilità alta",
+      "Studio continuo dei manuali"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene l'inglese tecnico",
+    "Scegli un corso approvato",
+    "Tieni un registro preciso della tua esperienza"
+  ],
+  "ai": "Sensori e AI segnalano i componenti da controllare. Ispezionare, riparare e firmare resta compito delle persone."
+}

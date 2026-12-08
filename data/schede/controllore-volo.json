@@ -1,0 +1,177 @@
+{
+  "slug": "controllore-volo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si diventa con le selezioni di ENAV, che forma i nuovi controllori, oppure con la carriera nell'Aeronautica Militare. Contano inglese, matematica, logica e resistenza allo stress.",
+  "cosaFa": "Il controllore del traffico aereo guida da terra gli aerei in decollo, in atterraggio e in volo. Dà istruzioni ai piloti via radio, tiene le distanze di sicurezza, gestisce ritardi, meteo e imprevisti, lavorando con radar e sistemi informatici.",
+  "giornataTipo": "Si lavora su turni, anche di notte, in torre di controllo o nei centri di controllo d'area. Si alternano periodi di lavoro alla postazione e pause obbligatorie, con briefing e addestramento al simulatore.",
+  "doveLavora": [
+    "Torri di controllo degli aeroporti",
+    "Centri di controllo d'area",
+    "Aeronautica Militare",
+    "Formazione al simulatore"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Fraseologia aeronautica in inglese",
+      "Uso del radar",
+      "Regole del volo",
+      "Meteorologia di base",
+      "Gestione delle emergenze"
+    ],
+    "trasversali": [
+      "Calma sotto pressione",
+      "Concentrazione",
+      "Decisione rapida",
+      "Memoria",
+      "Lavoro di squadra"
+    ]
+  },
+  "valori": [
+    "Sicurezza delle persone",
+    "Responsabilità",
+    "Stabilità",
+    "Tecnologia"
+  ],
+  "strade": [
+    {
+      "nome": "Torre",
+      "testo": "Decolli e atterraggi."
+    },
+    {
+      "nome": "Avvicinamento",
+      "testo": "Aerei vicino all'aeroporto."
+    },
+    {
+      "nome": "Area",
+      "testo": "Aerei in rotta."
+    },
+    {
+      "nome": "Istruttore",
+      "testo": "Formazione dei nuovi controllori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola che porti al diploma va bene. Inglese e matematica sono importanti.",
+      "azioni": [
+        "Studia l'inglese ogni giorno",
+        "Allena la logica",
+        "Informati su come funziona un aeroporto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un istituto aeronautico aiuta ma non è obbligatorio.",
+      "azioni": [
+        "Prendi una certificazione di inglese",
+        "Allena la concentrazione",
+        "Segui le selezioni di ENAV"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Selezione, corso certificato per la licenza di studente, poi tirocinio in un aeroporto o in un centro.",
+      "azioni": [
+        "Prepara le prove di selezione",
+        "Cura la visita medica",
+        "Allena la fraseologia in inglese"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con la licenza si lavora in una sede operativa; si aggiungono abilitazioni con l'esperienza.",
+      "azioni": [
+        "Aggiungi abilitazioni",
+        "Mantieni l'inglese al livello richiesto",
+        "Valuta il ruolo di istruttore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Le selezioni hanno limiti e requisiti propri: controllali nel bando prima di prepararti.",
+    "azioni": [
+      "Leggi l'ultimo bando di ENAV",
+      "Migliora l'inglese",
+      "Allenati con test di logica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Superare la selezione",
+      "cosa": "È il passaggio più difficile."
+    },
+    {
+      "quando": "Licenza di studente",
+      "cosa": "Inizi il tirocinio."
+    },
+    {
+      "quando": "Licenza di controllore",
+      "cosa": "Lavori in autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Prima si ottiene la licenza di studente controllore con un corso certificato secondo il regolamento UE 2015/340, poi si fa un tirocinio presso un fornitore di servizi e infine si ottiene la licenza di controllore.",
+      "fonte": 1
+    },
+    {
+      "testo": "In Italia i corsi sono certificati per ENAV e per l'Aeronautica Militare (dati ENAC dell'8 gennaio 2024); la conoscenza di inglese e italiano va dimostrata con una valutazione approvata.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Dopo il diploma: selezione, corso e tirocinio. I tempi li indica il bando di ENAV.",
+  "prospettive": "Il traffico aereo cresce e servono nuovi controllori. Le selezioni sono molto competitive.",
+  "carriereVicine": [
+    "pilota",
+    "assistente-volo",
+    "meteorologo",
+    "pilota-militare",
+    "ufficiale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Come si diventa controllore del traffico aereo",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/faq/come-si-diventa-controllore-del-traffico-aereo/"
+    },
+    {
+      "titolo": "Domande frequenti sul controllore del traffico aereo",
+      "ente": "ENAC, Ente Nazionale per l'Aviazione Civile",
+      "url": "https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/controllore-del-traffico-aereo/faq-controllore-del-traffico-aereo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio segue il contratto del trasporto aereo e cresce con le abilitazioni."
+    },
+    "costi": {
+      "testo": "Con ENAV la formazione avviene dopo la selezione; costi e condizioni sono nel bando."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Responsabilità e tecnologia",
+      "Lavoro stabile",
+      "Si parte dal diploma"
+    ],
+    "contro": [
+      "Turni anche di notte",
+      "Stress e concentrazione",
+      "Selezioni dure"
+    ]
+  },
+  "stradeMigliori": [
+    "Porta l'inglese a un livello alto",
+    "Allena logica e memoria",
+    "Segui i bandi di ENAV"
+  ],
+  "ai": "Sistemi automatici e AI aiutano a prevedere i conflitti tra rotte. Le decisioni e le istruzioni ai piloti restano dei controllori."
+}

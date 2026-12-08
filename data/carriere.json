@@ -396,7 +396,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Risolve problemi astratti e costruisce modelli usati in finanza, informatica e ricerca.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "statistico",
@@ -569,7 +569,7 @@
    "digitale"
   ],
   "inBreve": "Crea le app per smartphone e tablet, curando che siano veloci e facili da usare.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "data-analyst",
@@ -779,7 +779,7 @@
    "digitale"
   ],
   "inBreve": "Decide cosa deve fare un prodotto digitale e coordina chi lo costruisce.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-reti",
@@ -915,7 +915,7 @@
    "senza-laurea"
   ],
   "inBreve": "Programma e mantiene le linee automatiche e i robot delle fabbriche.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "operatore-cnc",
@@ -933,7 +933,7 @@
    "senza-laurea"
   ],
   "inBreve": "Programma e usa macchine che lavorano il metallo con grande precisione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "saldatore",
@@ -1097,7 +1097,7 @@
    "in-proprio"
   ],
   "inBreve": "Monta, ripara e controlla pneumatici e cerchi, curando la sicurezza su strada.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "falegname",
@@ -1114,7 +1114,7 @@
    "in-proprio"
   ],
   "inBreve": "Lavora il legno per costruire o restaurare mobili, porte e strutture su misura.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "muratore",
@@ -1316,7 +1316,7 @@
    "green"
   ],
   "inBreve": "Misura l'inquinamento di aria, acqua e suolo e controlla che le regole siano rispettate.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ingegnere-ambientale",
@@ -1467,7 +1467,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Segue la produzione del vino, dalla vendemmia alla bottiglia.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnologo-alimentare",
@@ -1911,7 +1911,7 @@
    "in-proprio"
   ],
   "inBreve": "Avvia e guida un'impresa: decide cosa offrire e a chi, e si assume il rischio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "founder-startup",
@@ -2516,7 +2516,7 @@
    "senza-laurea"
   ],
   "inBreve": "Crea basi e brani al computer e cura il suono finale delle canzoni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "game-designer",
@@ -2692,7 +2692,7 @@
    "digitale"
   ],
   "inBreve": "Costruisce modelli digitali degli edifici che servono a progettarli e costruirli meglio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "agente-immobiliare",
@@ -2790,7 +2790,7 @@
    "concorso"
   ],
   "inBreve": "Lavora negli enti pubblici per far funzionare servizi, regole e progetti per i cittadini.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Comuni e Regioni",
    "Ministeri e agenzie dello Stato",
@@ -3280,7 +3280,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Guida da terra gli aerei in decollo, atterraggio e volo, evitando ogni rischio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "autotrasportatore",
@@ -3374,7 +3374,7 @@
    "senza-laurea"
   ],
   "inBreve": "Controlla e ripara aerei ed elicotteri seguendo procedure precise, perché volino in sicurezza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "pilota-droni",
@@ -3824,7 +3824,7 @@
    "in-proprio"
   ],
   "inBreve": "Prepara e consiglia prodotti a base di piante, in erboristeria, in farmacia o nelle aziende del settore.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "commesso",
@@ -4019,7 +4019,7 @@
    "albo"
   ],
   "inBreve": "Misura l'udito di adulti e bambini con esami e strumenti e aiuta il medico a capire come intervenire.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "audioprotesista",
@@ -4085,7 +4085,7 @@
    "albo"
   ],
   "inBreve": "Controlla che cibo, acqua, ambienti e luoghi di lavoro siano sicuri e fa rispettare le regole sulla salute.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "assistente-sanitario",
@@ -4356,7 +4356,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Valuta i rischi in aziende e cantieri, organizza la formazione e controlla che si lavori in sicurezza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "politico",
@@ -4408,7 +4408,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Rappresenta un'azienda o un'associazione davanti a governo e Parlamento e segue le leggi che la riguardano.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sindacalista",
@@ -4455,7 +4455,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Controlla che un'azienda o una banca rispetti leggi e regole interne e aiuta a prevenire multe e scandali.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "funzionario-organizzazioni-internazionali",
@@ -4505,7 +4505,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Porta i prodotti di un'azienda all'estero: trova clienti e distributori, tratta i contratti e segue le spedizioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "assistente-direzione",
@@ -4597,7 +4597,7 @@
    "in-proprio"
   ],
   "inBreve": "Progetta e fa costruire gli ambienti di teatro, cinema, TV ed eventi: spazi, arredi e atmosfere.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "costumista",
@@ -4611,7 +4611,7 @@
    "in-proprio"
   ],
   "inBreve": "Studia, disegna e fa realizzare i costumi di film, opere, spettacoli e serie, insieme al regista.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-luci",
@@ -4682,7 +4682,7 @@
    "in-proprio"
   ],
   "inBreve": "Trova soldi, persone e mezzi per realizzare film, serie e programmi e li segue fino all'uscita.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "conduttore-radio-tv",

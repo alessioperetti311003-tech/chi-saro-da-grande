@@ -1,0 +1,178 @@
+{
+  "slug": "imprenditore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo: serve un'idea, la capacità di organizzare e di assumersi rischi. Economia, ingegneria o esperienza nel settore aiutano.",
+  "cosaFa": "L'imprenditore avvia e guida un'impresa: decide cosa offrire e a chi, trova soldi e collaboratori, organizza il lavoro, vende, controlla i conti e si assume il rischio se le cose vanno male.",
+  "giornataTipo": "Non c'è una giornata uguale all'altra: incontri con clienti e fornitori, decisioni sui conti, colloqui, problemi da risolvere, idee nuove da provare.",
+  "doveLavora": [
+    "La propria impresa, in qualsiasi settore",
+    "Commercio e servizi",
+    "Artigianato e industria",
+    "Agricoltura",
+    "Digitale"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Basi di contabilità",
+      "Vendita e marketing",
+      "Gestione delle persone",
+      "Contratti",
+      "Pianificazione"
+    ],
+    "trasversali": [
+      "Iniziativa",
+      "Resistenza",
+      "Decisione",
+      "Capacità di convincere",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Autonomia",
+    "Guadagno",
+    "Creatività",
+    "Responsabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Commercio",
+      "testo": "Negozi e servizi."
+    },
+    {
+      "nome": "Artigianato",
+      "testo": "Laboratori e botteghe."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Produzione."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Startup e servizi online."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Prova a organizzare piccole attività.",
+      "azioni": [
+        "Vendi qualcosa a un mercatino",
+        "Organizza un evento",
+        "Impara a tenere i conti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia, lingue e progetti di impresa a scuola.",
+      "azioni": [
+        "Partecipa a un progetto di impresa simulata",
+        "Fai un lavoretto",
+        "Leggi storie di imprese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea in economia o ingegneria aiuta; contano esperienza nel settore e rete di contatti.",
+      "azioni": [
+        "Lavora qualche anno nel settore che ti interessa",
+        "Studia i conti di un'impresa",
+        "Valuta incubatori e programmi per giovani"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si inizia in piccolo, si prova, si corregge e si cresce.",
+      "azioni": [
+        "Prova l'idea con pochi clienti",
+        "Trova soci o collaboratori",
+        "Tieni i conti sotto controllo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti aprono un'impresa dopo anni da dipendenti nello stesso settore.",
+    "azioni": [
+      "Scrivi un piano semplice",
+      "Parla con la Camera di commercio",
+      "Inizia con un progetto piccolo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cliente pagante",
+      "cosa": "L'idea funziona."
+    },
+    {
+      "quando": "Iscrizione al Registro delle imprese",
+      "cosa": "Diventi impresa."
+    },
+    {
+      "quando": "Primo collaboratore assunto",
+      "cosa": "La responsabilità cresce."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Italia per costituire un'impresa bisogna iscriverla al Registro delle imprese delle Camere di commercio, con la Comunicazione Unica d'impresa.",
+      "fonte": 1
+    },
+    {
+      "testo": "Con la Comunicazione Unica si chiede anche l'iscrizione all'INPS e si apre la posizione INAIL.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa: conta l'esperienza.",
+  "prospettive": "Esperienza nel settore, preparazione e conti in ordine aiutano un'impresa nuova a crescere.",
+  "carriereVicine": [
+    "founder-startup",
+    "manager",
+    "commercialista",
+    "consulente-aziendale",
+    "imprenditore-agricolo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Avvia l'impresa: nascita di un'impresa",
+      "ente": "Camera di commercio di Ferrara e Ravenna",
+      "url": "https://fe.camcom.it/print/pdf/node/465"
+    },
+    {
+      "titolo": "Guida alla compilazione della Comunicazione Unica d'impresa",
+      "ente": "Registro delle imprese, Camere di commercio",
+      "url": "https://www.registroimprese.it/documents/20195/0/GuidaComUnica.pdf/1b08e205-33ed-43ad-b667-76627bab4d38"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Il guadagno dipende dai risultati dell'impresa: può essere alto, basso o negativo, soprattutto all'inizio."
+    },
+    "costi": {
+      "testo": "Aprire un'impresa ha costi di avvio, diritti camerali e spesso un investimento iniziale."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Decidi tu",
+      "Crei lavoro anche per altri",
+      "Guadagno legato ai risultati"
+    ],
+    "contro": [
+      "Rischio economico",
+      "Orari lunghi",
+      "Responsabilità continua"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai esperienza nel settore",
+    "Impara i conti",
+    "Inizia in piccolo"
+  ],
+  "ai": "L'AI aiuta con contabilità, marketing e analisi. Scegliere la strada e rischiare resta compito tuo."
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "bim-specialist",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva da un diploma tecnico (geometra, edile) o da architettura e ingegneria, con corsi sui software BIM. Esiste una certificazione volontaria.",
+  "cosaFa": "Il BIM specialist costruisce modelli digitali in tre dimensioni di edifici e infrastrutture, con le informazioni su materiali, impianti, costi e tempi. Il modello serve a progettare, coordinare le imprese e gestire l'edificio negli anni.",
+  "giornataTipo": "Si lavora al computer: si modellano edifici e impianti, si controllano interferenze tra le parti, si aggiornano i modelli con le modifiche, si collabora con progettisti e imprese.",
+  "doveLavora": [
+    "Studi di architettura e ingegneria",
+    "Imprese di costruzione",
+    "Società di progettazione",
+    "Enti pubblici",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Software BIM",
+      "Disegno tecnico",
+      "Basi di costruzione e impianti",
+      "Coordinamento dei modelli",
+      "Gestione dei dati"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Visione spaziale",
+      "Lavoro di squadra",
+      "Organizzazione",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Precisione",
+    "Creatività",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Architettura",
+      "testo": "Modelli di edifici."
+    },
+    {
+      "nome": "Impianti",
+      "testo": "Modelli degli impianti."
+    },
+    {
+      "nome": "Infrastrutture",
+      "testo": "Strade e ponti."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "BIM coordinator e BIM manager."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico per costruzioni, ambiente e territorio è una buona strada.",
+      "azioni": [
+        "Allena il disegno",
+        "Prova un programma 3D gratuito",
+        "Osserva come sono fatti gli edifici"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno tecnico e software di progettazione.",
+      "azioni": [
+        "Impara un software BIM",
+        "Fai uno stage in uno studio tecnico",
+        "Visita un cantiere"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi sui software BIM, ITS o laurea in architettura o ingegneria.",
+      "azioni": [
+        "Costruisci un portfolio di modelli",
+        "Valuta la certificazione",
+        "Impara le basi degli impianti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da specialist a coordinatore, fino a BIM manager.",
+      "azioni": [
+        "Specializzati",
+        "Impara a coordinare più modelli",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi lavora già come disegnatore o geometra può specializzarsi con corsi BIM.",
+    "azioni": [
+      "Fai un corso BIM",
+      "Prepara un portfolio",
+      "Valuta la certificazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo modello completo",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Primo progetto coordinato",
+      "cosa": "Lavori con altri."
+    },
+    {
+      "quando": "Certificazione",
+      "cosa": "Il tuo profilo è riconosciuto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La norma UNI 11337-7 descrive conoscenze, abilità e competenze delle figure che lavorano con il BIM, tra cui il BIM specialist.",
+      "fonte": 1
+    },
+    {
+      "testo": "La certificazione di queste figure la rilasciano organismi di certificazione accreditati, con le indicazioni della prassi UNI/PdR 78 del 2020.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corsi a cinque anni di laurea.",
+  "prospettive": "Il BIM si usa sempre di più, anche negli appalti pubblici. Le competenze sono richieste in studi e imprese.",
+  "carriereVicine": [
+    "disegnatore-cad",
+    "architetto",
+    "geometra",
+    "ingegnere-civile",
+    "capo-cantiere"
+  ],
+  "fonti": [
+    {
+      "titolo": "BIM: la certificazione e la valutazione dei professionisti passa per la UNI/PdR 78",
+      "ente": "UNI e Accredia, comunicato stampa del 3 marzo 2020",
+      "url": "https://www.accredia.it/app/uploads/2020/03/Comunicato-Stampa-UNI-Accredia-BIM.-la-certificazione-e-la-valutazione-dei-professionisti-passa-per-la-UNI-PdR-78-03-03-2020.pdf"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto dello studio o dell'impresa; cresce con l'esperienza e il coordinamento."
+    },
+    "costi": {
+      "testo": "Corsi e certificazione hanno costi propri; i software hanno licenze costose."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro tecnico e moderno",
+      "Richiesto nel settore",
+      "Unisce progetto e cantiere"
+    ],
+    "contro": [
+      "Molte ore al computer",
+      "Software che cambiano",
+      "Scadenze strette"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene un software BIM",
+    "Studia come si costruisce",
+    "Costruisci un portfolio"
+  ],
+  "ai": "L'AI aiuta a controllare i modelli e a trovare errori. Capire come si costruisce davvero un edificio resta lavoro tuo."
+}

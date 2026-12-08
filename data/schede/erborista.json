@@ -1,0 +1,181 @@
+{
+  "slug": "erborista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve una laurea triennale della classe L-29 in scienze o tecniche erboristiche. Si lavora in erboristeria, in farmacia o nelle aziende che producono prodotti a base di piante.",
+  "cosaFa": "L'erborista conosce le piante officinali e i prodotti che se ne ricavano: tisane, estratti, integratori, cosmetici. Consiglia i clienti, prepara miscele, controlla la qualità delle materie prime e segue le regole sull'etichetta e sulla vendita.",
+  "giornataTipo": "In erboristeria si consigliano i clienti, si preparano miscele e si gestiscono ordini e scaffali. In azienda si lavora in laboratorio, nel controllo qualità o nella formazione dei venditori.",
+  "doveLavora": [
+    "Erboristerie",
+    "Farmacie e parafarmacie",
+    "Aziende di integratori e cosmetici",
+    "Coltivazioni di piante officinali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Botanica",
+      "Chimica delle piante",
+      "Preparazione di miscele",
+      "Controllo qualità",
+      "Norme sui prodotti a base di piante"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Precisione",
+      "Curiosità",
+      "Capacità di consigliare",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Salute delle persone",
+    "Contatto umano",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Negozio",
+      "testo": "Consiglio ai clienti."
+    },
+    {
+      "nome": "Azienda",
+      "testo": "Laboratorio e qualità."
+    },
+    {
+      "nome": "Coltivazione",
+      "testo": "Piante officinali."
+    },
+    {
+      "nome": "Commerciale",
+      "testo": "Formazione e vendita ai negozi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scienze e chimica sono la base.",
+      "azioni": [
+        "Cura scienze",
+        "Coltiva qualche pianta aromatica",
+        "Impara i nomi delle piante"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo scientifico, un tecnico chimico o agrario preparano bene.",
+      "azioni": [
+        "Ripassa chimica e biologia",
+        "Fai un lavoretto in un negozio",
+        "Visita un orto botanico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni di laurea della classe L-29, con laboratori e tirocinio.",
+      "azioni": [
+        "Scegli un corso con tirocinio in azienda",
+        "Studia bene botanica e chimica",
+        "Impara le norme sui prodotti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da dipendente in erboristeria o in azienda, fino ad aprire un negozio tuo.",
+      "azioni": [
+        "Specializzati in un tipo di prodotto",
+        "Costruisci clienti fedeli",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare la laurea anche da adulti.",
+    "azioni": [
+      "Informati sui corsi L-29 vicini a te",
+      "Fai esperienza in un negozio",
+      "Studia botanica di base"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima miscela preparata da te",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti dà il titolo."
+    },
+    {
+      "quando": "Negozio tuo",
+      "cosa": "Diventi imprenditore."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "A Bari il corso di Scienze erboristiche e nutraceutiche è della classe L-29, dura tre anni ed è ad accesso libero.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "Il mercato dei prodotti naturali è ampio. Le aziende cercano laureati per laboratorio, qualità e vendita; il negozio richiede spirito d'impresa.",
+  "carriereVicine": [
+    "farmacista",
+    "nutrizionista",
+    "agronomo",
+    "commesso",
+    "chimico-farmaceutico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Scienze erboristiche e nutraceutiche (L-29)",
+      "ente": "Università degli Studi di Bari Aldo Moro",
+      "url": "https://uniba.it/it/corsi/scienze-erboristiche-nutraceutiche/l-29"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai clienti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con le piante",
+      "Aiuti le persone",
+      "Puoi aprire un negozio tuo"
+    ],
+    "contro": [
+      "Concorrenza della vendita online",
+      "Regole precise sui prodotti",
+      "Guadagni variabili in negozio"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene chimica e botanica",
+    "Fai tirocinio in azienda",
+    "Impara a gestire un negozio"
+  ],
+  "ai": "L'AI aiuta a cercare studi e a gestire gli ordini. Ascoltare il cliente e consigliare con prudenza resta lavoro tuo."
+}

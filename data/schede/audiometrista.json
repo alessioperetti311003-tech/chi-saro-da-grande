@@ -1,0 +1,203 @@
+{
+  "slug": "audiometrista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche audiometriche, che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "Il tecnico audiometrista misura l'udito e l'equilibrio di neonati, bambini, adulti e anziani con esami e strumenti. Prepara i pazienti, esegue i test, registra i risultati e aiuta il medico a capire come intervenire. Lavora anche nella prevenzione, per esempio negli screening.",
+  "giornataTipo": "Esami uno dopo l'altro in ambulatorio, in cabina silente o in reparto: test dell'udito, esami strumentali, spiegazioni ai pazienti, relazioni per il medico.",
+  "doveLavora": [
+    "Ambulatori di otorinolaringoiatria",
+    "Ospedali",
+    "Centri per neonati e bambini",
+    "Medicina del lavoro",
+    "Centri privati"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Esami dell'udito",
+      "Esami dell'equilibrio",
+      "Strumenti di misura",
+      "Screening neonatali",
+      "Registrazione dei dati"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Calma con i bambini",
+      "Ascolto",
+      "Attenzione ai dettagli"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Precisione",
+    "Tecnologia",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Neonati e bambini",
+      "testo": "Screening e controlli."
+    },
+    {
+      "nome": "Ospedale",
+      "testo": "Esami per il medico."
+    },
+    {
+      "nome": "Lavoro",
+      "testo": "Controlli per chi lavora nel rumore."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Nuovi strumenti e test."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scienze e fisica aiutano per il test.",
+      "azioni": [
+        "Cura scienze e fisica",
+        "Informati su cosa fa un audiometrista",
+        "Allena la precisione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Visita gli open day",
+        "Ripassa fisica e biologia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara bene gli strumenti",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora in ospedale, in ambulatori o in centri privati.",
+      "azioni": [
+        "Specializzati nei bambini o nell'equilibrio",
+        "Aggiornati sugli strumenti",
+        "Collabora con audioprotesisti e logopedisti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Tirocinio in ambulatorio",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti abilita; poi l'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea in Tecniche audiometriche è abilitante, dura tre anni ed è ad accesso programmato nazionale con un test a risposta multipla.",
+      "fonte": 1
+    },
+    {
+      "testo": "A Pisa la selezione è unica per 16 professioni sanitarie e si possono indicare al massimo due corsi.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "I laureati sono pochi. La richiesta viene da ospedali, screening neonatali e medicina del lavoro.",
+  "carriereVicine": [
+    "audioprotesista",
+    "logopedista",
+    "ortottista",
+    "tecnico-neurofisiopatologia",
+    "tecnico-radiologia"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche audiometriche, laurea triennale",
+      "ente": "Università di Pisa",
+      "url": "https://www.unipi.it/didattica/corsi/lauree-triennali-ciclo-unico/tecniche-audiometriche-tam-l/"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai clienti.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro preciso e tecnico",
+      "Contatto con persone di tutte le età",
+      "Pochi laureati ogni anno"
+    ],
+    "contro": [
+      "Test d'ingresso",
+      "Esami ripetitivi",
+      "Professione poco conosciuta"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Impara bene gli strumenti",
+    "Specializzati in un'area"
+  ],
+  "ai": "Gli strumenti con AI aiutano a leggere le curve dell'udito. Preparare il paziente, soprattutto i bambini, e controllare gli esami resta lavoro tuo."
+}

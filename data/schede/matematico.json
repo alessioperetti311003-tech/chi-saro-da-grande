@@ -1,0 +1,182 @@
+{
+  "slug": "matematico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea in Matematica: triennale e poi magistrale. Per la ricerca si aggiunge un dottorato.",
+  "cosaFa": "Il matematico risolve problemi astratti e costruisce modelli che servono a capire e prevedere: in finanza, nelle assicurazioni, nell'informatica, nell'industria, nella crittografia. Nella ricerca dimostra teoremi nuovi; nella scuola e all'università insegna.",
+  "giornataTipo": "Molto lavoro al computer e su carta: si studia un problema, si cerca un modello, si scrive codice o si fanno dimostrazioni, si discute con colleghi e si presentano i risultati.",
+  "doveLavora": [
+    "Università e centri di ricerca",
+    "Banche e assicurazioni",
+    "Aziende di software e dati",
+    "Industria",
+    "Scuola"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Analisi e algebra",
+      "Probabilità e statistica",
+      "Modellistica",
+      "Programmazione",
+      "Scrittura scientifica"
+    ],
+    "trasversali": [
+      "Logica",
+      "Pazienza",
+      "Concentrazione",
+      "Curiosità",
+      "Chiarezza"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Imparare",
+    "Autonomia",
+    "Risolvere problemi"
+  ],
+  "strade": [
+    {
+      "nome": "Ricerca",
+      "testo": "Matematica pura o applicata."
+    },
+    {
+      "nome": "Finanza",
+      "testo": "Modelli e rischi."
+    },
+    {
+      "nome": "Dati e software",
+      "testo": "Algoritmi."
+    },
+    {
+      "nome": "Insegnamento",
+      "testo": "Scuola e università."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Il liceo scientifico è la strada più comune, ma conta soprattutto la passione per i problemi.",
+      "azioni": [
+        "Partecipa ai giochi matematici",
+        "Risolvi enigmi di logica",
+        "Leggi libri di divulgazione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Gare di matematica e studio autonomo aiutano molto.",
+      "azioni": [
+        "Partecipa alle Olimpiadi di matematica",
+        "Impara a programmare",
+        "Prova il test di ingresso in anticipo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Triennale in Matematica, poi magistrale; per la ricerca un dottorato.",
+      "azioni": [
+        "Scegli un indirizzo applicato o teorico",
+        "Impara un linguaggio di programmazione",
+        "Fai uno stage in azienda o un periodo all'estero"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Tra ricerca, aziende e scuola: molte strade partono dalla stessa laurea.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Cura la programmazione",
+        "Valuta l'abilitazione all'insegnamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea scientifica può avvicinarsi con una magistrale o con master su dati e finanza.",
+    "azioni": [
+      "Valuta una magistrale",
+      "Studia statistica e programmazione",
+      "Fai progetti su dati reali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo problema difficile risolto",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Laurea magistrale",
+      "cosa": "Ti apre le strade principali."
+    },
+    {
+      "quando": "Primo modello usato davvero",
+      "cosa": "Il lavoro ha un effetto."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla laurea triennale in Matematica (classe L-35) si accede liberamente, con un test iniziale di valutazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni tra triennale e magistrale; tre in più per il dottorato.",
+  "prospettive": "Chi unisce matematica e programmazione trova lavoro in molti settori. La carriera accademica è competitiva.",
+  "carriereVicine": [
+    "statistico",
+    "attuario",
+    "data-scientist",
+    "fisico",
+    "insegnante",
+    "ricercatore-universitario"
+  ],
+  "fonti": [
+    {
+      "titolo": "Matematica, laurea triennale (L-35)",
+      "ente": "Università degli Studi di Milano-Bicocca",
+      "url": "https://www.unimib.it/triennale/matematica"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Problemi interessanti",
+      "Molte strade",
+      "Competenze richieste"
+    ],
+    "contro": [
+      "Studio impegnativo",
+      "Ricerca competitiva",
+      "Lavoro astratto"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati con le gare",
+    "Impara a programmare",
+    "Scegli presto se vuoi la ricerca o le aziende"
+  ],
+  "ai": "L'AI aiuta a verificare calcoli e a scrivere codice. Formulare i problemi giusti e capire i risultati resta lavoro tuo."
+}

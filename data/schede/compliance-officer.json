@@ -1,0 +1,181 @@
+{
+  "slug": "compliance-officer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva di solito con una laurea in giurisprudenza o economia, a volte con un master in compliance. Si lavora soprattutto in banche, assicurazioni e grandi aziende.",
+  "cosaFa": "Il compliance officer controlla che un'azienda rispetti leggi e regole interne: antiriciclaggio, privacy, tutela dei clienti, anticorruzione. Studia le norme nuove, scrive procedure, forma i colleghi, fa controlli e segnala i rischi alla direzione.",
+  "giornataTipo": "Lettura di norme e circolari, revisione di procedure, controlli a campione, riunioni con altri uffici, formazione interna e relazioni per i vertici.",
+  "doveLavora": [
+    "Banche",
+    "Assicurazioni",
+    "Società di investimento",
+    "Grandi aziende",
+    "Società di consulenza"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto bancario e societario",
+      "Antiriciclaggio",
+      "Privacy",
+      "Controlli interni",
+      "Scrittura di procedure"
+    ],
+    "trasversali": [
+      "Rigore",
+      "Riservatezza",
+      "Comunicazione",
+      "Indipendenza",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Giustizia",
+    "Stabilità",
+    "Responsabilità",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "Banca",
+      "testo": "Regole del settore bancario."
+    },
+    {
+      "nome": "Antiriciclaggio",
+      "testo": "Controlli sui flussi di denaro."
+    },
+    {
+      "nome": "Privacy",
+      "testo": "Protezione dei dati."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Più aziende."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Leggi, scrivi e ragiona con ordine.",
+      "azioni": [
+        "Leggi le notizie di economia",
+        "Allena la scrittura",
+        "Impara a seguire regole complesse"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto ed economia, se ci sono, aiutano molto.",
+      "azioni": [
+        "Studia diritto ed economia",
+        "Partecipa a simulazioni di processi",
+        "Impara l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Giurisprudenza o economia, poi un master o corsi specifici.",
+      "azioni": [
+        "Fai uno stage in una banca",
+        "Studia l'antiriciclaggio",
+        "Migliora l'inglese giuridico"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da analista a responsabile della funzione di conformità.",
+      "azioni": [
+        "Specializzati",
+        "Prendi certificazioni di settore",
+        "Aggiornati di continuo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano dall'ufficio legale, dalla revisione o dai controlli interni.",
+    "azioni": [
+      "Fai un master in compliance",
+      "Proponiti per progetti di conformità",
+      "Studia le norme del tuo settore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo controllo fatto da solo",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Prima procedura scritta da te",
+      "cosa": "Diventa regola per tutti."
+    },
+    {
+      "quando": "Primo rischio evitato",
+      "cosa": "Vedi il valore del ruolo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di laurea, più un master se lo scegli.",
+  "prospettive": "Le regole su banche, dati e anticorruzione crescono: la richiesta di esperti è stabile.",
+  "carriereVicine": [
+    "giurista-impresa",
+    "revisore-legale",
+    "risk-manager",
+    "consulente-privacy",
+    "avvocato"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In banche e assicurazioni lo stipendio segue i contratti del settore.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Impari molto sul diritto",
+      "Ruolo rispettato"
+    ],
+    "contro": [
+      "Molta lettura di norme",
+      "A volte visto come un freno",
+      "Responsabilità alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia diritto ed economia",
+    "Impara l'inglese giuridico",
+    "Fai stage in banca o in consulenza"
+  ],
+  "ai": "L'AI aiuta a controllare grandi quantità di operazioni e documenti. Interpretare le norme e decidere cosa segnalare resta tuo."
+}

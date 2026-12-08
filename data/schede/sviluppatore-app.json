@@ -1,0 +1,188 @@
+{
+  "slug": "sviluppatore-app",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva con informatica all'università, con un ITS Academy del digitale o con corsi intensivi, ma conta soprattutto il portfolio di app.",
+  "cosaFa": "Lo sviluppatore di app crea applicazioni per smartphone e tablet. Scrive il codice, collega l'app ai servizi online, cura che sia veloce, sicura e facile da usare, la prova su dispositivi diversi e la pubblica negli store.",
+  "giornataTipo": "Si scrive e si rivede codice, si discutono le funzioni con designer e product manager, si correggono errori, si fanno test e rilasci. Spesso si lavora da remoto o in modo ibrido.",
+  "doveLavora": [
+    "Aziende di software",
+    "Agenzie digitali",
+    "Startup",
+    "Banche, negozi e media con app proprie",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Linguaggi per iOS e Android",
+      "Interfacce",
+      "Servizi online e dati",
+      "Test",
+      "Sicurezza delle app"
+    ],
+    "trasversali": [
+      "Logica",
+      "Problem solving",
+      "Attenzione ai dettagli",
+      "Lavoro di squadra",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Creatività",
+    "Autonomia",
+    "Imparare"
+  ],
+  "strade": [
+    {
+      "nome": "iOS",
+      "testo": "App per iPhone e iPad."
+    },
+    {
+      "nome": "Android",
+      "testo": "App per smartphone Android."
+    },
+    {
+      "nome": "Multipiattaforma",
+      "testo": "Un codice per più sistemi."
+    },
+    {
+      "nome": "Giochi",
+      "testo": "App e giochi mobili."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Inizia a programmare con strumenti semplici.",
+      "azioni": [
+        "Prova a creare una piccola app",
+        "Impara le basi di un linguaggio",
+        "Partecipa a un corso di coding"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un istituto tecnico informatico aiuta; conta costruire progetti tuoi.",
+      "azioni": [
+        "Pubblica una piccola app",
+        "Usa GitHub per i tuoi progetti",
+        "Studia l'inglese tecnico"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in informatica, ITS del digitale o corso intensivo; poi tanti progetti.",
+      "azioni": [
+        "Scegli un percorso con stage",
+        "Costruisci un portfolio",
+        "Impara i test automatici"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da junior a senior, fino a responsabile tecnico o in proprio.",
+      "azioni": [
+        "Specializzati in una piattaforma",
+        "Contribuisci a progetti open source",
+        "Aggiornati di continuo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano da altri lavori con corsi intensivi e un portfolio.",
+    "azioni": [
+      "Fai un corso serio di sviluppo mobile",
+      "Pubblica due o tre app",
+      "Candidati come junior"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima app sul tuo telefono",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Prima app pubblicata",
+      "cosa": "La usano altre persone."
+    },
+    {
+      "quando": "Primo progetto in squadra",
+      "cosa": "Impari il lavoro vero."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corso intensivo a tre anni di laurea.",
+  "prospettive": "Le app servono a quasi tutte le aziende. La concorrenza è alta per i junior: il portfolio fa la differenza.",
+  "carriereVicine": [
+    "sviluppatore-web",
+    "sviluppatore-software",
+    "ux-ui-designer",
+    "game-developer",
+    "product-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto dell'azienda e cresce con l'esperienza; da libero professionista dipende dai clienti. Con la laurea: A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "I corsi intensivi privati possono costare molto; gli ITS hanno costi bassi o nulli."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei cose che le persone usano",
+      "Puoi lavorare da remoto",
+      "Lavoro richiesto"
+    ],
+    "contro": [
+      "Tecnologie che cambiano in fretta",
+      "Scadenze strette",
+      "Molte ore al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci un portfolio",
+    "Impara bene una piattaforma",
+    "Lavora su progetti reali"
+  ],
+  "ai": "L'AI scrive sempre più codice e trova errori. Decidere cosa costruire, controllare la qualità e la sicurezza resta lavoro tuo."
+}

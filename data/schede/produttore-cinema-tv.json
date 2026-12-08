@@ -1,0 +1,174 @@
+{
+  "slug": "produttore-cinema-tv",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in una scuola di cinema, per esempio al corso di produzione della Scuola nazionale di cinema, e lavorando sui set, partendo da assistente.",
+  "cosaFa": "Il produttore trova i soldi, le persone e i mezzi per realizzare film, serie, documentari e programmi. Sceglie i progetti, prepara il budget, chiede finanziamenti, firma i contratti, segue le riprese e porta l'opera fino all'uscita in sala, in TV o sulle piattaforme.",
+  "giornataTipo": "Riunioni con autori e registi, conti e piani di lavorazione, richieste di finanziamento, trattative con distributori e piattaforme, visite sul set.",
+  "doveLavora": [
+    "Case di produzione",
+    "Reti televisive",
+    "Piattaforme",
+    "Produzioni pubblicitarie",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Budget e piani di lavorazione",
+      "Finanziamenti pubblici e privati",
+      "Contratti e diritti",
+      "Organizzazione del set",
+      "Distribuzione"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Capacità di negoziare",
+      "Leadership",
+      "Resistenza allo stress",
+      "Fiuto per le storie"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Guidare",
+    "Guadagno",
+    "Rischio"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema",
+      "testo": "Film per la sala."
+    },
+    {
+      "nome": "Serie",
+      "testo": "Piattaforme e TV."
+    },
+    {
+      "nome": "Documentari",
+      "testo": "Storie vere."
+    },
+    {
+      "nome": "Pubblicità",
+      "testo": "Spot e contenuti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Guarda film e organizza progetti.",
+      "azioni": [
+        "Organizza un piccolo cortometraggio con amici",
+        "Guarda i titoli di coda",
+        "Impara a gestire un budget"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Organizza progetti video e impara a coordinare persone.",
+      "azioni": [
+        "Produci un corto a scuola",
+        "Fai volontariato a un festival",
+        "Studia economia di base"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuola di cinema o laurea in cinema, economia o comunicazione; esperienza da assistente di produzione.",
+      "azioni": [
+        "Valuta il corso di produzione della Scuola nazionale di cinema",
+        "Lavora come runner o assistente sui set",
+        "Studia i finanziamenti al cinema"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente a organizzatore, fino a produttore.",
+      "azioni": [
+        "Costruisci una rete di autori",
+        "Segui un progetto dall'inizio alla fine",
+        "Impara contratti e diritti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano da organizzazione di eventi, pubblicità o gestione aziendale.",
+    "azioni": [
+      "Proponiti come assistente di produzione",
+      "Fai un corso sui finanziamenti",
+      "Collabora a progetti indipendenti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo set organizzato",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Primo finanziamento ottenuto",
+      "cosa": "Il progetto parte."
+    },
+    {
+      "quando": "Prima uscita",
+      "cosa": "L'opera arriva al pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel bando 2025-2028 il corso di Produzione a Roma aveva 9 posti.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Tre anni di scuola di cinema, se la scegli, e anni di esperienza.",
+  "prospettive": "Serie e piattaforme hanno aumentato le produzioni, ma il lavoro dipende dai finanziamenti e dai progetti.",
+  "carriereVicine": [
+    "regista",
+    "manager-artistico",
+    "event-planner",
+    "autore-tv",
+    "montatore",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna a progetto o con la propria società: le entrate dipendono dal successo delle opere."
+    },
+    "costi": {
+      "testo": "Le scuole di cinema hanno costi diversi; produrre richiede investimenti e rischio."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Fai nascere storie",
+      "Lavori con persone creative",
+      "Ruolo di guida"
+    ],
+    "contro": [
+      "Rischio economico",
+      "Orari lunghi",
+      "Lavoro legato ai finanziamenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai l'assistente sui set",
+    "Impara i conti",
+    "Costruisci una rete di autori"
+  ],
+  "ai": "L'AI aiuta con budget, piani e analisi del pubblico. Scegliere le storie e guidare le persone resta tuo."
+}

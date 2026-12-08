@@ -1,0 +1,203 @@
+{
+  "slug": "tecnico-prevenzione",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Tecniche della prevenzione nell'ambiente e nei luoghi di lavoro, che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "Il tecnico della prevenzione controlla che cibo, acqua, ambienti di vita e luoghi di lavoro siano sicuri. Fa ispezioni in ristoranti, aziende e cantieri, preleva campioni, verifica che le regole siano rispettate e, quando serve, fa rapporto e propone sanzioni.",
+  "giornataTipo": "Sopralluoghi in aziende, cantieri e locali, prelievi di campioni, controlli sui documenti, verbali in ufficio. Si lavora molto con ASL, ARPA, medici e altri enti.",
+  "doveLavora": [
+    "Dipartimenti di prevenzione delle ASL",
+    "Agenzie per l'ambiente",
+    "Aziende, nella sicurezza e nella qualità",
+    "Consulenza",
+    "Enti pubblici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Igiene degli alimenti",
+      "Sicurezza sul lavoro",
+      "Campionamenti",
+      "Norme ambientali e sanitarie",
+      "Scrittura di verbali"
+    ],
+    "trasversali": [
+      "Rigore",
+      "Imparzialità",
+      "Comunicazione",
+      "Coraggio",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Sicurezza delle persone",
+    "Bene comune",
+    "Giustizia",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Alimenti",
+      "testo": "Ristoranti e industrie alimentari."
+    },
+    {
+      "nome": "Lavoro",
+      "testo": "Cantieri e fabbriche."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Acqua, aria, rifiuti."
+    },
+    {
+      "nome": "Aziende",
+      "testo": "Consulenza e qualità."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scienze e chimica aiutano per il test.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Informati su cosa fa la prevenzione",
+        "Leggi le etichette dei cibi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Visita gli open day",
+        "Studia le basi del diritto"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio nei servizi di prevenzione. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara a scrivere verbali chiari",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Nel pubblico si entra con concorso; nel privato si lavora in aziende o in consulenza.",
+      "azioni": [
+        "Segui i concorsi delle ASL",
+        "Specializzati",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Primo sopralluogo in tirocinio",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Primo concorso",
+      "cosa": "Apre il lavoro nel pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Tecniche della prevenzione nell'ambiente e nei luoghi di lavoro dura tre anni e vale 180 crediti.",
+      "fonte": 1
+    },
+    {
+      "testo": "Chi lavora nei servizi con compiti di ispezione e vigilanza è, nei limiti delle sue attribuzioni, ufficiale di polizia giudiziaria.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "I servizi di prevenzione e le aziende cercano tecnici preparati. Nel pubblico si entra con concorso.",
+  "carriereVicine": [
+    "tecnico-sicurezza-lavoro",
+    "assistente-sanitario",
+    "tecnico-ambientale",
+    "tecnologo-alimentare",
+    "controllo-qualita"
+  ],
+  "fonti": [
+    {
+      "titolo": "Tecniche della prevenzione nell'ambiente e nei luoghi di lavoro, scheda del corso",
+      "ente": "Università degli Studi di Brescia",
+      "url": "https://www.unibs.it/it/node/11359"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nel servizio sanitario pubblico lo stipendio segue il contratto nazionale della sanità.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Proteggi la salute di tutti",
+      "Lavoro vario, fuori e dentro l'ufficio",
+      "Buone possibilità nel pubblico e nel privato"
+    ],
+    "contro": [
+      "Test d'ingresso",
+      "Situazioni di conflitto nei controlli",
+      "Molta burocrazia"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Studia bene le norme",
+    "Allena la comunicazione"
+  ],
+  "ai": "L'AI aiuta a scegliere dove controllare e a leggere i dati. Il sopralluogo e il giudizio sul posto restano lavoro tuo."
+}

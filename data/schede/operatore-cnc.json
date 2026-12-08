@@ -1,0 +1,188 @@
+{
+  "slug": "operatore-cnc",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con una qualifica o un diploma della meccanica, poi si impara in azienda a programmare le macchine. Un ITS Academy permette di crescere fino ai ruoli tecnici.",
+  "cosaFa": "L'operatore CNC usa macchine a controllo numerico che tagliano, forano e fresano il metallo con precisione al centesimo di millimetro. Legge il disegno del pezzo, prepara la macchina, scrive o modifica il programma, controlla le misure e corregge gli errori.",
+  "giornataTipo": "Si ricevono i disegni, si montano utensili e pezzi, si avvia il programma e si sorveglia la lavorazione. Si misura il pezzo con strumenti di precisione e si annotano i controlli. Spesso si lavora su turni.",
+  "doveLavora": [
+    "Officine meccaniche",
+    "Industrie metalmeccaniche",
+    "Aziende aerospaziali e dell'auto",
+    "Produttori di stampi",
+    "Fabbriche di macchinari"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lettura del disegno tecnico",
+      "Programmazione CNC",
+      "Strumenti di misura",
+      "Scelta degli utensili",
+      "Sicurezza in officina"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Concentrazione",
+      "Affidabilità",
+      "Problem solving",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Precisione",
+    "Lavoro manuale",
+    "Stabilità",
+    "Tecnologia"
+  ],
+  "strade": [
+    {
+      "nome": "Tornitura",
+      "testo": "Pezzi cilindrici."
+    },
+    {
+      "nome": "Fresatura",
+      "testo": "Forme complesse."
+    },
+    {
+      "nome": "Programmazione",
+      "testo": "Scrivere i programmi in ufficio tecnico."
+    },
+    {
+      "nome": "Collaudo",
+      "testo": "Controllo qualità dei pezzi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP meccanico o un istituto tecnico meccanico sono le strade più dirette.",
+      "azioni": [
+        "Allena la precisione con il disegno tecnico",
+        "Visita un'officina",
+        "Cura matematica e tecnologia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di macchine utensili e stage in officina.",
+      "azioni": [
+        "Fai uno stage in un'azienda meccanica",
+        "Impara a leggere un disegno",
+        "Prova un software CAD/CAM"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica o diploma, poi corsi sulle macchine; un ITS per crescere.",
+      "azioni": [
+        "Valuta un ITS della meccatronica",
+        "Impara un linguaggio CNC",
+        "Fai pratica con gli strumenti di misura"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da operatore a programmatore, fino a capo reparto o tecnico di processo.",
+      "azioni": [
+        "Impara a programmare a bordo macchina",
+        "Specializzati in una lavorazione",
+        "Studia i sistemi di qualità"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti entrano in officina da adulti con corsi regionali brevi.",
+    "azioni": [
+      "Cerca un corso regionale per operatore CNC",
+      "Fai uno stage in un'azienda",
+      "Impara le basi del disegno tecnico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo pezzo giusto al primo colpo",
+      "cosa": "Ti dà sicurezza."
+    },
+    {
+      "quando": "Primo programma scritto da te",
+      "cosa": "Il lavoro cresce."
+    },
+    {
+      "quando": "Primo collaudo superato",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di scuola superiore; due in più con un ITS.",
+  "prospettive": "Le aziende meccaniche cercano operatori e programmatori CNC e spesso faticano a trovarli.",
+  "carriereVicine": [
+    "tecnico-automazione",
+    "saldatore",
+    "meccanico",
+    "controllo-qualita",
+    "tecnico-manutenzione",
+    "disegnatore-cad"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto metalmeccanico; cresce con la programmazione e i turni."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP e la scuola statale non hanno rette; gli ITS hanno costi bassi o nulli."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro preciso e tecnico",
+      "Richiesto dalle aziende",
+      "Puoi iniziare presto"
+    ],
+    "contro": [
+      "Turni in molte aziende",
+      "Rumore e attenzione costante",
+      "Ritmi di produzione"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara presto il disegno tecnico",
+    "Fai stage in officina",
+    "Impara a programmare le macchine"
+  ],
+  "ai": "Software e AI scrivono parte dei programmi e prevedono l'usura degli utensili. Preparare la macchina, controllare e correggere resta lavoro tuo."
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "export-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con una laurea in economia, lingue o relazioni internazionali, spesso con un master in commercio estero. Le lingue straniere sono essenziali.",
+  "cosaFa": "L'export manager porta i prodotti di un'azienda all'estero. Studia i mercati, cerca clienti e distributori, partecipa alle fiere, tratta prezzi e contratti, segue spedizioni, dogane e pagamenti insieme agli altri uffici.",
+  "giornataTipo": "Email e videochiamate con clienti di altri Paesi, preparazione di offerte, analisi di mercato, viaggi e fiere in alcuni periodi dell'anno.",
+  "doveLavora": [
+    "Aziende che esportano",
+    "Consorzi per l'export",
+    "Società di consulenza",
+    "Camere di commercio estere",
+    "In proprio come agente"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lingue straniere",
+      "Commercio internazionale",
+      "Contratti e pagamenti esteri",
+      "Dogane e spedizioni",
+      "Analisi di mercato"
+    ],
+    "trasversali": [
+      "Capacità di negoziare",
+      "Adattamento",
+      "Comunicazione",
+      "Organizzazione",
+      "Iniziativa"
+    ]
+  },
+  "valori": [
+    "Viaggiare",
+    "Guadagno",
+    "Varietà",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Area manager",
+      "testo": "Un gruppo di Paesi."
+    },
+    {
+      "nome": "Consulente",
+      "testo": "Più aziende."
+    },
+    {
+      "nome": "Agente",
+      "testo": "Rappresentanza all'estero."
+    },
+    {
+      "nome": "Responsabile vendite",
+      "testo": "Guida di un ufficio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo linguistico o un tecnico economico sono buone strade.",
+      "azioni": [
+        "Studia due lingue straniere",
+        "Guarda da dove vengono i prodotti che usi",
+        "Fai uno scambio all'estero"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, economia e geografia.",
+      "azioni": [
+        "Prendi certificazioni di lingua",
+        "Fai uno stage in un'azienda che esporta",
+        "Studia la geografia economica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in economia, lingue o relazioni internazionali; master in commercio estero.",
+      "azioni": [
+        "Fai un Erasmus",
+        "Studia contratti e dogane",
+        "Fai uno stage nell'ufficio export di un'azienda"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente export ad area manager, fino a responsabile delle vendite estere.",
+      "azioni": [
+        "Specializzati in un'area del mondo",
+        "Impara una lingua extraeuropea",
+        "Costruisci una rete di contatti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano dalle vendite in Italia o dall'amministrazione, puntando sulle lingue.",
+    "azioni": [
+      "Migliora le lingue",
+      "Fai un corso di commercio estero",
+      "Proponiti nell'ufficio export"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo cliente estero",
+      "cosa": "Capisci il lavoro."
+    },
+    {
+      "quando": "Prima fiera all'estero",
+      "cosa": "Conosci il mercato."
+    },
+    {
+      "quando": "Primo Paese aperto da te",
+      "cosa": "Vedi i risultati."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, più un master se lo scegli.",
+  "prospettive": "Le aziende italiane esportano molto e cercano persone con lingue e competenze commerciali.",
+  "carriereVicine": [
+    "commerciale",
+    "buyer",
+    "supply-chain-manager",
+    "marketing-manager",
+    "interprete"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Spesso si aggiungono premi legati alle vendite.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Viaggi e lingue",
+      "Lavoro vario",
+      "Risultati misurabili"
+    ],
+    "contro": [
+      "Viaggi frequenti",
+      "Fusi orari",
+      "Obiettivi di vendita"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene due lingue",
+    "Fai esperienza all'estero",
+    "Studia il commercio internazionale"
+  ],
+  "ai": "L'AI traduce, analizza i mercati e prepara offerte. La fiducia con i clienti e le trattative restano tue."
+}
