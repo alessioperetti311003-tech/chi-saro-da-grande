@@ -1,0 +1,188 @@
+{
+  "slug": "tecnico-economia-circolare",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con un diploma tecnico (chimico, ambientale), un ITS sulla sostenibilità o una laurea in scienze ambientali o ingegneria.",
+  "cosaFa": "Il tecnico dell'economia circolare aiuta aziende ed enti a produrre meno rifiuti e a recuperare materiali: studia i cicli produttivi, organizza la raccolta e il riciclo, cerca nuovi usi per gli scarti, segue norme e autorizzazioni.",
+  "giornataTipo": "Sopralluoghi in aziende e impianti, analisi di dati e materiali, pratiche in ufficio, riunioni con fornitori e enti.",
+  "doveLavora": [
+    "Aziende di gestione dei rifiuti",
+    "Impianti di riciclo",
+    "Industria",
+    "Società di consulenza",
+    "Enti pubblici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione dei rifiuti",
+      "Norme ambientali",
+      "Materiali e riciclo",
+      "Analisi del ciclo di vita",
+      "Dati ambientali"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Capacità di convincere",
+      "Lavoro in squadra",
+      "Curiosità"
+    ]
+  },
+  "valori": [
+    "Proteggere l'ambiente",
+    "Imparare sempre",
+    "Varietà",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Rifiuti",
+      "testo": "Raccolta e impianti."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Produzione con meno scarti."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Progetti per le aziende."
+    },
+    {
+      "nome": "Pubblico",
+      "testo": "Piani per Comuni e Regioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico chimico o ambientale è vicino.",
+      "azioni": [
+        "Osserva cosa butti e cosa si può riusare",
+        "Cura scienze",
+        "Partecipa a progetti di riciclo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Chimica, biologia e laboratori sono la base.",
+      "azioni": [
+        "Fai uno stage in un impianto o in un'azienda",
+        "Studia le regole sui rifiuti",
+        "Impara un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Un ITS sulla sostenibilità o una laurea in scienze ambientali o ingegneria.",
+      "azioni": [
+        "Valuta un ITS",
+        "Fai tirocini in aziende",
+        "Studia l'analisi del ciclo di vita"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a responsabile ambientale o responsabile tecnico per la gestione dei rifiuti.",
+      "azioni": [
+        "Specializzati",
+        "Supera la verifica per responsabile tecnico",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da chimica, logistica o produzione può specializzarsi con corsi e un ITS.",
+    "azioni": [
+      "Segui un corso sui rifiuti",
+      "Valuta un ITS",
+      "Studia le norme ambientali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in un impianto",
+      "cosa": "Ti fa capire il settore."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Ti rende richiesto."
+    },
+    {
+      "quando": "Verifica per responsabile tecnico",
+      "cosa": "Ti dà più responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le imprese iscritte all'Albo nazionale gestori ambientali devono nominare almeno un responsabile tecnico con requisiti professionali precisi.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il responsabile tecnico supera una verifica di idoneità iniziale, valida cinque anni.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di università.",
+  "prospettive": "Le regole europee spingono riciclo e riuso, e le aziende cercano tecnici che sappiano unire ambiente e produzione.",
+  "carriereVicine": [
+    "esperto-sostenibilita",
+    "tecnico-ambientale",
+    "ingegnere-ambientale",
+    "energy-manager",
+    "chimico",
+    "tecnico-laboratorio-chimico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il responsabile tecnico nella gestione dei rifiuti",
+      "ente": "Camera di Commercio di Firenze, Albo nazionale gestori ambientali",
+      "url": "https://www.fi.camcom.gov.it/sites/default/files/uploads/Registri_Albi_Certificazioni/Ambiente/Convegni_e_Seminari/IL%20RESPONSABILE%20TECNICO%20GESTIONE%20RIFIUTI.pdf"
+    },
+    {
+      "titolo": "Responsabile tecnico: verifiche di idoneità",
+      "ente": "Camera di Commercio della Basilicata, Albo nazionale gestori ambientali",
+      "url": "https://www.basilicata.camcom.it/printpdf/483"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore in cui lavori; con la qualifica di responsabile tecnico cresce il ruolo."
+    },
+    "costi": {
+      "testo": "Istituti statali e ITS costano poco; la verifica per responsabile tecnico ha un costo."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per l'ambiente",
+      "Settore in crescita",
+      "Lavoro vario"
+    ],
+    "contro": [
+      "Norme complesse",
+      "Sopralluoghi in impianti",
+      "Aggiornamento continuo"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene le norme",
+    "Fai stage in impianti e aziende",
+    "Impara a usare i dati"
+  ],
+  "ai": "Sensori e AI riconoscono e separano i materiali. Serve chi progetta il sistema e fa dialogare aziende ed enti."
+}

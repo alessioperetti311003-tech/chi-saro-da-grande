@@ -1,0 +1,185 @@
+{
+  "slug": "diplomatico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si entra con il concorso del Ministero degli Esteri per segretario di legazione: servono una laurea magistrale e un'ottima conoscenza delle lingue.",
+  "cosaFa": "Il diplomatico rappresenta l'Italia all'estero e nelle organizzazioni internazionali: segue i rapporti con gli altri Paesi, tratta accordi, sostiene le imprese italiane, aiuta i cittadini all'estero, scrive analisi e partecipa a negoziati.",
+  "giornataTipo": "Riunioni, incontri con autorità e imprese, scrittura di rapporti, eventi pubblici. Ogni pochi anni si cambia sede, tra Roma e l'estero.",
+  "doveLavora": [
+    "Ministero degli Esteri",
+    "Ambasciate",
+    "Consolati",
+    "Rappresentanze presso UE e ONU",
+    "Istituti di cultura"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Relazioni internazionali",
+      "Diritto internazionale",
+      "Economia",
+      "Lingue straniere",
+      "Negoziazione"
+    ],
+    "trasversali": [
+      "Diplomazia",
+      "Ascolto",
+      "Adattabilità",
+      "Capacità di scrivere",
+      "Riservatezza"
+    ]
+  },
+  "valori": [
+    "Servire il Paese",
+    "Varietà",
+    "Imparare sempre",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Politica estera",
+      "testo": "Rapporti tra Stati."
+    },
+    {
+      "nome": "Economia",
+      "testo": "Sostegno alle imprese."
+    },
+    {
+      "nome": "Consolare",
+      "testo": "Aiuto ai cittadini all'estero."
+    },
+    {
+      "nome": "Multilaterale",
+      "testo": "UE, ONU e altre organizzazioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Coltiva lingue, storia e geografia.",
+      "azioni": [
+        "Leggi notizie dal mondo",
+        "Studia le lingue",
+        "Partecipa a un dibattito"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei e istituti con lingue ti preparano. Fai esperienze all'estero.",
+      "azioni": [
+        "Fai uno scambio all'estero",
+        "Partecipa a simulazioni ONU",
+        "Studia diritto ed economia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Scienze politiche, giurisprudenza, economia o relazioni internazionali, fino alla magistrale.",
+      "azioni": [
+        "Porta inglese e una seconda lingua a livello alto",
+        "Fai tirocini in istituzioni",
+        "Prepara il concorso"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo il concorso si entra come segretario di legazione e si sale di grado alternando Roma e l'estero.",
+      "azioni": [
+        "Specializzati in un'area",
+        "Impara altre lingue",
+        "Costruisci esperienza sul campo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha una laurea magistrale e le lingue può preparare il concorso anche dopo altri lavori, entro i limiti di età.",
+    "azioni": [
+      "Controlla requisiti ed età",
+      "Studia per il concorso",
+      "Porta le lingue a livello alto"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della magistrale",
+      "cosa": "Ti dà la base per il concorso."
+    },
+    {
+      "quando": "Concorso",
+      "cosa": "Prove scritte e orali molto selettive."
+    },
+    {
+      "quando": "Prima sede all'estero",
+      "cosa": "Inizia la vita diplomatica."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Al concorso 2026 per 35 segretari di legazione in prova si partecipava con la cittadinanza italiana, un'età non superiore a 35 anni (con alcune eccezioni) e una laurea magistrale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Negli esami l'inglese è obbligatorio, più una lingua a scelta tra francese, spagnolo e tedesco.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, più la preparazione al concorso.",
+  "prospettive": "I posti sono pochi ogni anno e il concorso è molto selettivo. Chi ama le lingue e la politica internazionale ha anche altre strade: UE, ONU, cooperazione.",
+  "carriereVicine": [
+    "funzionario-ue",
+    "funzionario-organizzazioni-internazionali",
+    "relazioni-istituzionali",
+    "interprete",
+    "cooperante",
+    "politico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando del concorso a 35 posti di segretario di legazione in prova, edizione 2026",
+      "ente": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "url": "https://www.esteri.it/wp-content/uploads/2026/03/Bando-Concorso-Diplomatico-2026.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato per legge e cresce con il grado; all'estero si aggiungono indennità."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per il Paese",
+      "Vita internazionale",
+      "Lavoro vario"
+    ],
+    "contro": [
+      "Concorso molto selettivo",
+      "Trasferimenti frequenti",
+      "Lontananza da casa"
+    ]
+  },
+  "stradeMigliori": [
+    "Porta le lingue a livello alto",
+    "Fai esperienze all'estero",
+    "Prepara il concorso con metodo"
+  ],
+  "ai": "L'AI traduce e riassume documenti in fretta. Trattare, capire le persone e rappresentare un Paese resta lavoro umano."
+}

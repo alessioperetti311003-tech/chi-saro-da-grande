@@ -1,0 +1,179 @@
+{
+  "slug": "match-analyst",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un'unica strada. Aiutano scienze motorie, statistica o informatica; nel calcio esiste un corso FIGC per match analyst.",
+  "cosaFa": "Il match analyst studia le partite con video e dati: come gioca la squadra, come gioca l'avversario, cosa funziona e cosa no. Prepara clip e report per l'allenatore e i giocatori, raccoglie statistiche e aiuta a preparare le partite.",
+  "giornataTipo": "Molte ore davanti allo schermo a guardare e tagliare video, inserire dati, preparare presentazioni. Nei giorni di partita si lavora sul campo o in tribuna.",
+  "doveLavora": [
+    "Società sportive",
+    "Federazioni",
+    "Aziende di dati sportivi",
+    "Media sportivi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Analisi video",
+      "Statistica",
+      "Software di analisi",
+      "Tattica",
+      "Presentazione dei dati"
+    ],
+    "trasversali": [
+      "Spirito di osservazione",
+      "Precisione",
+      "Sintesi",
+      "Lavoro in squadra",
+      "Resistenza ai ritmi"
+    ]
+  },
+  "valori": [
+    "Sport",
+    "Imparare sempre",
+    "Lavoro in squadra",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Calcio",
+      "testo": "Prima squadra e settore giovanile."
+    },
+    {
+      "nome": "Altri sport",
+      "testo": "Basket, volley, rugby."
+    },
+    {
+      "nome": "Dati",
+      "testo": "Aziende di statistiche sportive."
+    },
+    {
+      "nome": "Scouting",
+      "testo": "Analisi di giocatori da acquistare."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Guarda le partite con occhio attento.",
+      "azioni": [
+        "Annota cosa succede in una partita",
+        "Gioca a uno sport",
+        "Impara un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Matematica e informatica aiutano. Prova ad analizzare le partite della tua squadra.",
+      "azioni": [
+        "Taglia video delle partite",
+        "Studia la tattica",
+        "Impara le basi della statistica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scienze motorie, statistica o informatica; corsi federali e software di analisi.",
+      "azioni": [
+        "Segui un corso per match analyst",
+        "Collabora con una squadra locale",
+        "Costruisci report di esempio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da squadre giovanili o dilettanti e si sale di categoria.",
+      "azioni": [
+        "Costruisci un portfolio di analisi",
+        "Impara più software",
+        "Specializzati in uno sport"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da allenamento, statistica o informatica può specializzarsi con corsi dedicati.",
+    "azioni": [
+      "Segui un corso",
+      "Analizza partite e pubblica i report",
+      "Offriti a una squadra locale"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima analisi completa",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Corso dedicato",
+      "cosa": "Ti dà strumenti e contatti."
+    },
+    {
+      "quando": "Prima squadra seguita",
+      "cosa": "Il passo nel mondo del lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Nel calcio la qualifica di match analyst è regolata dall'articolo 56 del Regolamento del Settore Tecnico FIGC; chi ha superato corsi esterni alla Federazione può essere tesserato dalle società.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il corso FIGC per match analyst del 2026/2027 si è svolto a Firenze, al Centro Tecnico Federale, dal 6 ottobre al 4 novembre 2026.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche settimana di corso a cinque anni di università.",
+  "prospettive": "Le squadre usano sempre più dati e video. I posti nelle categorie alte sono pochi; si cresce con esperienza e risultati.",
+  "carriereVicine": [
+    "data-analyst",
+    "allenatore",
+    "preparatore-atletico",
+    "manager-sportivo",
+    "statistico",
+    "giornalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Regolamento del Settore Tecnico, parte 4 (art. 56, Match Analyst)",
+      "ente": "FIGC, Settore Tecnico",
+      "url": "https://www.figc.it/media/105221/regolamento-st_parte-4.pdf"
+    },
+    {
+      "titolo": "Comunicato ufficiale n. 18 del 2026/2027: bando del corso per match analyst",
+      "ente": "FIGC, Settore Tecnico",
+      "url": "https://files.figc.it/version/c:MzZhZGJjY2MtOTliOS00:ZjgxODNlM2ItNTI2OC00/CU_018_2627.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Il compenso cambia molto tra professionisti e dilettanti; spesso si inizia con collaborazioni."
+    },
+    "costi": {
+      "testo": "I corsi federali hanno una quota di partecipazione; i software si imparano anche gratis."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori nello sport",
+      "Unisci dati e passione",
+      "Lavoro in squadra"
+    ],
+    "contro": [
+      "Pochi posti nelle categorie alte",
+      "Ritmi legati alle partite",
+      "Molte ore allo schermo"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci un portfolio di analisi",
+    "Impara statistica e software",
+    "Inizia da una squadra locale"
+  ],
+  "ai": "L'AI riconosce giocatori e azioni nei video. Capire cosa conta e spiegarlo all'allenatore resta lavoro dell'analista."
+}

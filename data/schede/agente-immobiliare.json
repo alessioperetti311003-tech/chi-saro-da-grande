@@ -1,0 +1,188 @@
+{
+  "slug": "agente-immobiliare",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Per fare l'agente immobiliare servono il diploma, un corso regionale e un esame alla Camera di commercio.",
+  "cosaFa": "L'agente immobiliare aiuta a vendere, comprare e affittare case, negozi e uffici: valuta gli immobili, li fotografa e li pubblicizza, accompagna le visite, tratta il prezzo e segue i documenti fino al rogito.",
+  "giornataTipo": "Visite, telefonate, appuntamenti con proprietari e clienti, lavoro in agenzia sugli annunci. Si lavora spesso anche il sabato e la sera.",
+  "doveLavora": [
+    "Agenzie immobiliari",
+    "Reti in franchising",
+    "Costruttori",
+    "Società di gestione immobili",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione degli immobili",
+      "Trattativa",
+      "Contratti e documenti",
+      "Marketing degli annunci",
+      "Norme del settore"
+    ],
+    "trasversali": [
+      "Capacità di convincere",
+      "Ascolto",
+      "Organizzazione",
+      "Resistenza ai rifiuti",
+      "Affidabilità"
+    ]
+  },
+  "valori": [
+    "Guadagno",
+    "Autonomia",
+    "Varietà",
+    "Stare con le persone"
+  ],
+  "strade": [
+    {
+      "nome": "Residenziale",
+      "testo": "Case e appartamenti."
+    },
+    {
+      "nome": "Commerciale",
+      "testo": "Negozi e uffici."
+    },
+    {
+      "nome": "Affitti",
+      "testo": "Locazioni e gestione."
+    },
+    {
+      "nome": "Lusso",
+      "testo": "Immobili di pregio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Serve il diploma: scegli una scuola che porti al diploma.",
+      "azioni": [
+        "Cura italiano e matematica",
+        "Allenati a parlare in pubblico",
+        "Osserva come si vende"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Diritto ed economia aiutano. Un lavoretto con il pubblico ti fa crescere.",
+      "azioni": [
+        "Fai un lavoro con i clienti",
+        "Studia diritto",
+        "Impara a fotografare spazi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso regionale e esame alla Camera di commercio; poi la segnalazione di inizio attività.",
+      "azioni": [
+        "Frequenta il corso regionale",
+        "Prepara l'esame",
+        "Fai pratica in agenzia"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da collaboratore ad agente, fino ad aprire un'agenzia tua.",
+      "azioni": [
+        "Costruisci una rete di contatti",
+        "Specializzati in una zona o in un tipo di immobile",
+        "Aggiornati sulle norme"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano agenti da adulti, dopo esperienze di vendita.",
+    "azioni": [
+      "Frequenta il corso regionale",
+      "Prepara l'esame",
+      "Inizia in un'agenzia"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Esame alla Camera di commercio",
+      "cosa": "Ti abilita alla professione."
+    },
+    {
+      "quando": "Prima vendita",
+      "cosa": "Ti fa capire il mestiere."
+    },
+    {
+      "quando": "Agenzia tua",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'attività di agente di affari in mediazione servono il diploma, un corso di formazione riconosciuto dalla Regione e un esame alla Camera di commercio.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il corso preparatorio dura 150 ore.",
+      "fonte": 2
+    },
+    {
+      "testo": "Per iniziare si presenta una SCIA al Registro delle imprese della Camera di commercio, dichiarando i requisiti.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Il diploma, più il corso regionale e l'esame.",
+  "prospettive": "Il lavoro c'è, ma il guadagno dipende molto dalle vendite e dal mercato della zona.",
+  "carriereVicine": [
+    "commerciale",
+    "geometra",
+    "consulente-finanziario",
+    "agente-assicurativo",
+    "interior-designer",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Agenti d'affari in mediazione: esame di abilitazione",
+      "ente": "Camera di Commercio di Ferrara e Ravenna",
+      "url": "https://www.fe.camcom.it/print/pdf/node/785"
+    },
+    {
+      "titolo": "Formazione professionale Agente di affari in mediazione e Agente di commercio",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/sviluppo/commercio/formazione-professionale-agente-affari-mediazione-agente-commercio"
+    },
+    {
+      "titolo": "Agente di affari in mediazione",
+      "ente": "Regione del Veneto, Rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/agente-affari-in-mediazione"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna soprattutto con le provvigioni sulle vendite e sugli affitti: entrate variabili."
+    },
+    "costi": {
+      "testo": "Il corso regionale e l'esame hanno un costo; aprire un'agenzia richiede un investimento."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Guadagno legato ai risultati",
+      "Lavoro con le persone",
+      "Autonomia"
+    ],
+    "contro": [
+      "Entrate variabili",
+      "Lavoro il sabato e la sera",
+      "Molti rifiuti"
+    ]
+  },
+  "stradeMigliori": [
+    "Conosci bene la tua zona",
+    "Costruisci fiducia con i clienti",
+    "Impara foto e annunci efficaci"
+  ],
+  "ai": "L'AI stima i prezzi e prepara annunci e visite virtuali. Fiducia, trattativa e accompagnamento restano lavoro dell'agente."
+}

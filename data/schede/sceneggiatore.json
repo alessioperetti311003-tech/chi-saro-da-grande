@@ -1,0 +1,184 @@
+{
+  "slug": "sceneggiatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un albo. Si impara scrivendo e studiando: scuole di cinema, corsi di sceneggiatura e lauree in cinema aiutano.",
+  "cosaFa": "Lo sceneggiatore scrive le storie di film, serie, cartoni e videogiochi: inventa personaggi, costruisce la trama, scrive scene e dialoghi, riscrive secondo le note di registi e produttori.",
+  "giornataTipo": "Ore di scrittura, spesso da casa o in una writers' room con altri autori. Riunioni con produzione e regia, revisioni e scadenze.",
+  "doveLavora": [
+    "Case di produzione",
+    "Piattaforme e televisioni",
+    "Studi di animazione",
+    "Videogiochi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Struttura del racconto",
+      "Dialoghi",
+      "Formato della sceneggiatura",
+      "Soggetto e trattamento",
+      "Revisione"
+    ],
+    "trasversali": [
+      "Immaginazione",
+      "Costanza",
+      "Lavoro in squadra",
+      "Ascolto delle critiche",
+      "Disciplina"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Raccontare",
+    "Autonomia",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema",
+      "testo": "Film per la sala e le piattaforme."
+    },
+    {
+      "nome": "Serie",
+      "testo": "Writers' room e stagioni."
+    },
+    {
+      "nome": "Animazione",
+      "testo": "Cartoni e serie per ragazzi."
+    },
+    {
+      "nome": "Videogiochi",
+      "testo": "Storie interattive."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Guarda tanti film e serie e scrivi storie.",
+      "azioni": [
+        "Scrivi racconti",
+        "Riscrivi la scena di un film",
+        "Leggi sceneggiature pubblicate"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di cinema e teatro aiutano. Gira cortometraggi con gli amici.",
+      "azioni": [
+        "Scrivi e gira un corto",
+        "Partecipa a festival per ragazzi",
+        "Studia come è fatta una storia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuole di cinema, lauree in cinema o lettere, corsi di sceneggiatura.",
+      "azioni": [
+        "Prepara la selezione di una scuola di cinema",
+        "Finisci una sceneggiatura",
+        "Partecipa a premi e laboratori"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si inizia spesso come assistente o in squadra, poi si firma da soli.",
+      "azioni": [
+        "Costruisci un portfolio di testi",
+        "Lavora in writers' room",
+        "Proponi i tuoi progetti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può arrivare alla sceneggiatura da scrittura, giornalismo o teatro, con corsi e tanta pratica.",
+    "azioni": [
+      "Segui un corso",
+      "Scrivi un soggetto",
+      "Partecipa a premi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo corto girato",
+      "cosa": "Vedi la tua storia sullo schermo."
+    },
+    {
+      "quando": "Scuola di cinema",
+      "cosa": "Ti dà metodo e contatti."
+    },
+    {
+      "quando": "Primo lavoro pagato",
+      "cosa": "Spesso in squadra."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La Scuola nazionale di cinema del Centro Sperimentale di Cinematografia ha un corso triennale di sceneggiatura a Roma, con pochi posti: nel bando 2020-2022 erano 8.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il diploma della Scuola nazionale di cinema è equipollente alla laurea triennale L-03 (DAMS).",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di scuola di cinema o di università, più molta pratica.",
+  "prospettive": "Piattaforme e serie hanno aumentato il lavoro di scrittura, ma la concorrenza è alta e i contratti sono spesso a progetto.",
+  "carriereVicine": [
+    "scrittore",
+    "regista",
+    "autore-tv",
+    "fumettista",
+    "game-designer",
+    "editor"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di selezione per i corsi ordinari, triennio 2020-2022",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2019/11/7977_Bando_CSC_2020___2022.pdf"
+    },
+    {
+      "titolo": "Cinema: al via il bando della Scuola nazionale di cinema del Centro Sperimentale",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/cinema-al-via-bando-scuola-nazionale-cinema-del-centro-sperimentale"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna a progetto, con compensi per soggetto, trattamento e sceneggiatura: entrate variabili."
+    },
+    "costi": {
+      "testo": "Le scuole pubbliche di cinema hanno posti limitati; molti corsi privati si pagano."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Inventi storie viste da tanti",
+      "Lavoro creativo",
+      "Lavoro in squadra"
+    ],
+    "contro": [
+      "Entrate incerte",
+      "Molte riscritture",
+      "Concorrenza alta"
+    ]
+  },
+  "stradeMigliori": [
+    "Scrivi tanto e finisci i testi",
+    "Studia la struttura",
+    "Partecipa a premi e laboratori"
+  ],
+  "ai": "L'AI genera idee e bozze di dialoghi. Personaggi veri e storie che toccano restano lavoro degli autori."
+}

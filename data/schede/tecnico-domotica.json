@@ -1,0 +1,188 @@
+{
+  "slug": "tecnico-domotica",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con un diploma tecnico in elettrotecnica o elettronica, un IeFP o un ITS. Per installare impianti serve un'impresa con un responsabile tecnico abilitato.",
+  "cosaFa": "Il tecnico della domotica rende intelligenti case, uffici e alberghi: collega luci, tapparelle, riscaldamento, allarmi e videosorveglianza a un sistema unico, lo programma e insegna ai clienti a usarlo.",
+  "giornataTipo": "Sopralluoghi, montaggio in cantiere, programmazione al computer o dal telefono, prove con il cliente. Si lavora spesso con elettricisti e installatori.",
+  "doveLavora": [
+    "Imprese di impianti elettrici",
+    "Aziende di sicurezza",
+    "Costruttori di sistemi",
+    "Hotel e uffici",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impianti elettrici",
+      "Reti e dispositivi connessi",
+      "Programmazione dei sistemi",
+      "Sicurezza informatica di base",
+      "Lettura di schemi"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Pazienza con i clienti",
+      "Curiosità",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Lavoro concreto",
+    "Imparare sempre",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Casa",
+      "testo": "Impianti per famiglie."
+    },
+    {
+      "nome": "Edifici",
+      "testo": "Uffici, hotel, ospedali."
+    },
+    {
+      "nome": "Sicurezza",
+      "testo": "Allarmi e videosorveglianza."
+    },
+    {
+      "nome": "Energia",
+      "testo": "Gestione dei consumi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o professionale elettrico, oppure un IeFP.",
+      "azioni": [
+        "Prova kit di elettronica",
+        "Smonta e capisci un oggetto",
+        "Cura matematica e tecnologia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di impianti e stage in imprese elettriche.",
+      "azioni": [
+        "Fai uno stage con un elettricista",
+        "Impara le basi delle reti",
+        "Programma un piccolo dispositivo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi sui sistemi domotici, eventuale ITS, certificazioni dei produttori.",
+      "azioni": [
+        "Segui corsi dei produttori",
+        "Valuta un ITS",
+        "Impara le reti domestiche"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a responsabile di progetti, fino ad aprire un'impresa.",
+      "azioni": [
+        "Specializzati in un sistema",
+        "Aggiornati sulle tecnologie",
+        "Costruisci clienti fissi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Elettricisti e tecnici informatici possono passare alla domotica con corsi pratici.",
+    "azioni": [
+      "Segui un corso domotico",
+      "Affianca un esperto",
+      "Impara le reti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima casa automatizzata",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Corso del produttore",
+      "cosa": "Ti dà competenze richieste."
+    },
+    {
+      "quando": "Primo progetto tuo",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Un'impresa che installa impianti deve avere un responsabile tecnico con i requisiti del decreto 37 del 2008: per esempio una laurea tecnica, oppure un diploma del settore seguito da almeno due anni di lavoro in un'impresa del settore.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di istituto tecnico, più corsi specialistici.",
+  "prospettive": "Case ed edifici diventano più connessi ed efficienti. Chi unisce impianti e reti è molto cercato.",
+  "carriereVicine": [
+    "elettricista",
+    "tecnico-reti",
+    "specialista-automazione",
+    "installatore-fotovoltaico",
+    "frigorista",
+    "tecnico-informatico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Guida all'attività di impiantistica (D.M. 37/2008)",
+      "ente": "Camera di Commercio di Salerno",
+      "url": "https://www.sa.camcom.it/sites/default/files/contenuto_redazione/manualistica/files/guida_impiantisti_2024.pdf"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore impianti; in proprio dipende dai progetti."
+    },
+    "costi": {
+      "testo": "Istituti statali e ITS costano poco; i corsi dei produttori spesso li paga l'azienda."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con tecnologie nuove",
+      "Lavoro vario",
+      "Molto richiesto"
+    ],
+    "contro": [
+      "Aggiornamento continuo",
+      "Clienti da seguire anche dopo",
+      "Lavori in cantiere"
+    ]
+  },
+  "stradeMigliori": [
+    "Unisci impianti elettrici e reti",
+    "Specializzati in un sistema",
+    "Cura la sicurezza informatica"
+  ],
+  "ai": "Gli assistenti vocali e l'AI rendono le case più semplici da usare. Serve chi progetta e installa bene i sistemi."
+}

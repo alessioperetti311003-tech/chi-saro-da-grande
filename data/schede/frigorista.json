@@ -1,0 +1,188 @@
+{
+  "slug": "frigorista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con un diploma tecnico, un IeFP o corsi su impianti. Per lavorare con i gas fluorurati serve un certificato personale ottenuto con un esame.",
+  "cosaFa": "Il frigorista installa, controlla e ripara impianti di refrigerazione e climatizzazione: celle frigorifere, banchi dei supermercati, condizionatori e pompe di calore. Cerca le perdite, recupera i gas, sostituisce componenti e registra gli interventi.",
+  "giornataTipo": "Si va da clienti diversi: supermercati, ristoranti, case, aziende. D'estate si lavora di più, a volte con interventi urgenti.",
+  "doveLavora": [
+    "Imprese di impianti",
+    "Assistenza per marchi di climatizzatori",
+    "Grande distribuzione",
+    "Industria alimentare",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Refrigerazione",
+      "Climatizzazione e pompe di calore",
+      "Elettrotecnica",
+      "Gas fluorurati",
+      "Sicurezza"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Autonomia",
+      "Rapporto con i clienti",
+      "Calma"
+    ]
+  },
+  "valori": [
+    "Lavoro concreto",
+    "Autonomia",
+    "Varietà",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Climatizzazione",
+      "testo": "Case e uffici."
+    },
+    {
+      "nome": "Refrigerazione commerciale",
+      "testo": "Supermercati e ristoranti."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Grandi impianti."
+    },
+    {
+      "nome": "Pompe di calore",
+      "testo": "Riscaldamento efficiente."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o professionale, oppure un IeFP per impianti.",
+      "azioni": [
+        "Smonta e capisci un elettrodomestico",
+        "Cura scienze e tecnologia",
+        "Aiuta un installatore"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di impianti e stage in imprese del settore.",
+      "azioni": [
+        "Fai uno stage in un'impresa di impianti",
+        "Impara le basi dell'elettricità",
+        "Studia come funziona un frigorifero"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso e certificato per i gas fluorurati, corsi dei produttori, eventuale ITS.",
+      "azioni": [
+        "Prendi il certificato F-gas",
+        "Segui corsi sulle pompe di calore",
+        "Impara a usare gli strumenti di misura"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a capo squadra, fino ad aprire un'impresa.",
+      "azioni": [
+        "Specializzati",
+        "Aggiorna i certificati",
+        "Costruisci clienti fissi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Elettricisti e idraulici possono specializzarsi con il certificato F-gas e corsi pratici.",
+    "azioni": [
+      "Prendi il certificato F-gas",
+      "Affianca un frigorista esperto",
+      "Segui corsi sulle pompe di calore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo impianto acceso",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Certificato F-gas",
+      "cosa": "Ti permette di lavorare sui gas."
+    },
+    {
+      "quando": "Impresa tua",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi lavora su impianti con gas fluorurati si iscrive al Registro telematico nazionale, gestito dalle Camere di commercio, prima di chiedere il certificato.",
+      "fonte": 1
+    },
+    {
+      "testo": "I certificati per le persone sono rilasciati da organismi accreditati, secondo il DPR 146 del 2018 e il regolamento europeo sui gas fluorurati.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di istituto tecnico, più il certificato.",
+  "prospettive": "Pompe di calore e climatizzazione crescono, e i tecnici certificati sono richiesti.",
+  "carriereVicine": [
+    "idraulico",
+    "elettricista",
+    "tecnico-manutenzione",
+    "installatore-fotovoltaico",
+    "tecnico-domotica",
+    "energy-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Registro e banca dati F-gas",
+      "ente": "Camera di Commercio di Firenze",
+      "url": "https://www.fi.camcom.gov.it/print/pdf/node/56251"
+    },
+    {
+      "titolo": "Schema di accreditamento per la certificazione delle persone che lavorano con i gas fluorurati",
+      "ente": "Ministero dell'Ambiente e della Sicurezza Energetica",
+      "url": "https://mase.gov.it/sites/default/files/archivio/allegati/clima/FGAS/20190129_Schema_FGAS_PRS_Persone.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore impianti; in proprio dipende dagli interventi."
+    },
+    "costi": {
+      "testo": "Il certificato e i corsi hanno un costo; spesso li paga l'azienda."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Molto richiesto",
+      "Lavoro vario",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Picchi di lavoro d'estate",
+      "Interventi urgenti",
+      "Lavoro in spazi scomodi"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi il certificato F-gas",
+    "Specializzati in pompe di calore",
+    "Impara anche la parte elettrica"
+  ],
+  "ai": "Impianti connessi segnalano i guasti da soli. L'intervento sul posto resta lavoro del tecnico."
+}

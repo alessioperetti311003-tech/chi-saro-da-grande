@@ -1,0 +1,182 @@
+{
+  "slug": "interior-designer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un albo. Si arriva da design, architettura o accademie, con corsi di interior design e tanta pratica.",
+  "cosaFa": "L'interior designer progetta gli spazi interni di case, negozi, uffici e locali: studia come si usano, sceglie arredi, colori, luci e materiali, prepara disegni e rendering, segue i fornitori e i lavori.",
+  "giornataTipo": "Incontri con i clienti, progettazione al computer, sopralluoghi, scelta di materiali in showroom, coordinamento con artigiani e imprese.",
+  "doveLavora": [
+    "Studi di architettura e design",
+    "Aziende di arredamento",
+    "Showroom",
+    "Catene di negozi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Progettazione degli interni",
+      "Disegno e rendering",
+      "Materiali e arredi",
+      "Illuminotecnica",
+      "Gestione del cantiere"
+    ],
+    "trasversali": [
+      "Senso estetico",
+      "Ascolto del cliente",
+      "Organizzazione",
+      "Creatività",
+      "Capacità di convincere"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Autonomia",
+    "Bellezza",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Casa",
+      "testo": "Interni residenziali."
+    },
+    {
+      "nome": "Commerciale",
+      "testo": "Negozi e locali."
+    },
+    {
+      "nome": "Uffici",
+      "testo": "Spazi di lavoro."
+    },
+    {
+      "nome": "Allestimenti",
+      "testo": "Fiere ed eventi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo artistico o un istituto tecnico sono vicini.",
+      "azioni": [
+        "Ridisegna la tua stanza",
+        "Osserva gli spazi che frequenti",
+        "Disegna"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno, arte e un programma 3D sono la base.",
+      "azioni": [
+        "Impara un programma di modellazione",
+        "Visita showroom e fiere",
+        "Costruisci un portfolio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in design o architettura, oppure accademie e corsi di interior design.",
+      "azioni": [
+        "Fai tirocini in uno studio",
+        "Impara il rendering",
+        "Studia materiali e luci"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da collaboratore a progettista, fino ad aprire uno studio tuo.",
+      "azioni": [
+        "Specializzati in un tipo di spazio",
+        "Costruisci rapporti con i fornitori",
+        "Cura il tuo portfolio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da arredamento, vendita o grafica può specializzarsi con un corso.",
+    "azioni": [
+      "Segui un corso di interior design",
+      "Costruisci un portfolio",
+      "Fai pratica in uno showroom"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto realizzato",
+      "cosa": "Vedi il tuo lavoro abitato."
+    },
+    {
+      "quando": "Portfolio solido",
+      "cosa": "Ti apre gli studi."
+    },
+    {
+      "quando": "Studio tuo",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni tra università o accademia e pratica.",
+  "prospettive": "Ristrutturazioni e negozi cercano progettisti di interni. La concorrenza è alta: contano portfolio e rete di fornitori.",
+  "carriereVicine": [
+    "architetto",
+    "designer",
+    "scenografo",
+    "disegnatore-cad",
+    "paesaggista",
+    "agente-immobiliare"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Da libero professionista dipende dai progetti.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Le accademie private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro creativo",
+      "Vedi il risultato",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Clienti esigenti",
+      "Concorrenza alta",
+      "Entrate variabili da freelance"
+    ]
+  },
+  "stradeMigliori": [
+    "Costruisci un portfolio forte",
+    "Impara rendering e luci",
+    "Crea rapporti con artigiani e fornitori"
+  ],
+  "ai": "L'AI crea in pochi secondi idee e immagini di interni. Capire chi abita lo spazio e far funzionare il progetto resta lavoro del designer."
+}

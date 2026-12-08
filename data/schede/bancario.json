@@ -1,0 +1,190 @@
+{
+  "slug": "bancario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si entra di solito con una laurea in economia o un diploma tecnico economico. Le banche selezionano con colloqui, prove e periodi di formazione.",
+  "cosaFa": "Il bancario lavora in filiale o negli uffici centrali di una banca: accoglie i clienti, apre conti, segue pagamenti e mutui, propone prodotti di risparmio e investimento, controlla rischi e rispetto delle regole.",
+  "giornataTipo": "In filiale si alternano appuntamenti con clienti e lavoro al computer. Negli uffici centrali si lavora su analisi, crediti, controlli e progetti.",
+  "doveLavora": [
+    "Banche",
+    "Banche di credito cooperativo",
+    "Società finanziarie",
+    "Uffici centrali di gruppi bancari",
+    "Banche online"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Prodotti bancari",
+      "Analisi del credito",
+      "Norme antiriciclaggio",
+      "Consulenza al cliente",
+      "Software bancari"
+    ],
+    "trasversali": [
+      "Affidabilità",
+      "Precisione",
+      "Ascolto",
+      "Riservatezza",
+      "Capacità di spiegare"
+    ]
+  },
+  "valori": [
+    "Stabilità",
+    "Guadagno",
+    "Aiutare le persone a decidere",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Filiale",
+      "testo": "Clienti privati e famiglie."
+    },
+    {
+      "nome": "Imprese",
+      "testo": "Credito alle aziende."
+    },
+    {
+      "nome": "Private banking",
+      "testo": "Grandi patrimoni."
+    },
+    {
+      "nome": "Uffici centrali",
+      "testo": "Rischi, controlli, digitale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico economico o un liceo vanno bene.",
+      "azioni": [
+        "Cura matematica",
+        "Impara a gestire una paghetta",
+        "Leggi notizie di economia"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia aziendale e diritto sono la base.",
+      "azioni": [
+        "Fai uno stage in banca",
+        "Studia l'inglese",
+        "Impara un foglio di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in economia o finanza, poi formazione interna e certificazioni.",
+      "azioni": [
+        "Fai tirocini in banca",
+        "Studia la normativa",
+        "Prendi certificazioni utili"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da addetto di filiale a consulente, direttore o specialista negli uffici centrali.",
+      "azioni": [
+        "Specializzati",
+        "Aggiornati sul digitale",
+        "Chiedi percorsi di crescita"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da vendite o amministrazione può entrare con master e certificazioni.",
+    "azioni": [
+      "Valuta un master in banca e finanza",
+      "Prendi certificazioni",
+      "Candidati ai programmi per neolaureati"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in banca",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Assunzione",
+      "cosa": "Inizia la formazione interna."
+    },
+    {
+      "quando": "Specializzazione",
+      "cosa": "Ti apre strade diverse."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi lavora in banca ha di solito il contratto nazionale del credito, rinnovato il 23 novembre 2023 da ABI e sindacati; le banche di credito cooperativo hanno un contratto diverso.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da cinque anni di istituto tecnico a cinque di università.",
+  "prospettive": "Le filiali diminuiscono e cresce il digitale. Servono consulenti preparati e specialisti di rischi, dati e regole.",
+  "carriereVicine": [
+    "consulente-finanziario",
+    "analista-finanziario",
+    "risk-manager",
+    "compliance-officer",
+    "impiegato-amministrativo",
+    "esperto-fintech"
+  ],
+  "fonti": [
+    {
+      "titolo": "Banche: firmato il rinnovo del contratto nazionale",
+      "ente": "FABI, sindacato firmatario del contratto nazionale del credito",
+      "url": "https://www.fabi.it/wp-content/uploads/2023/11/ComSt_FABI_20231123_CcnlAbi.pdf"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio segue il contratto nazionale del credito e cresce con l'inquadramento."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro stabile",
+      "Contratto con buone tutele",
+      "Tante specializzazioni"
+    ],
+    "contro": [
+      "Obiettivi commerciali",
+      "Molte regole da seguire",
+      "Filiali in calo"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia economia e diritto",
+    "Fai tirocini in banca",
+    "Impara il digitale"
+  ],
+  "ai": "L'AI automatizza operazioni e controlli. Cresce il valore di chi consiglia i clienti e gestisce i casi complessi."
+}

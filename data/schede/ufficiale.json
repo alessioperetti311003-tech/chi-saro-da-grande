@@ -1,0 +1,179 @@
+{
+  "slug": "ufficiale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si diventa ufficiale vincendo il concorso per le Accademie militari: servono il diploma e un'età tra i 17 e i 22 anni.",
+  "cosaFa": "L'ufficiale guida reparti di militari: li addestra, pianifica attività e missioni, prende decisioni e ne risponde. Durante la carriera studia molto e può specializzarsi in ingegneria, medicina, logistica, comunicazioni o pilotaggio.",
+  "giornataTipo": "In Accademia si alternano università, addestramento e sport. Dopo, si guida un reparto tra caserma, esercitazioni e missioni.",
+  "doveLavora": [
+    "Esercito",
+    "Marina",
+    "Aeronautica",
+    "Carabinieri",
+    "Comandi in Italia e all'estero"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Comando e organizzazione",
+      "Materie della laurea scelta",
+      "Addestramento militare",
+      "Lingue",
+      "Pianificazione"
+    ],
+    "trasversali": [
+      "Leadership",
+      "Senso del dovere",
+      "Decisione",
+      "Resistenza",
+      "Lavoro in squadra"
+    ]
+  },
+  "valori": [
+    "Servire il Paese",
+    "Stabilità",
+    "Guidare persone",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Armi",
+      "testo": "Comando di reparti."
+    },
+    {
+      "nome": "Genio",
+      "testo": "Ingegneria."
+    },
+    {
+      "nome": "Sanità",
+      "testo": "Medici militari."
+    },
+    {
+      "nome": "Pilotaggio",
+      "testo": "Aeronautica e aviazione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Serve il diploma: scegli una scuola che porti all'università.",
+      "azioni": [
+        "Fai sport con costanza",
+        "Cura matematica e italiano",
+        "Informati sulle Accademie"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Prepara le prove fisiche e lo studio per il concorso.",
+      "azioni": [
+        "Allenati per le prove fisiche",
+        "Studia matematica e cultura generale",
+        "Segui i bandi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Accademia",
+      "testo": "Concorso, poi anni di Accademia e Scuola di applicazione con una laurea.",
+      "azioni": [
+        "Prepara il concorso",
+        "Cura la salute",
+        "Scegli un indirizzo di studi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Da tenente si sale di grado con esperienza, corsi e incarichi.",
+      "azioni": [
+        "Specializzati",
+        "Impara le lingue",
+        "Fai esperienze di comando"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Per l'Accademia ci sono limiti di età; chi ha già una laurea può tentare altri concorsi per ufficiali.",
+    "azioni": [
+      "Controlla i limiti di età",
+      "Guarda i concorsi per laureati",
+      "Allenati"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Concorso per l'Accademia",
+      "cosa": "Il bando esce di solito a fine anno."
+    },
+    {
+      "quando": "Anni di Accademia",
+      "cosa": "Ti formano come ufficiale."
+    },
+    {
+      "quando": "Primo comando",
+      "cosa": "Grande responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ai concorsi per le Accademie militari partecipano cittadini italiani tra i 17 e i 22 anni con il diploma di scuola superiore; i bandi escono di solito entro dicembre.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per l'Accademia Militare dell'Esercito 2026-2027 i posti sono stati portati da 190 a 194.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Il concorso e circa cinque anni tra Accademia e Scuola di applicazione.",
+  "prospettive": "Le Accademie bandiscono concorsi ogni anno. La carriera è stabile ma chiede trasferimenti e disponibilità.",
+  "carriereVicine": [
+    "militare",
+    "pilota-militare",
+    "carabiniere",
+    "ufficiale-marina-mercantile",
+    "ingegnere-civile",
+    "manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Domande frequenti sui concorsi per le Accademie militari 2026",
+      "ente": "Ministero della Difesa",
+      "url": "https://www.difesa.it/assets/allegati/29196/faq_1_accademie_2026.pdf"
+    },
+    {
+      "titolo": "Modifica del bando per l'Accademia Militare dell'Esercito, anno accademico 2026-2027",
+      "ente": "Ministero della Difesa",
+      "url": "https://concorsi.difesa.it/ei/accademia/2026/Documents/DD_modifica_Bando_Accademia_EI_2026.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dalle norme del comparto Difesa e cresce con il grado."
+    },
+    "costi": {
+      "testo": "Per prepararti esistono corsi a pagamento, ma non sono obbligatori."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Guidi persone",
+      "Laurea durante la formazione",
+      "Lavoro stabile"
+    ],
+    "contro": [
+      "Trasferimenti",
+      "Disciplina",
+      "Missioni lontane"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara il concorso per tempo",
+    "Cura sport e salute",
+    "Studia le lingue"
+  ],
+  "ai": "L'AI aiuta a pianificare e analizzare situazioni complesse. Le decisioni e la responsabilità restano dell'ufficiale."
+}

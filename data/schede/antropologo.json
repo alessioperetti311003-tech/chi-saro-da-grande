@@ -1,0 +1,182 @@
+{
+  "slug": "antropologo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia antropologia, scienze umane o sociali all'università: laurea triennale, magistrale e spesso dottorato.",
+  "cosaFa": "L'antropologo studia come vivono le persone nelle diverse culture e comunità: osserva, intervista, partecipa alla vita dei gruppi che studia. Lavora nella ricerca, nei musei, nella cooperazione, nei servizi sociali e nelle aziende che vogliono capire i loro utenti.",
+  "giornataTipo": "Periodi di ricerca sul campo, anche lunghi, alternati a scrittura e analisi. Nei progetti applicati si lavora con enti, ONG o aziende.",
+  "doveLavora": [
+    "Università e ricerca",
+    "Musei etnografici",
+    "ONG e cooperazione",
+    "Enti pubblici e servizi",
+    "Aziende, nella ricerca sugli utenti"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Ricerca sul campo",
+      "Interviste",
+      "Analisi qualitativa",
+      "Scrittura",
+      "Lingue"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Apertura",
+      "Pazienza",
+      "Spirito critico",
+      "Adattabilità"
+    ]
+  },
+  "valori": [
+    "Capire le persone",
+    "Imparare sempre",
+    "Varietà",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Culturale",
+      "testo": "Comunità e culture."
+    },
+    {
+      "nome": "Fisica",
+      "testo": "Evoluzione e corpo umano."
+    },
+    {
+      "nome": "Applicata",
+      "testo": "Servizi, salute, migrazioni."
+    },
+    {
+      "nome": "Musei",
+      "testo": "Collezioni e patrimonio immateriale."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Coltiva curiosità per culture e persone.",
+      "azioni": [
+        "Intervista i nonni sulla loro vita",
+        "Leggi di popoli diversi",
+        "Impara una lingua"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Liceo delle scienze umane e altri licei vanno bene.",
+      "azioni": [
+        "Fai volontariato con persone di altre culture",
+        "Partecipa a scambi",
+        "Studia storia e geografia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in antropologia o scienze umane, magistrale e spesso dottorato.",
+      "azioni": [
+        "Fai ricerca sul campo per la tesi",
+        "Impara le lingue",
+        "Valuta il dottorato"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ricerca, musei, cooperazione, servizi, aziende: spesso con contratti a progetto.",
+      "azioni": [
+        "Costruisci esperienza applicata",
+        "Pubblica i tuoi lavori",
+        "Lavora con ONG ed enti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da altre lauree umanistiche o sociali può passare all'antropologia con una magistrale.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai un'esperienza sul campo",
+      "Impara le lingue"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima ricerca sul campo",
+      "cosa": "Ti fa capire il metodo."
+    },
+    {
+      "quando": "Tesi magistrale",
+      "cosa": "Può aprire al dottorato."
+    },
+    {
+      "quando": "Primo incarico",
+      "cosa": "Ricerca, ONG o musei."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il Ministero della Cultura tiene elenchi nazionali dei professionisti dei beni culturali, tra cui demoetnoantropologi e antropologi fisici.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, più tre di dottorato per la ricerca.",
+  "prospettive": "I posti nella ricerca sono pochi. Le competenze dell'antropologo servono anche in cooperazione, servizi sociali, salute e ricerca sugli utenti.",
+  "carriereVicine": [
+    "sociologo",
+    "mediatore-culturale",
+    "cooperante",
+    "archeologo",
+    "ricercatore-universitario",
+    "curatore-museale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Firmato il decreto che istituisce gli elenchi nazionali dei professionisti dei beni culturali",
+      "ente": "Ministero della Cultura",
+      "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-ha-firmato-il-decreto-che-istituisce-al-mibac-gli-elenchi-nazionali-dei-professionisti-dei-beni-culturali"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Capisci le persone e le culture",
+      "Lavoro vario",
+      "Esperienze all'estero"
+    ],
+    "contro": [
+      "Pochi posti nella ricerca",
+      "Contratti spesso a progetto",
+      "Lunghi periodi lontano"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai ricerca sul campo",
+    "Impara le lingue",
+    "Unisci antropologia e un campo applicato"
+  ],
+  "ai": "L'AI analizza interviste e testi. Stare con le persone e capirle dal vivo resta lavoro dell'antropologo."
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "allevatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara in istituti agrari, percorsi IeFP o lavorando in azienda. Chi fa dell'agricoltura il suo lavoro principale può chiedere la qualifica di imprenditore agricolo professionale.",
+  "cosaFa": "L'allevatore cura animali da latte, carne, uova o lana: li nutre, controlla la salute con il veterinario, gestisce stalle e pascoli, segue riproduzione e mungitura, vende i prodotti o li trasforma.",
+  "giornataTipo": "Si comincia presto e si lavora tutti i giorni, festivi compresi: animali, pulizia, alimentazione, macchine, conti e documenti.",
+  "doveLavora": [
+    "Aziende zootecniche",
+    "Fattorie e agriturismi",
+    "Cooperative",
+    "Caseifici aziendali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Benessere animale",
+      "Alimentazione degli animali",
+      "Gestione della stalla",
+      "Macchine agricole",
+      "Norme igieniche"
+    ],
+    "trasversali": [
+      "Costanza",
+      "Resistenza",
+      "Senso di responsabilità",
+      "Spirito imprenditoriale",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Natura e animali",
+    "Autonomia",
+    "Lavoro all'aperto",
+    "Lavoro concreto"
+  ],
+  "strade": [
+    {
+      "nome": "Latte",
+      "testo": "Bovini, ovini, caprini."
+    },
+    {
+      "nome": "Carne",
+      "testo": "Allevamento da carne."
+    },
+    {
+      "nome": "Avicolo",
+      "testo": "Polli e uova."
+    },
+    {
+      "nome": "Trasformazione",
+      "testo": "Formaggi e salumi aziendali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto agrario o un IeFP agricolo sono la strada più diretta.",
+      "azioni": [
+        "Passa del tempo in una fattoria",
+        "Cura animali",
+        "Cura scienze"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Stage in aziende agricole e laboratori.",
+      "azioni": [
+        "Fai uno stage in stalla",
+        "Impara a guidare macchine agricole in sicurezza",
+        "Studia l'alimentazione degli animali"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi regionali, eventuale laurea in scienze animali o agrarie.",
+      "azioni": [
+        "Segui corsi sul benessere animale",
+        "Impara la gestione d'impresa",
+        "Valuta una laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da operaio ad allevatore in proprio o responsabile di stalla.",
+      "azioni": [
+        "Chiedi la qualifica di imprenditore agricolo professionale",
+        "Valuta la trasformazione dei prodotti",
+        "Cura i conti"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può iniziare da adulti lavorando in un'azienda e con corsi regionali.",
+    "azioni": [
+      "Lavora in un'azienda zootecnica",
+      "Segui corsi regionali",
+      "Informati sui fondi per i giovani agricoltori"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima stagione in stalla",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Azienda tua o di famiglia",
+      "cosa": "Grande responsabilità."
+    },
+    {
+      "quando": "Qualifica professionale",
+      "cosa": "Ti dà accesso ad agevolazioni."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'imprenditore agricolo professionale (decreto legislativo 99 del 2004) dedica all'agricoltura almeno il 50% del suo tempo di lavoro e ne ricava almeno il 50% del reddito; nelle zone svantaggiate bastano il 25%.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di istituto agrario, più pratica.",
+  "prospettive": "Molte aziende cercano chi le continui. Il lavoro è impegnativo, ma chi punta su qualità e trasformazione può crescere.",
+  "carriereVicine": [
+    "veterinario",
+    "imprenditore-agricolo",
+    "agronomo",
+    "tecnologo-alimentare",
+    "educatore-cinofilo",
+    "dottore-forestale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Imprenditore agricolo professionale",
+      "ente": "Regione del Veneto",
+      "url": "https://www.regione.veneto.it/web/agricoltura-e-foreste/imprenditore-agricolo-professionale"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto degli operai agricoli; in proprio il guadagno dipende da prezzi, costi e contributi."
+    },
+    "costi": {
+      "testo": "Avviare un allevamento richiede investimenti importanti in animali, terreni e strutture."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con gli animali",
+      "Lavoro all'aperto",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Lavoro tutti i giorni",
+      "Fatica fisica",
+      "Prezzi che cambiano"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica in aziende diverse",
+    "Impara la gestione d'impresa",
+    "Punta sulla qualità"
+  ],
+  "ai": "Sensori e AI controllano salute e alimentazione degli animali. La cura quotidiana resta lavoro dell'allevatore."
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "buyer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un albo. Si arriva da economia, ingegneria gestionale o istituti tecnici economici, con esperienza in acquisti e logistica.",
+  "cosaFa": "Il buyer sceglie e compra per l'azienda: materie prime, componenti, servizi o prodotti da vendere. Cerca fornitori, confronta offerte, tratta prezzi e condizioni, controlla qualità e tempi di consegna.",
+  "giornataTipo": "Contatti con fornitori, analisi di offerte e dati, riunioni con produzione e vendite, a volte viaggi e fiere.",
+  "doveLavora": [
+    "Industria",
+    "Grande distribuzione",
+    "Moda",
+    "Aziende di servizi",
+    "Enti pubblici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Trattativa",
+      "Analisi dei costi",
+      "Gestione dei fornitori",
+      "Contratti",
+      "Logistica"
+    ],
+    "trasversali": [
+      "Capacità di negoziare",
+      "Precisione",
+      "Organizzazione",
+      "Lingue",
+      "Sangue freddo"
+    ]
+  },
+  "valori": [
+    "Guadagno",
+    "Varietà",
+    "Autonomia",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Industria",
+      "testo": "Materie prime e componenti."
+    },
+    {
+      "nome": "Retail",
+      "testo": "Prodotti da vendere nei negozi."
+    },
+    {
+      "nome": "Moda",
+      "testo": "Collezioni e stagioni."
+    },
+    {
+      "nome": "Pubblico",
+      "testo": "Appalti e forniture."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico economico o un liceo vanno bene.",
+      "azioni": [
+        "Confronta prezzi prima di comprare",
+        "Cura matematica",
+        "Studia una lingua"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Economia e lingue sono la base.",
+      "azioni": [
+        "Fai uno stage in un ufficio acquisti",
+        "Impara un foglio di calcolo",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Economia, ingegneria gestionale o un ITS sulla logistica.",
+      "azioni": [
+        "Fai tirocini in acquisti",
+        "Impara i gestionali",
+        "Studia contratti e logistica"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da assistente buyer a buyer e responsabile acquisti.",
+      "azioni": [
+        "Specializzati in una categoria",
+        "Costruisci rapporti con i fornitori",
+        "Migliora le lingue"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi viene da vendite, logistica o produzione può passare agli acquisti.",
+    "azioni": [
+      "Chiedi di affiancare l'ufficio acquisti",
+      "Segui un corso sul procurement",
+      "Migliora le lingue"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo ordine gestito",
+      "cosa": "Ti fa capire il mestiere."
+    },
+    {
+      "quando": "Prima trattativa importante",
+      "cosa": "Ti fa crescere."
+    },
+    {
+      "quando": "Responsabile acquisti",
+      "cosa": "Il salto di responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da cinque anni di istituto tecnico a cinque di università.",
+  "prospettive": "Le aziende cercano buyer capaci di ridurre costi e rischi e di scegliere fornitori sostenibili.",
+  "carriereVicine": [
+    "supply-chain-manager",
+    "commerciale",
+    "export-manager",
+    "ingegnere-gestionale",
+    "controllo-qualita",
+    "magazziniere"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro vario",
+      "Tratti con aziende di tutto il mondo",
+      "Buone possibilità di crescita"
+    ],
+    "contro": [
+      "Pressione sui costi",
+      "Scadenze strette",
+      "Viaggi a volte frequenti"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a negoziare",
+    "Migliora le lingue",
+    "Usa bene i dati"
+  ],
+  "ai": "L'AI confronta offerte e prevede i fabbisogni. Scegliere i fornitori giusti e trattare resta lavoro del buyer."
+}

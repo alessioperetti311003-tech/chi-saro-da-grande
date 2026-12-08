@@ -1,0 +1,174 @@
+{
+  "slug": "militare",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si entra nelle Forze armate con i concorsi per volontari in ferma prefissata iniziale (VFI): servono la licenza media e un'età tra i 18 e i 24 anni.",
+  "cosaFa": "Il militare di truppa difende il Paese e partecipa a missioni in Italia e all'estero, anche umanitarie e di soccorso in caso di calamità. Si addestra, usa mezzi e attrezzature e può specializzarsi come autista, meccanico, trasmettitore, paracadutista e altro.",
+  "giornataTipo": "Addestramento fisico e tecnico, attività in caserma, esercitazioni e servizi. Durante le missioni i ritmi cambiano molto.",
+  "doveLavora": [
+    "Esercito",
+    "Marina",
+    "Aeronautica",
+    "Missioni in Italia e all'estero",
+    "Reparti specializzati"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Addestramento militare",
+      "Uso di mezzi e attrezzature",
+      "Primo soccorso",
+      "Comunicazioni",
+      "Specializzazioni tecniche"
+    ],
+    "trasversali": [
+      "Disciplina",
+      "Lavoro in squadra",
+      "Resistenza",
+      "Senso del dovere",
+      "Adattabilità"
+    ]
+  },
+  "valori": [
+    "Servire il Paese",
+    "Stabilità",
+    "Lavoro in squadra",
+    "Varietà"
+  ],
+  "strade": [
+    {
+      "nome": "Esercito",
+      "testo": "Reparti di terra."
+    },
+    {
+      "nome": "Marina",
+      "testo": "Navi e porti."
+    },
+    {
+      "nome": "Aeronautica",
+      "testo": "Basi e aerei."
+    },
+    {
+      "nome": "Specializzazioni",
+      "testo": "Tecniche, sanitarie, forze speciali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per i volontari basta la licenza media, ma un diploma apre più strade nelle Forze armate.",
+      "azioni": [
+        "Fai sport con costanza",
+        "Informati sui diversi corpi",
+        "Cura il benessere fisico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un diploma ti permette poi di tentare anche i concorsi per marescialli.",
+      "azioni": [
+        "Allenati per le prove fisiche",
+        "Studia cultura generale",
+        "Segui i bandi sui siti ufficiali"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Concorso e addestramento",
+      "testo": "Domanda online, prove e visite, poi l'addestramento nei reggimenti.",
+      "azioni": [
+        "Prepara le prove fisiche",
+        "Controlla i requisiti del bando",
+        "Prepara i documenti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "In servizio",
+      "testo": "Dopo la ferma iniziale si può proseguire con la ferma triennale e i concorsi interni.",
+      "azioni": [
+        "Specializzati",
+        "Partecipa ai concorsi interni",
+        "Prendi patenti e attestati"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi ha già lavorato può partecipare entro i limiti di età; le competenze tecniche contano per alcuni incarichi.",
+    "azioni": [
+      "Controlla i limiti di età",
+      "Allenati",
+      "Valuta gli incarichi tecnici"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Domanda al concorso",
+      "cosa": "I bandi escono a blocchi."
+    },
+    {
+      "quando": "Addestramento",
+      "cosa": "Ti fa capire se è la tua strada."
+    },
+    {
+      "quando": "Ferma triennale",
+      "cosa": "Il passo verso la stabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il bando 2026 dell'Esercito per volontari in ferma prefissata iniziale (VFI) metteva a concorso 6.000 posti per chi ha tra 18 e 24 anni e la licenza media.",
+      "fonte": 1
+    },
+    {
+      "testo": "La ferma iniziale dura tre anni; dopo almeno 24 mesi di servizio si può partecipare alle selezioni per la ferma triennale (VFT).",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il concorso, l'addestramento e tre anni di ferma iniziale.",
+  "prospettive": "Le Forze armate reclutano ogni anno migliaia di volontari. La stabilità arriva con le ferme successive e i concorsi interni.",
+  "carriereVicine": [
+    "ufficiale",
+    "carabiniere",
+    "poliziotto",
+    "vigile-del-fuoco",
+    "finanziere",
+    "pilota-militare"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di reclutamento di volontari in ferma prefissata iniziale (VFI) nell'Esercito, 2026",
+      "ente": "Ministero della Difesa, Direzione generale per il personale militare",
+      "url": "https://concorsi.difesa.it/ei/VFI/20261Bl/Documents/Bando_VFI_EI_2026.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Lo stipendio è fissato dalle norme del comparto Difesa e cresce con il grado e le missioni."
+    },
+    "costi": {
+      "testo": "Per prepararti esistono corsi a pagamento, ma non sono obbligatori."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Si entra giovani",
+      "Lavoro di squadra",
+      "Molte specializzazioni"
+    ],
+    "contro": [
+      "Disciplina rigida",
+      "Lontananza da casa",
+      "Missioni impegnative"
+    ]
+  },
+  "stradeMigliori": [
+    "Allenati per tempo",
+    "Prendi il diploma",
+    "Specializzati in un incarico tecnico"
+  ],
+  "ai": "Droni, sensori e AI cambiano molte attività. Le decisioni e il lavoro sul campo restano umani."
+}

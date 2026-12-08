@@ -1,0 +1,191 @@
+{
+  "slug": "divulgatore-scientifico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un albo. Si arriva di solito con una laurea scientifica e un master o corsi di comunicazione della scienza.",
+  "cosaFa": "Il divulgatore scientifico racconta la scienza a chi non è esperto: scrive articoli e libri, fa video, podcast e conferenze, lavora nei musei e nei festival, aiuta enti di ricerca a comunicare i loro risultati.",
+  "giornataTipo": "Studio delle fonti, scrittura, registrazioni, incontri con scienziati, eventi con il pubblico. Ogni progetto ha il suo ritmo.",
+  "doveLavora": [
+    "Musei e science center",
+    "Enti di ricerca e università",
+    "Media e case editrici",
+    "Festival",
+    "In proprio, online"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Conoscenze scientifiche",
+      "Scrittura",
+      "Video e audio",
+      "Parlare in pubblico",
+      "Verifica delle fonti"
+    ],
+    "trasversali": [
+      "Curiosità",
+      "Capacità di spiegare",
+      "Rigore",
+      "Creatività",
+      "Empatia con il pubblico"
+    ]
+  },
+  "valori": [
+    "Imparare sempre",
+    "Raccontare",
+    "Creatività",
+    "Cultura per tutti"
+  ],
+  "strade": [
+    {
+      "nome": "Musei",
+      "testo": "Science center e mostre."
+    },
+    {
+      "nome": "Media",
+      "testo": "Articoli, libri, TV."
+    },
+    {
+      "nome": "Online",
+      "testo": "Video, podcast, social."
+    },
+    {
+      "nome": "Istituzioni",
+      "testo": "Comunicazione di enti di ricerca."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Coltiva scienze e scrittura.",
+      "azioni": [
+        "Spiega un fenomeno a un amico",
+        "Guarda video di divulgazione",
+        "Leggi riviste scientifiche per ragazzi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei e istituti tecnici vanno bene. Partecipa a festival della scienza.",
+      "azioni": [
+        "Fai volontariato a un festival",
+        "Prova a fare un video su un esperimento",
+        "Scrivi per il giornalino"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea scientifica, poi master in comunicazione della scienza.",
+      "azioni": [
+        "Valuta un master dedicato",
+        "Pubblica i tuoi contenuti",
+        "Fai tirocini in musei o redazioni"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si combinano spesso più lavori: musei, editoria, online, eventi.",
+      "azioni": [
+        "Costruisci un portfolio",
+        "Specializzati in un tema",
+        "Collabora con enti di ricerca"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Ricercatori e insegnanti possono passare alla divulgazione con un master e un portfolio.",
+    "azioni": [
+      "Valuta un master",
+      "Apri un canale o un blog",
+      "Proponi incontri al pubblico"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo contenuto pubblicato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Master o corso",
+      "cosa": "Ti dà strumenti e contatti."
+    },
+    {
+      "quando": "Primo incarico pagato",
+      "cosa": "Il passo nel mondo del lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla SISSA di Trieste c'è il Master in Comunicazione della Scienza «Franco Prattico», un corso di perfezionamento nato nel 1993.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, più un master.",
+  "prospettive": "Musei, enti e media cercano chi sa spiegare la scienza bene. Il lavoro è spesso a progetto e chi ha un pubblico proprio ha più occasioni.",
+  "carriereVicine": [
+    "giornalista",
+    "content-creator",
+    "podcaster",
+    "ricercatore-universitario",
+    "educatore-museale",
+    "conduttore-radio-tv"
+  ],
+  "fonti": [
+    {
+      "titolo": "Master in Comunicazione della Scienza «Franco Prattico»: bando 2026-2027",
+      "ente": "SISSA, Scuola Internazionale Superiore di Studi Avanzati",
+      "url": "https://mcs.sissa.it/sites/default/files/media/docs/2026-06/Bando%20di%20ammissione%20MCS_%202026-2027_EFC.pdf"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Molti divulgatori lavorano a progetto.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I master hanno una quota di iscrizione.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Fai amare la scienza",
+      "Lavoro vario",
+      "Impari sempre cose nuove"
+    ],
+    "contro": [
+      "Lavoro spesso a progetto",
+      "Concorrenza online",
+      "Bisogna verificare tutto"
+    ]
+  },
+  "stradeMigliori": [
+    "Studia bene una scienza",
+    "Allenati a spiegare",
+    "Costruisci un pubblico"
+  ],
+  "ai": "L'AI produce testi e video in fretta, a volte con errori. Cresce il valore di chi verifica e racconta con rigore."
+}

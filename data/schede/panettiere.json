@@ -1,0 +1,188 @@
+{
+  "slug": "panettiere",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara in un percorso IeFP o in un istituto alberghiero, e soprattutto in laboratorio. Chi guida la produzione di un panificio deve fare un corso regionale.",
+  "cosaFa": "Il panettiere prepara impasti, segue la lievitazione, forma e cuoce pane, focacce e prodotti da forno. Sceglie le farine, cura l'igiene, controlla i forni e spesso vende al banco o rifornisce bar e ristoranti.",
+  "giornataTipo": "Si comincia molto presto, di notte o all'alba, per avere il pane pronto al mattino. Il lavoro è in piedi, con caldo e ritmi precisi.",
+  "doveLavora": [
+    "Panifici artigiani",
+    "Laboratori industriali",
+    "Supermercati",
+    "Ristoranti e hotel",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Impasti e lievitazione",
+      "Uso dei forni",
+      "Farine e materie prime",
+      "Igiene alimentare",
+      "Organizzazione della produzione"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Resistenza",
+      "Organizzazione",
+      "Costanza",
+      "Creatività"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale",
+    "Creatività",
+    "Autonomia",
+    "Vedere il risultato"
+  ],
+  "strade": [
+    {
+      "nome": "Artigiano",
+      "testo": "Pane di qualità e lievito madre."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Produzione su grande scala."
+    },
+    {
+      "nome": "Pasticceria",
+      "testo": "Prodotti dolci da forno."
+    },
+    {
+      "nome": "Impresa",
+      "testo": "Panificio tuo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un IeFP per la panificazione o un istituto alberghiero sono vicini.",
+      "azioni": [
+        "Fai il pane in casa",
+        "Prova lieviti e farine diverse",
+        "Visita un panificio"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in panifici ti danno il ritmo del mestiere.",
+      "azioni": [
+        "Fai uno stage in un panificio",
+        "Impara le regole di igiene",
+        "Studia le farine"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi di panificazione e il corso per responsabile dell'attività produttiva.",
+      "azioni": [
+        "Segui corsi sul lievito madre",
+        "Prendi l'attestato di igiene alimentare",
+        "Impara a calcolare i costi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aiuto panettiere a responsabile di produzione, fino ad aprire un forno tuo.",
+      "azioni": [
+        "Specializzati in prodotti tipici",
+        "Impara la gestione",
+        "Costruisci clienti fissi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano panettieri da adulti partendo da un corso e da un lavoro in laboratorio.",
+    "azioni": [
+      "Segui un corso di panificazione",
+      "Lavora in un panificio",
+      "Valuta il corso per responsabile"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo pane venduto",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Corso per responsabile",
+      "cosa": "Serve per guidare un panificio."
+    },
+    {
+      "quando": "Forno tuo",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Ogni panificio indica un responsabile dell'attività produttiva; in Veneto deve fare un corso di 150 ore tra teoria e laboratorio, con verifica finale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di scuola, più pratica in laboratorio.",
+  "prospettive": "I panettieri bravi sono richiesti e molti forni cercano chi continui il mestiere. Il pane di qualità ha un pubblico in crescita.",
+  "carriereVicine": [
+    "pasticcere",
+    "pizzaiolo",
+    "cuoco",
+    "tecnologo-alimentare",
+    "barista",
+    "imprenditore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Responsabile delle imprese di panificazione",
+      "ente": "Regione del Veneto, Rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/responsabile-imprese-panificazione"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto della panificazione; il lavoro notturno ha maggiorazioni. In proprio dipende dalle vendite."
+    },
+    "costi": {
+      "testo": "IeFP e istituti statali costano poco; aprire un forno richiede un investimento."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Mestiere richiesto",
+      "Prodotto che tutti usano",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Orari notturni",
+      "Lavoro fisico e caldo",
+      "Poche ferie nei periodi di festa"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai pratica in un buon laboratorio",
+    "Studia lieviti e farine",
+    "Impara a gestire i costi"
+  ],
+  "ai": "Macchine e software aiutano a dosare e programmare i forni. Il gusto e la cura dell'impasto restano artigiani."
+}

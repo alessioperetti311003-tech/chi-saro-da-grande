@@ -1,0 +1,188 @@
+{
+  "slug": "orafo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara in un istituto d'arte o professionale, in percorsi IeFP e accademie di oreficeria, e soprattutto in bottega accanto a un orafo esperto.",
+  "cosaFa": "L'orafo disegna e realizza gioielli e oggetti in oro, argento e altri metalli: fonde, lamina, salda, incastona pietre, lucida. Ripara gioielli, crea pezzi su misura e lavora anche con il disegno al computer e le stampanti 3D.",
+  "giornataTipo": "Si lavora al banco, con attrezzi piccoli e precisi e la lente. Le giornate alternano disegno, lavorazione e rapporti con i clienti.",
+  "doveLavora": [
+    "Laboratori artigiani",
+    "Aziende orafe",
+    "Gioiellerie",
+    "Distretti orafi",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lavorazione dei metalli",
+      "Incastonatura",
+      "Disegno del gioiello",
+      "Modellazione 3D",
+      "Riparazioni"
+    ],
+    "trasversali": [
+      "Manualità fine",
+      "Pazienza",
+      "Senso estetico",
+      "Precisione",
+      "Concentrazione"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Lavoro manuale",
+    "Autonomia",
+    "Bellezza"
+  ],
+  "strade": [
+    {
+      "nome": "Artigianato",
+      "testo": "Pezzi unici e su misura."
+    },
+    {
+      "nome": "Industria",
+      "testo": "Produzione nelle aziende orafe."
+    },
+    {
+      "nome": "Incastonatore",
+      "testo": "Specializzazione sulle pietre."
+    },
+    {
+      "nome": "Design",
+      "testo": "Progettazione di collezioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un liceo artistico, un istituto professionale o un IeFP sono vicini.",
+      "azioni": [
+        "Disegna oggetti",
+        "Prova lavori di precisione",
+        "Visita una bottega orafa"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di oreficeria, disegno e stage in bottega.",
+      "azioni": [
+        "Fai uno stage in laboratorio",
+        "Impara il disegno tecnico",
+        "Prova un programma di modellazione 3D"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademie e corsi di oreficeria, poi anni di pratica in bottega.",
+      "azioni": [
+        "Affianca un orafo esperto",
+        "Specializzati in una tecnica",
+        "Costruisci un portfolio di pezzi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da apprendista a orafo, fino ad aprire un laboratorio tuo.",
+      "azioni": [
+        "Sviluppa uno stile",
+        "Impara a vendere i tuoi pezzi",
+        "Aggiornati sul digitale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può imparare il mestiere anche da adulti con corsi intensivi e bottega.",
+    "azioni": [
+      "Segui un corso di oreficeria",
+      "Cerca una bottega che ti formi",
+      "Costruisci un portfolio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo anello fatto da te",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Anni di bottega",
+      "cosa": "Ti danno il mestiere."
+    },
+    {
+      "quando": "Laboratorio tuo",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Chi fabbrica, importa o vende oggetti in metalli preziosi deve avere un marchio di identificazione (decreto legislativo 251 del 1999); ogni Camera di commercio tiene il registro degli assegnatari.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di scuola, più anni di bottega.",
+  "prospettive": "Il made in Italy dell'oreficeria cerca artigiani giovani. Chi unisce mano e strumenti digitali ha più possibilità.",
+  "carriereVicine": [
+    "designer",
+    "fabbro",
+    "restauratore",
+    "fashion-designer",
+    "tatuatore",
+    "sarto"
+  ],
+  "fonti": [
+    {
+      "titolo": "Metalli preziosi",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/normativa-tecnica/metrologia/metalli-preziosi"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore orafo; in proprio il guadagno dipende dai clienti e dal valore del lavoro."
+    },
+    "costi": {
+      "testo": "Accademie private e attrezzatura hanno un costo; IeFP e istituti statali costano poco."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei oggetti preziosi",
+      "Lavoro creativo e preciso",
+      "Mestiere che resta"
+    ],
+    "contro": [
+      "Serve tanta pratica",
+      "Lavoro da seduto per molte ore",
+      "Mercato legato al prezzo dei metalli"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta pratica in bottega",
+    "Impara la modellazione 3D",
+    "Sviluppa uno stile tuo"
+  ],
+  "ai": "Software e stampanti 3D aiutano a progettare e creare modelli. Rifinitura, incastonatura e qualità restano lavoro di mani esperte."
+}

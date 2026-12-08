@@ -1,0 +1,183 @@
+{
+  "slug": "disegnatore-cad",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con un diploma tecnico (meccanica, costruzioni, elettrotecnica), un IeFP o un ITS, e con corsi sui programmi CAD.",
+  "cosaFa": "Il disegnatore CAD trasforma idee e calcoli in disegni tecnici precisi al computer: pezzi meccanici, impianti, edifici, mobili. Prepara tavole e modelli 3D, li aggiorna con le modifiche e li condivide con produzione e cantiere.",
+  "giornataTipo": "Si lavora al computer, in ufficio tecnico, con riunioni con progettisti e produzione. Le scadenze dei progetti dettano il ritmo.",
+  "doveLavora": [
+    "Uffici tecnici di aziende",
+    "Studi di ingegneria e architettura",
+    "Industria meccanica",
+    "Arredamento",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Software CAD 2D e 3D",
+      "Disegno tecnico",
+      "Norme del disegno",
+      "Materiali",
+      "Lettura di progetti"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Concentrazione",
+      "Visione nello spazio",
+      "Lavoro in squadra",
+      "Rispetto delle scadenze"
+    ]
+  },
+  "valori": [
+    "Precisione",
+    "Stabilità",
+    "Creatività",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Meccanica",
+      "testo": "Pezzi e macchine."
+    },
+    {
+      "nome": "Edilizia",
+      "testo": "Edifici e impianti."
+    },
+    {
+      "nome": "Arredo",
+      "testo": "Mobili e interni."
+    },
+    {
+      "nome": "BIM",
+      "testo": "Modelli digitali degli edifici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o un IeFP sono la strada più diretta.",
+      "azioni": [
+        "Disegna oggetti in prospettiva",
+        "Prova un programma 3D gratuito",
+        "Cura matematica"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Disegno tecnico e laboratori CAD sono la base.",
+      "azioni": [
+        "Impara un programma CAD",
+        "Fai uno stage in un ufficio tecnico",
+        "Costruisci un portfolio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "ITS Academy, corsi CAD e certificazioni sui programmi.",
+      "azioni": [
+        "Prendi una certificazione CAD",
+        "Impara il BIM",
+        "Fai tirocini"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da disegnatore a progettista o responsabile dell'ufficio tecnico.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara più programmi",
+        "Studia per progettare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da officina o cantiere può passare all'ufficio tecnico con corsi CAD.",
+    "azioni": [
+      "Segui un corso CAD",
+      "Porta la tua esperienza pratica",
+      "Costruisci un portfolio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo disegno usato in produzione",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Certificazione CAD",
+      "cosa": "Ti rende più richiesto."
+    },
+    {
+      "quando": "Primo progetto tuo",
+      "cosa": "Il salto verso la progettazione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di istituto tecnico, più corsi.",
+  "prospettive": "Aziende e studi cercano chi sa usare bene CAD e BIM. Chi si limita al disegno rischia di più: conviene crescere verso la progettazione.",
+  "carriereVicine": [
+    "bim-specialist",
+    "geometra",
+    "ingegnere-meccanico",
+    "interior-designer",
+    "operatore-cnc",
+    "designer"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore in cui lavori; da freelance dipende dai progetti."
+    },
+    "costi": {
+      "testo": "Istituti statali e ITS costano poco; licenze e certificazioni possono costare."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro preciso e creativo",
+      "Richiesto in tanti settori",
+      "Lavoro al chiuso"
+    ],
+    "contro": [
+      "Molte ore al computer",
+      "Scadenze strette",
+      "Modifiche continue"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene più programmi",
+    "Studia il BIM",
+    "Punta alla progettazione"
+  ],
+  "ai": "Il CAD genera forme e controlla errori in automatico. Serve chi capisce il progetto e prende le decisioni giuste."
+}

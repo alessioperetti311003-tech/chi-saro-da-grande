@@ -1,0 +1,190 @@
+{
+  "slug": "astronauta",
+  "verificatoIl": "2026-12-08",
+  "accesso": "In Europa gli astronauti li seleziona l'Agenzia spaziale europea (ESA) con selezioni rare: serve almeno una laurea magistrale in scienze, medicina, ingegneria, matematica o informatica.",
+  "cosaFa": "L'astronauta si addestra per anni e partecipa a missioni nello spazio: fa esperimenti scientifici sulla Stazione spaziale, controlla sistemi, fa attività fuori dalla stazione, racconta il lavoro al pubblico. Tra una missione e l'altra lavora a terra nei programmi spaziali.",
+  "giornataTipo": "A terra si alternano addestramento fisico, studio dei sistemi, simulazioni e lingue. In missione le giornate sono programmate minuto per minuto.",
+  "doveLavora": [
+    "Agenzia spaziale europea",
+    "Agenzie spaziali nazionali",
+    "Stazione spaziale internazionale",
+    "Centri di addestramento",
+    "Aeronautica militare"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Formazione scientifica o tecnica",
+      "Sistemi di bordo",
+      "Lingue, in particolare inglese",
+      "Procedure di sicurezza",
+      "Esperimenti scientifici"
+    ],
+    "trasversali": [
+      "Calma",
+      "Lavoro in squadra",
+      "Resistenza fisica e mentale",
+      "Adattabilità",
+      "Capacità di comunicare"
+    ]
+  },
+  "valori": [
+    "Scoprire",
+    "Imparare sempre",
+    "Varietà",
+    "Servire una missione comune"
+  ],
+  "strade": [
+    {
+      "nome": "Scienziato",
+      "testo": "Biologia, fisica, medicina."
+    },
+    {
+      "nome": "Ingegnere",
+      "testo": "Sistemi e veicoli spaziali."
+    },
+    {
+      "nome": "Pilota collaudatore",
+      "testo": "Volo e test."
+    },
+    {
+      "nome": "Riserva",
+      "testo": "Astronauti pronti per missioni future."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Matematica, scienze e inglese sono la base.",
+      "azioni": [
+        "Studia il cielo e lo spazio",
+        "Fai sport con costanza",
+        "Cura l'inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei scientifici e istituti tecnici aiutano. Partecipa a gare di scienze.",
+      "azioni": [
+        "Partecipa a olimpiadi di scienze",
+        "Studia l'inglese a livello alto",
+        "Fai attività di squadra"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea magistrale in scienze, medicina, ingegneria, matematica o informatica, poi esperienza professionale.",
+      "azioni": [
+        "Scegli un campo che ti appassiona",
+        "Fai esperienze internazionali",
+        "Valuta il dottorato o il volo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora nel proprio campo in attesa di una selezione: molti astronauti vengono dalla ricerca, dall'ingegneria o dall'aeronautica.",
+      "azioni": [
+        "Costruisci esperienza",
+        "Cura la salute",
+        "Segui gli avvisi dell'ESA"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Le selezioni accettano persone con esperienza professionale: si può arrivare da ricerca, medicina, ingegneria o volo.",
+    "azioni": [
+      "Segui le selezioni dell'ESA",
+      "Cura salute e lingue",
+      "Lavora nel settore spaziale"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della laurea",
+      "cosa": "Deve essere in un campo richiesto."
+    },
+    {
+      "quando": "Selezione ESA",
+      "cosa": "Arriva di rado: va colta."
+    },
+    {
+      "quando": "Prima missione",
+      "cosa": "Dopo anni di addestramento."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per candidarsi all'ESA servono la cittadinanza di uno Stato membro o associato e almeno una laurea magistrale in scienze naturali, medicina, ingegneria, matematica o informatica.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'ultima selezione dell'ESA ha raccolto le domande dal 31 marzo al 28 maggio 2021.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di università, più anni di esperienza e di addestramento.",
+  "prospettive": "I posti sono pochissimi e le selezioni rare. Chi lavora nel settore spaziale come scienziato o ingegnere ha comunque tante strade.",
+  "carriereVicine": [
+    "ingegnere-aerospaziale",
+    "astrofisico",
+    "pilota-militare",
+    "fisico",
+    "medico",
+    "ingegnere-robotico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Attributes of an astronaut",
+      "ente": "European Space Agency (ESA)",
+      "url": "https://www.esa.int/About_Us/Careers_at_ESA/ESA_Astronaut_Selection/Attributes_of_an_astronaut"
+    },
+    {
+      "titolo": "Join the new era of exploration as an ESA astronaut",
+      "ente": "European Space Agency (ESA)",
+      "url": "https://esa.int/About_Us/Careers_at_ESA/ESA_Astronaut_Selection/Join_the_new_era_of_exploration_as_an_ESA_astronaut"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Gli astronauti sono dipendenti dell'agenzia spaziale, con lo stipendio previsto per il loro ruolo."
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Vai nello spazio",
+      "Lavori per la scienza",
+      "Squadra internazionale"
+    ],
+    "contro": [
+      "Pochissimi posti",
+      "Addestramento lungo e duro",
+      "Lontananza da casa"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una laurea richiesta",
+    "Cura salute e inglese",
+    "Lavora nel settore spaziale"
+  ],
+  "ai": "Robot e AI aiutano nelle missioni. L'esplorazione umana resta fatta di persone."
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "giardiniere",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso IeFP agricolo o con corsi regionali. Per avviare un'impresa che cura il verde per altri serve la qualifica di manutentore del verde.",
+  "cosaFa": "Il giardiniere progetta, crea e cura giardini, parchi, terrazzi e aree verdi: pianta, pota, concima, taglia l'erba, monta impianti di irrigazione, protegge le piante da malattie e parassiti.",
+  "giornataTipo": "Si lavora all'aperto, spesso in squadra, con attrezzi e macchine. In primavera ed estate il lavoro aumenta; in inverno si fanno potature e lavori di progettazione.",
+  "doveLavora": [
+    "Imprese di giardinaggio",
+    "Vivai",
+    "Comuni e parchi",
+    "Ville, alberghi e condomini",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Conoscenza delle piante",
+      "Potatura",
+      "Irrigazione",
+      "Uso di macchine da giardino",
+      "Sicurezza"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Resistenza fisica",
+      "Senso estetico",
+      "Precisione",
+      "Rapporto con i clienti"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Lavoro all'aperto",
+    "Autonomia",
+    "Vedere il risultato"
+  ],
+  "strade": [
+    {
+      "nome": "Manutenzione",
+      "testo": "Cura di giardini e parchi."
+    },
+    {
+      "nome": "Progettazione",
+      "testo": "Nuovi giardini, con studi ulteriori."
+    },
+    {
+      "nome": "Alberi",
+      "testo": "Potature in quota, con corsi specifici."
+    },
+    {
+      "nome": "Vivaio",
+      "testo": "Produzione e vendita di piante."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP agricolo o un istituto agrario sono la strada più diretta.",
+      "azioni": [
+        "Coltiva un orto o un balcone",
+        "Impara i nomi delle piante",
+        "Aiuta in un giardino"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in vivai e imprese ti danno le basi.",
+      "azioni": [
+        "Fai uno stage in un'impresa del verde",
+        "Impara a usare gli attrezzi in sicurezza",
+        "Studia le piante della tua zona"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi regionali, qualifica di manutentore del verde, corsi su potatura e irrigazione.",
+      "azioni": [
+        "Prendi la qualifica di manutentore del verde",
+        "Fai corsi di potatura",
+        "Impara a leggere un progetto"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da operaio a caposquadra, fino ad aprire un'impresa tua.",
+      "azioni": [
+        "Specializzati",
+        "Impara preventivi e conti",
+        "Costruisci clienti fissi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti diventano giardinieri da adulti, partendo da un corso regionale.",
+    "azioni": [
+      "Segui il corso di manutentore del verde",
+      "Lavora in un'impresa del verde",
+      "Specializzati in un tipo di lavoro"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo giardino curato",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Qualifica di manutentore del verde",
+      "cosa": "Ti permette di lavorare in proprio."
+    },
+    {
+      "quando": "Prima impresa tua",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per l'idoneità di manutentore del verde (legge 154 del 2016) si frequenta un corso regionale di 180 ore, 120 di teoria e 60 di pratica, con esame finale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corso a tre o quattro anni di IeFP.",
+  "prospettive": "Città, imprese e privati curano sempre di più il verde. Il lavoro è stagionale in parte e premia chi si specializza.",
+  "carriereVicine": [
+    "paesaggista",
+    "agronomo",
+    "imprenditore-agricolo",
+    "guida-ambientale",
+    "dottore-forestale",
+    "naturalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Manutentore del verde",
+      "ente": "Regione del Veneto, Rete degli URP",
+      "url": "https://www.regione.veneto.it/web/rete-degli-urp-del-veneto/manutentore-verde"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore; in proprio il guadagno dipende dai clienti e dalla stagione."
+    },
+    "costi": {
+      "testo": "IeFP e molti corsi regionali sono gratuiti; aprire un'impresa richiede attrezzi e mezzi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori all'aperto",
+      "Vedi crescere quello che fai",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Lavoro fisico",
+      "Dipende dal tempo",
+      "Lavoro stagionale"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi la qualifica di manutentore del verde",
+    "Specializzati in potatura o irrigazione",
+    "Impara a progettare"
+  ],
+  "ai": "Sensori e app aiutano a gestire irrigazione e salute delle piante. Il lavoro in giardino resta fatto a mano."
+}

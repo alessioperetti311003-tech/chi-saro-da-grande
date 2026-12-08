@@ -1,0 +1,195 @@
+{
+  "slug": "cloud-engineer",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva da informatica, ingegneria informatica o un ITS sull'informatica, con certificazioni dei grandi fornitori cloud.",
+  "cosaFa": "Il cloud engineer progetta e gestisce i sistemi su cui girano app e siti: server, reti, database e servizi nel cloud. Automatizza le installazioni, controlla costi e sicurezza, risolve i problemi quando qualcosa si blocca.",
+  "giornataTipo": "Lavoro al computer, spesso in parte da casa: configurazioni, script, monitoraggio dei sistemi, riunioni con sviluppatori. A volte reperibilità per le emergenze.",
+  "doveLavora": [
+    "Aziende di software",
+    "Società di consulenza",
+    "Banche e grandi aziende",
+    "Fornitori di servizi cloud",
+    "Startup"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Piattaforme cloud",
+      "Reti e sistemi",
+      "Automazione e script",
+      "Container",
+      "Sicurezza informatica"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Precisione",
+      "Calma",
+      "Lavoro in squadra",
+      "Voglia di aggiornarsi"
+    ]
+  },
+  "valori": [
+    "Tecnologia",
+    "Imparare sempre",
+    "Guadagno",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Infrastruttura",
+      "testo": "Server e reti nel cloud."
+    },
+    {
+      "nome": "DevOps",
+      "testo": "Automazione tra sviluppo e sistemi."
+    },
+    {
+      "nome": "Sicurezza",
+      "testo": "Protezione dei sistemi cloud."
+    },
+    {
+      "nome": "Architetto cloud",
+      "testo": "Progettazione di soluzioni."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico informatico o un liceo scientifico vanno bene.",
+      "azioni": [
+        "Prova a programmare",
+        "Installa un sistema su un vecchio computer",
+        "Cura matematica e inglese"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Informatica, reti e inglese sono la base.",
+      "azioni": [
+        "Impara Linux",
+        "Crea un piccolo sito online",
+        "Partecipa a progetti di classe"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in informatica o ingegneria, oppure ITS; poi certificazioni cloud.",
+      "azioni": [
+        "Prendi una certificazione cloud",
+        "Fai tirocini",
+        "Costruisci progetti su piattaforme gratuite"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico junior a engineer e architetto cloud.",
+      "azioni": [
+        "Specializzati",
+        "Aggiorna le certificazioni",
+        "Impara la sicurezza"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Tecnici informatici e sistemisti possono passare al cloud con corsi e certificazioni.",
+    "azioni": [
+      "Segui un corso cloud",
+      "Prendi una certificazione",
+      "Costruisci un progetto"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo sistema messo online",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Prima certificazione",
+      "cosa": "Ti rende più richiesto."
+    },
+    {
+      "quando": "Primo progetto in produzione",
+      "cosa": "Grande responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque di università, più certificazioni.",
+  "prospettive": "Quasi tutte le aziende usano il cloud e cercano chi sa gestirlo in modo sicuro. È uno dei profili digitali più richiesti.",
+  "carriereVicine": [
+    "tecnico-reti",
+    "esperto-cybersecurity",
+    "sviluppatore-software",
+    "ingegnere-informatico",
+    "tecnico-informatico",
+    "data-scientist"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. Le certificazioni cloud hanno un costo d'esame.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Molto richiesto",
+      "Lavoro anche da remoto",
+      "Buone possibilità di crescita"
+    ],
+    "contro": [
+      "Aggiornamento continuo",
+      "Reperibilità per le emergenze",
+      "Molte ore al computer"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene Linux e le reti",
+    "Prendi certificazioni",
+    "Costruisci progetti veri"
+  ],
+  "ai": "L'AI scrive configurazioni e trova errori. Serve chi progetta sistemi sicuri e ne risponde."
+}

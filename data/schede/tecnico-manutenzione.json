@@ -1,0 +1,192 @@
+{
+  "slug": "tecnico-manutenzione",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si arriva con un diploma tecnico (meccanica, elettronica, elettrotecnica), un percorso IeFP o un ITS Academy, poi si impara molto sul campo.",
+  "cosaFa": "Il tecnico della manutenzione tiene in funzione macchine e impianti di fabbriche, ospedali, edifici e trasporti: fa controlli periodici, ripara i guasti, sostituisce pezzi, aggiorna i registri e aiuta a prevenire i fermi.",
+  "giornataTipo": "Giri di controllo, interventi programmati e chiamate per guasti improvvisi. Si lavora spesso a turni e in squadra con elettricisti e meccanici.",
+  "doveLavora": [
+    "Industria",
+    "Ospedali e grandi edifici",
+    "Trasporti",
+    "Imprese di manutenzione",
+    "Impianti energetici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Meccanica",
+      "Elettrotecnica",
+      "Lettura di schemi",
+      "Ricerca dei guasti",
+      "Sicurezza"
+    ],
+    "trasversali": [
+      "Problem solving",
+      "Calma",
+      "Precisione",
+      "Lavoro in squadra",
+      "Affidabilità"
+    ]
+  },
+  "valori": [
+    "Far funzionare le cose",
+    "Stabilità",
+    "Varietà",
+    "Lavoro concreto"
+  ],
+  "strade": [
+    {
+      "nome": "Meccanica",
+      "testo": "Macchine e impianti meccanici."
+    },
+    {
+      "nome": "Elettrica",
+      "testo": "Quadri e motori elettrici."
+    },
+    {
+      "nome": "Predittiva",
+      "testo": "Sensori e dati per prevenire i guasti."
+    },
+    {
+      "nome": "Responsabile",
+      "testo": "Coordinare la manutenzione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico o professionale, oppure un IeFP, sono la strada più diretta.",
+      "azioni": [
+        "Smonta e capisci un oggetto",
+        "Cura matematica e tecnologia",
+        "Aiuta in un'officina"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in azienda sono fondamentali.",
+      "azioni": [
+        "Fai stage in fabbrica",
+        "Impara a leggere gli schemi",
+        "Studia la sicurezza"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Un ITS Academy o corsi specialistici su impianti, automazione ed energia.",
+      "azioni": [
+        "Valuta un ITS",
+        "Prendi abilitazioni utili",
+        "Impara strumenti di misura"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da tecnico a capo squadra o responsabile della manutenzione.",
+      "azioni": [
+        "Specializzati",
+        "Impara la manutenzione predittiva",
+        "Chiedi più responsabilità"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Operai, elettricisti e meccanici possono passare alla manutenzione con corsi pratici.",
+    "azioni": [
+      "Segui corsi su impianti",
+      "Chiedi di affiancare un manutentore",
+      "Valuta un ITS"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo guasto risolto",
+      "cosa": "Ti dà fiducia."
+    },
+    {
+      "quando": "Stage in azienda",
+      "cosa": "Ti mostra il lavoro vero."
+    },
+    {
+      "quando": "Primo ruolo di responsabilità",
+      "cosa": "Il passo verso la gestione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Prima di lavorare in cantiere devi fare la formazione sulla sicurezza. Durata e contenuti dei corsi per lavoratori e preposti sono fissati dall'Accordo Stato-Regioni del 17 aprile 2025, pubblicato il 24 maggio 2025.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da tre anni di IeFP a cinque di istituto tecnico, più eventuale ITS.",
+  "prospettive": "Ogni impianto ha bisogno di manutenzione e i tecnici esperti sono richiesti. Sensori e dati cambiano il lavoro: chi li sa usare cresce.",
+  "carriereVicine": [
+    "specialista-automazione",
+    "tecnico-automazione",
+    "elettricista",
+    "meccanico",
+    "frigorista",
+    "tecnico-manutenzione-aeronautica"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Accordo Stato-Regioni del 17 aprile 2025 in materia di formazione",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/temi-e-priorita/salute-e-sicurezza/focus/pagine/accordo-stato-regioni-del-17042025-materia-di-formazione"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del settore (spesso metalmeccanico); turni e reperibilità fanno crescere il totale."
+    },
+    "costi": {
+      "testo": "Istituti statali e ITS costano poco; molti corsi li paga l'azienda."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Molto richiesto",
+      "Lavoro vario",
+      "Si trova lavoro in tanti settori"
+    ],
+    "contro": [
+      "Turni e reperibilità",
+      "Guasti da risolvere in fretta",
+      "Lavoro a volte faticoso"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai stage lunghi",
+    "Impara elettrico e meccanico insieme",
+    "Studia la manutenzione predittiva"
+  ],
+  "ai": "Sensori e AI prevedono i guasti prima che arrivino. Serve chi interviene e capisce davvero le macchine."
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "sarto",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara in un percorso IeFP di abbigliamento, in un istituto di moda o in scuole di sartoria, e soprattutto in laboratorio accanto a chi sa.",
+  "cosaFa": "Il sarto prende le misure, crea il modello, taglia e cuce abiti su misura, li adatta al corpo con le prove e fa riparazioni e modifiche. Può lavorare anche per teatri, cinema e case di moda.",
+  "giornataTipo": "Si lavora al tavolo e alla macchina da cucire, con le prove dei clienti durante la giornata. Prima di eventi e cerimonie il lavoro aumenta.",
+  "doveLavora": [
+    "Sartorie artigiane",
+    "Case di moda",
+    "Teatri e produzioni",
+    "Aziende di abbigliamento",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Modellistica",
+      "Taglio",
+      "Cucito a mano e a macchina",
+      "Tessuti",
+      "Prove e modifiche"
+    ],
+    "trasversali": [
+      "Manualità fine",
+      "Pazienza",
+      "Senso estetico",
+      "Precisione",
+      "Ascolto del cliente"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Lavoro manuale",
+    "Autonomia",
+    "Bellezza"
+  ],
+  "strade": [
+    {
+      "nome": "Su misura",
+      "testo": "Abiti per clienti privati."
+    },
+    {
+      "nome": "Moda",
+      "testo": "Prototipi per le collezioni."
+    },
+    {
+      "nome": "Spettacolo",
+      "testo": "Costumi per teatro e cinema."
+    },
+    {
+      "nome": "Riparazioni",
+      "testo": "Modifiche e aggiusti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un IeFP di abbigliamento o un istituto di moda sono vicini.",
+      "azioni": [
+        "Prova a cucire",
+        "Disegna vestiti",
+        "Ripara un capo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori di modellistica e stage in sartoria.",
+      "azioni": [
+        "Fai uno stage in sartoria",
+        "Impara a prendere le misure",
+        "Studia i tessuti"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuole di sartoria e modellistica, poi tanta pratica.",
+      "azioni": [
+        "Segui un corso di modellistica",
+        "Affianca un sarto esperto",
+        "Costruisci un portfolio"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da aiuto a sarto, fino ad aprire una sartoria tua.",
+      "azioni": [
+        "Specializzati",
+        "Costruisci clienti fissi",
+        "Fai conoscere il tuo lavoro"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può imparare la sartoria anche da adulti con corsi e laboratorio.",
+    "azioni": [
+      "Segui un corso di sartoria",
+      "Fai pratica con modifiche",
+      "Cerca un laboratorio che ti formi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo capo fatto da te",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Anni di laboratorio",
+      "cosa": "Ti danno il mestiere."
+    },
+    {
+      "quando": "Sartoria tua",
+      "cosa": "Il passo verso l'autonomia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di scuola, più pratica in sartoria.",
+  "prospettive": "Le sartorie cercano giovani che continuino il mestiere, e la moda italiana ha bisogno di chi sa costruire un capo.",
+  "carriereVicine": [
+    "fashion-designer",
+    "costumista",
+    "orafo",
+    "make-up-artist",
+    "designer",
+    "commesso"
+  ],
+  "fonti": [
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente segui il contratto del tessile o dell'artigianato; in proprio dipende dai clienti."
+    },
+    "costi": {
+      "testo": "IeFP e istituti statali costano poco; le scuole private di sartoria si pagano."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei abiti unici",
+      "Mestiere richiesto",
+      "Puoi lavorare in proprio"
+    ],
+    "contro": [
+      "Serve molta pratica",
+      "Lavoro da seduto",
+      "Picchi prima delle cerimonie"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta pratica in laboratorio",
+    "Impara bene la modellistica",
+    "Specializzati"
+  ],
+  "ai": "Software e scanner aiutano con misure e modelli. Il taglio e la prova sul corpo restano lavoro del sarto."
+}

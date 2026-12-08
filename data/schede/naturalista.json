@@ -1,0 +1,182 @@
+{
+  "slug": "naturalista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si studia scienze naturali all'università: laurea triennale e magistrale in scienze della natura.",
+  "cosaFa": "Il naturalista studia piante, animali, rocce e ambienti naturali: fa censimenti e monitoraggi, valuta l'impatto di opere sull'ambiente, lavora alla tutela di parchi e specie, fa educazione ambientale e divulgazione.",
+  "giornataTipo": "Uscite sul campo con ogni tempo, raccolta di dati, poi analisi e relazioni in ufficio. In alcuni periodi si lavora di notte o all'alba per osservare gli animali.",
+  "doveLavora": [
+    "Parchi e aree protette",
+    "Studi di consulenza ambientale",
+    "Musei di storia naturale",
+    "Enti pubblici",
+    "Università e ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Riconoscimento di specie",
+      "Monitoraggio ambientale",
+      "Cartografia e GIS",
+      "Valutazione d'impatto",
+      "Educazione ambientale"
+    ],
+    "trasversali": [
+      "Spirito di osservazione",
+      "Pazienza",
+      "Resistenza fisica",
+      "Precisione",
+      "Capacità di raccontare"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Imparare sempre",
+    "Lavoro all'aperto",
+    "Proteggere l'ambiente"
+  ],
+  "strade": [
+    {
+      "nome": "Conservazione",
+      "testo": "Parchi e specie protette."
+    },
+    {
+      "nome": "Consulenza",
+      "testo": "Studi d'impatto ambientale."
+    },
+    {
+      "nome": "Musei",
+      "testo": "Collezioni e divulgazione."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Ecologia ed evoluzione."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scienze e uscite nella natura sono la base.",
+      "azioni": [
+        "Osserva e fotografa animali e piante",
+        "Tieni un quaderno di campo",
+        "Visita un parco naturale"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Licei e istituti agrari o ambientali vanno bene.",
+      "azioni": [
+        "Fai volontariato in un'area protetta",
+        "Partecipa a censimenti di uccelli",
+        "Studia biologia e geografia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Laurea in scienze naturali, poi magistrale in scienze della natura, con tanto lavoro sul campo.",
+      "azioni": [
+        "Fai tirocini in parchi o musei",
+        "Impara il GIS",
+        "Specializzati in un gruppo di organismi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Consulenze, parchi, musei, ricerca: spesso si lavora a progetto all'inizio.",
+      "azioni": [
+        "Costruisci esperienza di campo",
+        "Partecipa ai concorsi pubblici",
+        "Collabora con studi ambientali"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi viene da biologia, geologia o agraria può specializzarsi con la magistrale in scienze della natura.",
+    "azioni": [
+      "Controlla i requisiti della magistrale",
+      "Fai volontariato sul campo",
+      "Impara il GIS"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima uscita di campo",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Tesi sul campo",
+      "cosa": "Ti specializza."
+    },
+    {
+      "quando": "Primo incarico",
+      "cosa": "In un parco, un museo o uno studio."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le lauree della classe L-32 danno accesso diretto alla magistrale in Scienze della natura, classe LM-60.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di università.",
+  "prospettive": "Tutela della natura e valutazioni ambientali danno lavoro ai naturalisti, spesso con contratti a progetto. Chi sa usare dati e GIS ha più possibilità.",
+  "carriereVicine": [
+    "biologo",
+    "guida-ambientale",
+    "dottore-forestale",
+    "biologo-marino",
+    "tecnico-ambientale",
+    "divulgatore-scientifico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Laurea magistrale in Scienze della natura (LM-60): organizzazione",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://corsidilaurea.uniroma1.it/it/archive/2024/30061/organization"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori nella natura",
+      "Proteggi l'ambiente",
+      "Lavoro vario"
+    ],
+    "contro": [
+      "Spesso contratti a progetto",
+      "Lavoro con ogni tempo",
+      "Pochi posti stabili"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta esperienza sul campo",
+    "Impara il GIS",
+    "Specializzati in un gruppo di specie"
+  ],
+  "ai": "Fototrappole e AI riconoscono le specie da sole. Serve chi interpreta i dati e decide come proteggere un ambiente."
+}

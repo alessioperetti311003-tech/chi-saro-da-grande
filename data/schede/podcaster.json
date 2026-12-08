@@ -1,0 +1,170 @@
+{
+  "slug": "podcaster",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo. Si impara facendo: si sceglie un tema, si registra, si pubblica con costanza e si migliora ascoltando chi ascolta.",
+  "cosaFa": "Il podcaster ha un'idea per una serie audio, la prepara, la registra e la monta. Cerca ospiti, scrive scalette, cura il suono, pubblica le puntate sulle piattaforme e fa crescere la comunità. Spesso lavora anche per aziende, giornali o radio che vogliono un podcast.",
+  "giornataTipo": "Ricerca e scaletta, registrazione in studio o da casa, montaggio, pubblicazione e promozione sui social. A volte interviste in giro e riunioni con chi finanzia la serie.",
+  "doveLavora": [
+    "In proprio",
+    "Case di produzione audio",
+    "Giornali e radio",
+    "Agenzie di comunicazione",
+    "Aziende ed enti che fanno podcast"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura per l'audio",
+      "Registrazione e montaggio",
+      "Uso della voce",
+      "Intervista",
+      "Promozione sui social"
+    ],
+    "trasversali": [
+      "Costanza",
+      "Curiosità",
+      "Capacità di raccontare",
+      "Ascolto",
+      "Autonomia"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Autonomia",
+    "Raccontare",
+    "Imparare sempre"
+  ],
+  "strade": [
+    {
+      "nome": "Informazione",
+      "testo": "Inchieste e approfondimenti."
+    },
+    {
+      "nome": "Intrattenimento",
+      "testo": "Chiacchiere, comicità, storie."
+    },
+    {
+      "nome": "Divulgazione",
+      "testo": "Scienza, storia, cultura."
+    },
+    {
+      "nome": "Branded",
+      "testo": "Podcast per aziende ed enti."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Ascolta tanti podcast e prova a registrare.",
+      "azioni": [
+        "Registra una puntata con il telefono",
+        "Ascolta generi diversi",
+        "Allena la voce leggendo ad alta voce"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Radio scolastica, giornalino e progetti di classe sono una palestra.",
+      "azioni": [
+        "Fai radio a scuola",
+        "Impara un programma di montaggio audio",
+        "Intervista qualcuno che stimi"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Comunicazione, giornalismo o lettere aiutano; corsi di audio e montaggio danno il mestiere.",
+      "azioni": [
+        "Segui un corso di montaggio audio",
+        "Pubblica una serie breve",
+        "Studia come si promuove un podcast"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si alternano progetti propri e lavori per altri: produzione, montaggio, conduzione.",
+      "azioni": [
+        "Costruisci un portfolio",
+        "Proponi idee a produzioni e aziende",
+        "Cura la comunità di ascoltatori"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può iniziare a qualsiasi età partendo da un tema che conosci bene.",
+    "azioni": [
+      "Scegli un tema tuo",
+      "Pubblica con regolarità",
+      "Impara le basi del suono"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima puntata pubblicata",
+      "cosa": "Il passo più difficile."
+    },
+    {
+      "quando": "Primi ascoltatori fedeli",
+      "cosa": "Ti dicono cosa funziona."
+    },
+    {
+      "quando": "Primo lavoro pagato",
+      "cosa": "Spesso arriva da un'azienda o da una produzione."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa: conta la pratica.",
+  "prospettive": "I podcast sono cresciuti e molte realtà ne producono uno. Vivere solo dei propri podcast è raro: spesso si unisce produzione per altri, radio e comunicazione.",
+  "carriereVicine": [
+    "content-creator",
+    "conduttore-radio-tv",
+    "giornalista",
+    "divulgatore-scientifico",
+    "tecnico-audio",
+    "autore-tv"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna con sponsor, piattaforme, produzioni per aziende e lavori di montaggio: entrate molto variabili."
+    },
+    "costi": {
+      "testo": "Per iniziare bastano un microfono e un computer; i corsi sono facoltativi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Racconti quello che ti appassiona",
+      "Puoi iniziare con poco",
+      "Lavori con le persone e le storie"
+    ],
+    "contro": [
+      "Entrate incerte",
+      "Serve molta costanza",
+      "Tanta concorrenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Pubblica con regolarità",
+    "Cura bene il suono",
+    "Scegli un tema riconoscibile"
+  ],
+  "ai": "L'AI pulisce l'audio, trascrive e aiuta a montare. Le idee, la voce e il rapporto con chi ascolta restano tuoi."
+}

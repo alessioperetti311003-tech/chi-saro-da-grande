@@ -466,7 +466,7 @@
    "digitale"
   ],
   "inBreve": "Racconta la scienza in modo chiaro a tutti, con video, articoli, podcast ed eventi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "bioinformatico",
@@ -492,7 +492,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Vola nello spazio per fare esperimenti e manutenzione, dopo anni di studio e selezioni rare e difficili.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "meteorologo",
@@ -669,7 +669,7 @@
    "digitale"
   ],
   "inBreve": "Gestisce i server e i servizi cloud su cui girano siti e app, tenendoli sempre attivi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ux-ui-designer",
@@ -964,7 +964,7 @@
    "digitale"
   ],
   "inBreve": "Trasforma idee e calcoli in disegni tecnici e modelli 3D da mandare in produzione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-manutenzione",
@@ -980,7 +980,7 @@
    "senza-laurea"
   ],
   "inBreve": "Controlla e ripara macchinari e impianti perché la produzione non si fermi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "controllo-qualita",
@@ -1201,7 +1201,7 @@
    "green"
   ],
   "inBreve": "Installa e mantiene condizionatori, pompe di calore e caldaie.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-domotica",
@@ -1218,7 +1218,7 @@
    "digitale"
   ],
   "inBreve": "Rende case ed edifici intelligenti collegando luci, sensori e impianti a un unico sistema.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "riparatore-elettronica",
@@ -1252,7 +1252,7 @@
    "in-proprio"
   ],
   "inBreve": "Taglia e cuce abiti su misura e fa riparazioni e modifiche.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "orafo",
@@ -1269,7 +1269,7 @@
    "in-proprio"
   ],
   "inBreve": "Progetta e realizza gioielli lavorando metalli preziosi e pietre.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "energy-manager",
@@ -1366,7 +1366,7 @@
    "green"
   ],
   "inBreve": "Studia piante, animali e ambienti naturali e lavora per proteggerli.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-economia-circolare",
@@ -1382,7 +1382,7 @@
    "green"
   ],
   "inBreve": "Progetta sistemi per recuperare, riusare e riciclare materiali e rifiuti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "veterinario",
@@ -1455,7 +1455,7 @@
    "senza-laurea"
   ],
   "inBreve": "Cura ogni giorno gli animali da allevamento, dalla salute all'alimentazione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "enologo",
@@ -1531,7 +1531,7 @@
    "in-proprio"
   ],
   "inBreve": "Progetta e cura giardini, parchi e aree verdi in ogni stagione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "cuoco",
@@ -1825,7 +1825,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Segue i clienti di una banca su conti, prestiti, mutui e risparmi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "attuario",
@@ -2080,7 +2080,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Sceglie fornitori e prodotti, tratta i prezzi e gestisce gli acquisti di un'azienda.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "social-media-manager",
@@ -2236,7 +2236,7 @@
    "senza-laurea"
   ],
   "inBreve": "Progetta, registra e pubblica podcast, costruendo un pubblico che ascolta con costanza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ecommerce-manager",
@@ -2436,7 +2436,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Scrive le storie e i dialoghi di film, serie e videogiochi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "scrittore",
@@ -2661,7 +2661,7 @@
    "in-proprio"
   ],
   "inBreve": "Progetta gli interni di case, negozi e uffici: spazi, luci, materiali e arredi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "paesaggista",
@@ -2706,7 +2706,7 @@
    "in-proprio"
   ],
   "inBreve": "Aiuta a vendere, comprare e affittare case e locali, seguendo la trattativa.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "capo-cantiere",
@@ -2809,7 +2809,7 @@
    "concorso"
   ],
   "inBreve": "Rappresenta l'Italia all'estero e cura i rapporti con gli altri Paesi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "giurista-impresa",
@@ -3158,7 +3158,7 @@
    "concorso"
   ],
   "inBreve": "Lavora nell'Esercito, nella Marina o nell'Aeronautica, in Italia e in missioni internazionali.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "ufficiale",
@@ -3172,7 +3172,7 @@
    "concorso"
   ],
   "inBreve": "Guida reparti e persone nelle forze armate, dopo una formazione in accademia.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "polizia-locale",
@@ -3544,7 +3544,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Studia culture e comunità osservandole da vicino, anche nelle aziende e nelle città.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "sociologo",
@@ -3735,7 +3735,7 @@
    "digitale"
   ],
   "inBreve": "Analizza video e dati delle partite per aiutare allenatori e atleti a migliorare.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "manager-sportivo",
@@ -3860,7 +3860,7 @@
    "in-proprio"
   ],
   "inBreve": "Prepara pane, focacce e prodotti da forno, spesso di notte o all'alba.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "barman",
