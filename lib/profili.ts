@@ -4,6 +4,7 @@ import { randomBytes } from "node:crypto";
 import Stripe from "stripe";
 import { supabaseAmministratore, supabaseSessione } from "@/lib/supabase/server";
 import { inviaEmail, modello } from "@/lib/email";
+import { riepilogoOrdine } from "@/lib/ordini";
 import type { Fascia, Risposte } from "@/lib/percorso";
 
 export const stripe = () => (process.env.STRIPE_SECRET_KEY ? new Stripe(process.env.STRIPE_SECRET_KEY) : null);
@@ -56,8 +57,20 @@ export async function sbloccaDaSessione(sessione: Stripe.Checkout.Session, sito:
         "Il link qui sotto è personale: chi lo ha può vedere il profilo.",
       ],
       pulsante: { testo: "Apri il profilo", url: linkProfilo(sito, riga) },
+      nota: [
+        "Conferma dell'ordine, da conservare.",
+        ...riepilogoOrdine({
+          prodotto: "Profilo di orientamento completo (contenuto digitale)",
+          importo: sessione.amount_total ?? 0,
+          quando: new Date((sessione.created ?? Date.now() / 1000) * 1000),
+          sessione: sessione.id,
+          rinuncia:
+            "Prima di pagare hai chiesto di vedere subito il profilo completo e hai confermato di sapere che, una volta sbloccato, perdi il diritto di recesso (art. 59, comma 1, lettera o, del Codice del consumo). Restano la garanzia legale e il rimborso se il profilo non si apre.",
+          sito,
+        }),
+      ].join("\n"),
     });
-    await inviaEmail({ a: email, oggetto: "Il tuo profilo Chi Sarò Da Grande", ...m });
+    await inviaEmail({ a: email, oggetto: "Il tuo profilo Chi Sarò Da Grande: conferma dell'ordine", ...m });
   }
   return true;
 }

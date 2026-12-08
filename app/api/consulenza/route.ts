@@ -4,6 +4,7 @@ import { caricaProfilo, stripe } from "@/lib/profili";
 import { emailValida } from "@/lib/accesso";
 import { DURATA, collegaSessione, liberaOrario, orariLiberi, quando, tieniOrario } from "@/lib/consulenze";
 import { consulenzeAttive, indirizzoSito, prezzoConsulenzaCentesimi } from "@/lib/servizi";
+import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
 
 export const runtime = "nodejs";
 const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: false, errore: messaggio }, { status: stato });
@@ -19,6 +20,7 @@ export async function POST(req: Request) {
   if (!s || !consulenzeAttive()) return errore(503, "Le consulenze non sono ancora attive.");
   const d = await req.json().catch(() => null);
   if (!d) return errore(400, "Richiesta non valida.");
+  if (!(await consentito("consulenza", indirizzoDi(req), 10, 60))) return troppe();
   if (d.maggiorenne !== true) return errore(400, "La prenotazione la fa un maggiorenne.");
   if (d.condizioni !== true || d.avvio !== true) return errore(400, "Per continuare servono le conferme.");
   const nome = testo(d.nome, 60);
@@ -59,7 +61,7 @@ export async function POST(req: Request) {
             currency: "eur",
             unit_amount: prezzoConsulenzaCentesimi(),
             product_data: {
-              name: `Consulenza individuale di orientamento (${DURATA} minuti)`,
+              name: `Consulenza di orientamento (${DURATA} minuti)`,
               description: `In videochiamata, ${quando(inizio)}.`,
             },
           },

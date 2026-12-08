@@ -1,5 +1,6 @@
 import { Logo } from "@/components/ui";
 import { SITO } from "@/lib/sito";
+import { PreferenzeCookie } from "@/components/cookie";
 
 export function Intestazione() {
   return (
@@ -31,7 +32,7 @@ export function Intestazione() {
 
 const LINK = [
   { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["Il mio profilo", "/profilo"]] },
-  { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni di vendita e recesso", "/termini"], ["Trasparenza e AI", "/trasparenza"]] },
+  { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni di vendita e recesso", "/termini"], ["Trasparenza e AI", "/trasparenza"], ["Recedere dal contratto qui", "/termini#recesso"]] },
 ] as const;
 
 export function PieDiPagina() {
@@ -56,6 +57,11 @@ export function PieDiPagina() {
                   <a href={href} className="hover:text-ink hover:underline">{nome}</a>
                 </li>
               ))}
+              {g.titolo === "Regole" && (
+                <li>
+                  <PreferenzeCookie />
+                </li>
+              )}
             </ul>
           </nav>
         ))}

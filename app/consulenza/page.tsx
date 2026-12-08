@@ -27,7 +27,7 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
       <Intestazione />
       <main className="px-6 pb-16 pt-10">
         <div className="mx-auto max-w-3xl">
-          <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Consulenza individuale</p>
+          <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Consulenza di orientamento</p>
           <h1 className="mt-2 text-[32px] font-extrabold leading-[38px] md:text-[42px] md:leading-[48px]">
             Una consulenza di orientamento, a partire dal tuo <span className="evidenzia">profilo</span>
           </h1>

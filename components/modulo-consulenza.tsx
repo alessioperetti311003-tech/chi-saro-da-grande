@@ -2,6 +2,7 @@
 
 // Prenotazione della consulenza: giorno, ora, dati di contatto, conferme, poi il pagamento su Stripe.
 import { useState } from "react";
+import { evento } from "@/lib/consenso";
 import type { Giorno } from "@/lib/consulenze";
 
 const campo = "mt-1 w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none";
@@ -96,8 +97,10 @@ export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { g
       body: JSON.stringify({ ...dati, ...conferme, minorenne, inizio, profilo, chiave }),
     });
     const x = await r.json().catch(() => ({}));
-    if (r.ok && x.url) window.location.href = x.url;
-    else setStato(x.errore ?? "La prenotazione non è partita. Riprova tra un attimo.");
+    if (r.ok && x.url) {
+      await Promise.race([evento("Consulenza avviata"), new Promise((ok) => setTimeout(ok, 400))]);
+      window.location.href = x.url;
+    } else setStato(x.errore ?? "La prenotazione non è partita. Riprova tra un attimo.");
   };
 
   return (

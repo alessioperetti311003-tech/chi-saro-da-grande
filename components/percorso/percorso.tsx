@@ -26,6 +26,7 @@ import { DomandaVista, stileScelta } from "@/components/percorso/domande";
 import { Risultato, type AreaVista } from "@/components/percorso/risultato";
 import { reportParti } from "@/lib/report";
 import { ricordaProfilo } from "@/lib/dispositivo";
+import { evento } from "@/lib/consenso";
 
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
 export const CHIAVE_PERCORSO = "csdg-questionario-v4";
@@ -125,6 +126,7 @@ export function Percorso({
         scrivi(CHIAVE_ULTIMO, { id: x.id, chiave: x.chiave });
         ricordaProfilo(x.id, x.chiave);
         scrivi(CHIAVE_PERCORSO, null);
+        await Promise.race([evento("Questionario finito", { fascia: risposte.fascia ?? "" }), new Promise((r) => setTimeout(r, 400))]);
         window.location.href = `/profilo/${x.id}?k=${x.chiave}&nuovo=1`;
       })
       .catch(() => setSalvataggio("errore"));
@@ -157,6 +159,7 @@ export function Percorso({
   // L'omino guida compare alla fine di ogni parte: 25, 50, 75 e 100%.
   const avanti = () => {
     const prossima = pagine[pagina + 1];
+    if (p.tipo === "fascia") void evento("Questionario iniziato", { fascia: risposte.fascia ?? "" });
     if (p.tipo === "domande") {
       const fine = !prossima || prossima.tipo !== "domande" || prossima.parte !== p.parte;
       const soglia = p.parte * 25;

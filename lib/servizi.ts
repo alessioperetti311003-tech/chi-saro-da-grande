@@ -19,7 +19,7 @@ export const prezzoCentesimi = () => {
 };
 export const prezzoTesto = () => `${(prezzoCentesimi() / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
 
-// Consulenza individuale di orientamento: si prenota e si paga dopo aver sbloccato il profilo.
+// Consulenza di orientamento: si prenota e si paga dopo aver sbloccato il profilo.
 export const consulenzeAttive = () => stripeAttivo() && emailAttive() && process.env.CONSULENZA_ATTIVA !== "0";
 export const prezzoConsulenzaCentesimi = () => {
   const n = Number(process.env.CONSULENZA_CENTESIMI ?? 2999);
@@ -27,6 +27,9 @@ export const prezzoConsulenzaCentesimi = () => {
 };
 export const prezzoConsulenzaTesto = () =>
   `${(prezzoConsulenzaCentesimi() / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
+
+// Il sito va nei motori di ricerca solo con SITO_PUBBLICO=1 (robots, sitemap e meta noindex lo seguono).
+export const sitoPubblico = () => process.env.SITO_PUBBLICO === "1";
 
 export function indirizzoSito(req?: Request) {
   if (process.env.SITO_URL) return process.env.SITO_URL.replace(/\/$/, "");

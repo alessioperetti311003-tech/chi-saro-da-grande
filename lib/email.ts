@@ -61,7 +61,7 @@ export function modello(x: { titolo: string; paragrafi: string[]; pulsante?: { t
 ${x.paragrafi.map((p) => `<p style="font-size:16px;line-height:24px;color:#5E5850;margin:0 0 14px">${esc(p)}</p>`).join("")}
 ${x.elenco ? `<ol style="font-size:16px;line-height:26px;padding-left:20px;margin:0 0 18px">${x.elenco.map((e) => `<li><strong>${esc(e)}</strong></li>`).join("")}</ol>` : ""}
 ${x.pulsante ? `<p style="margin:24px 0"><a href="${esc(x.pulsante.url)}" style="display:inline-block;background:#FFD23F;color:#1E1B18;border:2px solid #1E1B18;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none">${esc(x.pulsante.testo)}</a></p>` : ""}
-${x.nota ? `<p style="font-size:14px;line-height:21px;color:#5E5850;margin:0 0 14px">${esc(x.nota)}</p>` : ""}
+${x.nota ? `<p style="font-size:14px;line-height:21px;color:#5E5850;margin:0 0 14px;border-top:1px solid #E6DFD3;padding-top:12px">${esc(x.nota).replace(/\n/g, "<br>")}</p>` : ""}
 <p style="font-size:13px;line-height:20px;color:#5E5850;border-top:1px dashed #1E1B18;padding-top:14px;margin-top:28px">Chi Sarò Da Grande · orientamento dalle medie al lavoro. Hai ricevuto questa email perché hai usato il sito con questo indirizzo.</p>
 </div></body></html>`;
   const testo = [x.titolo, "", ...x.paragrafi, ...(x.elenco ?? []).map((e, i) => `${i + 1}. ${e}`), ...(x.pulsante ? ["", `${x.pulsante.testo}: ${x.pulsante.url}`] : []), ...(x.nota ? ["", x.nota] : [])].join("\n");

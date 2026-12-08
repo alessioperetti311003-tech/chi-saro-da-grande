@@ -8,6 +8,7 @@ import { inviaEmail, modello } from "@/lib/email";
 import { emailValida } from "@/lib/accesso";
 import { linkProfilo, nuovaChiave } from "@/lib/profili";
 import { indirizzoSito, pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
 
 export const runtime = "nodejs";
 
@@ -21,6 +22,8 @@ export async function POST(req: Request) {
   const { data: u } = sb ? await sb.auth.getUser() : { data: { user: null } };
   const email = u.user?.email ?? (emailValida(corpo?.email) ? corpo.email.trim().toLowerCase() : null);
   if (!email) return NextResponse.json({ ok: false, errore: "Manca l'email." }, { status: 400 });
+
+  if (!(await consentito("risultati", indirizzoDi(req), 20, 60)) || !(await consentito("risultati-email", email, 8, 60))) return troppe();
 
   const ris = calcola(DOMANDE, risposte, carrierePercorso());
   const breve = sintesi(ris);

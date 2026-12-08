@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { caricaProfilo, linkProfilo, stripe } from "@/lib/profili";
 import { emailValida } from "@/lib/accesso";
 import { indirizzoSito, prezzoCentesimi, stripeAttivo } from "@/lib/servizi";
+import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
 
 export const runtime = "nodejs";
 const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: false, errore: messaggio }, { status: stato });
@@ -12,6 +13,7 @@ export async function POST(req: Request) {
   if (!s || !stripeAttivo()) return errore(503, "I pagamenti non sono ancora attivi.");
   const dati = await req.json().catch(() => null);
   if (!dati) return errore(400, "Richiesta non valida.");
+  if (!(await consentito("checkout", indirizzoDi(req), 20, 60))) return troppe();
   if (dati.maggiorenne !== true) return errore(400, "L'acquisto è riservato ai maggiorenni.");
   if (dati.condizioni !== true || dati.recesso !== true) return errore(400, "Per continuare servono le conferme.");
   const profilo = await caricaProfilo(String(dati.id ?? ""), String(dati.chiave ?? ""));

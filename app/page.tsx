@@ -5,6 +5,7 @@ import { DURATA } from "@/lib/consulenze";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Omino, Pulsante } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
+import { InvitoFisso } from "@/components/invito-fisso";
 
 export const dynamic = "force-dynamic";
 
@@ -68,7 +69,44 @@ export default function Home() {
     {
       icona: "lucchetto",
       titolo: "I tuoi dati",
-      testo: "Ti chiediamo solo l'email. Niente pubblicità e niente tracciamento; puoi cancellare il profilo quando vuoi.",
+      testo: "Ti chiediamo solo l'email. Niente pubblicità; le statistiche sulle visite, anonime, solo se le accetti. Puoi cancellare il profilo quando vuoi.",
+    },
+  ];
+
+  const DOMANDE_FREQUENTI = [
+    {
+      domanda: "Quanto ci vuole?",
+      risposta: "Sono cento domande in quattro parti. Puoi fermarti e riprendere quando vuoi: le risposte in corso restano sul tuo dispositivo.",
+    },
+    {
+      domanda: "Cosa è gratis e cosa si paga?",
+      risposta: pagamento
+        ? `Rispondere è gratis, come il catalogo delle carriere. Si paga una volta sola (${prezzoTesto()}) per vedere il profilo completo; la consulenza di orientamento è facoltativa.`
+        : "Rispondere è gratis, come il catalogo delle carriere. La consulenza di orientamento è facoltativa e a pagamento.",
+    },
+    {
+      domanda: "È un modo per dirmi cosa devo fare?",
+      risposta:
+        "No. Il profilo mette in ordine i lavori più vicini alle tue risposte e spiega il perché. Le scelte restano tue: serve a capire da dove partire e cosa approfondire.",
+    },
+    {
+      domanda: "Ho meno di 18 anni: posso farlo?",
+      risposta:
+        "Sì. Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Pagamenti e prenotazioni li fa un adulto.",
+    },
+    {
+      domanda: "Che cosa fate con le mie risposte?",
+      risposta:
+        "Servono solo a calcolare il tuo profilo e a mandartelo via email. Non le vendiamo e non le usiamo per la pubblicità; puoi cancellare il profilo quando vuoi.",
+    },
+    {
+      domanda: "E se il profilo non si apre o il PDF non si scarica?",
+      risposta: "Scrivici o usa il modulo nella pagina delle condizioni: troviamo una soluzione o ti rimborsiamo.",
+    },
+    {
+      domanda: "Che differenza c'è tra profilo e consulenza?",
+      risposta:
+        "Il profilo lo leggi da solo, quando vuoi. La consulenza è un colloquio in videochiamata con il tuo profilo davanti, per chi vuole parlarne con qualcuno.",
     },
   ];
 
@@ -312,7 +350,7 @@ export default function Home() {
                     <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-[18px] font-extrabold">2</span>
                     <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Facoltativa</p>
                   </div>
-                  <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">La consulenza individuale</h3>
+                  <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">La consulenza di orientamento</h3>
                   <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{prezzoConsulenzaTesto()}</p>
                   <p className="text-[14px] font-bold text-ink-muted">{DURATA} minuti in videochiamata su Google Meet</p>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -349,6 +387,25 @@ export default function Home() {
           </div>
         </Fascia>
 
+        {/* Domande frequenti: i dubbi più comuni prima di iniziare */}
+        <Fascia chiara id="domande">
+          <Testata occhiello="Domande frequenti" titolo="Prima di iniziare" />
+          <div className="max-w-3xl space-y-3">
+            {DOMANDE_FREQUENTI.map((d) => (
+              <details key={d.domanda} className="group rounded-md border-2 border-line bg-surface p-5 open:border-ink">
+                <summary className="cursor-pointer list-none text-[18px] font-extrabold leading-[24px] marker:hidden">
+                  <span className="mr-2 inline-block transition-transform group-open:rotate-90" aria-hidden>›</span>
+                  {d.domanda}
+                </summary>
+                <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">{d.risposta}</p>
+              </details>
+            ))}
+          </div>
+          <div className="mt-8">
+            <Pulsante href="/questionario">Inizia il questionario</Pulsante>
+          </div>
+        </Fascia>
+
         {/* Chiusura */}
         <Fascia chiara>
           <div className="flex flex-col items-center gap-8 rounded-md border-2 border-ink bg-surface p-6 text-center md:flex-row md:p-10 md:text-left">
@@ -366,6 +423,7 @@ export default function Home() {
           </div>
         </Fascia>
       </main>
+      <InvitoFisso />
       <PieDiPagina />
     </>
   );

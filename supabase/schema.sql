@@ -53,7 +53,19 @@ create table if not exists public.recessi (
   messaggio text,
   creato timestamptz not null default now()
 );
+alter table public.recessi add column if not exists nome text;
+alter table public.recessi add column if not exists contratto text;
 alter table public.recessi enable row level security;
+
+-- Limiti contro gli abusi (troppe email o richieste dallo stesso indirizzo). Si salva solo un'impronta cifrata,
+-- mai l'indirizzo IP in chiaro; le righe più vecchie di un giorno si cancellano da sole. Solo il server le usa.
+create table if not exists public.limiti (
+  id bigint generated always as identity primary key,
+  chiave text not null,
+  creato timestamptz not null default now()
+);
+create index if not exists limiti_chiave_creato on public.limiti (chiave, creato);
+alter table public.limiti enable row level security;
 
 -- Consulenze individuali di orientamento: un orario alla volta, confermato dopo il pagamento.
 -- Solo il server le legge e le scrive (nessuna policy per gli utenti).

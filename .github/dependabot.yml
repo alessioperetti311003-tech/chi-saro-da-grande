@@ -1,0 +1,11 @@
+# Aggiornamenti di sicurezza delle dipendenze: GitHub apre una richiesta di modifica quando serve.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      dipendenze:
+        patterns: ["*"]

@@ -5,7 +5,7 @@ export const SITO = {
   citta: "Genova",
   email: "chisarodagrande@gmail.com",
   indirizzo: "https://chi-saro-da-grande.vercel.app",
-  aggiornamentoLegale: "6 dicembre 2026",
+  aggiornamentoLegale: "8 dicembre 2026",
   // Da compilare prima di attivare i pagamenti (d.lgs. 70/2003, art. 7): sede del venditore e partita IVA.
   sede: "",
   partitaIva: "",

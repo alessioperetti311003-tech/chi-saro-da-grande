@@ -1,4 +1,4 @@
-// Consulenze individuali di orientamento: orari liberi, prenotazione con pagamento, conferma con invito al calendario.
+// Consulenze di orientamento: orari liberi, prenotazione con pagamento, conferma con invito al calendario.
 // Gli orari disponibili sono in data/consulenze.json (giorni della settimana da 1 = lunedì a 7 = domenica, ore di Roma).
 // Il link alla videochiamata: CONSULENZA_VIDEO (per esempio una stanza fissa di Google Meet) oppure una stanza Jitsi nuova.
 import { randomBytes } from "node:crypto";
@@ -6,6 +6,7 @@ import type Stripe from "stripe";
 import CONFIG from "@/data/consulenze.json";
 import { supabaseAmministratore } from "@/lib/supabase/server";
 import { inviaEmail, modello } from "@/lib/email";
+import { riepilogoOrdine } from "@/lib/ordini";
 import { linkProfilo } from "@/lib/profili";
 import { SITO } from "@/lib/sito";
 
@@ -236,7 +237,20 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
         ...(confermata.minorenne ? ["Chi partecipa è minorenne: all'inizio della videochiamata serve che sia presente anche un genitore."] : []),
       ],
       pulsante: { testo: "Apri la videochiamata", url: video },
-      nota: `Per spostare o annullare la consulenza rispondi a questa email. Fino a 48 ore prima puoi annullare con il rimborso completo.`,
+      nota: [
+        "Per spostare o annullare la consulenza rispondi a questa email. Fino a 48 ore prima puoi annullare con il rimborso completo.",
+        "",
+        "Conferma dell'ordine, da conservare.",
+        ...riepilogoOrdine({
+          prodotto: `Consulenza di orientamento, ${confermata.durata} minuti su Google Meet, ${quando(confermata.inizio)}`,
+          importo: sessione.amount_total ?? 0,
+          quando: new Date((sessione.created ?? Date.now() / 1000) * 1000),
+          sessione: sessione.id,
+          rinuncia:
+            "Prima di pagare hai chiesto che la consulenza si svolga nella data scelta anche se cade entro i 14 giorni del recesso: una volta svolta, il diritto di recesso non vale più (art. 59, comma 1, lettera a, del Codice del consumo).",
+          sito,
+        }),
+      ].join("\n"),
     }),
   });
   await inviaEmail({

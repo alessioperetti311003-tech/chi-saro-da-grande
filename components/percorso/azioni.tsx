@@ -4,6 +4,7 @@ import type { ParteReport } from "@/lib/report";
 
 // Le azioni sul profilo: scaricare il PDF e, se il profilo non è ancora sbloccato, il pagamento.
 import { useState } from "react";
+import { evento } from "@/lib/consenso";
 import type { Domande, Fascia, Risultato } from "@/lib/percorso";
 import type { AreaVista, Blocco } from "@/components/percorso/risultato";
 
@@ -50,8 +51,10 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
       body: JSON.stringify({ id: blocco.id, chiave: blocco.chiave, email: blocco.email, maggiorenne, condizioni, recesso }),
     });
     const x = await r.json().catch(() => ({}));
-    if (r.ok && x.url) window.location.href = x.url;
-    else setStato(x.errore ?? "Il pagamento non è partito. Riprova tra un attimo.");
+    if (r.ok && x.url) {
+      await Promise.race([evento("Pagamento profilo avviato"), new Promise((ok) => setTimeout(ok, 400))]);
+      window.location.href = x.url;
+    } else setStato(x.errore ?? "Il pagamento non è partito. Riprova tra un attimo.");
   };
   return (
     <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-5" aria-labelledby="titolo-sblocca">

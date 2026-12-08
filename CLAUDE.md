@@ -33,10 +33,14 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Il questionario (/questionario, 100 domande in quattro parti da 25, 44 interessi) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere e ogni carriera deve poter uscire al primo posto: dopo ogni modifica si rifà la prova descritta lì.
 - «Il mio profilo» (/profilo, voce fissa nel menu) raccoglie profili, report, PDF e consulenze: con l'email da ogni dispositivo, senza accesso i profili aperti su questo browser.
 - Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo è a pagamento solo con `PAGAMENTO_ATTIVO=1`: prima del pagamento non si mostra nessun risultato. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
-- Dopo il profilo si offre, facoltativa, la consulenza individuale (29,99 €, 45 minuti su Google Meet, orari in `data/consulenze.json`). Non è una consulenza psicologica. In home i due servizi si presentano in ordine: prima il profilo (9,99 €), poi, se non basta, la consulenza.
+- Dopo il profilo si offre, facoltativa, la «consulenza di orientamento» (29,99 €, 45 minuti su Google Meet, orari in `data/consulenze.json`): si chiama così dall'8 dicembre 2026, non «individuale». Non è una consulenza psicologica. In home i due servizi si presentano in ordine: prima il profilo (9,99 €), poi, se non basta, la consulenza.
 - Pagine legali: /privacy (con i cookie), /termini (con il recesso), /trasparenza. Se cambia il trattamento dei dati, si aggiornano insieme al codice.
+- Recesso: funzione in due passi «Recedere dal contratto qui» → «Conferma recesso» con ricevuta via email (art. 54-bis Codice del consumo). Ogni email d'acquisto contiene la conferma d'ordine (`lib/ordini.ts`).
+- Messa online e motori di ricerca: `docs/PUBBLICAZIONE.md`.
 
 ## Privacy
 
 - Il pubblico comprende minori: raccogliere solo i dati indispensabili, niente tracciamento pubblicitario, font e risorse serviti dal sito stesso.
-- Il sito resta `noindex` finché non decidiamo di aprirlo a Google.
+- Banner dei cookie (`components/cookie.tsx`, `lib/consenso.ts`): «Rifiuta», «Personalizza», «Accetta» con lo stesso peso, la × vale come rifiuto, la scelta dura 6 mesi. Statistiche (Vercel Web Analytics e Speed Insights, senza cookie) ed eventi (`evento()`) solo dopo il consenso; mai sulle pagine del profilo, dell'accesso e della consulenza. Pubblicità: oggi no; se arriva, consenso a parte con una CMP certificata e mai pubblicità basata sul profilo ai minori.
+- Le route che mandano email o avviano pagamenti passano da `lib/limiti.ts` (limiti per IP ed email, solo impronte cifrate).
+- Il sito resta `noindex` finché non decidiamo di aprirlo a Google: si apre con `SITO_PUBBLICO=1` (robots, sitemap e meta), poi Redeploy.

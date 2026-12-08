@@ -39,6 +39,14 @@ export default function Trasparenza() {
         </p>
       </Parte>
 
+      <Parte titolo="Come si sostiene il sito">
+        <p>
+          Il catalogo delle carriere e il questionario sono gratuiti. Il sito si sostiene con il profilo completo e con le consulenze di
+          orientamento. Non vendiamo dati, nelle schede non ci sono link sponsorizzati e oggi non c&apos;è pubblicità. Le statistiche sulle
+          visite, anonime, partono solo se le accetti: i dettagli sono nella pagina <a href="/privacy#cookie">Privacy e cookie</a>.
+        </p>
+      </Parte>
+
       <Parte titolo="Fonti e correzioni">
         <p>
           Ogni informazione su corsi, concorsi e requisiti indica una fonte ufficiale e la data di verifica. Nei link mettiamo solo canali e

@@ -4,13 +4,19 @@ import "@fontsource/nunito/600.css";
 import "@fontsource/nunito/700.css";
 import "@fontsource/nunito/800.css";
 import "./globals.css";
+import { Cookie } from "@/components/cookie";
+import { indirizzoSito, sitoPubblico } from "@/lib/servizi";
+
+const descrizione =
+  "Un questionario di orientamento che ti mostra i lavori più vicini a te e la strada per arrivarci, dalle medie al primo lavoro.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(indirizzoSito()),
   title: "Chi Sarò Da Grande — orientamento allo studio e al lavoro",
-  description:
-    "Un questionario di orientamento che ti mostra i lavori più vicini a te e la strada per arrivarci, dalle medie al primo lavoro.",
-  // Sito in costruzione: fuori dai motori di ricerca fino alla pubblicazione delle schede.
-  robots: { index: false, follow: false },
+  description: descrizione,
+  // Il sito entra nei motori di ricerca solo con SITO_PUBBLICO=1 su Vercel (vedi docs/PUBBLICAZIONE.md).
+  robots: sitoPubblico() ? { index: true, follow: true } : { index: false, follow: false },
+  openGraph: { type: "website", locale: "it_IT", siteName: "Chi Sarò Da Grande", description: descrizione },
 };
 
 export const viewport: Viewport = {
@@ -20,7 +26,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="it">
-      <body className="min-h-screen bg-surface text-ink antialiased">{children}</body>
+      <body className="min-h-screen bg-surface text-ink antialiased">
+        {children}
+        <Cookie />
+      </body>
     </html>
   );
 }
