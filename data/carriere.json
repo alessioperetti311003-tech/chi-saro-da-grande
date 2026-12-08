@@ -1082,7 +1082,7 @@
    "in-proprio"
   ],
   "inBreve": "Ripara e vernicia la carrozzeria dei veicoli dopo urti e danni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "gommista",
@@ -3358,7 +3358,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Conduce navi o ne gestisce i motori, vivendo a bordo per lunghi periodi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-manutenzione-aeronautica",
@@ -3954,7 +3954,7 @@
    "albo"
   ],
   "inBreve": "Controlla come vedono e si muovono gli occhi di bambini e adulti e propone esercizi per la vista, accanto all'oculista.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "terapista-neuropsicomotricita",
@@ -3972,7 +3972,7 @@
    "albo"
   ],
   "inBreve": "Aiuta i bambini con difficoltà di movimento, di linguaggio o di attenzione attraverso il gioco e il corpo.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "tecnico-riabilitazione-psichiatrica",
@@ -3989,7 +3989,7 @@
    "albo"
   ],
   "inBreve": "Accompagna le persone con un disturbo psichico a ritrovare autonomia in casa, nel lavoro e nelle relazioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "terapista-occupazionale",
@@ -4003,7 +4003,7 @@
    "albo"
   ],
   "inBreve": "Aiuta chi ha avuto un incidente o una malattia a tornare a fare da solo le cose di ogni giorno.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "audiometrista",
@@ -4099,7 +4099,7 @@
    "albo"
   ],
   "inBreve": "Organizza vaccinazioni, screening e campagne di prevenzione per la salute di scuole, aziende e comunità.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "odontotecnico",
@@ -4116,7 +4116,7 @@
    "in-proprio"
   ],
   "inBreve": "Costruisce in laboratorio protesi, apparecchi e corone su misura, su indicazione del dentista.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "arteterapeuta",
@@ -4134,7 +4134,7 @@
    "in-proprio"
   ],
   "inBreve": "Usa disegno, musica o movimento per aiutare bambini, adulti e anziani a esprimersi e a stare meglio.",
-  "scheda": false,
+  "scheda": true,
   "specializzazioni": [
    "Arteterapia",
    "Musicoterapia",
@@ -4154,7 +4154,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Presenta a medici e farmacisti i farmaci di un'azienda, con dati e studi, e raccoglie le loro osservazioni.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "chimico-farmaceutico",
@@ -4191,7 +4191,7 @@
    "senza-laurea"
   ],
   "inBreve": "Prepara campioni e fa analisi chimiche su acqua, cibi, farmaci e materiali per controllarne la qualità.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "professore-universitario",
@@ -4376,7 +4376,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Rappresenta i cittadini in Comune, Regione, Parlamento o Europa: ascolta, propone leggi e decide come usare i soldi pubblici.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "assistente-parlamentare",
@@ -4423,7 +4423,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Difende i diritti dei lavoratori: tratta con le aziende su contratti, salari e sicurezza e assiste chi ha un problema.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "funzionario-giudiziario",
@@ -4489,7 +4489,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Lavora con ONG e agenzie su progetti di sviluppo e aiuto umanitario, spesso all'estero, insieme alle comunità locali.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "export-manager",
@@ -4524,7 +4524,7 @@
    "senza-laurea"
   ],
   "inBreve": "Organizza agenda, riunioni, viaggi e documenti di un dirigente e tiene in ordine il lavoro di un ufficio.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "compositore",
@@ -4580,7 +4580,7 @@
    "in-proprio"
   ],
   "inBreve": "Inventa e insegna passi e movimenti per spettacoli, video musicali, programmi TV e gare di danza.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "scenografo",
@@ -4648,7 +4648,7 @@
    "in-proprio"
   ],
   "inBreve": "Sceglie e mette in ordine le riprese di film, serie, video e spot per raccontare la storia con il ritmo giusto.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "direttore-fotografia",
@@ -4665,7 +4665,7 @@
    "in-proprio"
   ],
   "inBreve": "Decide luci, inquadrature e movimenti di macchina di film e serie e crea il look delle immagini con il regista.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "produttore-cinema-tv",
@@ -4715,7 +4715,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Inventa e scrive programmi per TV, radio e piattaforme: format, scalette, giochi, interviste e testi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "manager-artistico",
@@ -4733,7 +4733,7 @@
    "in-proprio"
   ],
   "inBreve": "Segue la carriera di musicisti, attori o creator: contratti, concerti, promozione e scelte importanti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "agente-viaggio",
@@ -4751,7 +4751,7 @@
    "senza-laurea"
   ],
   "inBreve": "Consiglia e organizza viaggi per famiglie, scuole e aziende: voli, hotel, assicurazioni e documenti.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "destination-manager",
@@ -4766,7 +4766,7 @@
   "tipo": "consolidata",
   "etichette": [],
   "inBreve": "Promuove una città o un territorio come meta turistica: coordina enti, imprese, eventi e comunicazione.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "guida-ambientale",
@@ -4786,7 +4786,7 @@
    "senza-laurea"
   ],
   "inBreve": "Accompagna gruppi a piedi in parchi, boschi e montagne e racconta piante, animali e paesaggi.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "dottore-forestale",
@@ -4823,7 +4823,7 @@
    "senza-laurea"
   ],
   "inBreve": "Dirige le partite facendo rispettare le regole, con calma e decisioni rapide, dai campionati giovanili in su.",
-  "scheda": false
+  "scheda": true
  },
  {
   "slug": "guida-alpina",
@@ -4861,6 +4861,6 @@
    "senza-laurea"
   ],
   "inBreve": "Insegna uno sport a bambini, ragazzi e adulti: nuoto, arti marziali, tennis, ginnastica e tanti altri.",
-  "scheda": false
+  "scheda": true
  }
 ]

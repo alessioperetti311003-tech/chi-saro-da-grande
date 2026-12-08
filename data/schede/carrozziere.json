@@ -1,0 +1,191 @@
+{
+  "slug": "carrozziere",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si impara con un percorso IeFP nel settore auto o con l'apprendistato in carrozzeria. Per aprire una carrozzeria serve un responsabile tecnico con i requisiti di legge.",
+  "cosaFa": "Il carrozziere ripara la carrozzeria delle auto e degli altri veicoli dopo urti e danni: raddrizza lamiere, sostituisce pezzi, stucca, vernicia e lucida. Prepara i preventivi e lavora spesso con le assicurazioni.",
+  "giornataTipo": "Si valuta il danno, si smontano le parti, si raddrizza o si sostituisce, si prepara la superficie e si vernicia in cabina. Poi si rimonta, si controlla e si riconsegna al cliente.",
+  "doveLavora": [
+    "Carrozzerie artigiane",
+    "Concessionarie",
+    "Centri riparazione delle assicurazioni",
+    "Officine di veicoli industriali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Lavorazione della lamiera",
+      "Verniciatura",
+      "Uso di attrezzature di misura",
+      "Smontaggio e rimontaggio",
+      "Sicurezza con vernici e polveri"
+    ],
+    "trasversali": [
+      "Manualità",
+      "Pazienza",
+      "Occhio per i dettagli",
+      "Rapporto con i clienti",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale",
+    "Vedere il risultato",
+    "Autonomia",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Lattoneria",
+      "testo": "Lamiere e strutture."
+    },
+    {
+      "nome": "Verniciatura",
+      "testo": "Colore e finiture."
+    },
+    {
+      "nome": "Auto d'epoca",
+      "testo": "Restauro."
+    },
+    {
+      "nome": "Veicoli industriali",
+      "testo": "Camion e bus."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un percorso IeFP per operatore della riparazione dei veicoli è la strada più diretta.",
+      "azioni": [
+        "Guarda come lavora un carrozziere",
+        "Allena la manualità",
+        "Visita un centro di formazione professionale"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Laboratori e stage in carrozzeria ti danno il mestiere.",
+      "azioni": [
+        "Fai uno stage in carrozzeria",
+        "Impara la sicurezza con vernici e attrezzi",
+        "Prova sia lattoneria sia verniciatura"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Qualifica, poi corsi su vernici, materiali nuovi e auto elettriche.",
+      "azioni": [
+        "Prendi la qualifica",
+        "Fai corsi sui nuovi materiali",
+        "Impara a fare preventivi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da apprendista a carrozziere esperto, fino ad aprire una carrozzeria tua.",
+      "azioni": [
+        "Specializzati",
+        "Impara a lavorare con le assicurazioni",
+        "Accumula gli anni di esperienza che servono per fare il responsabile tecnico"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti iniziano da adulti con l'apprendistato o un corso regionale.",
+    "azioni": [
+      "Cerca un corso regionale",
+      "Entra come aiutante in una carrozzeria",
+      "Impara una specializzazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in carrozzeria",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Qualifica",
+      "cosa": "Ti apre le assunzioni."
+    },
+    {
+      "quando": "Carrozzeria tua",
+      "cosa": "Serve il responsabile tecnico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La legge 122 del 1992 divide l'autoriparazione in tre sezioni: meccatronica, carrozzeria e gommista.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ogni officina deve avere un responsabile tecnico: per esempio con un diploma tecnico, oppure con un corso regionale e un anno di lavoro nel settore, oppure con tre anni di lavoro nel settore negli ultimi cinque. Una persona può essere responsabile tecnico di una sola officina in tutta Italia.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo la terza media puoi scegliere un percorso di istruzione e formazione professionale (IeFP): una qualifica in tre anni e un diploma in quattro.",
+      "fonte": 2
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre o quattro anni di IeFP, oppure l'apprendistato.",
+  "prospettive": "Le carrozzerie cercano personale esperto, anche perché molti titolari vanno in pensione. Le auto nuove richiedono di imparare materiali e sensori nuovi.",
+  "carriereVicine": [
+    "meccanico",
+    "gommista",
+    "saldatore",
+    "tecnico-manutenzione",
+    "restauratore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Autoriparazione (legge 122/1992)",
+      "ente": "Camera di Commercio di Bologna",
+      "url": "https://www.bo.camcom.it/it/albi-ruoli-elenchi-e-registri/autoriparazione"
+    },
+    {
+      "titolo": "Il nuovo repertorio nazionale IeFP (Accordo Stato-Regioni del 1° agosto 2019)",
+      "ente": "Ufficio Scolastico Regionale per il Veneto",
+      "url": "https://istruzioneveneto.gov.it/wp-content/uploads/2020/08/seminario-26-agosto-2020-nb.pdf"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto collettivo del settore; con una carrozzeria tua dipende da clienti e assicurazioni."
+    },
+    "costi": {
+      "testo": "I percorsi IeFP sono gratuiti. Aprire una carrozzeria richiede una cabina di verniciatura e attrezzature costose."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro manuale e concreto",
+      "Vedi subito il risultato",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Polveri e vernici",
+      "Lavoro fisico",
+      "Attrezzature costose"
+    ]
+  },
+  "stradeMigliori": [
+    "Fai tanta pratica in carrozzeria",
+    "Impara i nuovi materiali",
+    "Specializzati nella verniciatura"
+  ],
+  "ai": "Software e AI stimano i danni dalle foto e aiutano con i preventivi. Riparare e verniciare bene resta lavoro delle tue mani."
+}

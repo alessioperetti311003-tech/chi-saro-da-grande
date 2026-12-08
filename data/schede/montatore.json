@@ -1,0 +1,183 @@
+{
+  "slug": "montatore",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in una scuola di cinema, per esempio al corso di montaggio della Scuola nazionale di cinema, o con corsi pratici e tanta esperienza.",
+  "cosaFa": "Il montatore sceglie e mette in ordine le riprese di film, serie, documentari, video e spot. Decide il ritmo, cosa tenere e cosa tagliare, come passare da una scena all'altra, e lavora con il regista per far funzionare la storia.",
+  "giornataTipo": "Si lavora al computer, in sala di montaggio o da casa: si guardano le riprese, si organizzano, si costruisce una prima versione, si rivede con il regista e si rifinisce con suono, colore ed effetti.",
+  "doveLavora": [
+    "Case di produzione cinema e TV",
+    "Studi di post-produzione",
+    "Agenzie di comunicazione",
+    "Redazioni giornalistiche",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Programmi di montaggio",
+      "Ritmo e linguaggio delle immagini",
+      "Organizzazione dei materiali",
+      "Basi di suono e colore",
+      "Esportazione per piattaforme diverse"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Senso del racconto",
+      "Precisione",
+      "Ascolto",
+      "Capacità di stare concentrato a lungo"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Raccontare",
+    "Tecnologia",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema e serie",
+      "testo": "Racconti lunghi."
+    },
+    {
+      "nome": "Documentario",
+      "testo": "Si costruisce la storia in montaggio."
+    },
+    {
+      "nome": "Pubblicità",
+      "testo": "Ritmo e brevità."
+    },
+    {
+      "nome": "Informazione e social",
+      "testo": "Video veloci."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Monta i tuoi video.",
+      "azioni": [
+        "Monta video con un programma gratuito",
+        "Guarda film facendo attenzione ai tagli",
+        "Racconta una giornata in un minuto"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un indirizzo audiovisivo aiuta; contano i progetti.",
+      "azioni": [
+        "Monta un cortometraggio",
+        "Impara un programma professionale",
+        "Collabora con chi gira"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuola di cinema, accademia o corsi pratici; poi assistente al montaggio.",
+      "azioni": [
+        "Valuta il corso di montaggio della Scuola nazionale di cinema",
+        "Fai l'assistente al montaggio",
+        "Impara le basi di colore e suono"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si inizia con video brevi o come assistente e si passa a progetti più lunghi.",
+      "azioni": [
+        "Costruisci uno showreel",
+        "Specializzati in un genere",
+        "Lavora con registi che crescono con te"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano dal video per i social o dalla fotografia.",
+    "azioni": [
+      "Impara un programma professionale",
+      "Prepara uno showreel",
+      "Proponiti come assistente al montaggio"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo corto montato",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo lavoro pagato",
+      "cosa": "Spesso un video aziendale o uno spot."
+    },
+    {
+      "quando": "Primo progetto lungo",
+      "cosa": "Il racconto dipende da te."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel bando 2025-2028 il corso di Montaggio a Roma aveva 6 posti.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da qualche mese di corso a tre anni di scuola di cinema.",
+  "prospettive": "I video servono ovunque: cinema, serie, aziende, informazione e social. La concorrenza è alta nei progetti di cinema.",
+  "carriereVicine": [
+    "videomaker",
+    "regista",
+    "direttore-fotografia",
+    "motion-designer",
+    "tecnico-audio",
+    "produttore-cinema-tv"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati a progetto, a giornata o da dipendente negli studi di post-produzione; le entrate crescono con l'esperienza."
+    },
+    "costi": {
+      "testo": "Le scuole di cinema hanno costi diversi; per iniziare bastano un computer adatto e un programma."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Costruisci il racconto",
+      "Puoi iniziare con poco",
+      "Lavoro richiesto in tanti settori"
+    ],
+    "contro": [
+      "Molte ore al computer",
+      "Scadenze strette",
+      "Lavoro spesso a progetto"
+    ]
+  },
+  "stradeMigliori": [
+    "Monta tanto e chiedi pareri",
+    "Impara un programma professionale",
+    "Fai l'assistente al montaggio"
+  ],
+  "ai": "L'AI organizza le riprese, trascrive e propone prime versioni. Scegliere il ritmo e il senso della storia resta tuo."
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "terapista-neuropsicomotricita",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Terapia della neuro e psicomotricità dell'età evolutiva, che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "Il terapista della neuro e psicomotricità dell'età evolutiva aiuta bambini e ragazzi con difficoltà di movimento, di linguaggio, di attenzione o di relazione. Lavora soprattutto attraverso il gioco e il corpo, valuta lo sviluppo e collabora con famiglie, scuole e medici.",
+  "giornataTipo": "Sedute con un bambino alla volta o in piccoli gruppi, in una stanza attrezzata con giochi e materiali. Si osserva, si gioca con obiettivi precisi, si parla con i genitori, si scrivono relazioni e si incontrano gli insegnanti.",
+  "doveLavora": [
+    "Servizi di neuropsichiatria infantile",
+    "Centri di riabilitazione",
+    "Ospedali pediatrici",
+    "Studi privati",
+    "Progetti nelle scuole"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione dello sviluppo",
+      "Terapia attraverso il gioco",
+      "Lavoro sul movimento",
+      "Rapporto con le famiglie",
+      "Scrittura di relazioni"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Creatività",
+      "Empatia",
+      "Osservazione",
+      "Capacità di giocare"
+    ]
+  },
+  "valori": [
+    "Lavorare con i bambini",
+    "Salute delle persone",
+    "Creatività",
+    "Far crescere gli altri"
+  ],
+  "strade": [
+    {
+      "nome": "Prima infanzia",
+      "testo": "Neonati e bambini piccoli."
+    },
+    {
+      "nome": "Età scolare",
+      "testo": "Attenzione, coordinazione, apprendimento."
+    },
+    {
+      "nome": "Disabilità",
+      "testo": "Percorsi lunghi con le famiglie."
+    },
+    {
+      "nome": "Prevenzione",
+      "testo": "Progetti nei nidi e nelle scuole."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scienze umane o scientifiche vanno bene.",
+      "azioni": [
+        "Fai l'animatore con i bambini",
+        "Cura biologia e scienze",
+        "Informati su questa professione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Fai volontariato con bambini",
+        "Visita gli open day"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio nei servizi per l'infanzia. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara a osservare il gioco",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora nel pubblico, nel privato accreditato o in proprio.",
+      "azioni": [
+        "Specializzati in un'età",
+        "Aggiornati con la formazione continua",
+        "Lavora in équipe con logopedisti e psicologi"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Tirocinio con i bambini",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti abilita; poi l'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea è abilitante alla professione e ad accesso programmato.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "La richiesta è alta nei servizi per l'infanzia e nei centri privati, con liste d'attesa lunghe in molte zone.",
+  "carriereVicine": [
+    "logopedista",
+    "terapista-occupazionale",
+    "educatore-professionale",
+    "psicologo",
+    "fisioterapista",
+    "tutor-apprendimento"
+  ],
+  "fonti": [
+    {
+      "titolo": "Terapia della neuro e psicomotricità dell'età evolutiva",
+      "ente": "Università degli Studi di Torino",
+      "url": "https://www.unito.it/didattica/offerta-formativa/corsi-di-studio/terapia-della-neuro-e-psicomotricita-delleta-evolutiva"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con i bambini giocando",
+      "Vedi i progressi nel tempo",
+      "Richiesta alta"
+    ],
+    "contro": [
+      "Test d'ingresso",
+      "Percorsi lunghi e a volte difficili",
+      "Molto lavoro con le famiglie"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Fai esperienza con bambini di età diverse",
+    "Impara a lavorare in équipe"
+  ],
+  "ai": "L'AI aiuta a organizzare dati e relazioni. Il gioco con il bambino e la fiducia delle famiglie restano lavoro umano."
+}

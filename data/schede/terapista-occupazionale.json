@@ -1,0 +1,199 @@
+{
+  "slug": "terapista-occupazionale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Terapia occupazionale, che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "Il terapista occupazionale aiuta chi ha avuto un incidente, una malattia o vive con una disabilità a tornare a fare da solo le attività di ogni giorno: vestirsi, cucinare, lavorare, studiare, muoversi in casa. Valuta cosa la persona riesce a fare, propone esercizi e adatta ambienti e strumenti.",
+  "giornataTipo": "Incontri con i pazienti in ospedale, in centri di riabilitazione o a domicilio. Si osserva come la persona svolge un'attività, si allenano i gesti, si consigliano ausili e modifiche alla casa, si lavora in équipe con medici e fisioterapisti.",
+  "doveLavora": [
+    "Ospedali e centri di riabilitazione",
+    "Residenze per anziani",
+    "Servizi per la salute mentale",
+    "Scuole e servizi per l'infanzia",
+    "In proprio, anche a domicilio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Valutazione delle autonomie",
+      "Esercizi per la vita quotidiana",
+      "Scelta degli ausili",
+      "Adattamento degli ambienti",
+      "Lavoro in équipe"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Ascolto",
+      "Pazienza",
+      "Osservazione",
+      "Capacità di motivare"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Autonomia degli altri",
+    "Contatto umano",
+    "Creatività"
+  ],
+  "strade": [
+    {
+      "nome": "Anziani",
+      "testo": "Autonomia in casa e prevenzione delle cadute."
+    },
+    {
+      "nome": "Neurologia",
+      "testo": "Dopo ictus e traumi."
+    },
+    {
+      "nome": "Età evolutiva",
+      "testo": "Bambini e scuola."
+    },
+    {
+      "nome": "Salute mentale",
+      "testo": "Routine e reinserimento."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Biologia e materie scientifiche aiutano per il test.",
+      "azioni": [
+        "Cura scienze e biologia",
+        "Fai volontariato con anziani o persone con disabilità",
+        "Informati su questa professione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Visita gli open day",
+        "Parla con un terapista occupazionale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio. La laurea abilita alla professione.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Prova ambiti diversi",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora nel pubblico, nel privato o in proprio. Ci si specializza con master.",
+      "azioni": [
+        "Scegli un'area",
+        "Aggiornati con la formazione continua",
+        "Collabora con altre figure della riabilitazione"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Tirocinio",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti abilita; poi l'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Il corso di laurea in Terapia occupazionale è abilitante e ad accesso programmato; dura tre anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 2
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "La professione è poco conosciuta e i laureati sono pochi. L'aumento degli anziani e l'attenzione all'autonomia fanno crescere la richiesta.",
+  "carriereVicine": [
+    "fisioterapista",
+    "logopedista",
+    "terapista-neuropsicomotricita",
+    "tecnico-riabilitazione-psichiatrica",
+    "educatore-professionale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Terapia occupazionale (abilitante alla professione sanitaria di terapista occupazionale)",
+      "ente": "Università degli Studi di Padova",
+      "url": "https://www.unipd.it/corsi-di-laurea/terapia-occupazionale-abilitante-alla-professione-sanitaria-di-terapista"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Ridai autonomia alle persone",
+      "Lavoro creativo e pratico",
+      "Pochi laureati ogni anno"
+    ],
+    "contro": [
+      "Test d'ingresso",
+      "Professione ancora poco conosciuta",
+      "Situazioni a volte pesanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Fai volontariato in ambito sanitario o sociale",
+    "Specializzati in un'area"
+  ],
+  "ai": "L'AI aiuta a tenere traccia dei progressi e a scegliere ausili. La relazione con il paziente e la valutazione delle sue attività restano umane."
+}

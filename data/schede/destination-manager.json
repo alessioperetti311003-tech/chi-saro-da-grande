@@ -1,0 +1,191 @@
+{
+  "slug": "destination-manager",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito si arriva con una laurea in turismo, economia o lingue, oppure con un ITS del turismo, e con esperienza in enti, consorzi o agenzie.",
+  "cosaFa": "Il destination manager promuove una città o un territorio come meta turistica. Coordina Comuni, imprese, musei ed eventi, studia i dati dei visitatori, costruisce offerte e campagne di comunicazione e cerca un equilibrio tra turismo e vita dei residenti.",
+  "giornataTipo": "Riunioni con enti e imprese, analisi dei dati turistici, progetti e bandi, contatti con giornalisti e agenzie, partecipazione a fiere. Si lavora molto al computer e in giro per il territorio.",
+  "doveLavora": [
+    "Enti e consorzi turistici",
+    "Comuni e Regioni",
+    "Uffici del turismo",
+    "Agenzie di marketing turistico",
+    "Grandi strutture e parchi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Marketing turistico",
+      "Analisi dei dati",
+      "Progettazione e bandi",
+      "Comunicazione digitale",
+      "Coordinamento di reti"
+    ],
+    "trasversali": [
+      "Visione d'insieme",
+      "Capacità di mediare",
+      "Organizzazione",
+      "Comunicazione",
+      "Iniziativa"
+    ]
+  },
+  "valori": [
+    "Territorio",
+    "Bene comune",
+    "Creatività",
+    "Organizzazione"
+  ],
+  "strade": [
+    {
+      "nome": "Città",
+      "testo": "Destinazioni urbane."
+    },
+    {
+      "nome": "Natura",
+      "testo": "Parchi, montagna, mare."
+    },
+    {
+      "nome": "Eventi",
+      "testo": "Turismo legato a festival e sport."
+    },
+    {
+      "nome": "Dati",
+      "testo": "Osservatori sul turismo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico per il turismo o un liceo linguistico sono buone strade.",
+      "azioni": [
+        "Studia geografia e lingue",
+        "Scopri il turismo della tua città",
+        "Leggi come si promuovono i luoghi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, economia e comunicazione; fai esperienze negli uffici turistici o negli eventi.",
+      "azioni": [
+        "Fai volontariato a un festival",
+        "Fai uno stage in un ufficio turistico",
+        "Impara a usare i fogli di calcolo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in turismo, economia o lingue, oppure un ITS del turismo; master in management delle destinazioni.",
+      "azioni": [
+        "Scegli un corso con tirocini",
+        "Studia marketing digitale",
+        "Impara a leggere i dati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da ruoli operativi in enti o agenzie e si arriva a coordinare una destinazione.",
+      "azioni": [
+        "Costruisci una rete con gli enti",
+        "Impara a scrivere progetti",
+        "Specializzati in un tipo di turismo"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si arriva spesso dal marketing, dagli eventi o dalle agenzie.",
+    "azioni": [
+      "Fai un master sul turismo",
+      "Candidati negli enti turistici",
+      "Porta esempi di progetti seguiti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo progetto per un territorio",
+      "cosa": "Capisci la complessità del lavoro."
+    },
+    {
+      "quando": "Primo bando vinto",
+      "cosa": "Arrivano risorse."
+    },
+    {
+      "quando": "Prima stagione con i risultati misurati",
+      "cosa": "Vedi l'effetto del tuo lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da due anni di ITS a cinque anni di laurea, più l'esperienza.",
+  "prospettive": "Molti territori vogliono organizzare il turismo in modo più sostenibile e cercano figure che sappiano coordinare e usare i dati.",
+  "carriereVicine": [
+    "travel-designer",
+    "event-planner",
+    "marketing-manager",
+    "hotel-manager",
+    "agente-viaggio",
+    "progettista-culturale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Negli enti pubblici lo stipendio segue i contratti pubblici.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per un territorio",
+      "Unisci creatività e dati",
+      "Ogni progetto è diverso"
+    ],
+    "contro": [
+      "Molti enti da mettere d'accordo",
+      "Spesso lavoro a progetto",
+      "Risultati lenti da vedere"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara a usare i dati",
+    "Studia bene le lingue",
+    "Fai esperienza in enti del territorio"
+  ],
+  "ai": "L'AI aiuta a leggere i dati dei visitatori e a creare contenuti. Mettere d'accordo le persone del territorio resta lavoro tuo."
+}

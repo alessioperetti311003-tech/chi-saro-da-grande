@@ -1,0 +1,191 @@
+{
+  "slug": "arteterapeuta",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non c'è un albo. Si fa una formazione specifica in arteterapia, musicoterapia o danzamovimentoterapia, spesso dopo una laurea in ambito artistico, educativo o psicologico.",
+  "cosaFa": "L'arteterapeuta usa disegno, pittura, musica o movimento per aiutare bambini, adulti e anziani a esprimersi e a stare meglio. Non serve saper disegnare: conta il processo. Lavora con singole persone o gruppi, spesso in équipe con educatori, medici e psicologi.",
+  "giornataTipo": "Si preparano materiali e spazio, si guidano incontri individuali o di gruppo, si osservano le opere e i comportamenti, si scrivono note e si parla con l'équipe.",
+  "doveLavora": [
+    "Centri diurni e comunità",
+    "Residenze per anziani",
+    "Scuole e servizi per l'infanzia",
+    "Ospedali e hospice, in progetti",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecniche artistiche",
+      "Conduzione di gruppi",
+      "Osservazione",
+      "Progettazione degli incontri",
+      "Lavoro in équipe"
+    ],
+    "trasversali": [
+      "Empatia",
+      "Creatività",
+      "Ascolto",
+      "Pazienza",
+      "Discrezione"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Aiutare chi è in difficoltà",
+    "Contatto umano",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Arti visive",
+      "testo": "Disegno, pittura, argilla."
+    },
+    {
+      "nome": "Musica",
+      "testo": "Musicoterapia."
+    },
+    {
+      "nome": "Movimento",
+      "testo": "Danzamovimentoterapia."
+    },
+    {
+      "nome": "Teatro",
+      "testo": "Drammaterapia."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene; un liceo artistico o musicale aiuta a coltivare il linguaggio.",
+      "azioni": [
+        "Disegna, suona o balla con costanza",
+        "Fai volontariato con bambini o anziani",
+        "Tieni un quaderno creativo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Coltiva l'arte che preferisci e fai esperienze nel sociale.",
+      "azioni": [
+        "Fai l'animatore in un centro estivo",
+        "Prova laboratori artistici con gruppi",
+        "Informati sulle scuole di arteterapia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea in accademia di belle arti, conservatorio, scienze dell'educazione o psicologia, poi una formazione specifica pluriennale.",
+      "azioni": [
+        "Scegli una scuola che rispetti la norma UNI",
+        "Fai tirocinio in servizi diversi",
+        "Lavora sulla tua crescita personale"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Spesso si lavora a progetto con più servizi e associazioni.",
+      "azioni": [
+        "Costruisci una rete con i servizi",
+        "Scrivi progetti per bandi",
+        "Aderisci a un'associazione professionale"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti arrivano da adulti, dopo anni come artisti, insegnanti o educatori.",
+    "azioni": [
+      "Scegli una formazione riconosciuta",
+      "Fai tirocinio",
+      "Proponi un progetto a un servizio vicino"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo laboratorio con un gruppo",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Scelta della scuola di formazione",
+      "cosa": "Decide la qualità del percorso."
+    },
+    {
+      "quando": "Primo progetto pagato",
+      "cosa": "Spesso arriva con un servizio o un bando."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Per le artiterapie esiste la norma tecnica UNI 11592, che descrive i requisiti di conoscenza, abilità e competenza di questi professionisti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Una laurea più tre o quattro anni di formazione specifica.",
+  "prospettive": "La richiesta cresce nei servizi per anziani, disabilità e infanzia, ma il lavoro è spesso a progetto e part time.",
+  "carriereVicine": [
+    "educatore-professionale",
+    "psicologo",
+    "animatore-socioeducativo",
+    "musicista",
+    "insegnante",
+    "terapista-occupazionale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Le artiterapie: formarsi in musicoterapia, danzamovimentoterapia e arteterapia nel rispetto della norma UNI 11592",
+      "ente": "Università di Roma Tor Vergata",
+      "url": "https://web.uniroma2.it/contenuto/le-artiterapie-formarsi-in-musicoterapia-danzamovimentoterapia-e-arteterapia-nel-rispetto-della-norma-uni-iso-11592-art-therapies-train-in-music-thera"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si lavora spesso a progetto o a ore, con entrate che dipendono dai servizi e dai clienti. Con la laurea: A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "Le scuole di arteterapia sono private e hanno costi propri. All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci arte e cura",
+      "Lavoro con persone di tutte le età",
+      "Molta creatività"
+    ],
+    "contro": [
+      "Lavoro spesso a progetto",
+      "Formazione lunga e a pagamento",
+      "Professione poco conosciuta"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una formazione seria",
+    "Fai tanta esperienza sul campo",
+    "Unisci questa a un'altra professione educativa o sanitaria"
+  ],
+  "ai": "L'AI può proporre idee di attività e aiutare con la burocrazia. La relazione e l'ascolto durante gli incontri restano umani."
+}

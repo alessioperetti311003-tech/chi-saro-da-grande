@@ -1,0 +1,190 @@
+{
+  "slug": "cooperante",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito serve una laurea, spesso in relazioni internazionali, economia, scienze politiche, ingegneria o ambiti sanitari, più lingue e un master o esperienze sul campo con ONG.",
+  "cosaFa": "Il cooperante internazionale lavora con ONG e agenzie su progetti di sviluppo e di aiuto umanitario: acqua, scuola, salute, lavoro, emergenze. Progetta, gestisce budget, coordina squadre locali, scrive rapporti per i finanziatori. Spesso vive all'estero per periodi lunghi.",
+  "giornataTipo": "Riunioni con partner e comunità locali, visite ai progetti, gestione di personale e acquisti, scrittura di rapporti e richieste di fondi. In emergenza i ritmi sono molto intensi.",
+  "doveLavora": [
+    "ONG italiane e internazionali",
+    "Agenzie delle Nazioni Unite",
+    "Agenzia italiana per la cooperazione allo sviluppo",
+    "Fondazioni",
+    "Uffici in Italia che progettano e raccolgono fondi"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione di progetti",
+      "Budget e rendicontazione",
+      "Lingue straniere",
+      "Scrittura di proposte",
+      "Sicurezza sul campo"
+    ],
+    "trasversali": [
+      "Adattamento",
+      "Resistenza allo stress",
+      "Rispetto delle culture",
+      "Organizzazione",
+      "Lavoro di squadra"
+    ]
+  },
+  "valori": [
+    "Giustizia sociale",
+    "Aiutare chi è in difficoltà",
+    "Avventura",
+    "Bene comune"
+  ],
+  "strade": [
+    {
+      "nome": "Sviluppo",
+      "testo": "Progetti lunghi su scuola, acqua, lavoro."
+    },
+    {
+      "nome": "Emergenza",
+      "testo": "Crisi e disastri."
+    },
+    {
+      "nome": "Sede",
+      "testo": "Progettazione e raccolta fondi in Italia."
+    },
+    {
+      "nome": "Tecnico",
+      "testo": "Ingegneri, medici, agronomi sul campo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Studia le lingue e informati sul mondo.",
+      "azioni": [
+        "Studia inglese con costanza",
+        "Leggi notizie dal mondo",
+        "Fai volontariato nella tua città"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, storia e geografia; fai scambi e volontariato.",
+      "azioni": [
+        "Fai un'esperienza di scambio all'estero",
+        "Impara una seconda lingua, come francese o spagnolo",
+        "Partecipa a un'associazione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Una laurea e spesso un master in cooperazione; contano molto le esperienze sul campo.",
+      "azioni": [
+        "Fai un tirocinio in una ONG",
+        "Valuta il Servizio civile all'estero",
+        "Impara la gestione dei progetti"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da ruoli junior in sede o sul campo e si arriva a coordinare progetti o Paesi.",
+      "azioni": [
+        "Specializzati in un settore",
+        "Impara a scrivere proposte di finanziamento",
+        "Cura la tua sicurezza e il tuo equilibrio"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano con competenze tecniche, come ingegneria, sanità o agronomia, e poi si specializzano nella cooperazione.",
+    "azioni": [
+      "Fai un corso di gestione dei progetti",
+      "Fai volontariato in una ONG",
+      "Candidati per un primo incarico sul campo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima esperienza all'estero",
+      "cosa": "Capisci se questa vita fa per te."
+    },
+    {
+      "quando": "Primo contratto in una ONG",
+      "cosa": "Inizi davvero."
+    },
+    {
+      "quando": "Primo progetto coordinato",
+      "cosa": "La responsabilità è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La cooperazione italiana allo sviluppo è regolata dalla legge 125 del 2014; dal 2016 opera l'Agenzia italiana per la cooperazione allo sviluppo (AICS).",
+      "fonte": 1
+    },
+    {
+      "testo": "Le organizzazioni della società civile che lavorano nella cooperazione si iscrivono in un elenco tenuto dall'AICS.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, spesso un master, più esperienze sul campo.",
+  "prospettive": "Il lavoro c'è, ma è spesso a progetto e legato ai finanziamenti. Chi ha competenze tecniche e lingue trova più occasioni.",
+  "carriereVicine": [
+    "operatore-terzo-settore",
+    "funzionario-organizzazioni-internazionali",
+    "europrogettista",
+    "diplomatico",
+    "mediatore-culturale"
+  ],
+  "fonti": [
+    {
+      "titolo": "La disciplina della cooperazione italiana (legge 125/2014)",
+      "ente": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "url": "https://www.esteri.it/it/temi/cooperaz_sviluppo/disciplina-della-cooperazione-italiana/"
+    },
+    {
+      "titolo": "Linee guida per l'iscrizione all'Elenco delle organizzazioni della società civile",
+      "ente": "AICS, Agenzia Italiana per la Cooperazione allo Sviluppo",
+      "url": "https://aics.gov.it/wp-content/uploads/2023/12/LINEE_GUIDA_Iscrizione-Elenco-OSC_2024.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea magistrale lavora in media il 94,4% dei laureati, con 1.903 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Sul campo i contratti sono spesso a progetto, con indennità per chi vive all'estero.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più. I master in cooperazione possono costare molto.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro con un senso forte",
+      "Conosci il mondo",
+      "Responsabilità presto"
+    ],
+    "contro": [
+      "Contratti a progetto",
+      "Lontano da casa",
+      "Situazioni difficili e a volte pericolose"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene due lingue straniere",
+    "Fai esperienze sul campo presto",
+    "Specializzati in un settore tecnico"
+  ],
+  "ai": "L'AI aiuta a tradurre, analizzare dati e scrivere rapporti. Il lavoro con le comunità sul campo resta umano."
+}

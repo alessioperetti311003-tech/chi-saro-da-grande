@@ -1,0 +1,184 @@
+{
+  "slug": "informatore-scientifico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve una laurea in una delle discipline scientifiche indicate dalla legge. Si lavora come dipendente di un'azienda farmaceutica.",
+  "cosaFa": "L'informatore scientifico del farmaco presenta a medici e farmacisti i farmaci della sua azienda, con dati e studi. Spiega come si usano, risponde alle domande e raccoglie segnalazioni su effetti indesiderati. Organizza il suo giro di visite in una zona.",
+  "giornataTipo": "Visite a studi medici, ospedali e farmacie, spesso in auto. Si preparano le presentazioni, si studiano nuovi dati, si scrive il resoconto delle visite e si partecipa a corsi e congressi.",
+  "doveLavora": [
+    "Aziende farmaceutiche",
+    "Aziende di dispositivi medici",
+    "Aziende di integratori",
+    "Società di servizi per il farmaco"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Farmacologia",
+      "Lettura di studi scientifici",
+      "Presentazione dei dati",
+      "Normativa sull'informazione scientifica",
+      "Organizzazione del territorio"
+    ],
+    "trasversali": [
+      "Comunicazione",
+      "Autonomia",
+      "Costanza",
+      "Ascolto",
+      "Capacità di convincere con i dati"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Contatto umano",
+    "Autonomia",
+    "Guadagno"
+  ],
+  "strade": [
+    {
+      "nome": "Medicina generale",
+      "testo": "Visite ai medici di famiglia."
+    },
+    {
+      "nome": "Ospedale",
+      "testo": "Specialisti e reparti."
+    },
+    {
+      "nome": "Farmacie",
+      "testo": "Prodotti da banco."
+    },
+    {
+      "nome": "Coordinamento",
+      "testo": "Guida di un gruppo di informatori."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Le scienze sono la base.",
+      "azioni": [
+        "Cura scienze e chimica",
+        "Allena il parlare in pubblico",
+        "Leggi articoli di salute affidabili"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo scientifico o un tecnico chimico preparano bene all'università.",
+      "azioni": [
+        "Ripassa chimica e biologia",
+        "Fai esperienze di vendita o di contatto con il pubblico",
+        "Visita gli open day di farmacia e biologia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Una laurea scientifica tra quelle indicate dalla legge: controlla l'elenco prima di iscriverti.",
+      "azioni": [
+        "Studia bene farmacologia",
+        "Fai un tirocinio in azienda",
+        "Prendi la patente"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Le aziende formano i nuovi informatori; con l'esperienza si passa a ruoli di coordinamento o marketing.",
+      "azioni": [
+        "Aggiornati sui nuovi farmaci",
+        "Costruisci rapporti di fiducia",
+        "Punta a ruoli di coordinamento"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Chi ha una laurea scientifica può entrare anche dopo altri lavori.",
+    "azioni": [
+      "Controlla che la tua laurea sia tra quelle ammesse",
+      "Candidati nelle aziende farmaceutiche",
+      "Studia la normativa sull'informazione scientifica"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Laurea",
+      "cosa": "Deve essere tra quelle ammesse."
+    },
+    {
+      "quando": "Prima assunzione",
+      "cosa": "Ti assegnano una zona."
+    },
+    {
+      "quando": "Prima linea di farmaci nuova",
+      "cosa": "Impari a spiegare dati difficili."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per fare l'informatore scientifico serve una laurea nelle discipline indicate dall'articolo 122 del decreto legislativo 219 del 2006.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'attività si svolge con un rapporto di lavoro unico e a tempo pieno con l'azienda; le aziende comunicano alle Regioni i nomi dei propri informatori.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Da tre a cinque anni di laurea, poi la formazione in azienda.",
+  "prospettive": "Il lavoro c'è, ma le aziende cambiano spesso organizzazione e parte dell'informazione passa online. Chi conosce bene un'area di cura è più richiesto.",
+  "carriereVicine": [
+    "farmacista",
+    "chimico-farmaceutico",
+    "biologo",
+    "commerciale",
+    "biotecnologo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Informatori scientifici del farmaco",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/node/977"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nelle aziende farmaceutiche si aggiungono spesso auto aziendale e premi.",
+      "fonte": 2
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 3
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Unisci scienza e relazioni",
+      "Lavoro autonomo nella tua zona",
+      "Buone condizioni in azienda"
+    ],
+    "contro": [
+      "Molte ore in auto",
+      "Obiettivi da raggiungere",
+      "Settore che cambia spesso"
+    ]
+  },
+  "stradeMigliori": [
+    "Scegli una laurea tra quelle ammesse",
+    "Allena la comunicazione",
+    "Specializzati in un'area di cura"
+  ],
+  "ai": "L'AI aiuta a cercare studi e preparare presentazioni. La fiducia dei medici e il dialogo restano compiti tuoi."
+}

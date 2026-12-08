@@ -1,0 +1,191 @@
+{
+  "slug": "autore-tv",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si arriva spesso da studi di comunicazione, lettere o scuole di scrittura, e si impara lavorando in redazione.",
+  "cosaFa": "L'autore televisivo e radiofonico inventa e scrive programmi: format, scalette, giochi, interviste, testi per i conduttori. Fa ricerca, cerca ospiti, prepara la puntata e la segue in diretta o in registrazione. Lavora anche per podcast e piattaforme.",
+  "giornataTipo": "Riunioni di redazione, ricerca di temi e ospiti, scrittura di scalette e testi, prove con i conduttori. Nei giorni di registrazione si lavora in studio fino a sera.",
+  "doveLavora": [
+    "Reti TV e radio",
+    "Case di produzione",
+    "Piattaforme e podcast",
+    "Agenzie di comunicazione",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Scrittura per TV e radio",
+      "Ideazione di format",
+      "Ricerca",
+      "Scaletta e tempi",
+      "Lavoro con conduttori e ospiti"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Curiosità",
+      "Lavoro di squadra",
+      "Rapidità",
+      "Resistenza allo stress"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Raccontare",
+    "Lavoro di squadra",
+    "Riconoscimento"
+  ],
+  "strade": [
+    {
+      "nome": "Intrattenimento",
+      "testo": "Giochi, varietà, talent."
+    },
+    {
+      "nome": "Informazione",
+      "testo": "Approfondimento e talk."
+    },
+    {
+      "nome": "Radio e podcast",
+      "testo": "Programmi audio."
+    },
+    {
+      "nome": "Format",
+      "testo": "Ideare nuovi programmi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Scrivi tanto e guarda la TV con occhio critico.",
+      "azioni": [
+        "Scrivi scenette e giochi",
+        "Fai radio o giornalino a scuola",
+        "Analizza come è costruito un programma"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Cura italiano e cultura generale; fai esperienze di radio e video.",
+      "azioni": [
+        "Partecipa alla radio scolastica",
+        "Scrivi un format per gioco",
+        "Leggi giornali ogni giorno"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Laurea in comunicazione o lettere, master o scuole di scrittura; conta molto lo stage in redazione.",
+      "azioni": [
+        "Cerca uno stage in una produzione",
+        "Scrivi format e testi tuoi",
+        "Valuta una scuola di scrittura per lo spettacolo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da redattore o assistente e si diventa autore, poi capo autore.",
+      "azioni": [
+        "Costruisci contatti in redazione",
+        "Proponi idee di programmi",
+        "Impara a lavorare con i tempi della diretta"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si arriva spesso dal giornalismo, dalla radio o dalla scrittura comica.",
+    "azioni": [
+      "Scrivi un format completo",
+      "Proponiti come redattore",
+      "Lavora su podcast per allenarti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in redazione",
+      "cosa": "Capisci i ritmi."
+    },
+    {
+      "quando": "Prima scaletta andata in onda",
+      "cosa": "Il tuo lavoro diventa pubblico."
+    },
+    {
+      "quando": "Primo format tuo",
+      "cosa": "L'idea è tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    },
+    {
+      "testo": "Alla Scuola nazionale di cinema c'è anche un corso di sceneggiatura: nel bando 2025-2028 aveva 8 posti a Roma.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre o cinque anni di università, se la scegli, più anni di redazione.",
+  "prospettive": "Programmi, podcast e piattaforme hanno bisogno di autori, ma i contratti sono spesso a programma o a stagione.",
+  "carriereVicine": [
+    "sceneggiatore",
+    "conduttore-radio-tv",
+    "giornalista",
+    "copywriter",
+    "podcaster",
+    "produttore-cinema-tv"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    },
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati spesso a programma o a stagione; le entrate crescono con esperienza e successo dei programmi. Con la laurea: A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 3
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 4
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Inventi e scrivi ogni giorno",
+      "Lavori in squadra",
+      "Vedi il tuo lavoro in onda"
+    ],
+    "contro": [
+      "Contratti a stagione",
+      "Ritmi serrati",
+      "Difficile entrare senza contatti"
+    ]
+  },
+  "stradeMigliori": [
+    "Scrivi tanto",
+    "Fai stage in redazione",
+    "Proponi idee concrete"
+  ],
+  "ai": "L'AI aiuta con ricerche e prime bozze. L'idea del programma e il senso del ritmo in onda restano tuoi."
+}

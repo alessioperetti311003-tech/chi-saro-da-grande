@@ -1,0 +1,172 @@
+{
+  "slug": "odontotecnico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si diventa con il diploma dell'istituto professionale a indirizzo odontotecnico e poi con l'esame di abilitazione, che si fa nelle stesse scuole.",
+  "cosaFa": "L'odontotecnico costruisce in laboratorio protesi dentali, corone, ponti e apparecchi ortodontici su misura, seguendo le indicazioni del dentista. Lavora con resine, metalli e ceramiche e usa sempre più la progettazione al computer e la stampa 3D.",
+  "giornataTipo": "Si lavora al banco in laboratorio: si leggono le impronte e le prescrizioni, si modella, si fresa, si rifinisce. Si parla con gli studi dentistici per tempi e modifiche.",
+  "doveLavora": [
+    "Laboratori odontotecnici",
+    "Grandi laboratori digitali",
+    "Aziende di materiali dentali",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Modellazione",
+      "Materiali dentali",
+      "Progettazione al computer (CAD/CAM)",
+      "Stampa 3D",
+      "Rifinitura di precisione"
+    ],
+    "trasversali": [
+      "Manualità fine",
+      "Pazienza",
+      "Precisione",
+      "Senso estetico",
+      "Puntualità"
+    ]
+  },
+  "valori": [
+    "Lavoro manuale preciso",
+    "Vedere il risultato",
+    "Autonomia",
+    "Salute delle persone"
+  ],
+  "strade": [
+    {
+      "nome": "Protesi fissa",
+      "testo": "Corone e ponti."
+    },
+    {
+      "nome": "Protesi mobile",
+      "testo": "Dentiere e parziali."
+    },
+    {
+      "nome": "Ortodonzia",
+      "testo": "Apparecchi."
+    },
+    {
+      "nome": "Digitale",
+      "testo": "Progettazione e fresatura."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Scegli un istituto professionale con l'indirizzo odontotecnico.",
+      "azioni": [
+        "Allena la manualità con modellismo o disegno",
+        "Visita un istituto con questo indirizzo",
+        "Informati sul lavoro in laboratorio"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Cinque anni con molte ore di laboratorio; dopo la maturità c'è l'esame di abilitazione.",
+      "azioni": [
+        "Cura il laboratorio",
+        "Fai stage in un laboratorio odontotecnico",
+        "Impara un programma CAD"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Esame di abilitazione, poi corsi di aggiornamento su materiali e tecniche digitali.",
+      "azioni": [
+        "Prepara bene la prova pratica",
+        "Segui corsi sul digitale",
+        "Specializzati in un tipo di protesi"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da dipendente in laboratorio, fino ad aprire un laboratorio tuo.",
+      "azioni": [
+        "Impara tutto il ciclo di lavoro",
+        "Costruisci rapporti con i dentisti",
+        "Investi negli strumenti digitali"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Per arrivare da adulti serve recuperare il diploma dell'indirizzo; chiedi a un istituto professionale.",
+    "azioni": [
+      "Informati sui corsi serali",
+      "Fai esperienza in un laboratorio",
+      "Prepara l'esame di abilitazione"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Scelta della scuola",
+      "cosa": "Decide il percorso."
+    },
+    {
+      "quando": "Esame di abilitazione",
+      "cosa": "Ti permette di esercitare."
+    },
+    {
+      "quando": "Primo lavoro finito da solo",
+      "cosa": "Ti dà sicurezza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per esercitare serve l'abilitazione: l'esame si svolge dopo la maturità negli istituti professionali con l'indirizzo odontotecnico. Nel 2024 gli esami dovevano chiudersi entro il 15 ottobre.",
+      "fonte": 1
+    },
+    {
+      "testo": "L'esame ha una prova scritta, una prova pratica e un colloquio; si supera con almeno 60 punti su 100 e almeno 25 nella prova pratica.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola superiore più l'esame di abilitazione.",
+  "prospettive": "Il lavoro c'è, ma sta cambiando con il digitale: chi sa usare CAD/CAM e stampa 3D è più richiesto.",
+  "carriereVicine": [
+    "odontoiatra",
+    "assistente-studio-odontoiatrico",
+    "igienista-dentale",
+    "tecnico-ortopedico",
+    "orafo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Nota per l'esame di abilitazione all'esercizio delle arti ausiliarie delle professioni sanitarie di ottico e odontotecnico, 2024",
+      "ente": "Ministero dell'Istruzione e del Merito (nota pubblicata dall'USR Lazio)",
+      "url": "https://www.ufficioscolasticoregionalelazio.it/wp-content/uploads/2024/10/m_pi.AOODGOSV.REGISTRO-UFFICIALEU.0040442.04-10-2024.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del settore; con un laboratorio tuo il guadagno dipende dagli studi clienti."
+    },
+    "costi": {
+      "testo": "La scuola statale non ha rette. Aprire un laboratorio richiede investimenti in strumenti."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro manuale e preciso",
+      "Vedi subito il risultato",
+      "Puoi aprire un laboratorio tuo"
+    ],
+    "contro": [
+      "Molte ore seduto al banco",
+      "Scadenze strette",
+      "Strumenti digitali costosi"
+    ]
+  },
+  "stradeMigliori": [
+    "Allena la manualità",
+    "Impara il digitale",
+    "Fai stage in laboratori diversi"
+  ],
+  "ai": "Software e AI progettano sempre più parti delle protesi. Controllo, rifinitura e rapporto con il dentista restano lavoro tuo."
+}

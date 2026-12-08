@@ -1,0 +1,208 @@
+{
+  "slug": "assistente-sanitario",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Assistenza sanitaria, che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "L'assistente sanitario lavora sulla prevenzione: organizza vaccinazioni, screening e campagne di educazione alla salute per scuole, aziende e comunità. Raccoglie dati, segue le persone a rischio e aiuta a fermare la diffusione delle malattie infettive.",
+  "giornataTipo": "Si lavora negli ambulatori vaccinali, si chiamano le persone per gli screening, si preparano incontri nelle scuole, si inseriscono e si leggono i dati. Si lavora molto con medici, infermieri e servizi del territorio.",
+  "doveLavora": [
+    "Dipartimenti di prevenzione delle ASL",
+    "Ambulatori vaccinali",
+    "Consultori",
+    "Medicina del lavoro",
+    "Ospedali, nel controllo delle infezioni"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Vaccinazioni e calendari vaccinali",
+      "Organizzazione degli screening",
+      "Educazione alla salute",
+      "Raccolta e lettura dei dati",
+      "Indagini sulle malattie infettive"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Comunicazione",
+      "Precisione",
+      "Lavoro di squadra",
+      "Pazienza"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Bene comune",
+    "Prevenzione",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Vaccinazioni",
+      "testo": "Ambulatori e campagne."
+    },
+    {
+      "nome": "Scuole",
+      "testo": "Educazione alla salute."
+    },
+    {
+      "nome": "Lavoro",
+      "testo": "Prevenzione nelle aziende."
+    },
+    {
+      "nome": "Dati",
+      "testo": "Sorveglianza delle malattie."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Le scienze aiutano per il test.",
+      "azioni": [
+        "Cura scienze e biologia",
+        "Informati su cosa fa la prevenzione",
+        "Allena il parlare in pubblico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Visita gli open day",
+        "Partecipa a progetti di salute a scuola"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio nei servizi di prevenzione. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara bene la statistica di base",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora soprattutto nel servizio sanitario pubblico, con concorsi.",
+      "azioni": [
+        "Segui i concorsi delle ASL",
+        "Specializzati in un'area",
+        "Aggiornati con la formazione continua"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Tirocinio nei servizi di prevenzione",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Primo concorso",
+      "cosa": "Apre il lavoro nel pubblico."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Assistenza sanitaria (classe L/SNT4) è ad accesso programmato e dura tre anni.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il titolo abilita alla professione di assistente sanitario, il cui profilo è fissato dal decreto ministeriale 69 del 1997.",
+      "fonte": 2
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 3
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "La prevenzione è sempre più importante per il servizio sanitario. Il lavoro è soprattutto pubblico, con concorsi.",
+  "carriereVicine": [
+    "tecnico-prevenzione",
+    "infermiere",
+    "medico",
+    "tecnico-sicurezza-lavoro",
+    "statistico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Assistenza sanitaria, laurea triennale (L/SNT4)",
+      "ente": "Università degli Studi di Brescia",
+      "url": "https://www.unibs.it/it/node/11355"
+    },
+    {
+      "titolo": "Scheda SUA del corso di laurea in Assistenza sanitaria",
+      "ente": "Università di Modena e Reggio Emilia",
+      "url": "https://www.bmn.unimore.it/sites/dip11/files/2025-12/SUA%2025.pdf"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. Nel servizio sanitario pubblico lo stipendio segue il contratto nazionale della sanità.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per la salute di tutti",
+      "Orari spesso regolari",
+      "Lavoro stabile nel pubblico"
+    ],
+    "contro": [
+      "Test d'ingresso",
+      "Si entra con concorsi",
+      "Parte del lavoro è burocratica"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Impara a parlare in pubblico",
+    "Cura la statistica e i dati"
+  ],
+  "ai": "L'AI aiuta a leggere grandi quantità di dati e a trovare chi è a rischio. Parlare con le persone e convincerle a fare prevenzione resta un lavoro umano."
+}

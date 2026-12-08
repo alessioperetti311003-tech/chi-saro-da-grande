@@ -1,6 +1,6 @@
 # Schede complete: ordine di lavoro
 
-All'8 dicembre 2026: 300 carriere, 155 schede complete (lotti da 1 a 5 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
+All'8 dicembre 2026: 300 carriere, 180 schede complete (lotti da 1 a 6 fatti). Ogni carriera senza scheda completa mostra una scheda base (dati del
 questionario, lavori vicini) e l'invito a contribuire.
 
 Le schede complete si scrivono a lotti di circa 25, con le fonti ufficiali aperte e la data di verifica. L'ordine mette prima i
@@ -42,7 +42,7 @@ podcaster, giardiniere, orafo, match-analyst, tecnico-manutenzione, panettiere, 
 militare, agente-immobiliare, bancario, sceneggiatore, buyer, allevatore, astronauta, disegnatore-cad, interior-designer,
 divulgatore-scientifico, cloud-engineer, naturalista, tecnico-economia-circolare, antropologo, ufficiale
 
-## Lotto 6 (prossimo)
+## Lotto 6 (completato l'8 dicembre 2026)
 
 Ordine della simulazione dell'8 dicembre 2026, con il catalogo a 300:
 
@@ -50,6 +50,10 @@ istruttore-sportivo, agente-viaggio, terapista-occupazionale, assistente-direzio
 informatore-scientifico, arteterapeuta, sindacalista, ortottista, direttore-fotografia, cooperante, tecnico-laboratorio-chimico,
 montatore, guida-ambientale, terapista-neuropsicomotricita, tecnico-riabilitazione-psichiatrica, autore-tv, manager-artistico,
 odontotecnico, ufficiale-marina-mercantile, carrozziere, destination-manager, politico
+
+## Lotto 7 (prossimo)
+
+L'elenco si fissa con la simulazione del nuovo questionario a 100 domande (sotto, quando è pronto).
 
 ## Lotti successivi
 
@@ -67,6 +71,10 @@ Il lotto 4 è generato da `gen_lotto4.py` con i dati in `gen_lotto4_dati.py`. Pe
 
 Il lotto 5 è generato da `gen_lotto5.py` con i dati in `gen_lotto5_dati.py`. Regole da ricontrollare a ogni edizione: concorso
 diplomatico (bando 2026), volontari VFI (bando 2026), Accademie militari (2026-2027), corso FIGC per match analyst (2026/2027).
+
+Il lotto 6 è generato da `gen_lotto6.py` con i dati in `gen_lotto6_dati.py`. Le professioni regolate dalle Regioni (agente di viaggio,
+guida ambientale) citano le pagine di Piemonte e Lazio come esempio: le schede dicono che i requisiti cambiano da regione a regione.
+L'odontotecnico cita la nota ministeriale del 2024 sull'esame di abilitazione; le scuole di cinema il bando 2025-2028.
 
 Carriere tolte il 7 dicembre 2026 (scelta di Alessio): analista OSINT, consulente filosofico, giocatore di esport, SEO specialist,
 growth marketer, tecnico della manifattura additiva, tecnico della mobilità elettrica, tecnico dell'agricoltura di precisione,

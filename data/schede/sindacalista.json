@@ -1,0 +1,177 @@
+{
+  "slug": "sindacalista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo. Di solito si inizia come delegato nel proprio luogo di lavoro e poi si lavora per il sindacato; aiutano studi di diritto, economia o scienze politiche.",
+  "cosaFa": "Il sindacalista difende i diritti dei lavoratori. Tratta con le aziende su contratti, salari, orari e sicurezza, assiste chi ha un problema sul lavoro, organizza assemblee e iniziative e partecipa ai rinnovi dei contratti nazionali.",
+  "giornataTipo": "Incontri con lavoratori e delegati, trattative con aziende e associazioni, assemblee nei luoghi di lavoro, studio di contratti e leggi, riunioni nella sede del sindacato.",
+  "doveLavora": [
+    "Sindacati di categoria",
+    "Confederazioni sindacali",
+    "Patronati e uffici vertenze",
+    "Luoghi di lavoro, come delegato"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Diritto del lavoro",
+      "Contratti collettivi",
+      "Trattativa",
+      "Parlare in pubblico",
+      "Organizzazione di assemblee"
+    ],
+    "trasversali": [
+      "Capacità di negoziare",
+      "Ascolto",
+      "Coraggio",
+      "Resistenza",
+      "Senso di giustizia"
+    ]
+  },
+  "valori": [
+    "Giustizia sociale",
+    "Bene comune",
+    "Rappresentare gli altri",
+    "Impegno"
+  ],
+  "strade": [
+    {
+      "nome": "Delegato",
+      "testo": "Nel proprio luogo di lavoro."
+    },
+    {
+      "nome": "Funzionario",
+      "testo": "Lavora per il sindacato."
+    },
+    {
+      "nome": "Vertenze",
+      "testo": "Assistenza legale ai lavoratori."
+    },
+    {
+      "nome": "Dirigente",
+      "testo": "Guida una categoria o un territorio."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Impara a parlare per il gruppo.",
+      "azioni": [
+        "Candidati come rappresentante di classe",
+        "Segui le notizie sul lavoro",
+        "Impara ad ascoltare le ragioni di tutti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Rappresentanza d'istituto e associazioni ti allenano.",
+      "azioni": [
+        "Candidati come rappresentante d'istituto",
+        "Studia la Costituzione",
+        "Partecipa a un'associazione"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Diritto, economia, scienze politiche o sociologia aiutano; i sindacati hanno scuole di formazione interne.",
+      "azioni": [
+        "Studia diritto del lavoro",
+        "Fai esperienza nel volontariato",
+        "Informati sulle scuole dei sindacati"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si inizia come delegato o in un ufficio del sindacato; con l'esperienza si arriva a ruoli di guida.",
+      "azioni": [
+        "Diventa delegato nel tuo luogo di lavoro",
+        "Impara a leggere un contratto",
+        "Allena la trattativa"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "La strada più comune parte da delegato nel proprio posto di lavoro, a qualsiasi età.",
+    "azioni": [
+      "Iscriviti a un sindacato",
+      "Candidati come delegato",
+      "Segui i corsi di formazione sindacale"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima elezione a delegato",
+      "cosa": "Inizi a rappresentare gli altri."
+    },
+    {
+      "quando": "Prima trattativa",
+      "cosa": "Impari a negoziare."
+    },
+    {
+      "quando": "Primo contratto firmato",
+      "cosa": "Vedi l'effetto del tuo lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La Costituzione dice che l'organizzazione sindacale è libera.",
+      "fonte": 1
+    },
+    {
+      "testo": "Lo Statuto dei lavoratori permette di costituire rappresentanze sindacali nelle aziende e riconosce loro diritti come assemblee e permessi.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa; contano esperienza e formazione interna.",
+  "prospettive": "I sindacati cercano persone giovani e preparate, soprattutto nei nuovi lavori e nel terziario.",
+  "carriereVicine": [
+    "consulente-lavoro",
+    "avvocato",
+    "politico",
+    "risorse-umane",
+    "operatore-terzo-settore"
+  ],
+  "fonti": [
+    {
+      "titolo": "Costituzione, articolo 39",
+      "ente": "Senato della Repubblica",
+      "url": "https://www.senato.it/istituzione/la-costituzione/parte-i/titolo-iii/articolo-39"
+    },
+    {
+      "titolo": "Legge 20 maggio 1970, n. 300, Statuto dei lavoratori",
+      "ente": "Università di Ferrara (testo della legge)",
+      "url": "https://www.unife.it/economia/lm.economia/insegnamenti/diritto-delle-relazioni-di-lavoro/materiale-didattico-a-a-2016-2017/fonti-fondamentali/1970-statuto-dei-lavoratori-legge-300.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "I delegati restano nel proprio lavoro; chi lavora per il sindacato ha uno stipendio da dipendente dell'organizzazione."
+    },
+    "costi": {
+      "testo": "Non ci sono costi obbligatori; l'iscrizione al sindacato ha una quota."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Difendi le persone",
+      "Lavoro concreto e vario",
+      "Impari a negoziare"
+    ],
+    "contro": [
+      "Conflitti frequenti",
+      "Orari lunghi",
+      "Responsabilità verso tanti"
+    ]
+  },
+  "stradeMigliori": [
+    "Inizia dalla rappresentanza a scuola",
+    "Studia diritto del lavoro",
+    "Allena ascolto e trattativa"
+  ],
+  "ai": "L'AI aiuta a leggere contratti e leggi in fretta. Ascoltare i lavoratori e trattare resta un lavoro umano."
+}

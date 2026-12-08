@@ -1,0 +1,173 @@
+{
+  "slug": "ufficiale-marina-mercantile",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si parte da un istituto tecnico trasporti e logistica (conduzione del mezzo o apparati e impianti marittimi), oppure da un altro diploma più un corso apposito. Poi corsi di sicurezza, un periodo di navigazione e un esame.",
+  "cosaFa": "L'ufficiale di coperta conduce la nave: rotta, guardia in plancia, carico e sicurezza. L'ufficiale di macchina gestisce motori, impianti elettrici e manutenzione. Si vive a bordo per settimane o mesi, con turni di guardia, e si guida un equipaggio.",
+  "giornataTipo": "A bordo si fanno turni di guardia di alcune ore, controlli, manutenzione, esercitazioni di sicurezza e lavoro con i documenti. Poi seguono periodi di riposo a terra.",
+  "doveLavora": [
+    "Compagnie di navi da carico",
+    "Compagnie di traghetti e crociere",
+    "Rimorchiatori e navi di servizio",
+    "Piattaforme e navi offshore",
+    "A terra, negli uffici delle compagnie"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Navigazione e carte nautiche",
+      "Motori e impianti di bordo",
+      "Sicurezza e antincendio",
+      "Inglese tecnico marittimo",
+      "Gestione del carico"
+    ],
+    "trasversali": [
+      "Senso di responsabilità",
+      "Calma",
+      "Capacità di guidare un equipaggio",
+      "Adattamento",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Avventura",
+    "Responsabilità",
+    "Guadagno",
+    "Viaggiare"
+  ],
+  "strade": [
+    {
+      "nome": "Coperta",
+      "testo": "Conduzione della nave, fino a comandante."
+    },
+    {
+      "nome": "Macchina",
+      "testo": "Motori e impianti, fino a direttore di macchina."
+    },
+    {
+      "nome": "Crociere",
+      "testo": "Navi con passeggeri."
+    },
+    {
+      "nome": "A terra",
+      "testo": "Uffici tecnici e operativi delle compagnie."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Scegli un istituto tecnico trasporti e logistica, con l'opzione per la conduzione della nave o degli impianti.",
+      "azioni": [
+        "Visita un nautico",
+        "Cura matematica e inglese",
+        "Informati sulla vita a bordo"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Al nautico studi navigazione o impianti e fai esperienze sul mare.",
+      "azioni": [
+        "Fai uno stage in una compagnia",
+        "Impara bene l'inglese",
+        "Fai sport in acqua"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Iscrizione tra la gente di mare, corso di basic training, libretto di addestramento e altri corsi di sicurezza.",
+      "azioni": [
+        "Fai il basic training",
+        "Cerca una compagnia per l'imbarco da allievo",
+        "Tieni in ordine il libretto"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Dopo dodici mesi di navigazione da allievo si fa l'esame per diventare ufficiale. Poi si sale di grado con altra navigazione e altri esami.",
+      "azioni": [
+        "Prepara l'esame da ufficiale",
+        "Accumula navigazione",
+        "Punta ai gradi superiori"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Con un diploma di altro tipo si può entrare con il corso per allievi ufficiali previsto dal Ministero.",
+    "azioni": [
+      "Informati presso una Capitaneria di porto",
+      "Fai il corso integrativo",
+      "Cerca una compagnia per l'imbarco"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo imbarco da allievo",
+      "cosa": "Capisci se la vita a bordo fa per te."
+    },
+    {
+      "quando": "Esame da ufficiale",
+      "cosa": "Ti certifica."
+    },
+    {
+      "quando": "Prima guardia da ufficiale",
+      "cosa": "La responsabilità diventa tua."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La carriera parte dall'iscrizione nella prima categoria della gente di mare e da un diploma: quello dell'istituto tecnico trasporti e logistica, oppure un altro diploma con il corso per allievi ufficiali.",
+      "fonte": 1
+    },
+    {
+      "testo": "Servono il basic training, il libretto di addestramento, alcuni corsi di sicurezza e 12 mesi di navigazione registrati; poi si supera un esame teorico-pratico.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola, poi circa un anno di navigazione da allievo e l'esame.",
+  "prospettive": "Le compagnie cercano ufficiali, anche per il ricambio generazionale. Lo stile di vita, con mesi a bordo, è la scelta più importante.",
+  "carriereVicine": [
+    "ingegnere-navale",
+    "pilota",
+    "militare",
+    "macchinista",
+    "tecnico-manutenzione"
+  ],
+  "fonti": [
+    {
+      "titolo": "Carriera marittima",
+      "ente": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://www.mit.gov.it/come-fare-per/patenti-mezzi-e-abilitazioni/abilitazioni-lavoro-marittimo/carriera-marittima"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Gli stipendi a bordo seguono i contratti del settore marittimo e crescono con il grado; i periodi a terra dipendono dal contratto."
+    },
+    "costi": {
+      "testo": "La scuola statale non ha rette; i corsi di sicurezza hanno un costo, a volte pagato dalla compagnia."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Responsabilità presto",
+      "Viaggi e mare",
+      "Carriera chiara per gradi"
+    ],
+    "contro": [
+      "Mesi lontano da casa",
+      "Turni anche di notte",
+      "Vita a bordo in spazi ristretti"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene l'inglese",
+    "Fai presto il primo imbarco",
+    "Scegli tra coperta e macchina con calma"
+  ],
+  "ai": "Sistemi automatici e AI aiutano nella navigazione e nel controllo dei motori. Decidere in sicurezza e guidare l'equipaggio resta compito degli ufficiali."
+}

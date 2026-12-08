@@ -1,0 +1,174 @@
+{
+  "slug": "guida-ambientale",
+  "verificatoIl": "2026-12-08",
+  "accesso": "È una professione regolata dalle Regioni: di solito si frequenta un corso regionale e si supera un esame, poi ci si iscrive in un elenco. I requisiti cambiano da regione a regione.",
+  "cosaFa": "La guida ambientale escursionistica accompagna gruppi a piedi su sentieri di parchi, boschi, colline e montagne, senza passaggi alpinistici. Racconta piante, animali, rocce e storia dei luoghi, sceglie i percorsi in base al gruppo e al tempo e cura la sicurezza.",
+  "giornataTipo": "Si prepara l'itinerario e si controlla il meteo, si accoglie il gruppo, si cammina con soste per osservare e raccontare. Dopo si rientra, si risponde alle prenotazioni e si promuovono le prossime uscite.",
+  "doveLavora": [
+    "In proprio",
+    "Parchi e riserve",
+    "Cooperative di educazione ambientale",
+    "Agenzie di turismo lento",
+    "Scuole, per le uscite didattiche"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Orientamento e lettura delle carte",
+      "Botanica e zoologia di base",
+      "Primo soccorso",
+      "Meteo in montagna",
+      "Comunicazione con i gruppi"
+    ],
+    "trasversali": [
+      "Senso di responsabilità",
+      "Capacità di raccontare",
+      "Resistenza fisica",
+      "Calma",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Natura",
+    "Lavoro all'aperto",
+    "Educazione",
+    "Autonomia"
+  ],
+  "strade": [
+    {
+      "nome": "Scuole",
+      "testo": "Uscite e progetti di educazione ambientale."
+    },
+    {
+      "nome": "Turismo",
+      "testo": "Escursioni per turisti e gruppi."
+    },
+    {
+      "nome": "Parchi",
+      "testo": "Visite guidate nelle aree protette."
+    },
+    {
+      "nome": "Notturne e a tema",
+      "testo": "Stelle, animali, storia."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Cammina, osserva e impara i nomi di piante e animali.",
+      "azioni": [
+        "Fai escursioni con la famiglia o gli scout",
+        "Impara a leggere una carta",
+        "Tieni un quaderno di osservazioni"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Scienze, geografia e lingue sono utili. Molte regioni chiedono la maggiore età per l'esame.",
+      "azioni": [
+        "Fai volontariato in un parco",
+        "Prendi il brevetto di primo soccorso",
+        "Studia una lingua straniera"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corso regionale con esame finale; una laurea in scienze naturali o forestali aiuta ma non è obbligatoria.",
+      "azioni": [
+        "Informati sul corso della tua regione",
+        "Costruisci un'esperienza di cammino solida",
+        "Prepara un percorso tuo da proporre"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti lavorano in proprio e uniscono escursioni, scuole e progetti nei parchi.",
+      "azioni": [
+        "Crea una rete con scuole e agenzie",
+        "Specializzati in un tema",
+        "Impara a promuoverti online"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Molti diventano guide da adulti, dopo anni di escursioni per passione.",
+    "azioni": [
+      "Controlla i requisiti della tua regione",
+      "Iscriviti al corso",
+      "Inizia affiancando una guida esperta"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima uscita guidata da solo",
+      "cosa": "Capisci come gestire un gruppo."
+    },
+    {
+      "quando": "Esame regionale",
+      "cosa": "Ti permette di lavorare."
+    },
+    {
+      "quando": "Primo progetto con una scuola",
+      "cosa": "Spesso diventa un lavoro fisso."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Piemonte servono almeno 18 anni e il diploma della scuola dell'obbligo; si frequenta un corso regionale con esame finale e poi ci si iscrive negli elenchi provinciali.",
+      "fonte": 1
+    },
+    {
+      "testo": "In Piemonte il requisito formativo si può soddisfare anche con la formazione continua prevista dalla legge 4/2013 sulle professioni non organizzate.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Il corso regionale dura qualche mese.",
+  "prospettive": "Il turismo nella natura e le uscite scolastiche sono in crescita. Il lavoro è stagionale e spesso si uniscono più attività.",
+  "carriereVicine": [
+    "guida-alpina",
+    "naturalista",
+    "guida-turistica",
+    "dottore-forestale",
+    "educatore-museale",
+    "tecnico-ambientale"
+  ],
+  "fonti": [
+    {
+      "titolo": "Accompagnatore naturalistico o guida escursionistica ambientale",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/cultura-turismo-sport/turismo/professioni-turistiche/accompagnatore-naturalististico-guida-escursionistica-ambientale"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si guadagna per uscita o per progetto: le entrate dipendono da stagione, gruppi e clienti fissi."
+    },
+    "costi": {
+      "testo": "Il corso regionale ha un costo che varia da regione a regione; servono attrezzatura e assicurazione."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori all'aperto",
+      "Fai scoprire la natura",
+      "Organizzi il tuo tempo"
+    ],
+    "contro": [
+      "Lavoro stagionale",
+      "Dipende dal meteo",
+      "Entrate variabili"
+    ]
+  },
+  "stradeMigliori": [
+    "Conosci bene una zona",
+    "Specializzati in scuole o turisti stranieri",
+    "Cura il primo soccorso"
+  ],
+  "ai": "Le app aiutano a riconoscere piante e animali e a tracciare i percorsi. Guidare un gruppo in sicurezza e raccontare un luogo restano lavori tuoi."
+}

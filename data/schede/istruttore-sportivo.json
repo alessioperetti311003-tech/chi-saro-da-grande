@@ -1,0 +1,200 @@
+{
+  "slug": "istruttore-sportivo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Si diventa con i corsi delle Federazioni sportive, che danno le qualifiche di tecnico. Chi vuole lavorare anche nella preparazione fisica e nel benessere può fare la laurea in Scienze motorie.",
+  "cosaFa": "L'istruttore sportivo insegna uno sport a bambini, ragazzi e adulti. Prepara le lezioni, spiega i movimenti, corregge, fa giocare e fa crescere il gruppo. Cura la sicurezza e adatta gli esercizi all'età e al livello di chi ha davanti.",
+  "giornataTipo": "Le lezioni sono soprattutto nel pomeriggio, la sera e nel fine settimana. Prima si prepara il campo o la palestra, poi si guida l'allenamento, si parla con i genitori e si organizzano gare e uscite.",
+  "doveLavora": [
+    "Società e associazioni sportive",
+    "Palestre e piscine",
+    "Centri estivi e campus",
+    "Scuole, nei progetti sportivi",
+    "Villaggi turistici"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnica del proprio sport",
+      "Didattica del movimento",
+      "Primo soccorso",
+      "Programmazione delle lezioni",
+      "Regole e arbitraggio di base"
+    ],
+    "trasversali": [
+      "Pazienza",
+      "Chiarezza",
+      "Energia",
+      "Ascolto",
+      "Capacità di guidare un gruppo"
+    ]
+  },
+  "valori": [
+    "Sport",
+    "Lavorare con i giovani",
+    "Movimento",
+    "Far crescere gli altri"
+  ],
+  "strade": [
+    {
+      "nome": "Bambini",
+      "testo": "Avviamento allo sport e giochi."
+    },
+    {
+      "nome": "Agonismo",
+      "testo": "Allenare squadre e atleti."
+    },
+    {
+      "nome": "Adulti",
+      "testo": "Corsi di fitness e benessere."
+    },
+    {
+      "nome": "Disabilità",
+      "testo": "Sport adattato, con corsi specifici."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Conta fare sport con costanza.",
+      "azioni": [
+        "Continua il tuo sport",
+        "Aiuta l'allenatore con i più piccoli",
+        "Prova sport diversi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo sportivo è utile ma non obbligatorio. Conta fare esperienza accanto a un allenatore.",
+      "azioni": [
+        "Chiedi alla tua società come diventare aiuto allenatore",
+        "Fai un corso di primo soccorso",
+        "Segui i corsi estivi come animatore sportivo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Corsi federali di primo e secondo livello; chi vuole di più fa Scienze motorie.",
+      "azioni": [
+        "Prendi la qualifica federale",
+        "Valuta la laurea in Scienze motorie",
+        "Fai esperienza in un campus estivo"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Spesso si lavora con più società. Con l'esperienza si allenano gruppi più grandi o si coordina un settore giovanile.",
+      "azioni": [
+        "Specializzati in una fascia d'età",
+        "Aggiornati ogni anno",
+        "Costruisci rapporti con le società"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha fatto sport a lungo può prendere la qualifica federale anche da adulto.",
+    "azioni": [
+      "Contatta la federazione del tuo sport",
+      "Fai il corso di primo livello",
+      "Inizia come aiuto allenatore"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima lezione guidata da solo",
+      "cosa": "Capisci se ti piace insegnare."
+    },
+    {
+      "quando": "Qualifica federale",
+      "cosa": "Ti permette di allenare."
+    },
+    {
+      "quando": "Primo gruppo tuo per una stagione",
+      "cosa": "Vedi crescere le persone."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Le qualifiche di tecnico sportivo seguono il Sistema nazionale di qualifiche del CONI su quattro livelli: aiuto allenatore, allenatore, allenatore capo, tecnico.",
+      "fonte": 1
+    },
+    {
+      "testo": "I primi tre livelli sono qualifiche rilasciate dalle Federazioni sportive; il quarto è organizzato direttamente dal CONI.",
+      "fonte": 2
+    },
+    {
+      "testo": "La riforma dello sport del 2021 riconosce il chinesiologo di base a chi ha la laurea triennale in Scienze delle attività motorie e sportive (L-22).",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Da qualche settimana di corso federale a tre anni di laurea.",
+  "prospettive": "La richiesta è costante, soprattutto nei settori giovanili e nel fitness. Spesso il lavoro è a ore o con più collaborazioni.",
+  "carriereVicine": [
+    "allenatore",
+    "personal-trainer",
+    "preparatore-atletico",
+    "chinesiologo",
+    "maestro-sci",
+    "animatore-turistico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Sistema nazionale di qualifiche dei tecnici sportivi (SNaQ)",
+      "ente": "Sport e Salute, Scuola dello Sport",
+      "url": "https://scuoladellosport.sportesalute.eu/images/sds/documenti/SNAQ.pdf"
+    },
+    {
+      "titolo": "Corso SNaQ di 1° livello: presentazione",
+      "ente": "CONI, Scuola di formazione olimpica",
+      "url": "https://www.coni.it/images/scuola_formazione_olimpica/sezioni-interne/corsi/2025/snaq/presentazione-corso-1-livello.pdf"
+    },
+    {
+      "titolo": "Il chinesiologo: figura professionale e formazione (d.lgs. 36/2021)",
+      "ente": "Dipartimento per le politiche della famiglia, intervento dell'Università di Torino",
+      "url": "https://famiglia.governo.it/media/kmybidge/alberto-rainoldi-universita-di-torino.pdf"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati spesso a ore o a stagione, con compensi che dipendono da sport, società e numero di lezioni. Con la laurea: A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento.",
+      "fonte": 4
+    },
+    "costi": {
+      "testo": "I corsi federali hanno costi diversi per ogni sport. All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 5
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori in movimento",
+      "Vedi crescere le persone",
+      "Puoi iniziare presto"
+    ],
+    "contro": [
+      "Orari serali e nei weekend",
+      "Contratti spesso a ore",
+      "Lavoro fisico"
+    ]
+  },
+  "stradeMigliori": [
+    "Prendi presto la qualifica federale",
+    "Impara a insegnare ai bambini",
+    "Aggiungi una seconda disciplina"
+  ],
+  "ai": "L'AI aiuta a pianificare allenamenti e a riguardare i video dei movimenti. Correggere dal vivo e motivare il gruppo resta lavoro tuo."
+}

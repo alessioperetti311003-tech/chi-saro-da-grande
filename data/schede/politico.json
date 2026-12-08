@@ -1,0 +1,170 @@
+{
+  "slug": "politico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo di studio: si viene eletti. Di solito si parte dall'impegno in associazioni, partiti, rappresentanza studentesca o consigli comunali.",
+  "cosaFa": "Il politico rappresenta i cittadini in un Comune, in una Regione, in Parlamento o in Europa. Ascolta i problemi, propone e vota leggi e regolamenti, controlla come si spendono i soldi pubblici e spiega le scelte. Chi governa guida anche uffici e progetti.",
+  "giornataTipo": "Riunioni, commissioni e sedute, incontri con cittadini e associazioni, studio di documenti, interviste e social. Le giornate sono lunghe e spesso continuano la sera e nel fine settimana.",
+  "doveLavora": [
+    "Consigli comunali e regionali",
+    "Parlamento",
+    "Parlamento europeo",
+    "Governo e giunte",
+    "Partiti e movimenti"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Funzionamento delle istituzioni",
+      "Lettura di leggi e bilanci",
+      "Parlare in pubblico",
+      "Comunicazione",
+      "Trattativa"
+    ],
+    "trasversali": [
+      "Capacità di ascoltare",
+      "Capacità di mediare",
+      "Resistenza allo stress",
+      "Coerenza",
+      "Leadership"
+    ]
+  },
+  "valori": [
+    "Bene comune",
+    "Rappresentare gli altri",
+    "Impegno",
+    "Riconoscimento"
+  ],
+  "strade": [
+    {
+      "nome": "Comune",
+      "testo": "Consigliere, assessore, sindaco."
+    },
+    {
+      "nome": "Regione",
+      "testo": "Consigliere e giunta."
+    },
+    {
+      "nome": "Parlamento",
+      "testo": "Deputato o senatore."
+    },
+    {
+      "nome": "Europa",
+      "testo": "Parlamento europeo."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Informati e impara a confrontarti.",
+      "azioni": [
+        "Candidati come rappresentante di classe",
+        "Leggi le notizie ogni giorno",
+        "Partecipa a un consiglio comunale dei ragazzi"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Rappresentanza d'istituto, associazioni e volontariato sono la prima palestra.",
+      "azioni": [
+        "Candidati come rappresentante d'istituto",
+        "Studia la Costituzione",
+        "Partecipa a un'associazione del territorio"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Non c'è un percorso obbligatorio; scienze politiche, giurisprudenza, economia o storia aiutano a capire le istituzioni.",
+      "azioni": [
+        "Fai esperienza in associazioni o partiti",
+        "Studia come funziona il tuo Comune",
+        "Fai uno stage in un'istituzione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Molti iniziano dal consiglio comunale e intanto fanno un altro lavoro; le cariche durano un mandato e poi si torna al voto.",
+      "azioni": [
+        "Candidati nel tuo territorio",
+        "Costruisci fiducia con le persone",
+        "Tieni un lavoro accanto alla politica"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Ci si può impegnare in politica a qualsiasi età, partendo dal proprio territorio.",
+    "azioni": [
+      "Partecipa alla vita del tuo Comune",
+      "Unisciti a un'associazione o a un partito",
+      "Candidati alle elezioni locali"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima candidatura",
+      "cosa": "Ti metti in gioco davanti a tutti."
+    },
+    {
+      "quando": "Prima elezione",
+      "cosa": "Inizi a rappresentare i cittadini."
+    },
+    {
+      "quando": "Prima proposta approvata",
+      "cosa": "Vedi l'effetto del tuo lavoro."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Per essere eletti alla Camera dei deputati servono 25 anni; per il Senato 40.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Non c'è una formazione obbligatoria; contano esperienza e consenso.",
+  "prospettive": "Le cariche elettive durano un mandato e dipendono dal voto. Molti uniscono la politica a un'altra professione, che conviene coltivare.",
+  "carriereVicine": [
+    "assistente-parlamentare",
+    "relazioni-istituzionali",
+    "sindacalista",
+    "funzionario-pubblico",
+    "avvocato",
+    "giornalista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Dossier sulla proposta di legge costituzionale A.C. 244 (elettorato del Senato)",
+      "ente": "Camera dei deputati, Servizio Studi",
+      "url": "https://documenti.camera.it/Leg18/Dossier/Pdf/AC0244.Pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Le indennità cambiano molto: sono basse nei piccoli Comuni e più alte per Regione e Parlamento. Le cariche durano un mandato."
+    },
+    "costi": {
+      "testo": "Le campagne elettorali hanno costi, spesso sostenuti con il partito o con raccolte di fondi."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori per il bene comune",
+      "Puoi cambiare le regole",
+      "Impari a capire problemi diversi"
+    ],
+    "contro": [
+      "Incarichi incerti, legati al voto",
+      "Critiche continue",
+      "Orari molto lunghi"
+    ]
+  },
+  "stradeMigliori": [
+    "Parti dal tuo territorio",
+    "Studia come funzionano le istituzioni",
+    "Tieni una professione accanto alla politica"
+  ],
+  "ai": "L'AI aiuta a leggere leggi e dati e a preparare discorsi. Ascoltare le persone, mediare e decidere restano compiti umani."
+}

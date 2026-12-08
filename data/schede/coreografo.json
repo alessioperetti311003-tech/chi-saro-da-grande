@@ -1,0 +1,179 @@
+{
+  "slug": "coreografo",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito si arriva dopo molti anni da ballerino. Esiste anche una formazione accademica in coreografia, per esempio all'Accademia Nazionale di Danza.",
+  "cosaFa": "Il coreografo inventa i passi e i movimenti di uno spettacolo, di un video musicale, di un programma TV o di una gara. Sceglie la musica con il regista, crea le sequenze, le insegna ai ballerini e le prova fino al debutto.",
+  "giornataTipo": "Molte ore in sala prove: si crea, si insegna, si corregge. Si parla con registi, costumisti e tecnici luci. Prima di un debutto si prova anche la sera e nel fine settimana.",
+  "doveLavora": [
+    "Compagnie di danza",
+    "Teatri",
+    "Televisione",
+    "Video musicali e pubblicità",
+    "Scuole di danza",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Tecnica della danza",
+      "Composizione coreografica",
+      "Musica e ritmo",
+      "Insegnamento",
+      "Lavoro con la regia"
+    ],
+    "trasversali": [
+      "Creatività",
+      "Capacità di guidare un gruppo",
+      "Resistenza",
+      "Comunicazione",
+      "Costanza"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Arte",
+    "Movimento",
+    "Riconoscimento"
+  ],
+  "strade": [
+    {
+      "nome": "Teatro",
+      "testo": "Spettacoli di danza e musical."
+    },
+    {
+      "nome": "TV e video",
+      "testo": "Programmi e video musicali."
+    },
+    {
+      "nome": "Insegnamento",
+      "testo": "Scuole e accademie."
+    },
+    {
+      "nome": "Gare",
+      "testo": "Coreografie per ginnastica, pattinaggio, danza sportiva."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Danza con costanza in una buona scuola; il liceo coreutico unisce studio e danza.",
+      "azioni": [
+        "Prendi lezioni con regolarità",
+        "Prova stili diversi",
+        "Inventa piccole coreografie"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Partecipa a stage, rassegne e concorsi; inizia a creare per gruppi piccoli.",
+      "azioni": [
+        "Crea una coreografia per un saggio",
+        "Fai stage con coreografi",
+        "Studia musica"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Accademia di danza o corsi professionali; la coreografia si impara anche lavorando da ballerino.",
+      "azioni": [
+        "Valuta i corsi accademici di coreografia",
+        "Fai l'assistente di un coreografo",
+        "Filma e rivedi il tuo lavoro"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Spesso si lavora a progetto, alternando creazione e insegnamento.",
+      "azioni": [
+        "Costruisci un portfolio video",
+        "Partecipa a bandi e rassegne",
+        "Insegna per avere entrate stabili"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti ballerini diventano coreografi dopo la carriera sul palco.",
+    "azioni": [
+      "Fai l'assistente coreografo",
+      "Crea per piccoli gruppi",
+      "Partecipa a concorsi di coreografia"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima coreografia in scena",
+      "cosa": "Capisci se creare ti piace."
+    },
+    {
+      "quando": "Primo lavoro da assistente",
+      "cosa": "Impari il mestiere."
+    },
+    {
+      "quando": "Primo debutto con il tuo nome",
+      "cosa": "Il lavoro diventa tuo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "L'Accademia Nazionale di Danza, a Roma, è un istituto AFAM con quattro scuole, tra cui una di coreografia.",
+      "fonte": 1
+    },
+    {
+      "testo": "Ai corsi AFAM di primo livello si accede con il diploma di scuola superiore; il titolo vale 180 crediti.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Molti anni di danza, più tre anni di corso accademico se lo scegli.",
+  "prospettive": "Il lavoro c'è nello spettacolo, in TV e nell'insegnamento, ma è spesso a progetto. Avere più strade aiuta.",
+  "carriereVicine": [
+    "ballerino",
+    "regista",
+    "insegnante",
+    "attore",
+    "musicista"
+  ],
+  "fonti": [
+    {
+      "titolo": "Accademia Nazionale di Danza",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/gli-istituti/accademia-nazionale-di-danza"
+    },
+    {
+      "titolo": "AFAM, diploma accademico di primo livello",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/aree-tematiche/afam/offerta-formativa-afam/primo-ciclo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati spesso a progetto; l'insegnamento dà entrate più regolari. Le entrate cambiano molto da un anno all'altro."
+    },
+    "costi": {
+      "testo": "Le scuole di danza private hanno rette; per i corsi accademici chiedi all'istituto quali contributi sono previsti."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei con il corpo e la musica",
+      "Lavori con artisti",
+      "Vedi le tue idee in scena"
+    ],
+    "contro": [
+      "Lavoro a progetto",
+      "Orari irregolari",
+      "Tanta concorrenza"
+    ]
+  },
+  "stradeMigliori": [
+    "Balla con costanza e in stili diversi",
+    "Fai l'assistente di un coreografo",
+    "Insegna per avere stabilità"
+  ],
+  "ai": "I video e l'AI aiutano a rivedere i movimenti e a provare idee. Creare e far danzare le persone resta un lavoro tuo."
+}

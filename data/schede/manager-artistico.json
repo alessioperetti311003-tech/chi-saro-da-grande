@@ -1,0 +1,170 @@
+{
+  "slug": "manager-artistico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Aiutano studi di economia, comunicazione o management dello spettacolo e l'esperienza in agenzie, etichette o festival.",
+  "cosaFa": "Il manager di artisti segue la carriera di musicisti, attori o creator: contratti, concerti, promozione, rapporti con etichette e sponsor, scelte di lungo periodo. Organizza il lavoro dell'artista e lo difende nelle trattative.",
+  "giornataTipo": "Telefonate e incontri con promoter, etichette, produzioni e sponsor. Si leggono contratti, si pianificano uscite e tour, si seguono i social e si accompagna l'artista negli eventi, anche la sera.",
+  "doveLavora": [
+    "Agenzie di management",
+    "Etichette discografiche",
+    "Agenzie di talent e creator",
+    "Agenzie di booking",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Contratti di base",
+      "Organizzazione di tour ed eventi",
+      "Promozione e social",
+      "Budget",
+      "Trattativa"
+    ],
+    "trasversali": [
+      "Capacità di convincere",
+      "Organizzazione",
+      "Fiducia",
+      "Resistenza allo stress",
+      "Rete di contatti"
+    ]
+  },
+  "valori": [
+    "Spettacolo",
+    "Guadagno",
+    "Autonomia",
+    "Far crescere gli altri"
+  ],
+  "strade": [
+    {
+      "nome": "Musica",
+      "testo": "Cantanti e band."
+    },
+    {
+      "nome": "Attori",
+      "testo": "Agenzie per cinema e TV."
+    },
+    {
+      "nome": "Creator",
+      "testo": "Social e collaborazioni."
+    },
+    {
+      "nome": "Booking",
+      "testo": "Concerti ed eventi."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Segui la musica e lo spettacolo con curiosità.",
+      "azioni": [
+        "Organizza un piccolo evento",
+        "Segui come lavorano gli artisti che ascolti",
+        "Impara a parlare con gli adulti"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Organizza concerti a scuola, aiuta band di amici.",
+      "azioni": [
+        "Fai da manager a una band di amici",
+        "Impara a fare un budget",
+        "Studia l'inglese"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Economia, comunicazione o management dello spettacolo; stage in agenzie e festival.",
+      "azioni": [
+        "Fai uno stage in un'agenzia o in un'etichetta",
+        "Studia i contratti di base",
+        "Lavora come volontario ai festival"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si parte da assistente in un'agenzia e si costruisce un gruppo di artisti propri.",
+      "azioni": [
+        "Costruisci una rete di contatti",
+        "Scegli artisti in cui credi",
+        "Impara a negoziare"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Molti arrivano da eventi, promozione o comunicazione.",
+    "azioni": [
+      "Proponiti a un'agenzia",
+      "Segui un artista emergente",
+      "Studia i contratti dello spettacolo"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo evento organizzato",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo artista seguito",
+      "cosa": "Impari a rappresentare qualcuno."
+    },
+    {
+      "quando": "Primo contratto importante",
+      "cosa": "Il lavoro dà frutti."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 1
+    }
+  ],
+  "durataFormazione": "Non c'è una durata fissa; conta l'esperienza.",
+  "prospettive": "Musica, streaming e creator hanno bisogno di manager, ma il lavoro dipende molto dal successo degli artisti seguiti.",
+  "carriereVicine": [
+    "event-planner",
+    "ufficio-stampa",
+    "produttore-cinema-tv",
+    "producer-musicale",
+    "manager-sportivo",
+    "social-media-manager"
+  ],
+  "fonti": [
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Spesso si guadagna una percentuale sui compensi dell'artista: le entrate dipendono dal suo successo."
+    },
+    "costi": {
+      "testo": "Non ci sono costi obbligatori; gli studi universitari o i master hanno costi propri."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Vivi dentro lo spettacolo",
+      "Fai crescere artisti",
+      "Ogni giorno è diverso"
+    ],
+    "contro": [
+      "Entrate incerte",
+      "Orari irregolari",
+      "Dipendi dal successo degli altri"
+    ]
+  },
+  "stradeMigliori": [
+    "Organizza eventi presto",
+    "Impara i contratti",
+    "Costruisci relazioni di fiducia"
+  ],
+  "ai": "L'AI aiuta a leggere i dati di ascolto e a pianificare le uscite. Fiducia, trattative e scelte di carriera restano tue."
+}

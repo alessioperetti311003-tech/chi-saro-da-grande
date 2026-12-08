@@ -1,0 +1,208 @@
+{
+  "slug": "ortottista",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Serve la laurea triennale in Ortottica ed assistenza oftalmologica, che abilita alla professione, e l'iscrizione all'albo. Si entra con il test nazionale delle professioni sanitarie.",
+  "cosaFa": "L'ortottista controlla come vedono e come si muovono gli occhi, nei bambini e negli adulti. Misura la vista, studia strabismo e occhio pigro, propone esercizi per la visione e aiuta l'oculista negli esami strumentali.",
+  "giornataTipo": "Visite in ambulatorio una dopo l'altra: esami della vista, test con strumenti, esercizi con i bambini. Si collabora con l'oculista e si spiegano i risultati alle famiglie.",
+  "doveLavora": [
+    "Ambulatori di oculistica",
+    "Ospedali",
+    "Studi privati",
+    "Centri per l'ipovisione",
+    "Screening nelle scuole"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Esami della vista",
+      "Valutazione del movimento degli occhi",
+      "Esercizi per la visione",
+      "Esami strumentali",
+      "Ipovisione"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Calma con i bambini",
+      "Ascolto",
+      "Attenzione ai dettagli"
+    ]
+  },
+  "valori": [
+    "Salute delle persone",
+    "Precisione",
+    "Contatto umano",
+    "Stabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Bambini",
+      "testo": "Strabismo e occhio pigro."
+    },
+    {
+      "nome": "Ospedale",
+      "testo": "Esami strumentali con l'oculista."
+    },
+    {
+      "nome": "Ipovisione",
+      "testo": "Aiutare chi vede poco."
+    },
+    {
+      "nome": "Screening",
+      "testo": "Controlli nelle scuole."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Per l'università serve un diploma. Scienze e fisica aiutano per il test.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Informati su cosa fa un ortottista",
+        "Allena la precisione"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Il test delle professioni sanitarie si fa a settembre ed è uguale in tutta Italia.",
+      "azioni": [
+        "Fai le simulazioni del test",
+        "Visita gli open day",
+        "Ripassa fisica e biologia"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "L'università",
+      "testo": "Tre anni con lezioni e tirocinio negli ambulatori. La laurea abilita.",
+      "azioni": [
+        "Prendi sul serio il tirocinio",
+        "Impara bene gli strumenti",
+        "Iscriviti all'albo dopo la laurea"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si lavora con oculisti, negli ospedali o in proprio.",
+      "azioni": [
+        "Specializzati nei bambini o nell'ipovisione",
+        "Aggiornati sugli strumenti",
+        "Collabora con scuole e pediatri"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, passando il test.",
+    "azioni": [
+      "Prepara il test",
+      "Organizza la frequenza obbligatoria",
+      "Chiedi il riconoscimento di crediti"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Test di settembre",
+      "cosa": "Decide l'ingresso."
+    },
+    {
+      "quando": "Tirocinio in ambulatorio",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Laurea",
+      "cosa": "Ti abilita; poi l'albo."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "La laurea in Ortottica ed assistenza oftalmologica (classe L/SNT2) vale 180 crediti, dura tre anni ed è ad accesso programmato.",
+      "fonte": 1
+    },
+    {
+      "testo": "Il titolo abilita all'esercizio della professione di ortottista.",
+      "fonte": 2
+    },
+    {
+      "testo": "L'albo di questa professione è presso gli Ordini dei tecnici sanitari di radiologia medica e delle professioni sanitarie tecniche, della riabilitazione e della prevenzione; l'iscrizione è necessaria per esercitare.",
+      "fonte": 3
+    },
+    {
+      "testo": "Nel 2026 la prova per i corsi delle professioni sanitarie in italiano si è svolta il 16 settembre.",
+      "fonte": 4
+    }
+  ],
+  "durataFormazione": "Tre anni di laurea.",
+  "prospettive": "I posti nei corsi sono pochi. La richiesta viene da ospedali, studi oculistici e controlli della vista nei bambini.",
+  "carriereVicine": [
+    "ottico",
+    "medico",
+    "audiometrista",
+    "tecnico-neurofisiopatologia",
+    "infermiere-pediatrico"
+  ],
+  "fonti": [
+    {
+      "titolo": "Ortottica ed assistenza oftalmologica, laurea triennale",
+      "ente": "Università degli Studi di Milano",
+      "url": "https://www.unimi.it/it/corsi/laurea-triennale/ortottica-ed-assistenza-oftalmologica"
+    },
+    {
+      "titolo": "Orthoptics and ophthalmological assistance: presentation",
+      "ente": "Sapienza Università di Roma",
+      "url": "https://corsidilaurea.uniroma1.it/en/timeview/2026/29986/presentation"
+    },
+    {
+      "titolo": "Decreto 13 marzo 2018 sugli albi delle professioni sanitarie tecniche, della riabilitazione e della prevenzione",
+      "ente": "Ministero della Salute (testo pubblicato dall'Università di Genova)",
+      "url": "https://intranet.unige.it/sites/intranet.unige.it/files/MINISTERO%20DELLA%20SALUTE%20DECRETO%2013%20marzo%202018.pdf"
+    },
+    {
+      "titolo": "Oltre 39.600 posti per le professioni sanitarie, prova il 16 settembre 2026",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/giovedi-13082026/universita-mur-oltre-39600-posti-le-professioni-sanitarie"
+    },
+    {
+      "titolo": "Sintesi del Rapporto 2026 sugli esiti occupazionali della laurea",
+      "ente": "Consorzio Interuniversitario AlmaLaurea",
+      "url": "https://www.almalaurea.it/document-download/sintesi-rapporto-almalaurea-2026-sugli-esiti-occupazionali-della-laurea"
+    },
+    {
+      "titolo": "Decreto ministeriale 1014/2021 sugli esoneri dal contributo universitario",
+      "ente": "Ministero dell'Università e della Ricerca",
+      "url": "https://www.mur.gov.it/it/news/martedi-31082021/universita-pubblicato-il-decreto-ministeriale-gli-esoneri-dal-contributo"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "A cinque anni dalla laurea triennale lavora in media il 91,7% dei laureati, con 1.796 € netti al mese: è la media di tutti i corsi, da usare come riferimento. In libera professione il guadagno dipende dai pazienti.",
+      "fonte": 5
+    },
+    "costi": {
+      "testo": "All'università statale non paghi il contributo annuale se l'ISEE della famiglia non supera 22.000 € e hai i crediti richiesti; fino a 30.000 € paghi meno. Le università private costano di più.",
+      "fonte": 6
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro preciso e tecnico",
+      "Contatto con i bambini",
+      "Pochi laureati ogni anno"
+    ],
+    "contro": [
+      "Test d'ingresso",
+      "Lavoro ripetitivo in ambulatorio",
+      "Dipendi spesso da uno studio medico"
+    ]
+  },
+  "stradeMigliori": [
+    "Prepara presto il test",
+    "Impara bene gli strumenti",
+    "Specializzati nei bambini"
+  ],
+  "ai": "Gli strumenti con AI aiutano a leggere esami e immagini dell'occhio. Lavorare con i bambini e spiegare alle famiglie restano compiti tuoi."
+}

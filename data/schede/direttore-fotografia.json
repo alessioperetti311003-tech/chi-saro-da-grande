@@ -1,0 +1,183 @@
+{
+  "slug": "direttore-fotografia",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Non serve un titolo obbligatorio. Si impara in una scuola di cinema, per esempio al corso di fotografia della Scuola nazionale di cinema, e sul set, partendo da assistente.",
+  "cosaFa": "Il direttore della fotografia decide come appaiono le immagini di un film, di una serie o di uno spot: luci, inquadrature, obiettivi, movimenti di macchina e colori. Lavora con il regista e guida la squadra di operatori, elettricisti e macchinisti.",
+  "giornataTipo": "Prima delle riprese si studiano copione e luoghi e si prova l'attrezzatura. Sul set si preparano le luci per ogni scena, si controllano le inquadrature e si lavora a lungo, anche di notte. Dopo si segue la correzione del colore.",
+  "doveLavora": [
+    "Case di produzione cinema e TV",
+    "Pubblicità",
+    "Video musicali",
+    "Documentari",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Illuminazione",
+      "Uso di macchine da presa e obiettivi",
+      "Composizione dell'immagine",
+      "Correzione del colore",
+      "Gestione della squadra"
+    ],
+    "trasversali": [
+      "Senso estetico",
+      "Precisione",
+      "Capacità di guidare un gruppo",
+      "Calma sotto pressione",
+      "Resistenza"
+    ]
+  },
+  "valori": [
+    "Creatività",
+    "Arte",
+    "Tecnologia",
+    "Lavoro di squadra"
+  ],
+  "strade": [
+    {
+      "nome": "Cinema",
+      "testo": "Film e serie."
+    },
+    {
+      "nome": "Pubblicità",
+      "testo": "Spot e campagne."
+    },
+    {
+      "nome": "Documentario",
+      "testo": "Riprese nel mondo reale."
+    },
+    {
+      "nome": "Video musicali",
+      "testo": "Immagini sperimentali."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Qualsiasi scuola va bene. Fotografa e filma tanto.",
+      "azioni": [
+        "Fotografa con il telefono ogni giorno",
+        "Guarda film facendo attenzione alla luce",
+        "Gira brevi video con gli amici"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Un liceo artistico o un indirizzo audiovisivo aiutano; contano i progetti.",
+      "azioni": [
+        "Gira un cortometraggio",
+        "Impara le basi della luce",
+        "Fai da assistente su un set amatoriale"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Scuola di cinema o accademia, poi tanta pratica da assistente operatore.",
+      "azioni": [
+        "Valuta il corso di fotografia della Scuola nazionale di cinema",
+        "Fai l'assistente su set professionali",
+        "Impara la correzione del colore"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Si sale da assistente a operatore e poi a direttore della fotografia, progetto dopo progetto.",
+      "azioni": [
+        "Costruisci uno showreel",
+        "Lavora con registi giovani",
+        "Aggiornati sulle macchine digitali"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può arrivare dalla fotografia o dal video, iniziando come assistente.",
+    "azioni": [
+      "Prepara un portfolio di immagini",
+      "Proponiti come assistente operatore",
+      "Fai un corso sulla luce per il cinema"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo corto girato",
+      "cosa": "Capisci se ti piace."
+    },
+    {
+      "quando": "Primo set professionale",
+      "cosa": "Impari i ritmi veri."
+    },
+    {
+      "quando": "Primo progetto da direttore della fotografia",
+      "cosa": "Le immagini sono tue."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Alla Scuola nazionale di cinema si entra con un bando per corsi di tre anni: serve il diploma di scuola superiore. Il bando 2025-2028 aveva le domande fino al 3 giugno 2025.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel bando 2025-2028 il corso di Fotografia a Roma aveva 6 posti.",
+      "fonte": 1
+    },
+    {
+      "testo": "È una professione non organizzata in ordini: la legge 4/2013 permette di aderire ad associazioni professionali, iscritte in un elenco del Ministero delle Imprese, che possono rilasciare un'attestazione.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Tre anni di scuola di cinema, se la scegli, e anni di set.",
+  "prospettive": "Il lavoro c'è tra cinema, serie, pubblicità e video, ma è a progetto e si cresce con la rete di contatti.",
+  "carriereVicine": [
+    "fotografo",
+    "videomaker",
+    "regista",
+    "tecnico-luci",
+    "montatore",
+    "scenografo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Bando di selezione per il triennio 2025-2028",
+      "ente": "Fondazione Centro Sperimentale di Cinematografia",
+      "url": "https://www.fondazionecsc.it/wp-content/uploads/2025/04/Bando-di-selezione-triennio-2025_28_approvato-CdA-25-marzo-2025.pdf"
+    },
+    {
+      "titolo": "Professioni non organizzate (legge 4/2013)",
+      "ente": "Ministero delle Imprese e del Made in Italy",
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/professioni-non-organizzate"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Si è pagati a progetto o a giornata di set; le entrate crescono con l'esperienza e il tipo di produzione."
+    },
+    "costi": {
+      "testo": "Le scuole di cinema hanno costi diversi; l'attrezzatura personale può costare molto."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Crei immagini",
+      "Lavori con squadre creative",
+      "Ogni progetto è diverso"
+    ],
+    "contro": [
+      "Giornate lunghe",
+      "Lavoro a progetto",
+      "Si cresce lentamente"
+    ]
+  },
+  "stradeMigliori": [
+    "Filma tanto e studia la luce",
+    "Fai l'assistente sui set veri",
+    "Costruisci uno showreel"
+  ],
+  "ai": "L'AI aiuta nella correzione del colore e nella previsualizzazione. Lo sguardo, la luce sul set e la guida della squadra restano tuoi."
+}

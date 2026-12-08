@@ -1,0 +1,182 @@
+{
+  "slug": "assistente-direzione",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito si arriva con un diploma tecnico economico o un liceo linguistico, a volte con una laurea. Contano lingue, uso del computer e affidabilità.",
+  "cosaFa": "L'assistente di direzione organizza agenda, riunioni, viaggi e documenti di un dirigente o di un gruppo di dirigenti. Filtra telefonate ed email, prepara presentazioni, segue le scadenze e tiene i contatti con clienti, collaboratori e uffici.",
+  "giornataTipo": "Si controllano agenda ed email, si organizzano incontri e trasferte, si preparano documenti e verbali, si risolvono imprevisti. Si lavora vicino alla direzione e spesso si conoscono informazioni riservate.",
+  "doveLavora": [
+    "Aziende di ogni settore",
+    "Studi professionali",
+    "Enti pubblici e fondazioni",
+    "Università",
+    "Organizzazioni internazionali"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Gestione di agenda e viaggi",
+      "Programmi d'ufficio",
+      "Lingue straniere",
+      "Scrittura di documenti",
+      "Organizzazione di riunioni"
+    ],
+    "trasversali": [
+      "Organizzazione",
+      "Riservatezza",
+      "Calma",
+      "Precisione",
+      "Iniziativa"
+    ]
+  },
+  "valori": [
+    "Organizzazione",
+    "Stabilità",
+    "Lavoro di squadra",
+    "Affidabilità"
+  ],
+  "strade": [
+    {
+      "nome": "Azienda",
+      "testo": "Supporto a un dirigente."
+    },
+    {
+      "nome": "Studio professionale",
+      "testo": "Avvocati, notai, consulenti."
+    },
+    {
+      "nome": "Enti",
+      "testo": "Uffici di presidenza."
+    },
+    {
+      "nome": "Internazionale",
+      "testo": "Con più lingue."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico economico o un liceo linguistico sono buone strade.",
+      "azioni": [
+        "Cura italiano e lingue",
+        "Impara a usare bene il computer",
+        "Tieni in ordine i tuoi impegni con un'agenda"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, programmi d'ufficio e stage in azienda.",
+      "azioni": [
+        "Fai uno stage in un ufficio",
+        "Prendi una certificazione di lingua",
+        "Impara bene fogli di calcolo e presentazioni"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Si può lavorare dopo il diploma; un ITS, una laurea o corsi di lingue aiutano a crescere.",
+      "azioni": [
+        "Valuta un ITS o una laurea in economia o lingue",
+        "Segui corsi di organizzazione",
+        "Impara una seconda lingua straniera"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con l'esperienza si segue un dirigente di livello più alto o si coordina un ufficio.",
+      "azioni": [
+        "Costruisci fiducia con la direzione",
+        "Impara come funziona l'azienda",
+        "Valuta ruoli di office manager"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si arriva spesso da segreteria, accoglienza o amministrazione.",
+    "azioni": [
+      "Migliora le lingue",
+      "Fai un corso sui programmi d'ufficio",
+      "Candidati come assistente in aziende medie"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in ufficio",
+      "cosa": "Ti fa capire se ti piace."
+    },
+    {
+      "quando": "Primo dirigente seguito",
+      "cosa": "Impari a prevenire i problemi."
+    },
+    {
+      "quando": "Prima trasferta internazionale organizzata",
+      "cosa": "Le lingue fanno la differenza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola superiore; in più ITS o laurea se li scegli.",
+  "prospettive": "Le aziende cercano assistenti affidabili con buone lingue. Le attività più ripetitive si automatizzano; crescono quelle di organizzazione e relazione.",
+  "carriereVicine": [
+    "impiegato-amministrativo",
+    "receptionist",
+    "project-manager",
+    "risorse-umane",
+    "event-planner"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del settore; cresce con le lingue e il livello del dirigente seguito."
+    },
+    "costi": {
+      "testo": "La scuola statale non ha rette; gli ITS hanno costi bassi o nulli."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Sei al centro delle decisioni",
+      "Lavoro vario",
+      "Richiesto in tutti i settori"
+    ],
+    "contro": [
+      "Imprevisti continui",
+      "Dipendi dai ritmi del dirigente",
+      "Poco riconoscimento esterno"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene due lingue",
+    "Diventa esperto dei programmi d'ufficio",
+    "Allena la riservatezza"
+  ],
+  "ai": "L'AI gestisce agende, riassume email e prepara bozze. Fiducia, discrezione e capacità di anticipare i problemi restano tue."
+}

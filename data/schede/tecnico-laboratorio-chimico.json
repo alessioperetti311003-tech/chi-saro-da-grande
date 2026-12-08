@@ -1,0 +1,183 @@
+{
+  "slug": "tecnico-laboratorio-chimico",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Di solito si arriva con un diploma tecnico in chimica. Chi vuole più responsabilità può continuare con un ITS Academy o una laurea in chimica.",
+  "cosaFa": "Il tecnico di laboratorio chimico prepara campioni e fa analisi su acqua, cibi, farmaci, materiali e ambiente. Segue procedure precise, usa strumenti di misura, registra i risultati e controlla che i prodotti rispettino le regole.",
+  "giornataTipo": "Si ricevono i campioni, si preparano, si fanno le analisi con gli strumenti, si controllano i risultati e si scrivono i rapporti. Si lavora con camice e protezioni e si cura la pulizia degli strumenti.",
+  "doveLavora": [
+    "Laboratori di analisi",
+    "Industrie chimiche e farmaceutiche",
+    "Aziende alimentari",
+    "Agenzie per l'ambiente",
+    "Università e centri di ricerca"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Preparazione dei campioni",
+      "Analisi chimiche",
+      "Uso di strumenti di laboratorio",
+      "Sicurezza in laboratorio",
+      "Registrazione dei dati"
+    ],
+    "trasversali": [
+      "Precisione",
+      "Pazienza",
+      "Ordine",
+      "Affidabilità",
+      "Lavoro di squadra"
+    ]
+  },
+  "valori": [
+    "Scienza",
+    "Precisione",
+    "Stabilità",
+    "Sicurezza delle persone"
+  ],
+  "strade": [
+    {
+      "nome": "Controllo qualità",
+      "testo": "In azienda."
+    },
+    {
+      "nome": "Ambiente",
+      "testo": "Acque, aria, suoli."
+    },
+    {
+      "nome": "Alimenti",
+      "testo": "Sicurezza dei cibi."
+    },
+    {
+      "nome": "Ricerca",
+      "testo": "Laboratori universitari."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico a indirizzo chimico è la strada più diretta.",
+      "azioni": [
+        "Cura scienze e matematica",
+        "Fai esperimenti semplici a casa con attenzione",
+        "Visita un istituto tecnico chimico"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Molte ore in laboratorio e stage in azienda.",
+      "azioni": [
+        "Fai uno stage in un laboratorio",
+        "Impara le regole di sicurezza",
+        "Tieni un quaderno di laboratorio ordinato"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Dopo il diploma puoi lavorare subito oppure fare un ITS o la laurea in chimica.",
+      "azioni": [
+        "Valuta un ITS del settore",
+        "Impara a usare strumenti di analisi",
+        "Studia le norme di qualità"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Con l'esperienza si diventa responsabile di laboratorio o del controllo qualità.",
+      "azioni": [
+        "Specializzati in un tipo di analisi",
+        "Aggiornati sugli strumenti",
+        "Impara a gestire un sistema qualità"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Chi ha un diploma tecnico può specializzarsi con un ITS anche dopo qualche anno di lavoro.",
+    "azioni": [
+      "Cerca un ITS del settore chimico",
+      "Fai corsi sugli strumenti",
+      "Candidati nei laboratori di analisi"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in laboratorio",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Diploma",
+      "cosa": "Puoi iniziare a lavorare."
+    },
+    {
+      "quando": "Prima analisi certificata",
+      "cosa": "Il tuo lavoro diventa responsabilità."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 1
+    },
+    {
+      "testo": "Agli ITS Academy si accede con il diploma di scuola superiore o con un diploma quadriennale della formazione professionale.",
+      "fonte": 1
+    },
+    {
+      "testo": "Puoi essere assunto solo dopo aver compiuto 16 anni e aver finito i dieci anni di istruzione obbligatoria. Il datore di lavoro deve rispettare regole speciali per chi ha meno di 18 anni.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola superiore; due o tre anni in più con un ITS.",
+  "prospettive": "I laboratori di analisi e il controllo qualità cercano tecnici preparati in molti settori: alimentare, farmaceutico, ambientale.",
+  "carriereVicine": [
+    "chimico",
+    "controllo-qualita",
+    "tecnico-ambientale",
+    "tecnico-laboratorio-biomedico",
+    "tecnologo-alimentare",
+    "chimico-farmaceutico"
+  ],
+  "fonti": [
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    },
+    {
+      "titolo": "Minori e lavoro: la normativa",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/AreaSociale_Immigrazione/MINORIELAVORO.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del settore, per esempio chimico o alimentare."
+    },
+    "costi": {
+      "testo": "La scuola statale non ha rette; gli ITS hanno costi bassi o nulli."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavoro preciso e scientifico",
+      "Richiesto in tanti settori",
+      "Puoi iniziare dopo il diploma"
+    ],
+    "contro": [
+      "Procedure ripetitive",
+      "Attenzione costante alla sicurezza",
+      "Turni in alcune industrie"
+    ]
+  },
+  "stradeMigliori": [
+    "Cura il laboratorio a scuola",
+    "Fai stage in settori diversi",
+    "Valuta un ITS"
+  ],
+  "ai": "Gli strumenti automatici e l'AI fanno sempre più analisi di routine. Preparare i campioni, controllare e interpretare i risultati resta compito tuo."
+}

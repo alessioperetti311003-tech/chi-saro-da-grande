@@ -1,0 +1,178 @@
+{
+  "slug": "arbitro",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Nel calcio si diventa arbitro con un corso nelle sezioni dell'Associazione Italiana Arbitri (AIA). Gli altri sport hanno corsi simili nelle loro federazioni.",
+  "cosaFa": "L'arbitro dirige le partite e fa rispettare le regole. Si allena per stare al passo con il gioco, studia il regolamento, prende decisioni in pochi secondi e scrive il rapporto di gara. Con la carriera arriva ad arbitrare campionati più importanti.",
+  "giornataTipo": "In settimana ci si allena e si studiano regolamento e video, spesso in sezione con gli altri arbitri. Nel fine settimana si dirige la partita, poi si compila il referto e si ricevono le valutazioni degli osservatori.",
+  "doveLavora": [
+    "Campionati giovanili e dilettanti",
+    "Campionati professionistici",
+    "Tornei internazionali",
+    "Altre federazioni sportive",
+    "Formazione di nuovi arbitri"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Regolamento di gioco",
+      "Posizionamento in campo",
+      "Preparazione atletica",
+      "Gestione della partita",
+      "Scrittura del rapporto di gara"
+    ],
+    "trasversali": [
+      "Calma",
+      "Decisione rapida",
+      "Imparzialità",
+      "Coraggio",
+      "Comunicazione chiara"
+    ]
+  },
+  "valori": [
+    "Sport",
+    "Giustizia",
+    "Responsabilità",
+    "Mettersi alla prova"
+  ],
+  "strade": [
+    {
+      "nome": "Arbitro",
+      "testo": "Dirige la partita."
+    },
+    {
+      "nome": "Assistente",
+      "testo": "Segue fuorigioco e linee."
+    },
+    {
+      "nome": "VAR",
+      "testo": "Rivede le azioni al video, ai livelli alti."
+    },
+    {
+      "nome": "Osservatore",
+      "testo": "Valuta gli altri arbitri."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Molti iniziano da ragazzi: si arbitrano prima le partite dei più piccoli.",
+      "azioni": [
+        "Studia le regole del tuo sport",
+        "Guarda le partite pensando alle decisioni",
+        "Chiedi alla sezione arbitri della tua città"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "È un buon momento per il corso: si arbitra nel fine settimana e si continua a studiare.",
+      "azioni": [
+        "Fai il corso arbitri",
+        "Allenati con regolarità",
+        "Ascolta i consigli degli osservatori"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Dopo il corso si arbitra e si viene valutati: i migliori salgono di categoria.",
+      "azioni": [
+        "Rivedi i tuoi video",
+        "Cura la preparazione fisica",
+        "Partecipa alle riunioni tecniche"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Ai livelli alti si arbitra con un impegno simile a un lavoro; per molti resta un'attività accanto allo studio o a un'altra professione.",
+      "azioni": [
+        "Punta a una categoria alla volta",
+        "Studia le lingue per i tornei internazionali",
+        "Valuta anche il ruolo di osservatore"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "formazione",
+    "testo": "Si può iniziare anche da adulti, per esempio dopo aver giocato.",
+    "azioni": [
+      "Contatta la sezione arbitri",
+      "Iscriviti al corso",
+      "Inizia dai campionati giovanili"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Prima partita diretta",
+      "cosa": "Capisci se reggi la pressione."
+    },
+    {
+      "quando": "Prima promozione di categoria",
+      "cosa": "Il lavoro viene riconosciuto."
+    },
+    {
+      "quando": "Prima partita difficile gestita bene",
+      "cosa": "Ti dà sicurezza."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "Nel calcio gli arbitri sono tesserati della FIGC e associati dell'Associazione Italiana Arbitri.",
+      "fonte": 1
+    },
+    {
+      "testo": "Si diventa arbitro superando il corso di qualificazione organizzato dalle sezioni AIA.",
+      "fonte": 2
+    }
+  ],
+  "durataFormazione": "Il corso dura qualche settimana; la carriera cresce stagione dopo stagione.",
+  "prospettive": "Gli arbitri servono in tutti i campionati, soprattutto giovanili. Arrivare ai campionati professionistici è per pochi e richiede molti anni.",
+  "carriereVicine": [
+    "allenatore",
+    "istruttore-sportivo",
+    "manager-sportivo",
+    "atleta",
+    "match-analyst"
+  ],
+  "fonti": [
+    {
+      "titolo": "Regolamento dell'Associazione Italiana Arbitri, articoli 38-52",
+      "ente": "FIGC, Federazione Italiana Giuoco Calcio",
+      "url": "https://figc.it/media/55305/5_art_da_38_a_52.pdf"
+    },
+    {
+      "titolo": "Allegato A al comunicato ufficiale 29/A: modifiche ai regolamenti dell'AIA",
+      "ente": "FIGC, Federazione Italiana Giuoco Calcio",
+      "url": "https://figc.it/media/97707/allegato-a-al-cu-29a-modifiche-regolamenti-ai.pdf"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Nei campionati dilettanti si ricevono rimborsi per ogni partita; compensi alti ci sono solo ai livelli professionistici."
+    },
+    "costi": {
+      "testo": "Chiedi alla sezione arbitri della tua città quali spese ci sono; servono divisa e scarpe adatte."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Resti dentro lo sport",
+      "Impari a decidere sotto pressione",
+      "Puoi iniziare da giovane"
+    ],
+    "contro": [
+      "Critiche e tensione in campo",
+      "Impegno in tutti i fine settimana",
+      "Pochi arrivano ai livelli alti"
+    ]
+  },
+  "stradeMigliori": [
+    "Inizia presto",
+    "Rivedi i video delle tue partite",
+    "Allenati come un atleta"
+  ],
+  "ai": "Video e AI aiutano a rivedere le azioni e ad analizzare i movimenti. La decisione in campo e il rapporto con i giocatori restano tuoi."
+}

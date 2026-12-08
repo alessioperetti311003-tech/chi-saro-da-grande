@@ -1,0 +1,188 @@
+{
+  "slug": "agente-viaggio",
+  "verificatoIl": "2026-12-08",
+  "accesso": "Per lavorare in agenzia basta di solito un diploma, meglio se turistico, con le lingue. Per aprire un'agenzia serve un direttore tecnico abilitato secondo le regole della Regione.",
+  "cosaFa": "L'agente di viaggio consiglia e organizza viaggi per famiglie, scuole e aziende: voli, hotel, pacchetti, assicurazioni, documenti. Ascolta cosa cerca il cliente, confronta le offerte, prenota e assiste in caso di problemi durante il viaggio.",
+  "giornataTipo": "Si ricevono clienti in agenzia, al telefono e via email, si preparano preventivi, si prenota con i sistemi di prenotazione, si gestiscono cambi e rimborsi e si studiano nuove destinazioni.",
+  "doveLavora": [
+    "Agenzie di viaggio",
+    "Tour operator",
+    "Agenzie per viaggi d'affari",
+    "Agenzie online",
+    "In proprio"
+  ],
+  "competenze": {
+    "tecniche": [
+      "Sistemi di prenotazione",
+      "Geografia turistica",
+      "Lingue straniere",
+      "Regole sui contratti di viaggio",
+      "Preventivi"
+    ],
+    "trasversali": [
+      "Ascolto",
+      "Precisione",
+      "Capacità di consigliare",
+      "Calma nei problemi",
+      "Organizzazione"
+    ]
+  },
+  "valori": [
+    "Viaggiare",
+    "Contatto umano",
+    "Stabilità",
+    "Organizzazione"
+  ],
+  "strade": [
+    {
+      "nome": "Agenzia",
+      "testo": "Clienti al banco e online."
+    },
+    {
+      "nome": "Tour operator",
+      "testo": "Creazione di pacchetti."
+    },
+    {
+      "nome": "Viaggi d'affari",
+      "testo": "Aziende e congressi."
+    },
+    {
+      "nome": "Nicchie",
+      "testo": "Viaggi di nozze, avventura, scuole."
+    }
+  ],
+  "percorso": [
+    {
+      "fase": "medie",
+      "titolo": "In terza media",
+      "testo": "Un istituto tecnico per il turismo o un liceo linguistico sono buone strade.",
+      "azioni": [
+        "Studia geografia e lingue",
+        "Organizza una gita con la famiglia",
+        "Leggi guide di viaggio"
+      ]
+    },
+    {
+      "fase": "superiori",
+      "titolo": "Alle superiori",
+      "testo": "Lingue, geografia ed economia turistica sono la base; fai stage in agenzia.",
+      "azioni": [
+        "Fai uno stage in agenzia",
+        "Impara una terza lingua",
+        "Prova a costruire un itinerario completo"
+      ]
+    },
+    {
+      "fase": "formazione",
+      "titolo": "Formazione",
+      "testo": "Puoi lavorare dopo il diploma o fare un ITS o una laurea in turismo.",
+      "azioni": [
+        "Impara un sistema di prenotazione",
+        "Valuta un ITS del turismo",
+        "Informati sull'abilitazione a direttore tecnico nella tua regione"
+      ]
+    },
+    {
+      "fase": "lavoro",
+      "titolo": "Al lavoro",
+      "testo": "Da addetto in agenzia a responsabile, fino ad aprire un'agenzia tua con un direttore tecnico.",
+      "azioni": [
+        "Specializzati in una nicchia",
+        "Costruisci clienti fedeli",
+        "Prendi l'abilitazione a direttore tecnico"
+      ]
+    }
+  ],
+  "cambioStrada": {
+    "riparteDa": "lavoro",
+    "testo": "Si può entrare in agenzia anche da adulti, con lingue e esperienza con il pubblico.",
+    "azioni": [
+      "Fai un corso sui sistemi di prenotazione",
+      "Candidati nelle agenzie della tua zona",
+      "Scegli una nicchia"
+    ]
+  },
+  "momentiDecisivi": [
+    {
+      "quando": "Primo stage in agenzia",
+      "cosa": "Ti fa capire il lavoro."
+    },
+    {
+      "quando": "Primo viaggio organizzato da solo",
+      "cosa": "Il cliente si fida di te."
+    },
+    {
+      "quando": "Abilitazione a direttore tecnico",
+      "cosa": "Puoi aprire un'agenzia."
+    }
+  ],
+  "regole": [
+    {
+      "testo": "In Piemonte un'agenzia apre con una SCIA al Comune e deve avere un direttore tecnico che conosca amministrazione, tecnica turistica, legislazione, geografia e almeno due lingue straniere.",
+      "fonte": 1
+    },
+    {
+      "testo": "Nel Lazio il direttore tecnico si abilita con un esame, dopo un corso oppure con accesso diretto.",
+      "fonte": 2
+    },
+    {
+      "testo": "Dopo il diploma puoi scegliere anche un ITS Academy: percorsi molto pratici che danno un diploma di specializzazione per le tecnologie applicate.",
+      "fonte": 3
+    }
+  ],
+  "durataFormazione": "Cinque anni di scuola superiore; due o tre in più con ITS o laurea.",
+  "prospettive": "Molte prenotazioni passano online, ma le agenzie restano richieste per viaggi complessi, gruppi e aziende. Chi si specializza lavora meglio.",
+  "carriereVicine": [
+    "travel-designer",
+    "guida-turistica",
+    "receptionist",
+    "destination-manager",
+    "hotel-manager",
+    "assistente-volo"
+  ],
+  "fonti": [
+    {
+      "titolo": "Agenzie di viaggio",
+      "ente": "Regione Piemonte",
+      "url": "https://www.regione.piemonte.it/web/temi/cultura-turismo-sport/turismo/sistema-turistico/agenzie-viaggio"
+    },
+    {
+      "titolo": "Agenzie di viaggio e turismo",
+      "ente": "Regione Lazio",
+      "url": "https://www.regione.lazio.it/cittadini/turismo/agenzie-viaggio-turismo"
+    },
+    {
+      "titolo": "ITS Academy, Sistema terziario di istruzione tecnologica superiore (legge 99/2022)",
+      "ente": "Ministero del Lavoro e delle Politiche Sociali",
+      "url": "https://lavoro.gov.it/en/node/13580"
+    }
+  ],
+  "approfondimenti": [],
+  "soldi": {
+    "guadagno": {
+      "testo": "Da dipendente lo stipendio segue il contratto del turismo; con un'agenzia tua contano commissioni e clienti fissi."
+    },
+    "costi": {
+      "testo": "La scuola statale non ha rette. Aprire un'agenzia richiede assicurazioni e altri costi di avvio."
+    },
+    "verificatoIl": "2026-12-08"
+  },
+  "proContro": {
+    "pro": [
+      "Lavori con i viaggi",
+      "Contatto con le persone",
+      "Puoi aprire un'attività tua"
+    ],
+    "contro": [
+      "Concorrenza delle prenotazioni online",
+      "Clienti esigenti",
+      "Problemi da risolvere in fretta"
+    ]
+  },
+  "stradeMigliori": [
+    "Impara bene le lingue",
+    "Specializzati in una nicchia",
+    "Conosci a fondo le destinazioni che vendi"
+  ],
+  "ai": "L'AI confronta prezzi e prepara itinerari in pochi secondi. Ascoltare il cliente e risolvere i problemi durante il viaggio restano lavoro umano."
+}
