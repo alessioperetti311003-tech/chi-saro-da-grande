@@ -55,7 +55,7 @@
     {
       "fase": "medie",
       "titolo": "In terza media",
-      "testo": "Molti iniziano da ragazzi: si arbitrano prima le partite dei più piccoli.",
+      "testo": "Molti iniziano da ragazzi: si arbitrano prima le partite dei bambini.",
       "azioni": [
         "Studia le regole del tuo sport",
         "Guarda le partite pensando alle decisioni",
@@ -75,7 +75,7 @@
     {
       "fase": "formazione",
       "titolo": "Formazione",
-      "testo": "Dopo il corso si arbitra e si viene valutati: i migliori salgono di categoria.",
+      "testo": "Dopo il corso si arbitra e si viene valutati: chi ottiene buone valutazioni sale di categoria.",
       "azioni": [
         "Rivedi i tuoi video",
         "Cura la preparazione fisica",

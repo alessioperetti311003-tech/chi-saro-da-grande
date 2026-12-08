@@ -58,7 +58,7 @@
       "testo": "Gioca, impara il tuo sport e guarda come lavorano i tuoi allenatori.",
       "azioni": [
         "Pratica il tuo sport con costanza",
-        "Aiuta con i più piccoli della società",
+        "Aiuta con le squadre dei bambini della società",
         "Impara i regolamenti"
       ]
     },
@@ -109,7 +109,7 @@
     },
     {
       "quando": "Primi gruppi",
-      "cosa": "Allenare i più piccoli ti forma."
+      "cosa": "Allenare i bambini ti forma."
     },
     {
       "quando": "Livelli superiori",
@@ -126,7 +126,7 @@
       "fonte": 2
     }
   ],
-  "durataFormazione": "Da qualche mese per il primo livello ad anni per arrivare al massimo livello.",
+  "durataFormazione": "Da qualche mese per il primo livello ad anni per i livelli alti.",
   "prospettive": "Le società sportive hanno sempre bisogno di allenatori, soprattutto per i giovani. Vivere solo di questo è possibile ai livelli alti o mettendo insieme più incarichi.",
   "carriereVicine": [
     "preparatore-atletico",
@@ -179,7 +179,7 @@
   },
   "stradeMigliori": [
     "Prendi presto la prima qualifica federale",
-    "Allena i più piccoli per imparare a insegnare",
+    "Allena i bambini per imparare a insegnare",
     "Studia metodo e comunicazione, non solo tattica"
   ],
   "ai": "Video e AI analizzano partite e avversari in pochi minuti. Leggere un gruppo e motivarlo resta il cuore del lavoro."

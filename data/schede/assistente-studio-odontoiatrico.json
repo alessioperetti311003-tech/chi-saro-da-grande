@@ -7,7 +7,8 @@
   "doveLavora": [
     "Studi dentistici privati",
     "Centri e cliniche odontoiatriche",
-    "Ambulatori pubblici di odontoiatria"
+    "Ambulatori pubblici di odontoiatria",
+    "Reparti di odontoiatria degli ospedali"
   ],
   "competenze": {
     "tecniche": [
@@ -59,7 +60,7 @@
     {
       "fase": "superiori",
       "titolo": "Alle superiori",
-      "testo": "Puoi continuare la scuola e iscriverti al corso dopo, oppure entrare prima se hai assolto l'obbligo. Per il tirocinio servono 18 anni.",
+      "testo": "Puoi continuare la scuola e iscriverti al corso dopo, oppure entrare prima se hai assolto l'obbligo. Per il tirocinio serve la maggiore età.",
       "azioni": [
         "Informati sui corsi ASO della tua Regione",
         "Fai qualche giornata di osservazione in uno studio",
@@ -120,7 +121,7 @@
       "fonte": 1
     }
   ],
-  "durataFormazione": "Il corso dura al massimo 12 mesi, per 700 ore.",
+  "durataFormazione": "Il corso ha 700 ore e si conclude entro 12 mesi.",
   "prospettive": "Gli studi dentistici cercano assistenti qualificati, anche perché senza attestato non si può più lavorare in questo ruolo. È un lavoro stabile, con orari di solito diurni.",
   "carriereVicine": [
     "igienista-dentale",

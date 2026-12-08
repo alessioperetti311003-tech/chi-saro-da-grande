@@ -65,7 +65,7 @@
     {
       "fase": "superiori",
       "titolo": "Alle superiori",
-      "testo": "Puoi fare domanda dai 17 anni, con il consenso dei genitori, anche se il diploma lo prendi nell'anno. Le prove comprendono un test scritto, prove fisiche e visite.",
+      "testo": "Puoi fare domanda anche da minorenne, con il consenso dei genitori, se rientri nei limiti di età del bando e prendi il diploma nell'anno. Le prove comprendono un test scritto, prove fisiche e visite.",
       "azioni": [
         "Prepara la prova fisica con anticipo",
         "Allenati con il simulatore ufficiale del concorso",
@@ -97,7 +97,7 @@
     "riparteDa": "formazione",
     "testo": "I limiti di età sono bassi. Chi ha fatto il volontario in ferma prefissata ha un limite un po' più alto e posti riservati.",
     "azioni": [
-      "Controlla subito l'età massima nel bando",
+      "Controlla subito i limiti di età nel bando",
       "Valuta la ferma prefissata nelle Forze armate",
       "Con una laurea guarda anche i concorsi per marescialli e ufficiali"
     ]

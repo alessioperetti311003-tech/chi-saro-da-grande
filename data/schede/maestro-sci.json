@@ -55,7 +55,7 @@
     {
       "fase": "medie",
       "titolo": "In terza media",
-      "testo": "Qualsiasi scuola va bene. Scia il più possibile e con costanza.",
+      "testo": "Qualsiasi scuola va bene. Scia spesso e con costanza.",
       "azioni": [
         "Scia ogni inverno",
         "Entra in uno sci club",
@@ -171,7 +171,7 @@
     ]
   },
   "stradeMigliori": [
-    "Scia moltissimo e con un buon allenatore",
+    "Scia tanto, con un buon allenatore",
     "Studia le lingue",
     "Prepara un lavoro per l'estate"
   ],

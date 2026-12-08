@@ -41,6 +41,14 @@
     {
       "nome": "Dopo la laurea",
       "testo": "Puoi approfondire un ambito, come la clinica degli animali da compagnia, i cavalli o la sicurezza alimentare, con scuole di specializzazione, master o dottorato."
+    },
+    {
+      "nome": "Animali da compagnia",
+      "testo": "Cani, gatti e altri animali di casa, in ambulatorio o in clinica."
+    },
+    {
+      "nome": "Salute pubblica",
+      "testo": "Controlli su allevamenti e alimenti nei servizi veterinari pubblici."
     }
   ],
   "percorso": [
