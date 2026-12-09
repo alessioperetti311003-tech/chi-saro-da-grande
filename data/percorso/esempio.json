@@ -3,14 +3,14 @@
  "fascia": "superiori",
  "v": {
   "mi-pomeriggio": [
-   "spo",
    "asc"
   ],
   "mi-video": [
-   "sal"
+   "sal",
+   "pen"
   ],
-  "spo1": 5,
-  "pen1": 2,
+  "spo1": 2,
+  "pen1": 4,
   "sce1": 2,
   "ins1": 2,
   "mi-corso": [
@@ -21,20 +21,18 @@
    "lab"
   ],
   "mi-aiuto": [
-   "ria",
    "asc"
   ],
   "imp1": 2,
   "dat1": 2,
-  "asc1": 4,
+  "asc1": 5,
   "ven1": 2,
   "mi-esperienze": [
    "sal",
-   "spo"
+   "pen"
   ],
   "mi-settimana": [
    "cur",
-   "bam",
    "lab"
   ],
   "mi-notizie": [
@@ -46,45 +44,39 @@
   "gui1": 2,
   "ctr1": 2,
   "mi-progetto": [
-   "bam",
    "men"
   ],
   "mi-volontariato": [
-   "ria",
-   "bam"
+   "dif"
   ],
   "mi-regalo": [
    "lab"
   ],
   "mi-gita": [
    "pat",
-   "ver"
+   "fis"
   ],
   "mi-domande": [
-   "ria",
    "men"
   ],
   "luoghi": [
-   "ospedale",
-   "sport"
+   "ospedale"
   ],
   "mondi": [
    "salute-benessere",
    "scienza-ricerca"
   ],
   "con-chi": [
-   "recupero",
-   "sportivi",
+   "difficolta",
    "malati"
   ],
-  "modo-squadra": 1,
-  "modo-mani": -1,
-  "modo-movimento": 1,
+  "modo-squadra": 0,
+  "modo-mani": 1,
+  "modo-movimento": 0,
   "modo-regole": -1,
   "modo-responsabilita": 1,
   "ruolo": "sociale",
   "evitare": [
-   "scrivania",
    "vendere",
    "incerto"
   ],
@@ -98,7 +90,7 @@
   "coppia-7": "aiutare",
   "coppia-8": "aiutare",
   "coppia-9": "stabilita",
-  "coppia-10": "equilibrio",
+  "coppia-10": "autonomia",
   "coppia-11": "imparare",
   "valori-ordine": [
    "aiutare",
@@ -108,10 +100,10 @@
   "offerta-meglio": "utile",
   "offerta-peggio": "soldi",
   "s-scuola": "liceo",
-  "s-stile": -1,
+  "s-stile": 1,
   "s-ita": {
    "piace": 1,
-   "riesce": 2
+   "riesce": 1
   },
   "s-lin": {
    "piace": 1,
@@ -122,20 +114,20 @@
    "riesce": 1
   },
   "s-fil": {
-   "piace": 1,
+   "piace": 2,
    "riesce": 1
   },
   "s-mat": {
    "piace": 1,
-   "riesce": 1
+   "riesce": 2
   },
   "s-fis": {
    "piace": 1,
-   "riesce": 1
+   "riesce": 2
   },
   "s-chi": {
    "piace": 2,
-   "riesce": 1
+   "riesce": 2
   },
   "s-bio": {
    "piace": 2,
@@ -152,172 +144,172 @@
   },
   "s-lab": null,
   "s-mot": {
-   "piace": 2,
-   "riesce": 2
+   "piace": 1,
+   "riesce": 1
   },
   "s-mus": null,
   "s-materie-ordine": [
    "s-bio",
-   "s-mot",
-   "s-chi"
+   "s-chi",
+   "s-fil"
   ],
   "s-esperienze": [
-   "sport",
    "volontariato",
    "soccorso"
   ],
   "s-forza-aiuto": 3,
   "s-forza-convinco": 3,
   "s-forza-preciso": 3,
-  "s-anni": "3",
-  "s-lontano": -1,
+  "s-anni": "5",
+  "s-lontano": 1,
   "s-idea": "si",
   "s-idea-quale": [
-   "fisioterapista"
+   "medico",
+   "psicologo"
   ],
-  "duello-0": "spo",
-  "duello-1": "ria",
-  "duello-2": "lab",
-  "duello-3": "ria",
-  "duello-4": "spo",
-  "duello-5": "sal",
-  "duello-6": "sal",
-  "duello-7": "spo",
-  "duello-8": "ria",
-  "sfida-0": "chinesiologo",
-  "sfida-1": "ortottista",
-  "sfida-2": "tecnico-riabilitazione-psichiatrica",
-  "sfida-3": "fisioterapista",
-  "sfida-4": "terapista-neuropsicomotricita",
-  "sfida-5": "terapista-occupazionale",
-  "sfida-6": "chinesiologo",
-  "sfida-7": "fisioterapista",
-  "sfida-8": "terapista-neuropsicomotricita",
-  "sfida-9": "dietista",
-  "sfida-10": "osteopata",
-  "sfida-11": "fisioterapista",
-  "sfida-12": "terapista-neuropsicomotricita",
-  "sfida-13": "tecnico-riabilitazione-psichiatrica",
-  "sfida-14": "fisioterapista",
-  "sfida-15": "chinesiologo"
+  "duello-0": "asc",
+  "duello-1": "sal",
+  "duello-2": "men",
+  "duello-3": "sal",
+  "duello-4": "men",
+  "duello-5": "lab",
+  "duello-6": "cur",
+  "duello-7": "asc",
+  "duello-8": "sal",
+  "sfida-0": "psicoterapeuta",
+  "sfida-1": "medico",
+  "sfida-2": "ostetrico",
+  "sfida-3": "psicologo",
+  "sfida-4": "igienista-dentale",
+  "sfida-5": "dietista",
+  "sfida-6": "medico",
+  "sfida-7": "psicologo",
+  "sfida-8": "igienista-dentale",
+  "sfida-9": "farmacista",
+  "sfida-10": "odontoiatra",
+  "sfida-11": "medico",
+  "sfida-12": "psicoterapeuta",
+  "sfida-13": "ostetrico",
+  "sfida-14": "medico",
+  "sfida-15": "psicologo"
  },
  "duelli": [
   [
    "cur",
-   "spo"
+   "asc"
   ],
   [
-   "ria",
-   "sal"
+   "sal",
+   "lab"
   ],
   [
-   "lab",
-   "men"
+   "men",
+   "pen"
   ],
   [
    "cur",
-   "ria"
+   "sal"
   ],
   [
-   "spo",
+   "asc",
+   "men"
+  ],
+  [
+   "lab",
+   "pen"
+  ],
+  [
+   "cur",
    "lab"
+  ],
+  [
+   "asc",
+   "pen"
   ],
   [
    "sal",
    "men"
-  ],
-  [
-   "cur",
-   "sal"
-  ],
-  [
-   "spo",
-   "men"
-  ],
-  [
-   "ria",
-   "lab"
   ]
  ],
  "sfide": {
   "pool": [
-   "chinesiologo",
-   "ortottista",
-   "tecnico-riabilitazione-psichiatrica",
-   "fisioterapista",
-   "terapista-neuropsicomotricita",
-   "terapista-occupazionale",
-   "dietista",
-   "istruttore-sportivo",
-   "preparatore-atletico",
-   "osteopata",
+   "psicoterapeuta",
    "medico",
-   "educatore-infanzia"
+   "ostetrico",
+   "psicologo",
+   "igienista-dentale",
+   "dietista",
+   "tecnico-riabilitazione-psichiatrica",
+   "farmacista",
+   "odontoiatra",
+   "sociologo",
+   "criminologo",
+   "pedagogista"
   ],
   "coppie": [
    [
-    "chinesiologo",
-    "dietista"
+    "psicoterapeuta",
+    "tecnico-riabilitazione-psichiatrica"
    ],
    [
-    "ortottista",
-    "istruttore-sportivo"
+    "medico",
+    "farmacista"
    ],
    [
-    "tecnico-riabilitazione-psichiatrica",
-    "preparatore-atletico"
+    "ostetrico",
+    "odontoiatra"
    ],
    [
-    "fisioterapista",
-    "osteopata"
+    "psicologo",
+    "sociologo"
    ],
    [
-    "terapista-neuropsicomotricita",
-    "medico"
-   ],
-   [
-    "terapista-occupazionale",
-    "educatore-infanzia"
-   ],
-   [
-    "chinesiologo",
-    "ortottista"
-   ],
-   [
-    "tecnico-riabilitazione-psichiatrica",
-    "fisioterapista"
-   ],
-   [
-    "terapista-neuropsicomotricita",
-    "terapista-occupazionale"
+    "igienista-dentale",
+    "criminologo"
    ],
    [
     "dietista",
-    "istruttore-sportivo"
+    "pedagogista"
    ],
    [
-    "preparatore-atletico",
-    "osteopata"
+    "psicoterapeuta",
+    "medico"
    ],
    [
-    "chinesiologo",
-    "fisioterapista"
+    "ostetrico",
+    "psicologo"
    ],
    [
-    "terapista-neuropsicomotricita",
-    "ortottista"
+    "igienista-dentale",
+    "dietista"
    ],
    [
     "tecnico-riabilitazione-psichiatrica",
-    "terapista-occupazionale"
+    "farmacista"
    ],
    [
-    "fisioterapista",
-    "terapista-neuropsicomotricita"
+    "odontoiatra",
+    "sociologo"
    ],
    [
-    "chinesiologo",
-    "tecnico-riabilitazione-psichiatrica"
+    "medico",
+    "psicologo"
+   ],
+   [
+    "igienista-dentale",
+    "psicoterapeuta"
+   ],
+   [
+    "ostetrico",
+    "dietista"
+   ],
+   [
+    "medico",
+    "ostetrico"
+   ],
+   [
+    "psicoterapeuta",
+    "psicologo"
    ]
   ]
  }

@@ -1,22 +1,25 @@
-// Profilo di esempio: genera le risposte coerenti di una persona inventata (Luca, liceo, sport e fisioterapia)
+// Profilo di esempio: genera le risposte coerenti di una persona inventata (Luca, liceo scientifico, volontario in ambulanza, pensa a medicina o psicologia)
 // e le salva in data/percorso/esempio.json. Si lancia dalla cartella del progetto con: npx tsx scripts/genera-esempio.ts
 import { writeFileSync } from "node:fs";
 import { pagine, rispostaValida, coppieDuelli, prossimeSfide, calcola, domandaVisibile, type Risposte } from "../lib/percorso";
 import { reportParti } from "../lib/report";
 import { DOMANDE, carrierePercorso } from "../lib/percorso-dati";
 const d: any = DOMANDE; const car = carrierePercorso();
-const T = ["ria", "sal", "spo", "cur", "asc", "bam", "lab", "men"];
+const T = ["sal", "men", "asc", "cur", "lab", "pen"];
 const rank = (s: string) => { const i = T.indexOf(s); return i < 0 ? 99 : i; };
-const VAL = ["aiutare", "imparare", "stabilita", "equilibrio", "varieta", "autonomia", "creativita", "guadagno"];
+const VAL = ["aiutare", "imparare", "stabilita", "autonomia", "equilibrio", "varieta", "creativita", "guadagno"];
+const IDEE = ["medico", "psicologo"];
+const PREFERITI = ["medico", "psicologo", "psicoterapeuta", "infermiere"];
 const fisse: Record<string, any> = {
-  ruolo: "sociale", "s-scuola": "liceo", "s-anni": "3", "s-idea": "si", "s-idea-quale": ["fisioterapista"],
-  luoghi: ["ospedale", "sport"], "mi-gita": ["pat", "ver"], mondi: ["salute-benessere", "scienza-ricerca"], evitare: ["scrivania", "vendere", "incerto"],
-  "s-esperienze": ["sport", "volontariato", "soccorso"], "valori-ordine": ["aiutare", "imparare", "stabilita"],
-  "s-materie-ordine": ["s-bio", "s-mot", "s-chi"], "offerta-meglio": "utile", "offerta-peggio": "soldi",
-  "modo-squadra": 1, "modo-mani": -1, "modo-movimento": 1, "modo-regole": -1, "modo-responsabilita": 1, "s-stile": -1, "s-lontano": -1,
+  ruolo: "sociale", "s-scuola": "liceo", "s-anni": "5", "s-idea": "si", "s-idea-quale": IDEE,
+  luoghi: ["ospedale"], mondi: ["salute-benessere", "scienza-ricerca"], evitare: ["vendere", "incerto"],
+  "s-esperienze": ["volontariato", "soccorso"], "valori-ordine": ["aiutare", "imparare", "stabilita"],
+  "s-materie-ordine": ["s-bio", "s-chi", "s-fil"], "offerta-meglio": "utile", "offerta-peggio": "soldi",
+  "mi-gita": ["pat", "fis"], "mi-volontariato": ["dif"],
+  "modo-squadra": 0, "modo-mani": 1, "modo-movimento": 0, "modo-regole": -1, "modo-responsabilita": 1, "s-stile": 1, "s-lontano": 1,
 };
-const materie: Record<string, any> = { "s-bio": { piace: 2, riesce: 2 }, "s-mot": { piace: 2, riesce: 2 }, "s-chi": { piace: 2, riesce: 1 }, "s-fis": { piace: 1, riesce: 1 },
-  "s-ita": { piace: 1, riesce: 2 }, "s-lin": { piace: 1, riesce: 1 }, "s-mat": { piace: 1, riesce: 1 }, "s-sto": { piace: 1, riesce: 1 }, "s-fil": { piace: 1, riesce: 1 },
+const materie: Record<string, any> = { "s-bio": { piace: 2, riesce: 2 }, "s-chi": { piace: 2, riesce: 2 }, "s-fis": { piace: 1, riesce: 2 }, "s-fil": { piace: 2, riesce: 1 },
+  "s-mat": { piace: 1, riesce: 2 }, "s-ita": { piace: 1, riesce: 1 }, "s-lin": { piace: 1, riesce: 1 }, "s-sto": { piace: 1, riesce: 1 }, "s-mot": { piace: 1, riesce: 1 },
   "s-inf": { piace: 0, riesce: 1 }, "s-art": { piace: 0, riesce: 1 }, "s-dir": null, "s-lab": null, "s-mus": null };
 let r: Risposte = { versione: d.versione, fascia: "superiori", v: {} };
 const predefinite: string[] = [];
@@ -27,7 +30,7 @@ for (const p of pagine(d, "superiori") as any[]) for (const id of p.domande ?? [
   else if (q.tipo === "duello") { const c = coppieDuelli(d, r); r = { ...r, duelli: c }; const [a, b] = c[q.indice]; r.v[id] = rank(b) < rank(a) ? b : a; }
   else if (q.tipo === "sfida") {
     const s = prossimeSfide(d, r, car); r = { ...r, sfide: s }; const [a, b] = s.coppie[q.indice];
-    const voto = (slug: string) => (slug === "fisioterapista" ? -1 : Math.min(...(car.find((c) => c.slug === slug)!.interessi.slice(0, 2).map(rank))));
+    const voto = (slug: string) => (PREFERITI.includes(slug) ? PREFERITI.indexOf(slug) - 10 : Math.min(...(car.find((c) => c.slug === slug)!.interessi.slice(0, 2).map(rank))));
     r.v[id] = voto(b) < voto(a) ? b : a;
   }
   else if (q.tipo === "likert") r.v[id] = q.likert === "interessi" ? (rank(q.interesse) < 3 ? 5 : rank(q.interesse) < 6 ? 4 : rank(q.interesse) < 99 ? 3 : 2) : 3;
