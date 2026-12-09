@@ -35,7 +35,7 @@ export function NotaPrezzo({ esempio = true }: { esempio?: boolean }) {
 // In alto nella scheda di ogni carriera.
 export function InvitoScheda() {
   return (
-    <section aria-labelledby="titolo-invito" className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
+    <section data-senza-invito aria-labelledby="titolo-invito" className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
       <div className="flex gap-5">
         <div className="min-w-0 flex-1">
           <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Prima di scegliere</p>
@@ -77,7 +77,7 @@ export function InvitoScheda() {
 // In fondo alla scheda, dopo aver letto tutto.
 export function InvitoFineScheda() {
   return (
-    <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
+    <section data-senza-invito className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
       <h2 className="text-[22px] font-extrabold leading-[28px]">Hai letto tutto. Ora la domanda vera: fa per te?</h2>
       <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
         Il questionario confronta i tuoi interessi, quello che conta per te e il modo in cui vuoi lavorare con questo e con gli altri{" "}
@@ -97,6 +97,7 @@ export function InvitoFineScheda() {
 export function InvitoCatalogo() {
   return (
     <section
+      data-senza-invito
       aria-labelledby="titolo-invito-catalogo"
       className="mt-8 flex flex-col gap-4 rounded-md border-2 border-ink bg-surface-raised p-5 md:flex-row md:items-center md:justify-between"
     >

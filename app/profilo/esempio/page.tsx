@@ -42,7 +42,7 @@ export default function ProfiloEsempio() {
           aree={areeVista()}
           esempio
         />
-        <section className="mx-auto mt-10 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-6">
+        <section data-senza-invito className="mx-auto mt-10 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-6">
           <h2 className="text-[24px] font-extrabold leading-[30px]">E il tuo, come viene?</h2>
           <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
             Rispondi alle cento domande: il profilo parte da quello che piace a te, da quello che conta per te e da come vuoi lavorare.

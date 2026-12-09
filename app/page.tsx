@@ -410,7 +410,7 @@ export default function Home() {
 
         {/* Domande frequenti: i dubbi più comuni prima di iniziare */}
         <Fascia chiara id="domande">
-          <div className="grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14">
+          <div data-senza-invito className="grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14">
             <div className="md:sticky md:top-24 md:self-start">
               <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Domande frequenti</p>
               <h2 className="mt-2 text-[30px] font-extrabold leading-[36px] md:text-[40px] md:leading-[46px]">
