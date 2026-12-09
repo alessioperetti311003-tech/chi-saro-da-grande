@@ -31,6 +31,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 ## Percorso, servizi e pagine legali
 
 - Il questionario (/questionario, 100 domande in quattro parti da 25, 44 interessi) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere e ogni carriera deve poter uscire al primo posto: dopo ogni modifica si rifà la prova descritta lì.
+- Profilo di esempio (/profilo/esempio): Luca, persona inventata, sempre dichiarata come tale; si rigenera dopo ogni modifica al questionario (`docs/PERCORSO.md`). Catalogo e schede invitano al questionario («Questo lavoro fa per te?») con il prezzo del profilo scritto accanto.
 - «Il mio profilo» (/profilo, voce fissa nel menu) raccoglie profili, report, PDF e consulenze: con l'email da ogni dispositivo, senza accesso i profili aperti su questo browser.
 - Account, pagamenti ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`. Il profilo è a pagamento solo con `PAGAMENTO_ATTIVO=1`: prima del pagamento non si mostra nessun risultato. Il testo del pagamento non invita mai i minori a comprare o a convincere i genitori.
 - Dopo il profilo si offre, facoltativa, la «consulenza di orientamento» (29,99 €, 45 minuti su Google Meet, orari in `data/consulenze.json`): si chiama così dall'8 dicembre 2026, non «individuale». Non è una consulenza psicologica. In home i due servizi si presentano in ordine: prima il profilo (9,99 €), poi, se non basta, la consulenza.

@@ -10,7 +10,7 @@ import type { AreaVista, Blocco } from "@/components/percorso/risultato";
 
 const pulsante = "rounded-pill border-2 px-5 py-3 text-[16px] font-extrabold disabled:opacity-60";
 
-export function AzioniRisultato({ domande, fascia, ris, aree, report }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[]; report?: ParteReport[] }) {
+export function AzioniRisultato({ domande, fascia, ris, aree, report, esempio }: { domande: Domande; fascia: Fascia; ris: Risultato; aree: AreaVista[]; report?: ParteReport[]; esempio?: boolean }) {
   const [pdf, setPdf] = useState<"pronto" | "lavoro" | "errore">("pronto");
   const scarica = async () => {
     setPdf("lavoro");
@@ -28,9 +28,11 @@ export function AzioniRisultato({ domande, fascia, ris, aree, report }: { domand
       <button type="button" onClick={scarica} disabled={pdf === "lavoro"} className={`${pulsante} border-ink bg-highlight text-ink`}>
         {pdf === "lavoro" ? "Preparo il PDF…" : "Scarica il PDF"}
       </button>
-      <a href="/profilo" className={`${pulsante} border-line bg-surface-raised hover:border-ink`}>
-        Tutti i miei profili
-      </a>
+      {!esempio && (
+        <a href="/profilo" className={`${pulsante} border-line bg-surface-raised hover:border-ink`}>
+          Tutti i miei profili
+        </a>
+      )}
       {pdf === "errore" && <p className="w-full text-[15px] text-ink-muted">Il PDF non è partito. Riprova tra un attimo.</p>}
     </div>
   );
@@ -61,8 +63,27 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
       <h2 id="titolo-sblocca" className="text-[24px] font-extrabold leading-[30px]">
         Il profilo completo, <span className="evidenzia">{blocco.prezzo}</span>
       </h2>
-      <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
-        Una volta sola, niente abbonamenti. Dopo il pagamento il profilo si apre subito su questa pagina e ti arriva anche il link via email.
+      <ul className="mt-3 grid gap-2 text-[16px] leading-[24px] sm:grid-cols-2">
+        {[
+          "Paghi una volta sola: niente abbonamenti, niente rinnovi.",
+          "Si apre subito su questa pagina, e il link ti arriva anche via email.",
+          "Resta tuo: lo riapri quando vuoi e scarichi il PDF da tenere.",
+          "Paghi su Stripe: i dati della carta non passano da questo sito.",
+        ].map((x) => (
+          <li key={x} className="flex gap-2">
+            <svg viewBox="0 0 24 24" className="mt-1 h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth={3.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <path d="M4 12.5 L9.5 18 L20 6.5" />
+            </svg>
+            <span>{x}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-3 text-[15px] text-ink-muted">
+        Vuoi vedere com&apos;è fatto prima?{" "}
+        <a href="/profilo/esempio" className="font-bold text-ink underline">
+          Guarda un profilo di esempio
+        </a>
+        .
       </p>
       {blocco.annullato && <p className="mt-3 text-[15px] font-bold">Pagamento annullato: non ti è stato addebitato nulla.</p>}
       {!blocco.pagamentiAttivi ? (
@@ -92,7 +113,6 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
             {stato === "invio" ? "Ti porto al pagamento…" : `Sblocca il profilo, ${blocco.prezzo}`}
           </button>
           {stato && stato !== "invio" && <p className="text-ink-muted">{stato}</p>}
-          <p className="text-[13px] text-ink-muted">Il pagamento avviene su Stripe: i dati della carta non passano da questo sito.</p>
           {blocco.prova && (
             <p className="rounded-md border-2 border-dashed border-ink-muted p-3 text-[14px] font-bold">
               Pagamenti in modalità prova: nessun addebito reale.

@@ -152,3 +152,7 @@ cambiano.
 
 Esito della prova del primo posto rifatta: 305 carriere su 305 in tutte e quattro le fasce, con e senza le sfide tra lavori. Profili
 casuali (2.000): 230 carriere escono almeno una volta prime e 305 su 305 almeno una volta tra le prime dieci. `prove/flusso.ts` passa.
+
+## Profilo di esempio
+
+`/profilo/esempio` mostra il profilo di Luca, una persona inventata (liceo, sport, pensa alla fisioterapia), calcolato con il motore vero. Serve a far vedere com'è fatto un profilo prima di pagare, senza mostrare risultati di nessuno. Le risposte sono in `data/percorso/esempio.json`: dopo ogni modifica alle domande si rigenerano con `npx tsx scripts/genera-esempio.ts` e si controlla che i primi lavori restino coerenti con la persona (oggi: fisioterapista, chinesiologo, terapista della neuro e psicomotricità).

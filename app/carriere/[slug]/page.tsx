@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
-import { Pulsante } from "@/components/ui";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { PercorsoARitroso } from "@/components/percorso-a-ritroso";
 import { BannerProponi, ElencoApprofondimenti } from "@/components/proponi";
+import { InvitoFineScheda, InvitoScheda } from "@/components/invito-questionario";
+import { InvitoFisso } from "@/components/invito-fisso";
 import {
   CARRIERE,
   ETICHETTE_PUBBLICHE,
@@ -135,6 +136,8 @@ export default async function PaginaCarriera({ params }: Props) {
                 <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Come si accede</p>
                 <p className="mt-1 text-[17px] leading-[26px]">{s.accesso}</p>
               </div>
+
+              <InvitoScheda />
 
               <Blocco titolo="Cosa fa">
                 <p className="text-[17px] leading-[27px]">{s.cosaFa}</p>
@@ -412,16 +415,7 @@ export default async function PaginaCarriera({ params }: Props) {
             </>
           )}
 
-          <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
-            <h2 className="text-[22px] font-extrabold leading-[28px]">Questa strada fa per te?</h2>
-            <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-              Il questionario confronta i tuoi interessi, quello che conta per te e il modo in cui vuoi lavorare con questo e con gli altri
-              lavori del catalogo. Se lo hai già in mente, puoi indicarlo: lo ritrovi tra le sfide e nel risultato.
-            </p>
-            <div className="mt-4">
-              <Pulsante href="/questionario">Inizia il questionario</Pulsante>
-            </div>
-          </section>
+          <InvitoFineScheda />
 
           <div className="mt-6">
             <a href="/carriere" className="inline-flex items-center rounded-pill border-2 border-line bg-surface-raised px-5 py-2.5 text-[16px] font-extrabold hover:border-ink">
@@ -430,6 +424,7 @@ export default async function PaginaCarriera({ params }: Props) {
           </div>
         </article>
       </main>
+      <InvitoFisso testo="Questo lavoro fa per te?" />
       <PieDiPagina />
     </>
   );

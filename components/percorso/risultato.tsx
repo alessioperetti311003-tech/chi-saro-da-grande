@@ -109,6 +109,7 @@ export function Risultato({
   report,
   consulenza,
   onRicomincia,
+  esempio,
 }: {
   domande: Domande;
   fascia: Fascia;
@@ -118,6 +119,7 @@ export function Risultato({
   report?: ParteReport[];
   consulenza?: { href: string; prezzo: string };
   onRicomincia?: () => void;
+  esempio?: boolean;
 }) {
   const fase = domande.fasce[fascia].fase;
   const area = Object.fromEntries(aree.map((a) => [a.slug, a]));
@@ -200,7 +202,7 @@ export function Risultato({
         </ul>
       </nav>
 
-      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} />
+      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} esempio={esempio} />
 
       <section id="lavori" className="mt-8 scroll-mt-32" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">

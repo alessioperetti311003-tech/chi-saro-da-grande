@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Catalogo } from "@/components/catalogo";
 import { Pulsante } from "@/components/ui";
+import { InvitoCatalogo } from "@/components/invito-questionario";
+import { InvitoFisso } from "@/components/invito-fisso";
 import { CARRIERE, SETTORI } from "@/lib/carriere";
 import { formeFemminili } from "@/lib/femminili";
 
@@ -31,6 +33,7 @@ export default function PaginaCarriere() {
             Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Ogni
             scheda ha il percorso passo per passo e le fonti ufficiali, con la data dell'ultima verifica.
           </p>
+          <InvitoCatalogo />
           <div className="mt-8">
             <Catalogo carriere={voci} settori={SETTORI} />
           </div>
@@ -43,6 +46,7 @@ export default function PaginaCarriere() {
           </div>
         </div>
       </main>
+      <InvitoFisso />
       <PieDiPagina />
     </>
   );

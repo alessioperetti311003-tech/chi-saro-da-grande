@@ -8,7 +8,8 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { apriPreferenze, leggiScelta, salvaScelta, type Scelta } from "@/lib/consenso";
 
 // Indirizzi che non servono a nessuna statistica: link personali dei profili, accesso, pagamento.
-const PRIVATI = /^\/(profilo|account|accedi|consulenza)(\/|$)/;
+// Il profilo di esempio non è privato: si misura come le altre pagine.
+const PRIVATI = /^\/(profilo(?!\/esempio(\/|$))|account|accedi|consulenza)(\/|$)/;
 
 export function Cookie() {
   const [scelta, setScelta] = useState<Scelta | null>(null);

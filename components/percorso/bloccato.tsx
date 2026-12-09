@@ -61,6 +61,13 @@ export function ProfiloBloccato({ blocco, lavori }: { blocco: Blocco; lavori: nu
 
       <div className="mt-8">
         <Anteprima />
+        <p className="mt-3 text-[15px] text-ink-muted">
+          Com&apos;è fatto un profilo completo?{" "}
+          <a href="/profilo/esempio" className="font-bold text-ink underline">
+            Guarda l&apos;esempio di Luca
+          </a>
+          , una persona inventata.
+        </p>
       </div>
 
       <section className="mt-8" aria-labelledby="titolo-dentro">

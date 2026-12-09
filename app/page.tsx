@@ -100,8 +100,16 @@ export default function Home() {
         "Servono solo a calcolare il tuo profilo e a mandartelo via email. Non le vendiamo e non le usiamo per la pubblicità; puoi cancellare il profilo quando vuoi.",
     },
     {
-      domanda: "E se il profilo non si apre o il PDF non si scarica?",
-      risposta: "Scrivici o usa il modulo nella pagina delle condizioni: troviamo una soluzione o ti rimborsiamo.",
+      domanda: "Posso vedere com'è fatto un profilo, prima?",
+      risposta: (
+        <>
+          Sì: c&apos;è il profilo di Luca, una persona inventata, calcolato con il questionario vero.{" "}
+          <a href="/profilo/esempio" className="font-bold text-ink underline">
+            Guarda l&apos;esempio
+          </a>
+          .
+        </>
+      ),
     },
     {
       domanda: "Che differenza c'è tra profilo e consulenza?",
@@ -331,8 +339,13 @@ export default function Home() {
                 <li>interessi, valori e modo di lavorare</li>
                 <li>il primo passo da fare e il PDF da tenere</li>
               </ul>
-              <div className="mt-auto pt-6">
-                <Pulsante href="/questionario">Inizia il questionario</Pulsante>
+              <div className="mt-auto flex flex-col gap-3 pt-6">
+                <div>
+                  <Pulsante href="/questionario">Inizia il questionario</Pulsante>
+                </div>
+                <a href="/profilo/esempio" className="text-[15px] font-bold underline">
+                  Guarda un profilo di esempio
+                </a>
               </div>
             </div>
 
