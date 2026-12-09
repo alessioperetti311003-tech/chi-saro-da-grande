@@ -6,6 +6,7 @@ import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Omino, Pulsante } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 import { InvitoFisso } from "@/components/invito-fisso";
+import { SITO } from "@/lib/sito";
 
 export const dynamic = "force-dynamic";
 
@@ -75,31 +76,37 @@ export default function Home() {
 
   const DOMANDE_FREQUENTI = [
     {
+      icona: "orologio",
       domanda: "Quanto ci vuole?",
-      risposta: "Sono cento domande in quattro parti. Puoi fermarti e riprendere quando vuoi: le risposte in corso restano sul tuo dispositivo.",
+      risposta: "Sono cento domande in quattro parti. Ti puoi fermare e riprendere in qualsiasi momento: le risposte in corso restano salvate sul tuo dispositivo.",
     },
     {
+      icona: "euro",
       domanda: "Cosa è gratis e cosa si paga?",
       risposta: pagamento
         ? `Rispondere è gratis, come il catalogo delle carriere. Si paga una volta sola (${prezzoTesto()}) per vedere il profilo completo; la consulenza di orientamento è facoltativa.`
         : "Rispondere è gratis, come il catalogo delle carriere. La consulenza di orientamento è facoltativa e a pagamento.",
     },
     {
+      icona: "segnaposto",
       domanda: "È un modo per dirmi cosa devo fare?",
       risposta:
         "No. Il profilo mette in ordine i lavori più vicini alle tue risposte e spiega il perché. Le scelte restano tue: serve a capire da dove partire e cosa approfondire.",
     },
     {
+      icona: "persone",
       domanda: "Ho meno di 18 anni: posso farlo?",
       risposta:
         "Sì. Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Pagamenti e prenotazioni li fa un adulto.",
     },
     {
+      icona: "lucchetto",
       domanda: "Che cosa fate con le mie risposte?",
       risposta:
         "Servono solo a calcolare il tuo profilo e a mandartelo via email. Non le vendiamo e non le usiamo per la pubblicità; puoi cancellare il profilo quando vuoi.",
     },
     {
+      icona: "foglio",
       domanda: "Posso vedere com'è fatto un profilo, prima?",
       risposta: (
         <>
@@ -112,6 +119,7 @@ export default function Home() {
       ),
     },
     {
+      icona: "bilancia",
       domanda: "Che differenza c'è tra profilo e consulenza?",
       risposta:
         "Il profilo lo leggi da solo, quando vuoi. La consulenza è un colloquio in videochiamata con il tuo profilo davanti, per chi vuole parlarne con qualcuno.",
@@ -402,20 +410,51 @@ export default function Home() {
 
         {/* Domande frequenti: i dubbi più comuni prima di iniziare */}
         <Fascia chiara id="domande">
-          <Testata occhiello="Domande frequenti" titolo="Prima di iniziare" />
-          <div className="max-w-3xl space-y-3">
-            {DOMANDE_FREQUENTI.map((d) => (
-              <details key={d.domanda} className="group rounded-md border-2 border-line bg-surface p-5 open:border-ink">
-                <summary className="cursor-pointer list-none text-[18px] font-extrabold leading-[24px] marker:hidden">
-                  <span className="mr-2 inline-block transition-transform group-open:rotate-90" aria-hidden>›</span>
-                  {d.domanda}
-                </summary>
-                <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">{d.risposta}</p>
-              </details>
-            ))}
-          </div>
-          <div className="mt-8">
-            <Pulsante href="/questionario">Inizia il questionario</Pulsante>
+          <div className="grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-14">
+            <div className="md:sticky md:top-24 md:self-start">
+              <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Domande frequenti</p>
+              <h2 className="mt-2 text-[30px] font-extrabold leading-[36px] md:text-[40px] md:leading-[46px]">
+                Prima di <span className="evidenzia">iniziare</span>
+              </h2>
+              <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
+                I dubbi che ci arrivano più spesso, dai ragazzi e dai genitori. Tocca una domanda per aprire la risposta.
+              </p>
+              <div className="mt-6 flex items-end gap-5">
+                <Omino nome="omino-guida" alt="" className="hidden h-36 w-auto shrink-0 md:block" />
+                <div className="rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
+                  Non trovi la tua domanda? Scrivici a{" "}
+                  <a href={`mailto:${SITO.email}`} className="font-bold text-ink underline">
+                    {SITO.email}
+                  </a>
+                  .
+                </div>
+              </div>
+              <div className="mt-6">
+                <Pulsante href="/questionario">Inizia il questionario</Pulsante>
+              </div>
+            </div>
+
+            <div className="faq overflow-hidden rounded-md border-2 border-ink bg-surface">
+              {DOMANDE_FREQUENTI.map((d, i) => (
+                <details key={d.domanda} open={i === 0} className="group border-t-2 border-line first:border-t-0 open:bg-highlight-soft">
+                  <summary className="flex cursor-pointer list-none items-center gap-4 px-5 py-4 transition-colors hover:bg-highlight-soft [&::-webkit-details-marker]:hidden">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-pill border-2 border-ink bg-highlight-soft transition-colors group-open:bg-highlight">
+                      <Icona nome={d.icona} className="h-6 w-6" />
+                    </span>
+                    <span className="flex-1 text-[17px] font-extrabold leading-[23px] md:text-[18px] md:leading-[24px]">{d.domanda}</span>
+                    <span
+                      className="flex h-8 w-8 shrink-0 items-center justify-center rounded-pill border-2 border-line bg-surface transition-transform duration-200 group-open:rotate-45 group-open:border-ink"
+                      aria-hidden
+                    >
+                      <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={3} strokeLinecap="round">
+                        <path d="M12 5 V19 M5 12 H19" />
+                      </svg>
+                    </span>
+                  </summary>
+                  <p className="pb-5 pl-5 pr-5 text-[16px] leading-[25px] text-ink md:pl-[80px] md:pr-14">{d.risposta}</p>
+                </details>
+              ))}
+            </div>
           </div>
         </Fascia>
 

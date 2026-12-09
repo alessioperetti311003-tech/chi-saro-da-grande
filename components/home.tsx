@@ -33,6 +33,12 @@ const ICONE: Record<string, ReactNode> = {
       <circle cx="22" cy="34" r="4" className="fill-surface-raised" />
     </>
   ),
+  orologio: (
+    <>
+      <circle cx="24" cy="24" r="17" />
+      <path d="M24 14 V24 L31 29" />
+    </>
+  ),
   bilancia: <path d="M24 8 V40 M14 40 H34 M10 14 H38 M10 14 L5 27 H15 Z M38 14 L33 27 H43 Z" />,
   segnaposto: (
     <>

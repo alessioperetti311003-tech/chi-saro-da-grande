@@ -58,7 +58,7 @@ export function InvitoScheda() {
             </li>
             <li className="flex gap-2">
               <Spunta />
-              <span>Cento domande su cosa ti piace, cosa conta per te e come vuoi lavorare. Ti puoi fermare e riprendere.</span>
+              <span>Cento domande su cosa ti piace, cosa conta per te e come vuoi lavorare. Ti puoi fermare e riprendere in qualsiasi momento: le risposte restano salvate.</span>
             </li>
           </ul>
         </div>
