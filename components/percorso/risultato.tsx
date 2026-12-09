@@ -171,7 +171,7 @@ export function Risultato({
 
   return (
     <div className="mx-auto max-w-3xl">
-      <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il tuo profilo di orientamento</p>
+      <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">{esempio ? "Il profilo di Luca, persona inventata" : "Il tuo profilo di orientamento"}</p>
       <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[44px] md:leading-[50px]">
         Ti piace soprattutto <span className="evidenzia">{minuscola(primoInteresse.nome)}</span>
       </h1>
