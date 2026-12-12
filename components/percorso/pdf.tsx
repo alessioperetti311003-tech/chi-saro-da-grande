@@ -14,7 +14,7 @@ import {
   type Risultato,
 } from "@/lib/percorso";
 import { ADESSO, NOMI_PARTI, type AreaVista } from "@/components/percorso/risultato";
-import { GIOIA_PDF } from "@/components/percorso/marchio-pdf";
+import { MARCHIO_PDF } from "@/components/percorso/marchio-pdf";
 
 const C = {
   surface: "#FFFCF5",
@@ -69,12 +69,12 @@ const s = StyleSheet.create({
   chip: { borderWidth: 1.5, borderColor: C.ink, borderRadius: 999, paddingVertical: 3, paddingHorizontal: 9, fontSize: 10, fontWeight: 700, marginRight: 5, marginBottom: 5 },
 });
 
-// L'illustrazione «gioia» del marchio: l'omino con le braccia alzate, come nel sito.
-function Gioia({ altezza = 92 }: { altezza?: number }) {
-  const [, , w, h] = GIOIA_PDF.viewBox.split(" ").map(Number);
+// L'illustrazione del marchio («fiero»): l'omino sulla collina con le mani sui fianchi, come nel sito.
+function Marchio({ altezza = 92 }: { altezza?: number }) {
+  const [, , w, h] = MARCHIO_PDF.viewBox.split(" ").map(Number);
   return (
-    <Svg width={(altezza * w) / h} height={altezza} viewBox={GIOIA_PDF.viewBox}>
-      {GIOIA_PDF.tracciati.map((t, i) => (
+    <Svg width={(altezza * w) / h} height={altezza} viewBox={MARCHIO_PDF.viewBox}>
+      {MARCHIO_PDF.tracciati.map((t, i) => (
         <Path key={i} d={t.d} fill={t.fill} fillRule="evenodd" />
       ))}
     </Svg>
@@ -157,7 +157,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
               cambiare, ed è normale.
             </Text>
           </View>
-          <Gioia />
+          <Marchio />
         </View>
 
         <Text style={s.h2}>I tre lavori più vicini</Text>
