@@ -32,8 +32,9 @@ export default function PaginaCarriere() {
                 Scegli la <span className="evidenzia">meta</span>
               </h1>
               <p className="mt-4 max-w-3xl text-[18px] leading-[28px] text-ink-muted">
-                Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Ogni
-                scheda ha il percorso passo per passo e le fonti ufficiali, con la data dell'ultima verifica.
+                Dal lavoro che sogni alla strada per arrivarci. Dai mestieri di sempre ai lavori nati da poco: cerca quello che hai in
+                mente, oppure lasciati sorprendere. Ogni scheda ha il percorso passo per passo e le fonti ufficiali, con la data dell'ultima
+                verifica.
               </p>
             </div>
             <Illustrazione nome="esploratore" className="hidden h-44 w-auto shrink-0 sm:block" />

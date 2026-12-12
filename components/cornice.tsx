@@ -42,7 +42,7 @@ export function PieDiPagina() {
         <div>
           <Logo />
           <p className="mt-3 max-w-xs leading-[21px]">
-            Orientamento dalle medie al lavoro: i lavori che ti somigliano e la strada per arrivarci. Progetto di {SITO.titolare}, {SITO.citta}.
+            Trova il lavoro che ti somiglia. Dal lavoro che sogni alla strada per arrivarci. Progetto di {SITO.titolare}, {SITO.citta}.
           </p>
           <p className="mt-2">
             <a href={`mailto:${SITO.email}`} className="font-bold underline">{SITO.email}</a>

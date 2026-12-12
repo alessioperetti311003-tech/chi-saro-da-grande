@@ -8,11 +8,11 @@ import { Cookie } from "@/components/cookie";
 import { indirizzoSito, sitoPubblico } from "@/lib/servizi";
 
 const descrizione =
-  "Un questionario di orientamento che ti mostra i lavori più vicini a te e la strada per arrivarci, dalle medie al primo lavoro.";
+  "Trova il lavoro che ti somiglia. Un questionario di orientamento ti mostra i lavori più vicini a te e la strada per arrivarci, dalle medie al primo lavoro.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(indirizzoSito()),
-  title: "Chi Sarò Da Grande — orientamento allo studio e al lavoro",
+  title: "Chi Sarò Da Grande: trova il lavoro che ti somiglia",
   description: descrizione,
   // Il sito entra nei motori di ricerca solo con SITO_PUBBLICO=1 su Vercel (vedi docs/PUBBLICAZIONE.md).
   robots: sitoPubblico() ? { index: true, follow: true } : { index: false, follow: false },

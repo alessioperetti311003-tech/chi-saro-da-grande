@@ -141,7 +141,8 @@ export default function Home() {
                 <br />
                 <span className="evidenzia">Da Grande</span>
               </h1>
-              <p className="mt-6 max-w-xl text-[20px] leading-[30px]">
+              <p className="mt-5 text-[26px] font-extrabold leading-[32px] md:text-[30px] md:leading-[36px]">Trova il lavoro che ti somiglia.</p>
+              <p className="mt-3 max-w-xl text-[20px] leading-[30px]">
                 Un questionario di orientamento che ti mostra i lavori più vicini a te e la strada per arrivarci, partendo da dove sei oggi.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">

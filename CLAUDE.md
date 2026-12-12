@@ -14,6 +14,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Frasi brevi e concrete, niente emoji, niente superlativi, niente frasi che mettono ansia.
 - Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento si chiama «questionario» e produce un «profilo di orientamento».
 - Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
+- Frase principale: «Trova il lavoro che ti somiglia.» (home, titolo del sito, banner, bio). Seconda frase: «Dal lavoro che sogni alla strada per arrivarci.» (catalogo, piè di pagina, LinkedIn, bio). Mai «il primo» o «la prima»: ci si mette prima degli enti istituzionali di orientamento, non contro (scelta di Alessio del 12 dicembre 2026).
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
 - Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5. Le 305 carriere di oggi sono definitive: il catalogo è stato chiuso a 300 l'8 dicembre 2026 e lo stesso giorno Alessio ha aggiunto cinque lavori dei trasporti (autista di autobus, istruttore di scuola guida, tassista e NCC, corriere, capotreno). Non se ne aggiungono, salvo eventi eccezionali. Il controllo automatico verifica il numero.
