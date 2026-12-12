@@ -22,11 +22,13 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 ## Stile
 
 - Usa solo i token in `app/globals.css`: `surface`, `surface-raised`, `ink`, `ink-muted`, `line`, `highlight`, `highlight-soft`, `on-dark`, i sei `area-*` e le loro tinte `area-*-soft`.
-- `highlight` è l'unico colore del brand: evidenziatore (`.evidenzia`) su 1–3 parole per schermata, pulsante principale, la meta. Testo sopra sempre `ink`.
+- `highlight` è l'unico colore del brand: evidenziatore (`.evidenzia`) su 1–3 parole per schermata, pulsante principale, la meta, il giallo delle illustrazioni. Testo sopra sempre `ink`.
 - I colori pieni delle aree compaiono solo quando si parla di quell'area. Testo sopra: `on-dark` per realistica, investigativa, artistica, intraprendente; `ink` per sociale e convenzionale.
 - Le tinte chiare (`highlight-soft` e `area-*-soft`) si usano solo nella home, per fondi di riquadri, tessere e fasce, sempre con testo `ink` e mai più di tre tinte vicine; fuori dalla home solo il pulsante «Il mio profilo» nel menu. Profilo, report, risultati, schede e le altre pagine restano sobri: `surface`, `surface-raised` e bordi `line` (scelta di Alessio del 7 dicembre 2026).
 - Card `rounded-md`, pulsanti e badge `rounded-pill`, niente ombre forti né gradienti.
-- Omini: tavola 120 × 160, tratto `ink` spesso 6, testa senza volto, maglia dritta (mai sagome a vestito), scarpe, sentiero tratteggiato sotto i piedi, un solo colore di area (il giallo solo per la meta), niente armi né stereotipi di genere. Generatore `gen_omini.py`, file in `public/brand/omini/`.
+- Marchio: l'illustrazione «gioia» nel cerchio giallo (`public/brand/marchio.svg`), anche favicon (`app/icon.svg`) e foto profilo dei social. L'omino con la valigetta che va verso la bandierina non si usa più (scelta di Alessio del 12 dicembre 2026).
+- Illustrazioni: sei, in `public/brand/illustrazioni/`, con il componente `Illustrazione`. Ognuna ha il suo momento: «fiero» l'apertura della home; «pensieroso» domande e dubbi (passo 1, invito sulle schede); «scala» la strada e le tappe del questionario; «esploratore» il catalogo; «idea» la consulenza; «gioia» il marchio, la fine del questionario, la chiusura della home e il PDF. Una per schermata, al massimo due. Non si ridisegnano: vengono dalle immagini di Alessio, vettorializzate con `scripts/vettorializza.py`.
+- Omini carriera: tavola 120 × 160, nello stile delle illustrazioni: testa grande senza volto, maglietta con le maniche (mai sagome a vestito), braccia e gambe spesse 7 con le punte arrotondate, mani piene, scarpe a capsula, ombra chiara sotto i piedi. Inchiostro, bianco e un solo colore di area; niente armi né stereotipi di genere. Generatore `scripts/gen-omini.py`, file in `public/brand/omini/`.
 
 ## Percorso, servizi e pagine legali
 

@@ -1,7 +1,7 @@
 // Il report PDF del percorso, con la grafica di Chi Sarò Da Grande.
 // Si crea nel browser solo quando si preme «Scarica il PDF»: la libreria si carica in quel momento.
 import type { ParteReport } from "@/lib/report";
-import { Circle, Document, Ellipse, Font, Line, Page, Path, Rect, Svg, Text, View, StyleSheet, pdf } from "@react-pdf/renderer";
+import { Document, Font, Page, Path, Svg, Text, View, StyleSheet, pdf } from "@react-pdf/renderer";
 import {
   DIMENSIONI,
   EVITA_BREVE,
@@ -14,6 +14,7 @@ import {
   type Risultato,
 } from "@/lib/percorso";
 import { ADESSO, NOMI_PARTI, type AreaVista } from "@/components/percorso/risultato";
+import { GIOIA_PDF } from "@/components/percorso/marchio-pdf";
 
 const C = {
   surface: "#FFFCF5",
@@ -68,29 +69,14 @@ const s = StyleSheet.create({
   chip: { borderWidth: 1.5, borderColor: C.ink, borderRadius: 999, paddingVertical: 3, paddingHorizontal: 9, fontSize: 10, fontWeight: 700, marginRight: 5, marginBottom: 5 },
 });
 
-// L'omino guida del marchio (zaino, cappellino, bandierina della meta), come nel sito.
-function OminoGuida({ altezza = 92 }: { altezza?: number }) {
-  const largh = (altezza * 120) / 160;
-  const linea = (d: string, w = 6) => <Path d={d} stroke={C.ink} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" fill="none" />;
+// L'illustrazione «gioia» del marchio: l'omino con le braccia alzate, come nel sito.
+function Gioia({ altezza = 92 }: { altezza?: number }) {
+  const [, , w, h] = GIOIA_PDF.viewBox.split(" ").map(Number);
   return (
-    <Svg width={largh} height={altezza} viewBox="0 0 120 160">
-      <Path d="M12 151 H108" stroke={C.ink} strokeWidth={5} strokeLinecap="round" strokeDasharray="8 12" fill="none" />
-      {linea("M54 104 L44 140")}
-      {linea("M66 104 L76 140")}
-      <Ellipse cx="40" cy="141" rx="8" ry="4.5" fill={C.ink} />
-      <Ellipse cx="80" cy="141" rx="8" ry="4.5" fill={C.ink} />
-      <Rect x="70" y="58" width="16" height="34" rx="4" fill={C.highlight} stroke={C.ink} strokeWidth={3} />
-      <Path d="M45 55 Q60 52 75 55 L76 104 Q60 106 44 104 Z" fill="#FFFFFF" stroke={C.ink} strokeWidth={4} strokeLinejoin="round" />
-      {linea("M67 56 L72 92", 3)}
-      {linea("M47 59 L34 46")}
-      <Line x1="34" y1="46" x2="34" y2="6" stroke={C.ink} strokeWidth={4} strokeLinecap="round" />
-      <Path d="M34 7 L14 14 L34 22 Z" fill={C.highlight} stroke={C.ink} strokeWidth={3} strokeLinejoin="round" />
-      {linea("M73 59 L82 98")}
-      <Circle cx="82" cy="98" r="4" fill={C.ink} />
-      {linea("M60 42 V56")}
-      <Circle cx="60" cy="28" r="15" fill={C.surface} stroke={C.ink} strokeWidth={6} />
-      <Path d="M45 22 Q46 11 60 11 Q74 11 75 22 Z" fill={C.highlight} stroke={C.ink} strokeWidth={3} strokeLinejoin="round" />
-      {linea("M74 21 L88 21", 5)}
+    <Svg width={(altezza * w) / h} height={altezza} viewBox={GIOIA_PDF.viewBox}>
+      {GIOIA_PDF.tracciati.map((t, i) => (
+        <Path key={i} d={t.d} fill={t.fill} fillRule="evenodd" />
+      ))}
     </Svg>
   );
 }
@@ -171,7 +157,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
               cambiare, ed è normale.
             </Text>
           </View>
-          <OminoGuida />
+          <Gioia />
         </View>
 
         <Text style={s.h2}>I tre lavori più vicini</Text>

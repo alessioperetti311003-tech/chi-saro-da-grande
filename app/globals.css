@@ -70,7 +70,7 @@ body {
   border-radius: 4px;
 }
 
-/* L'omino guida del percorso saluta con un piccolo salto, solo se il sistema non chiede meno movimento */
+/* L'illustrazione della tappa fa un piccolo salto, solo se il sistema non chiede meno movimento */
 @media (prefers-reduced-motion: no-preference) {
   .tappa-omino {
     animation: salto 1.2s ease-in-out 2;

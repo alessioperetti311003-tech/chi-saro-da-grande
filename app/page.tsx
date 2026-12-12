@@ -3,7 +3,7 @@ import { CARRIERE } from "@/lib/carriere";
 import { consulenzeAttive, pagamentoObbligatorio, prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
 import { DURATA } from "@/lib/consulenze";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
-import { Omino, Pulsante } from "@/components/ui";
+import { Illustrazione, Omino, Pulsante, type NomeIllustrazione } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 import { InvitoFisso } from "@/components/invito-fisso";
 import { SITO } from "@/lib/sito";
@@ -17,11 +17,12 @@ const TAPPE = [
   { quando: "Se cambi idea", domanda: "Da dove riparto?" },
 ];
 
-const PASSI = [
+const PASSI: { titolo: string; testo: string; illustrazione?: NomeIllustrazione; omini: string[] }[] = [
   {
     titolo: "Rispondi al questionario",
     testo: "Cento domande in quattro parti. Alcune cambiano se sei alle medie, alle superiori, all'università o al lavoro.",
-    omini: ["omino-guida"],
+    illustrazione: "pensieroso",
+    omini: [],
   },
   {
     titolo: "Guarda i lavori più vicini a te",
@@ -31,6 +32,7 @@ const PASSI = [
   {
     titolo: "Scopri la strada per arrivarci",
     testo: "Il primo passo da fare da dove sei, le scelte che pesano di più e le alternative. Anche in PDF.",
+    illustrazione: "scala",
     omini: [],
   },
 ];
@@ -149,15 +151,8 @@ export default function Home() {
                 </Pulsante>
               </div>
             </div>
-            <div className="mx-auto w-full max-w-[240px] md:max-w-sm">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/brand/logo-marchio.svg"
-                alt="Un omino con la valigetta cammina sul sentiero tratteggiato verso la bandierina della meta"
-                className="w-full"
-                width={160}
-                height={160}
-              />
+            <div className="mx-auto w-full max-w-[260px] md:max-w-sm">
+              <Illustrazione nome="fiero" decorativa={false} className="h-auto w-full" />
             </div>
           </div>
         </section>
@@ -195,11 +190,10 @@ export default function Home() {
             {PASSI.map((p, i) => (
               <li key={p.titolo} className="flex flex-col overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
                 <div className={`flex h-36 items-end justify-center gap-1 border-b-2 border-line px-4 pt-4 ${["bg-area-investigativa-soft", "bg-area-sociale-soft", "bg-highlight-soft"][i]}`}>
-                  {p.omini.length ? (
-                    p.omini.map((o) => <Omino key={o} nome={o} alt="" className={p.omini.length > 1 ? "h-24 w-auto" : "h-32 w-auto"} />)
+                  {p.illustrazione ? (
+                    <Illustrazione nome={p.illustrazione} className="h-32 w-auto" />
                   ) : (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src="/brand/logo-marchio.svg" alt="" className="h-32 w-auto" width={160} height={160} />
+                    p.omini.map((o) => <Omino key={o} nome={o} alt="" className="h-28 w-auto" />)
                   )}
                 </div>
                 <div className="p-6">
@@ -283,9 +277,9 @@ export default function Home() {
             ))}
           </ol>
           <div className="mt-10 flex items-center gap-5 rounded-md bg-highlight-soft p-5">
-            <Omino nome="omino-guida" alt="L'omino guida con la bandierina" className="h-24 w-auto shrink-0" />
+            <Bandierina className="h-12 w-12 shrink-0" />
             <p className="text-[17px] leading-[26px]">
-              Alla fine di ogni parte compare l&apos;omino guida: ti dice a che punto sei e cosa ti aspetta dopo.
+              Alla fine di ogni parte ti fermi un momento: vedi a che punto sei e cosa ti aspetta dopo.
             </p>
           </div>
         </Fascia>
@@ -318,7 +312,7 @@ export default function Home() {
               href="/carriere"
               className="flex flex-col items-center justify-center rounded-md border-2 border-dashed border-ink-muted p-4 text-center transition-colors hover:border-ink"
             >
-              <Omino nome="omino-base" alt="" className="h-28 w-auto opacity-60" />
+              <Illustrazione nome="esploratore" className="h-28 w-auto" />
               <p className="mt-2 text-[17px] font-extrabold">E molte altre</p>
               <p className="mt-1 text-[14px] text-ink-muted">Tutto il catalogo, per settore e per area</p>
             </a>
@@ -374,14 +368,7 @@ export default function Home() {
                   <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">La consulenza di orientamento</h3>
                   <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{prezzoConsulenzaTesto()}</p>
                   <p className="text-[14px] font-bold text-ink-muted">{DURATA} minuti in videochiamata su Google Meet</p>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src="/brand/scena-consulenza.svg"
-                    alt="Due omini alla scrivania, ognuno con il suo computer, collegati in videochiamata"
-                    className="mt-4 w-full max-w-[340px]"
-                    width={360}
-                    height={168}
-                  />
+                  <Illustrazione nome="idea" className="mt-4 h-32 w-auto self-start" />
                   <p className="mt-4 text-[16px] leading-[24px]">
                     A tu per tu, con il tuo profilo davanti: si guardano i lavori più vicini, i dubbi e le scelte da fare adesso. Si prenota dal
                     profilo, quando è sbloccato.
@@ -419,8 +406,7 @@ export default function Home() {
               <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
                 I dubbi che ci arrivano più spesso, dai ragazzi e dai genitori. Tocca una domanda per aprire la risposta.
               </p>
-              <div className="mt-6 flex items-end gap-5">
-                <Omino nome="omino-guida" alt="" className="hidden h-36 w-auto shrink-0 md:block" />
+              <div className="mt-6">
                 <div className="rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
                   Non trovi la tua domanda? Scrivici a{" "}
                   <a href={`mailto:${SITO.email}`} className="font-bold text-ink underline">
@@ -461,8 +447,7 @@ export default function Home() {
         {/* Chiusura */}
         <Fascia chiara>
           <div className="flex flex-col items-center gap-8 rounded-md border-2 border-ink bg-surface p-6 text-center md:flex-row md:p-10 md:text-left">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/logo-marchio.svg" alt="" className="h-36 w-36 shrink-0" width={160} height={160} />
+            <Illustrazione nome="gioia" className="h-36 w-auto shrink-0" />
             <div className="flex-1">
               <h2 className="text-[28px] font-extrabold leading-[34px] md:text-[36px] md:leading-[42px]">Il primo passo è il questionario</h2>
               <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { ModuloConsulenza } from "@/components/modulo-consulenza";
-import { Pulsante } from "@/components/ui";
+import { Illustrazione, Pulsante } from "@/components/ui";
 import { caricaProfilo } from "@/lib/profili";
 import { DURATA, liberaOrario, orariLiberi } from "@/lib/consulenze";
 import { consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
@@ -27,13 +27,18 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
       <Intestazione />
       <main className="px-6 pb-16 pt-10">
         <div className="mx-auto max-w-3xl">
-          <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Consulenza di orientamento</p>
-          <h1 className="mt-2 text-[32px] font-extrabold leading-[38px] md:text-[42px] md:leading-[48px]">
-            Una consulenza di orientamento, a partire dal tuo <span className="evidenzia">profilo</span>
-          </h1>
-          <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-            {prezzoConsulenzaTesto()}, una volta sola. È un colloquio di orientamento: non è una consulenza psicologica e non decide al posto tuo.
-          </p>
+          <div className="flex items-center gap-6">
+            <div className="min-w-0 flex-1">
+              <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Consulenza di orientamento</p>
+              <h1 className="mt-2 text-[32px] font-extrabold leading-[38px] md:text-[42px] md:leading-[48px]">
+                Una consulenza di orientamento, a partire dal tuo <span className="evidenzia">profilo</span>
+              </h1>
+              <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
+                {prezzoConsulenzaTesto()}, una volta sola. È un colloquio di orientamento: non è una consulenza psicologica e non decide al posto tuo.
+              </p>
+            </div>
+            <Illustrazione nome="idea" className="hidden h-40 w-auto shrink-0 sm:block" />
+          </div>
           <ul className="mt-8 grid gap-3 sm:grid-cols-3">
             {COME.map((c) => (
               <li key={c.titolo} className="rounded-md border-2 border-line bg-surface-raised p-5">

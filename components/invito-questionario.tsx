@@ -1,6 +1,6 @@
 // Inviti al questionario nelle pagine del catalogo e delle schede: dicono cosa si scopre rispondendo
 // e quanto costa il profilo, senza inviti rivolti ai minori a comprare.
-import { Omino, Pulsante } from "@/components/ui";
+import { Illustrazione, Pulsante } from "@/components/ui";
 import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
 
 const TOTALE = 305;
@@ -62,7 +62,7 @@ export function InvitoScheda() {
             </li>
           </ul>
         </div>
-        <Omino nome="omino-guida" alt="" className="hidden h-36 w-auto shrink-0 self-end sm:block" />
+        <Illustrazione nome="pensieroso" className="hidden h-36 w-auto shrink-0 self-end sm:block" />
       </div>
       <div className="mt-5 flex flex-col gap-3">
         <div>

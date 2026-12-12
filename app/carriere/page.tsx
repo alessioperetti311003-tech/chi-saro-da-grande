@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Catalogo } from "@/components/catalogo";
-import { Pulsante } from "@/components/ui";
+import { Illustrazione, Pulsante } from "@/components/ui";
 import { InvitoCatalogo } from "@/components/invito-questionario";
 import { InvitoFisso } from "@/components/invito-fisso";
 import { CARRIERE, SETTORI } from "@/lib/carriere";
@@ -25,14 +25,19 @@ export default function PaginaCarriere() {
       <Intestazione />
       <main className="px-6 pb-16 pt-10">
         <div className="mx-auto max-w-5xl">
-          <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il catalogo</p>
-          <h1 className="text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">
-            Scegli la <span className="evidenzia">meta</span>
-          </h1>
-          <p className="mt-4 max-w-3xl text-[18px] leading-[28px] text-ink-muted">
-            Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Ogni
-            scheda ha il percorso passo per passo e le fonti ufficiali, con la data dell'ultima verifica.
-          </p>
+          <div className="flex items-center gap-8">
+            <div className="min-w-0 flex-1">
+              <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il catalogo</p>
+              <h1 className="text-[36px] font-extrabold leading-[42px] md:text-[48px] md:leading-[54px]">
+                Scegli la <span className="evidenzia">meta</span>
+              </h1>
+              <p className="mt-4 max-w-3xl text-[18px] leading-[28px] text-ink-muted">
+                Dai mestieri di sempre ai lavori nati da poco. Cerca quello che sogni, oppure lasciati sorprendere da quelli vicini. Ogni
+                scheda ha il percorso passo per passo e le fonti ufficiali, con la data dell'ultima verifica.
+              </p>
+            </div>
+            <Illustrazione nome="esploratore" className="hidden h-44 w-auto shrink-0 sm:block" />
+          </div>
           <InvitoCatalogo />
           <div className="mt-8">
             <Catalogo carriere={voci} settori={SETTORI} />

@@ -1,6 +1,6 @@
 "use client";
 
-// Il questionario: email, fascia, quattro parti con l'omino guida alla fine di ognuna, poi il profilo.
+// Il questionario: email, fascia, quattro parti con una tappa alla fine di ognuna, poi il profilo.
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Fase } from "@/lib/carriere";
 import {
@@ -27,6 +27,7 @@ import { Risultato, type AreaVista } from "@/components/percorso/risultato";
 import { reportParti } from "@/lib/report";
 import { ricordaProfilo } from "@/lib/dispositivo";
 import { evento } from "@/lib/consenso";
+import { Illustrazione } from "@/components/ui";
 
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
 export const CHIAVE_PERCORSO = "csdg-questionario-v4";
@@ -156,7 +157,7 @@ export function Percorso({
   const { fatte, totale } = avanzamento(domande, risposte);
   const percento = Math.round((fatte / totale) * 100);
 
-  // L'omino guida compare alla fine di ogni parte: 25, 50, 75 e 100%.
+  // La tappa compare alla fine di ogni parte: 25, 50, 75 e 100%.
   const avanti = () => {
     const prossima = pagine[pagina + 1];
     if (p.tipo === "fascia") void evento("Questionario iniziato", { fascia: risposte.fascia ?? "" });
@@ -429,7 +430,7 @@ function SchermataEmail({
   );
 }
 
-// L'omino guida spunta alla fine di ogni parte, sul sentiero con le sue bandierine.
+// Alla fine di ogni parte: l'omino che sale i gradini, e all'ultima quello con le braccia alzate.
 function SchermataTappa({ tappa, tappe, onContinua }: { tappa: Tappa; tappe: Tappa[]; onContinua: () => void }) {
   return (
     <div className="mx-auto max-w-2xl text-center" role="status" aria-live="polite">
@@ -438,8 +439,7 @@ function SchermataTappa({ tappa, tappe, onContinua }: { tappa: Tappa; tappe: Tap
         <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{tappa.testo}</p>
         <span aria-hidden className="absolute -bottom-[11px] left-1/2 h-5 w-5 -translate-x-1/2 rotate-45 border-b-2 border-r-2 border-ink bg-surface-raised" />
       </div>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/brand/omini/omino-guida.svg" alt="L'omino guida ti saluta dal sentiero" width={120} height={160} className="tappa-omino mx-auto mt-4 h-40 w-auto" />
+      <Illustrazione nome={tappa.soglia >= 100 ? "gioia" : "scala"} className="tappa-omino mx-auto mt-5 h-40 w-auto" />
       <div className="relative mx-auto mt-2 max-w-md px-4" aria-hidden>
         <div className="sentiero" />
         <div className="absolute inset-x-4 top-1/2 flex -translate-y-1/2 justify-between">

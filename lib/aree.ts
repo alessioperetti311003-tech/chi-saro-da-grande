@@ -93,7 +93,7 @@ export const CARRIERE_VETRINA = [
   { nome: "Poliziotto", slug: "poliziotto", omino: "omino-poliziotto", area: "realistica", oggetti: "berretto, divisa e distintivo" },
   { nome: "Designer", slug: "designer", omino: "omino-designer", area: "artistica", oggetti: "basco, matita e tavolozza" },
   { nome: "Insegnante", slug: "insegnante", omino: "omino-insegnante", area: "sociale", oggetti: "lavagna, libro aperto e bacchetta" },
-  { nome: "Manager", slug: "manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta, valigetta e un grafico che sale" },
+  { nome: "Manager", slug: "manager", omino: "omino-manager", area: "intraprendente", oggetti: "giacca, cravatta e un grafico che sale" },
   { nome: "Founder di startup", slug: "founder-startup", omino: "omino-startupper", area: "intraprendente", oggetti: "felpa, laptop e una lampadina accesa" },
   { nome: "Commercialista", slug: "commercialista", omino: "omino-commercialista", area: "convenzionale", oggetti: "occhiali, calcolatrice e faldone" },
   { nome: "Psicologo", slug: "psicologo", omino: "omino-psicologo", area: "sociale", oggetti: "quaderno, penna e due nuvolette di dialogo" },

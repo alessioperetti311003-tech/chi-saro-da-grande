@@ -5,8 +5,8 @@ sblocca a pagamento alla fine (vedi «Flusso» e `docs/SERVIZI.md`).
 
 ## Come è fatto: quattro fasce da 100 domande, quattro parti da 25
 
-Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le parti coincidono con i quarti: l'omino guida compare al 25,
-50, 75 e 100%. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
+Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le parti coincidono con i quarti: alla fine di ognuna compare una tappa
+(illustrazione «scala», all'ultima «gioia») al 25, 50, 75 e 100%. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
 
 | Parte | Domande | Com'è fatta |
 |---|---|---|
