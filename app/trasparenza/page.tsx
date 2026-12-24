@@ -34,7 +34,8 @@ export default function Trasparenza() {
 
       <Parte titolo="Cosa non è">
         <p>
-          È un percorso di consapevolezza: non è una valutazione psicologica, non dà etichette e non sostituisce un orientatore o uno
+          Il questionario non è un test psicologico e non è una valutazione psicologica. Né il questionario né la consulenza sono offerti da uno
+          psicologo. È un percorso di consapevolezza: non dà etichette e non sostituisce un orientatore o uno
           psicologo. I lavori che propone sono strade da esplorare.
         </p>
       </Parte>

@@ -4,6 +4,7 @@ import type { Fase } from "@/lib/carriere";
 import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
 import { AzioniRisultato } from "@/components/percorso/azioni";
 import type { ParteReport } from "@/lib/report";
+import { AVVERTENZA_CONSULENZA, AVVERTENZA_PROFILO } from "@/lib/avvertenza";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string; tinta: string };
 export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; prova?: boolean; posta?: boolean; annullato?: boolean; email?: string | null };
@@ -404,6 +405,7 @@ export function Risultato({
                 45 minuti a tu per tu su Google Meet, a partire da questo profilo e dal report: si guardano insieme i lavori più vicini, i dubbi e le scelte da
                 fare adesso, con le strade concrete per arrivarci.
               </p>
+              <p className="mt-2 text-[15px] leading-[22px] text-ink-muted">{AVVERTENZA_CONSULENZA}</p>
               <div className="mt-4 flex flex-wrap items-center gap-4">
                 <a href={consulenza.href} className="rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[16px] font-extrabold">
                   Prenota la consulenza, {consulenza.prezzo}
@@ -413,7 +415,9 @@ export function Risultato({
             </section>
           )}
 
-          <p className="mt-8 text-[15px] leading-[22px] text-ink-muted">
+          <p className="mt-8 rounded-md border-2 border-line bg-surface-raised p-4 text-[15px] leading-[22px]">{AVVERTENZA_PROFILO}</p>
+
+          <p className="mt-4 text-[15px] leading-[22px] text-ink-muted">
             Come leggiamo le risposte: ogni parte del questionario pesa su ogni lavoro, gli interessi più di tutto, e i duelli tra lavori
             spostano la classifica.
           </p>

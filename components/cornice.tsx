@@ -3,6 +3,7 @@ import { SITO } from "@/lib/sito";
 import { SOCIAL } from "@/lib/social";
 import { IconeSocial } from "@/components/social";
 import { PreferenzeCookie } from "@/components/cookie";
+import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
 
 export function Intestazione() {
   return (
@@ -70,7 +71,8 @@ export function PieDiPagina() {
           </nav>
         ))}
       </div>
-      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">
+      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">{AVVERTENZA_BREVE}</p>
+      <p className="mx-auto mt-2 max-w-5xl text-[13px] text-ink-muted">
         © 2026 Chi Sarò Da Grande{SITO.partitaIva ? ` · ${SITO.titolare}, ${SITO.sede || SITO.citta} · P. IVA ${SITO.partitaIva}` : ""}
       </p>
     </footer>
