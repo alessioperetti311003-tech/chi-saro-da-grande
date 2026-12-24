@@ -1,7 +1,7 @@
 // «Seguici»: la sezione della home e la riga di icone nel piè di pagina.
 // Sono semplici link: niente riquadri o script dei social, che traccerebbero chi visita il sito.
 import type { ReactNode } from "react";
-import { SOCIAL } from "@/lib/social";
+import { SOCIAL, USCITE } from "@/lib/social";
 import { Fascia } from "@/components/home";
 import { Omino } from "@/components/ui";
 
@@ -45,11 +45,18 @@ export function SezioneSocial() {
         <div>
           <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">I nostri social</p>
           <h2 className="mt-2 text-[30px] font-extrabold leading-[36px] md:text-[40px] md:leading-[46px]">
-            <span className="evidenzia">Seguici</span> anche fuori dal sito
+            <span className="evidenzia">Seguici</span> sui social
           </h2>
           <p className="mt-3 text-[18px] leading-[28px]">
-            Raccontiamo i lavori uno alla volta: cosa si fa, come ci si arriva e cosa conviene sapere prima di scegliere.
+            Trovi i contenuti di Chi Sarò Da Grande su questi social. Sono gli stessi ovunque: scegli quello che usi di più.
           </p>
+          <ul className="mt-5 space-y-1.5 text-[17px] leading-[25px]" aria-label="Quando escono i contenuti">
+            {USCITE.map((u) => (
+              <li key={u.giorno}>
+                <strong className="font-extrabold">{u.giorno}</strong>: {u.cosa}
+              </li>
+            ))}
+          </ul>
           <div className="mt-6 flex items-end gap-1" aria-hidden>
             <Omino nome="omino-designer" alt="" className="h-24 w-auto md:h-28" />
             <Omino nome="omino-cuoco" alt="" className="h-24 w-auto md:h-28" />
@@ -68,10 +75,7 @@ export function SezioneSocial() {
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-pill border-2 border-ink bg-surface">
                   <Segno id={s.id} className="h-7 w-7" />
                 </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[19px] font-extrabold leading-[25px]">{s.nome}</span>
-                  <span className="block text-[15px] leading-[21px] text-ink-muted">{s.testo}</span>
-                </span>
+                <span className="min-w-0 flex-1 text-[19px] font-extrabold leading-[25px]">{s.nome}</span>
                 <span className="shrink-0 text-[15px] font-extrabold underline">
                   Segui<span className="sr-only"> su {s.nome} (si apre in una nuova scheda)</span>
                 </span>
