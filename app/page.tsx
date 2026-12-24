@@ -6,6 +6,7 @@ import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Illustrazione, Omino, Pulsante, type NomeIllustrazione } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 import { InvitoFisso } from "@/components/invito-fisso";
+import { SezioneSocial } from "@/components/social";
 import { SITO } from "@/lib/sito";
 
 export const dynamic = "force-dynamic";
@@ -319,6 +320,8 @@ export default function Home() {
             </a>
           </div>
         </Fascia>
+
+        <SezioneSocial />
 
         {/* Quanto costa: prima il profilo, poi, se serve, la consulenza */}
         <Fascia tinta="bg-highlight-soft" id="prezzi">
