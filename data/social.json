@@ -1,6 +1,6 @@
 [
   { "id": "instagram", "nome": "Instagram", "indirizzo": "", "testo": "Lavori raccontati in poche immagini." },
   { "id": "tiktok", "nome": "TikTok", "indirizzo": "", "testo": "Video brevi sui lavori e sulle scelte da fare." },
-  { "id": "youtube", "nome": "YouTube", "indirizzo": "", "testo": "Gli stessi temi, spiegati con più calma." },
+  { "id": "youtube", "nome": "YouTube", "indirizzo": "https://www.youtube.com/@chisarodagrande", "testo": "Gli stessi temi, spiegati con più calma." },
   { "id": "linkedin", "nome": "LinkedIn", "indirizzo": "", "testo": "Per genitori, docenti e scuole." }
 ]
