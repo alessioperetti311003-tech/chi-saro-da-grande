@@ -34,7 +34,7 @@ export default function Termini() {
           <li>La consulenza di orientamento, a pagamento, per chi ha il profilo completo.</li>
         </ul>
         <p>
-          È un profilo di orientamento: non è una valutazione psicologica, non sostituisce un orientatore e non garantisce risultati di studio
+          È un profilo di orientamento. Il questionario non è un test psicologico, non è offerto da uno psicologo e non è una valutazione psicologica. Il profilo non sostituisce un orientatore e non garantisce risultati di studio
           o di lavoro. Prima di decidere, controlla le fonti ufficiali indicate nelle schede.
         </p>
       </Parte>
@@ -99,8 +99,8 @@ export default function Termini() {
               momento della prenotazione. Il link e l&apos;invito al calendario arrivano via email dopo il pagamento.
             </li>
             <li>
-              È un colloquio di orientamento a partire dal profilo del questionario: non è una consulenza psicologica, non è una terapia e non
-              garantisce risultati di studio o di lavoro.
+              È un colloquio di orientamento a partire dal profilo del questionario: non è una consulenza psicologica, non è tenuto da uno
+              psicologo, non è una terapia e non garantisce risultati di studio o di lavoro.
             </li>
             <li>Prenota e paga solo un maggiorenne. Se partecipa un minorenne, un genitore è presente all&apos;inizio della videochiamata.</li>
             <li>

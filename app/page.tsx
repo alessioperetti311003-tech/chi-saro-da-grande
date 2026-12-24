@@ -8,6 +8,7 @@ import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 import { InvitoFisso } from "@/components/invito-fisso";
 import { SezioneSocial } from "@/components/social";
 import { SITO } from "@/lib/sito";
+import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
 
 export const dynamic = "force-dynamic";
 
@@ -68,7 +69,7 @@ export default function Home() {
     {
       icona: "foglio",
       titolo: "Cosa non è",
-      testo: "Il profilo e la consulenza sono strumenti di orientamento: non sono valutazioni psicologiche e non decidono al posto tuo.",
+      testo: `${AVVERTENZA_BREVE} Servono a orientarti e non decidono al posto tuo.`,
     },
     {
       icona: "lucchetto",

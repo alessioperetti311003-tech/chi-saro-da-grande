@@ -5,6 +5,7 @@ import { emailValida } from "@/lib/accesso";
 import { DURATA, collegaSessione, liberaOrario, orariLiberi, quando, tieniOrario } from "@/lib/consulenze";
 import { consulenzeAttive, indirizzoSito, prezzoConsulenzaCentesimi } from "@/lib/servizi";
 import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
+import { AVVERTENZA_CONSULENZA } from "@/lib/avvertenza";
 
 export const runtime = "nodejs";
 const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: false, errore: messaggio }, { status: stato });
@@ -69,7 +70,7 @@ export async function POST(req: Request) {
       ],
       metadata: { tipo: "consulenza", consulenzaId: tenuto.id, risultatoId: profilo.id },
       payment_intent_data: { metadata: { tipo: "consulenza", consulenzaId: tenuto.id } },
-      custom_text: { submit: { message: "L'orario resta tenuto per 30 minuti. Dopo il pagamento ricevi la conferma e il link alla videochiamata." } },
+      custom_text: { submit: { message: `L'orario resta tenuto per 30 minuti. Dopo il pagamento ricevi la conferma e il link alla videochiamata. ${AVVERTENZA_CONSULENZA}` } },
       success_url: `${sito}/consulenza/fatto?id=${tenuto.id}&sessione={CHECKOUT_SESSION_ID}`,
       cancel_url: `${ritorno}&annullata=${tenuto.id}`,
     });

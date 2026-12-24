@@ -12,7 +12,7 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 
 - Tutto il sito è in italiano. Si dà del «tu» ai ragazzi; con i genitori tono adulto e rassicurante.
 - Frasi brevi e concrete, niente emoji, niente superlativi, niente frasi che mettono ansia.
-- Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento si chiama «questionario» e produce un «profilo di orientamento».
+- Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento si chiama «questionario» e produce un «profilo di orientamento». Unica eccezione: l'avvertenza che dice cosa non è («non è un test psicologico», né questionario né consulenza sono offerti da uno psicologo), scelta di Alessio del 24 dicembre 2026. Il testo è in `lib/avvertenza.ts` e compare prima del questionario, prima di pagare e prenotare, nel profilo, nel PDF, nel piè di pagina; anche in /termini e /trasparenza: non si toglie.
 - Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
 - Frase principale: «Trova il lavoro che ti somiglia.» (home, titolo del sito, banner, bio). Seconda frase: «Dal lavoro che sogni alla strada per arrivarci.» (catalogo, piè di pagina, LinkedIn, bio). Mai «il primo» o «la prima»: ci si mette prima degli enti istituzionali di orientamento, non contro (scelta di Alessio del 12 dicembre 2026).
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.

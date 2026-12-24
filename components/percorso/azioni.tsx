@@ -7,6 +7,7 @@ import { useState } from "react";
 import { evento } from "@/lib/consenso";
 import type { Domande, Fascia, Risultato } from "@/lib/percorso";
 import type { AreaVista, Blocco } from "@/components/percorso/risultato";
+import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 
 const pulsante = "rounded-pill border-2 px-5 py-3 text-[16px] font-extrabold disabled:opacity-60";
 
@@ -94,6 +95,7 @@ export function Sblocca({ blocco }: { blocco: Blocco }) {
             L&apos;acquisto è riservato ai maggiorenni. Se hai meno di 18 anni, a sbloccare il profilo deve essere un adulto:{" "}
             {blocco.posta ? "il link di questa pagina è anche nell'email che hai ricevuto." : "il link di questa pagina si può aprire da qualsiasi dispositivo."}
           </p>
+          <p className="rounded-md border-2 border-ink p-3">{AVVERTENZA_QUESTIONARIO}</p>
           <label className="flex gap-3">
             <input type="checkbox" checked={maggiorenne} onChange={(e) => setMaggiorenne(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
             <span>Ho almeno 18 anni.</span>
