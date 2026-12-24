@@ -1,5 +1,7 @@
 import { Logo } from "@/components/ui";
 import { SITO } from "@/lib/sito";
+import { SOCIAL } from "@/lib/social";
+import { IconeSocial } from "@/components/social";
 import { PreferenzeCookie } from "@/components/cookie";
 
 export function Intestazione() {
@@ -11,6 +13,7 @@ export function Intestazione() {
         </a>
         <nav className="flex items-center gap-3 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
           <a href="/carriere" className="hidden hover:underline min-[480px]:inline">Carriere</a>
+          {SOCIAL.length > 0 && <a href="/#seguici" className="hidden hover:underline md:inline">Seguici</a>}
           <a href="/contribuisci" className="hidden hover:underline lg:inline">Contribuisci</a>
           <a href="/profilo" className="flex items-center gap-1.5 whitespace-nowrap rounded-pill bg-highlight-soft px-3 py-2 hover:underline" aria-label="Il mio profilo">
             <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" aria-hidden>
@@ -47,6 +50,7 @@ export function PieDiPagina() {
           <p className="mt-2">
             <a href={`mailto:${SITO.email}`} className="font-bold underline">{SITO.email}</a>
           </p>
+          <IconeSocial />
         </div>
         {LINK.map((g) => (
           <nav key={g.titolo} aria-label={g.titolo}>

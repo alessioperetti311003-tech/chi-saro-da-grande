@@ -78,6 +78,7 @@ variabili `SMTP_*`.
 - Videochiamata: `CONSULENZA_VIDEO` = https://meet.google.com/ekp-bqfi-ogg, la stanza fissa nata da un evento nel calendario di
   alessioperetti311003@gmail.com («Stanza Google Meet per le consulenze», 7 dicembre 2026): non cancellare quell'evento. Chi entra
   chiede di partecipare e lo ammette Alessio. Senza la variabile, il sito crea una stanza Jitsi diversa per ogni consulenza.
-- Orari: dal lunedì al venerdì 14-19, il sabato 10-15 (inizi ogni ora), domenica e feste chiuso.
+- Orari: dal lunedì al venerdì 15-18 (inizi alle 15, 16 e 17), il sabato 10-13 (inizi alle 10, 11 e 12), domenica e feste chiuso.
+  Scelta di Alessio del 24 dicembre 2026: chi prenota di solito va a scuola. Nessun tetto di prenotazioni a settimana: al massimo 18.
 - Spostamenti e annullamenti: rispondendo all'email di conferma. Fino a 48 ore prima si rimborsa per intero (dal pannello di Stripe).
 - Le prenotazioni sono nella tabella `consulenze` di Supabase.
