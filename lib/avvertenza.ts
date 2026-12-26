@@ -8,3 +8,7 @@ export const AVVERTENZA_CONSULENZA =
   "La consulenza è un colloquio di orientamento: non è una consulenza psicologica e non è tenuta da uno psicologo.";
 export const AVVERTENZA_BREVE =
   "Il questionario non è un test psicologico. Né il questionario né la consulenza sono offerti da uno psicologo.";
+// Riferimento chiesto dall'art. 1, comma 3, della legge 4/2013 in ogni documento e rapporto scritto con il cliente:
+// sta in /termini e nell'email che conferma la consulenza.
+export const RIFERIMENTO_LEGGE_4 =
+  "La consulenza di orientamento è un'attività professionale non organizzata in ordini o collegi, svolta ai sensi della legge 14 gennaio 2013, n. 4 (G.U. n. 22 del 26 gennaio 2013).";

@@ -44,7 +44,7 @@ oltre cresce a metà velocità, senza tetto, così chi coincide su tre interessi
 Penalità: anni di formazione oltre quelli indicati; ogni cosa da evitare −0,05, fino a −0,15. Sfide tra lavori: +0,05 per ogni
 vittoria, −0,03 per ogni sconfitta («Nessuno dei due» conta come sconfitta per entrambi). Lavori con la scheda completa: +0,004, solo
 per gli ex aequo. Pallini: 5 da 0,85, 4 da 0,77, 3 da 0,69, 2 da 0,61. Provvisori: da tarare con le risposte vere. La spiegazione
-pubblica, in breve, è in /trasparenza#calcolo.
+pubblica, in breve, è in /termini#calcolo.
 
 ## Prova: ogni carriera può essere la prima
 

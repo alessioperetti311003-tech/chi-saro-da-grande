@@ -36,7 +36,7 @@ export function Intestazione() {
 
 const LINK = [
   { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["Il mio profilo", "/profilo"]] },
-  { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni di vendita e recesso", "/termini"], ["Trasparenza e AI", "/trasparenza"], ["Recedere dal contratto qui", "/termini#recesso"]] },
+  { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni e trasparenza", "/termini"]] },
 ] as const;
 
 export function PieDiPagina() {
@@ -62,16 +62,20 @@ export function PieDiPagina() {
                   <a href={href} className="hover:text-ink hover:underline">{nome}</a>
                 </li>
               ))}
-              {g.titolo === "Regole" && (
-                <li>
-                  <PreferenzeCookie />
-                </li>
-              )}
             </ul>
           </nav>
         ))}
       </div>
-      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">{AVVERTENZA_BREVE}</p>
+      <p className="mx-auto mt-8 max-w-5xl text-[13px] text-ink-muted">
+        {AVVERTENZA_BREVE}{" "}
+        <a href="/termini#orientamento" className="font-bold underline hover:text-ink">Le norme di riferimento</a>
+      </p>
+      {/* Due comandi, non pagine: il recesso online (art. 54-bis del Codice del consumo) e la revisione delle scelte sui cookie
+          (Linee guida del Garante del 10 giugno 2021) devono restare raggiungibili da ogni pagina. */}
+      <p className="mx-auto mt-4 flex max-w-5xl flex-wrap gap-x-6 gap-y-2 text-[14px] font-bold text-ink">
+        <a href="/termini#recesso" className="underline">Recedere dal contratto qui</a>
+        <PreferenzeCookie className="underline" />
+      </p>
       <p className="mx-auto mt-2 max-w-5xl text-[13px] text-ink-muted">
         © 2026 Chi Sarò Da Grande{SITO.partitaIva ? ` · ${SITO.titolare}, ${SITO.sede || SITO.citta} · P. IVA ${SITO.partitaIva}` : ""}
       </p>
