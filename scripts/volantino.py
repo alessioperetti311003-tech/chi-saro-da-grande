@@ -1,7 +1,8 @@
-"""Costruisce i volantini A5 fronte e retro con il QR code verso il sito: medie, superiori, università.
+"""Costruisce il volantino A5 fronte e retro con il QR code verso il sito. Uno solo, e parla sempre allo studente (13-25 anni).
 
-Il fronte parte dal problema (dato con fonte in VERSIONI), il retro mette i 9,99 € accanto a una pizza e una bibita.
-Per medie e superiori il retro parla ai genitori: mai inviti a comprare rivolti ai minori, mai promesse di risultato.
+Il fronte parte dal problema (dato con fonte), il retro mette i 9,99 € accanto a una pizza e una bibita.
+Lo leggono anche minori: l'invito è a rispondere gratis, il prezzo è un'informazione. Mai «compra» o «fattelo pagare»
+(Codice del consumo, art. 26, lett. e), mai promesse di risultato.
 
 L'indirizzo viene da lib/sito.ts: se cambia il dominio, si aggiorna lì e si rilancia lo script.
 Scrive in volantino/: PDF per email e schermo, PDF per la tipografia (3 mm di abbondanza), QR da solo in SVG e PNG.
@@ -32,7 +33,7 @@ def dati(percorso, tipo):
 
 def qr_uri(url):
     buf = io.BytesIO()
-    segno.make(url, error="m", micro=False).save(buf, kind="svg", border=4, dark="#1e1b18", light="#ffffff", xmldecl=False, omitsize=True)
+    segno.make(url, error="q", micro=False).save(buf, kind="svg", border=4, dark="#1e1b18", light="#ffffff", xmldecl=False, omitsize=True)
     return "data:image/svg+xml;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
@@ -52,24 +53,9 @@ GIU = GIU.replace("M83 68 Q97 60 99 40", "M83 68 Q89 84 84 98").replace('cx="99"
 if len({base, SU, GIU}) != 3 or "M104 30" in GIU or "Q97 60" in GIU:
     sys.exit("omino-base.svg è cambiato: aggiorna SU e GIU")
 
-# I dati si controllano alla fonte prima di ogni ristampa.
-VERSIONI = {
-    "medie": dict(
-        su=4, totale=10, titolo="Alzi la mano chi farebbe un’altra scelta.",
-        dato="4 diplomati su 10 cambierebbero<br>scuola o indirizzo.", spinta="Tu sei ancora in tempo.",
-        fonte="Fonte: AlmaDiploma, Esiti a distanza dei diplomati, 2026. Diplomati 2024 intervistati a un anno dal diploma: 41,0%.",
-        genitori=True),
-    "superiori": dict(
-        su=1, totale=4, titolo="Alzi la mano chi ha lasciato l’università.",
-        dato="1 studente su 4 abbandona<br>gli studi.", spinta="Tu sei ancora in tempo.",
-        fonte="Fonte: ANVUR, Rapporto sul sistema della formazione superiore e della ricerca, 2026, p. 25.",
-        genitori=True),
-    "universita": dict(
-        su=1, totale=4, titolo="Alzi la mano chi farebbe un’altra scelta.",
-        dato="1 laureato su 4 cambierebbe<br>corso o ateneo.", spinta="E tu, sai che lavoro ti somiglia?",
-        fonte="Fonte: AlmaLaurea, Rapporto 2026 sui percorsi di laurea. Laureati 2025: 24,0%.",
-        genitori=False),
-}
+# Il dato si controlla alla fonte prima di ogni ristampa.
+FONTE = "Fonte: AlmaDiploma, Esiti a distanza dei diplomati, 2026. Diplomati 2024 intervistati a un anno dal diploma: 41,0%."
+BIVI = ["Che superiori scelgo?", "Che università faccio?", "Che lavoro faccio?"]
 
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
@@ -83,7 +69,6 @@ h1{font-weight:800;font-size:43pt;line-height:1;letter-spacing:-.03em}
 .omini{position:absolute;left:9mm;right:9mm;top:61mm;height:63mm;display:grid;justify-items:center;align-items:end}
 .omini svg{display:block}
 .dieci{grid-template-columns:repeat(5,1fr)}.dieci svg{height:30.5mm}
-.quattro{grid-template-columns:repeat(4,1fr)}.quattro svg{height:60mm;margin:0 -8mm}
 .dato{position:absolute;left:11mm;right:11mm;top:128mm;font-weight:800;font-size:22pt;line-height:1.12;letter-spacing:-.015em}
 .basso{position:absolute;left:11mm;bottom:17mm;width:66mm}
 .spinta{font-weight:800;font-size:27pt;line-height:1.05;letter-spacing:-.02em}
@@ -92,18 +77,19 @@ h1{font-weight:800;font-size:43pt;line-height:1;letter-spacing:-.03em}
 .qr img{display:block;width:100%}
 .qr b{display:block;font-weight:800;font-size:13pt;line-height:1.1}
 .fonte{position:absolute;left:11mm;right:11mm;bottom:8mm;font-size:6.5pt;line-height:1.3}
-.per{font-weight:700;font-size:12pt;margin-bottom:3mm}
 h2{font-weight:800;font-size:32pt;line-height:1.08;letter-spacing:-.025em}
 h2+h2{margin-top:4mm}
 .evidenzia{position:relative;z-index:0;white-space:nowrap}
 .evidenzia::before{content:'';position:absolute;z-index:-1;inset:.12em -.1em 0;background:#ffd23f;border-radius:.13em}
-.confronto{position:absolute;left:11mm;right:11mm;top:84mm;height:63mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.confronto{position:absolute;left:11mm;right:11mm;top:76mm;height:62mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .confronto div{border:.7mm solid #1e1b18;border-radius:4.5mm;background:#fff;padding:4mm 3mm;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
 .confronto .futuro{background:#ffd23f}
 .confronto svg,.confronto img{height:29mm;display:block}
 .confronto p{font-weight:700;font-size:12pt;line-height:1.2}
 .confronto strong{font-weight:800;font-size:31pt;line-height:1;letter-spacing:-.03em;white-space:nowrap}
-.dentro{position:absolute;left:11mm;right:11mm;top:153mm;font-size:12.5pt;line-height:1.35}
+.bivi{position:absolute;left:11mm;right:11mm;top:144mm;display:flex;justify-content:space-between}
+.bivi span{border:.5mm solid #1e1b18;border-radius:99mm;padding:1.6mm 3.2mm;font-weight:700;font-size:10pt;white-space:nowrap}
+.dentro{position:absolute;left:11mm;right:11mm;top:158mm;font-size:12.5pt;line-height:1.35}
 .piede{position:absolute;left:11mm;right:11mm;bottom:10mm;display:grid;grid-template-columns:1fr 25mm;gap:6mm;align-items:end;font-size:8.2pt;line-height:1.4}
 .piede img{width:25mm;display:block}
 .piede p+p{margin-top:1.5mm}
@@ -119,33 +105,28 @@ PIZZA = (
 )
 
 
-def html(v, b):
-    omini = SU * v["su"] + GIU * (v["totale"] - v["su"])
-    if v["totale"] == 10:  # mani alzate sparse, come in una classe
-        omini = "".join(SU if i in (1, 3, 5, 9) else GIU for i in range(10))
-    elif v["totale"] == 4:
-        omini = GIU + GIU + SU + GIU
-    minori = "Da 14 anni si risponde da soli, prima serve l’accordo di un genitore. " if v["genitori"] else ""
-    loro = "loro" if v["genitori"] else "tuo"
-    diventare = "Quello che faranno<br>i tuoi figli" if v["genitori"] else "La persona che vuoi diventare"
+def html(b):
+    omini = "".join(SU if i in (1, 3, 5, 9) else GIU for i in range(10))  # 4 mani alzate su 10, sparse come in una classe
+    bivi = "".join(f"<span>{x}</span>" for x in BIVI)
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Volantino Chi Sarò Da Grande</title><style>{font}
 @page{{size:{L + 2 * b}mm {A + 2 * b}mm;margin:0}}{CSS}
 .foglio{{width:{L + 2 * b}mm;height:{A + 2 * b}mm}}.area{{left:{b}mm;top:{b}mm}}</style></head><body>
 <section class="foglio fronte"><div class="area">
-<h1>{v['titolo']}</h1>
-<div class="omini {'dieci' if v['totale'] == 10 else 'quattro'}">{omini}</div>
-<p class="dato">{v['dato']}</p>
-<div class="basso"><p class="spinta">{v['spinta']}</p><p class="nome">Chi Sarò Da Grande</p></div>
+<h1>Alzi la mano chi farebbe un’altra scelta.</h1>
+<div class="omini dieci">{omini}</div>
+<p class="dato">4 diplomati su 10 cambierebbero<br>scuola o indirizzo.</p>
+<div class="basso"><p class="spinta">Tu sei ancora in tempo.</p><p class="nome">Chi Sarò Da Grande</p></div>
 <a class="qr" href="{INDIRIZZO}"><img src="{QR}" alt="QR code verso {VISIBILE}"><b>Inquadra e inizia</b></a>
-<p class="fonte">{v['fonte']}</p>
+<p class="fonte">{FONTE}</p>
 </div></section>
 <section class="foglio"><div class="area">
-{'<p class="per">Per i genitori</p>' if v['genitori'] else ''}<h2>Una pizza e una bibita finiscono stasera.</h2>
-<h2>{diventare}, <span class="evidenzia">no.</span></h2>
+<h2>Una pizza e una bibita finiscono stasera.</h2>
+<h2>Quello che farai nella tua vita, <span class="evidenzia">no.</span></h2>
 <div class="confronto"><div>{PIZZA}<p>Una pizza e una bibita</p><strong>circa 12 €</strong></div>
-<div class="futuro"><img src="{dati('public/brand/illustrazioni/fiero.svg', 'image/svg+xml')}" alt=""><p>Un punto di partenza<br>per il {loro} futuro</p><strong>9,99 €</strong></div></div>
-<p class="dentro"><b>Rispondere alle 100 domande è gratis.</b> Con 9,99 €, una volta sola, si apre il profilo: i lavori più vicini tra {LAVORI}, il perché e la strada per arrivarci.</p>
-<div class="piede"><div><p>{minori}Paga solo un adulto. Pizza e bibita: media di 30 città, Altroconsumo su dati Mimit, 2026. Il questionario non è un test psicologico e non è offerto da uno psicologo.</p>
+<div class="futuro"><img src="{dati('public/brand/illustrazioni/fiero.svg', 'image/svg+xml')}" alt=""><p>I lavori che ti somigliano<br>e come arrivarci</p><strong>9,99 €</strong></div></div>
+<div class="bivi">{bivi}</div>
+<p class="dentro"><b>Parti da 100 domande: rispondere è gratis.</b><br>Il profilo con i risultati costa 9,99 €, una volta sola.</p>
+<div class="piede"><div><p>Se hai meno di 14 anni serve l’accordo di un genitore. Paga solo un adulto. Il questionario non è un test psicologico e non è offerto da uno psicologo. Pizza e bibita: media di 30 città, Altroconsumo su dati Mimit, 2026.</p>
 <p><b>Alessio Peretti, Genova</b> · <a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="{INDIRIZZO}"><b>{VISIBILE}</b></a></p></div>
 <a href="{INDIRIZZO}"><img src="{QR}" alt="QR code verso {VISIBILE}"></a></div>
 </div></section></body></html>"""
@@ -159,10 +140,10 @@ def chrome():
     sys.exit("Chrome non trovato: indica il percorso con CHROME=...")
 
 
-def pdf(nome, v, b):
+def pdf(nome, b):
     with tempfile.TemporaryDirectory() as t:
         pagina, grezzo = pathlib.Path(t, "v.html"), pathlib.Path(t, "v.pdf")
-        pagina.write_text(html(v, b))
+        pagina.write_text(html(b))
         subprocess.run([chrome(), "--headless", "--no-sandbox", "--no-pdf-header-footer", f"--print-to-pdf={grezzo}", pagina.as_uri()],
                        check=True, capture_output=True)
         w = PdfWriter(clone_from=PdfReader(grezzo))
@@ -177,10 +158,9 @@ def pdf(nome, v, b):
 
 
 USCITA.mkdir(parents=True, exist_ok=True)
-for nome, v in VERSIONI.items():
-    pdf(f"volantino-{nome}-email.pdf", v, 0)
-    pdf(f"volantino-{nome}-tipografia.pdf", v, ABBONDANZA)
-q = segno.make(INDIRIZZO, error="m", micro=False)
+pdf("volantino-studenti-schermo.pdf", 0)
+pdf("volantino-studenti-tipografia.pdf", ABBONDANZA)
+q = segno.make(INDIRIZZO, error="q", micro=False)
 q.save(str(USCITA / "qr-sito.svg"), border=4, dark="#1e1b18", light="#ffffff")
 q.save(str(USCITA / "qr-sito.png"), scale=40, border=4, dark="#1e1b18", light="#ffffff")
-print("volantini con QR verso", INDIRIZZO)
+print("volantino con QR verso", INDIRIZZO)
