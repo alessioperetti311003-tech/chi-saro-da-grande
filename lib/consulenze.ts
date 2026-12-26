@@ -1,6 +1,7 @@
 // Consulenze di orientamento: orari liberi, prenotazione con pagamento, conferma con invito al calendario.
 // Gli orari disponibili sono in data/consulenze.json (giorni della settimana da 1 = lunedì a 7 = domenica, ore di Roma).
 // Il link alla videochiamata: CONSULENZA_VIDEO (per esempio una stanza fissa di Google Meet) oppure una stanza Jitsi nuova.
+import { AVVERTENZA_CONSULENZA, RIFERIMENTO_LEGGE_4 } from "@/lib/avvertenza";
 import { randomBytes } from "node:crypto";
 import type Stripe from "stripe";
 import CONFIG from "@/data/consulenze.json";
@@ -250,6 +251,8 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
             "Prima di pagare hai chiesto che la consulenza si svolga nella data scelta anche se cade entro i 14 giorni del recesso: una volta svolta, il diritto di recesso non vale più (art. 59, comma 1, lettera a, del Codice del consumo).",
           sito,
         }),
+        AVVERTENZA_CONSULENZA,
+        RIFERIMENTO_LEGGE_4,
       ].join("\n"),
     }),
   });

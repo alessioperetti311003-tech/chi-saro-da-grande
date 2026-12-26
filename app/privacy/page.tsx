@@ -66,7 +66,7 @@ export default function Privacy() {
           </li>
         </ul>
         <p>
-          Il profilo nasce dalle tue risposte con regole fisse, spiegate nella pagina <a href="/trasparenza#calcolo">Trasparenza e AI</a>. È
+          Il profilo nasce dalle tue risposte con regole fisse, spiegate nella pagina <a href="/termini#calcolo">Condizioni e trasparenza</a>. È
           una profilazione che chiedi tu, serve solo a mostrarti il risultato e non produce decisioni con effetti giuridici su di te. Per
           migliorare il calcolo possiamo usare le risposte in forma aggregata e anonima, senza email.
         </p>
