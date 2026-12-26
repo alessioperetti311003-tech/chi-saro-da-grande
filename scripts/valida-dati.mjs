@@ -208,6 +208,14 @@ for (const slug of fileSchede) {
 // Scelta di Alessio (8 dicembre 2026): il numero delle carriere è sempre tondo, cioè finisce per 0, 3 o 5.
 if (![0, 3, 5].includes(carriere.length % 10)) errore("carriere.json", `le carriere sono ${carriere.length}: il totale deve finire per 0, 3 o 5`);
 
+// Social: indirizzo vuoto (non compare sul sito) oppure un link https al sito giusto.
+const DOMINI_SOCIAL = { instagram: "instagram.com", tiktok: "tiktok.com", youtube: "youtube.com", linkedin: "linkedin.com" };
+for (const s of JSON.parse(readFileSync(join(DATI, "social.json"), "utf8"))) {
+  const dominio = DOMINI_SOCIAL[s.id];
+  if (!dominio) { errore("social.json", `social sconosciuto: ${s.id}`); continue; }
+  if (s.indirizzo && !new RegExp(`^https://([a-z]+\\.)?${dominio.replace(".", "\\.")}/.+`).test(s.indirizzo)) errore("social.json", `${s.id}: l'indirizzo deve iniziare con https://www.${dominio}/`);
+}
+
 if (errori.length) {
   console.error(`\nCatalogo carriere: ${errori.length} errori\n`);
   for (const e of errori) console.error(" - " + e);

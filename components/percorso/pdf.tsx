@@ -15,6 +15,7 @@ import {
 } from "@/lib/percorso";
 import { ADESSO, NOMI_PARTI, type AreaVista } from "@/components/percorso/risultato";
 import { MARCHIO_PDF } from "@/components/percorso/marchio-pdf";
+import { AVVERTENZA_PROFILO } from "@/lib/avvertenza";
 
 const C = {
   surface: "#FFFCF5",
@@ -314,8 +315,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
           ))}
         </View>
         <Text style={[s.muted, { fontSize: 8.5, marginTop: 8, lineHeight: 1.4 }]}>
-          Questo profilo nasce dalle tue risposte al questionario: non è una valutazione psicologica e non decide al posto
-          tuo. Le schede delle carriere, con fonti ufficiali e date di verifica, sono su chi-saro-da-grande.vercel.app.
+          {AVVERTENZA_PROFILO} Le schede delle carriere, con fonti ufficiali e date di verifica, sono su chi-saro-da-grande.vercel.app.
         </Text>
         <Piede data={data} />
       </Page>

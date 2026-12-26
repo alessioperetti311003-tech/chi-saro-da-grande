@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { evento } from "@/lib/consenso";
 import type { Giorno } from "@/lib/consulenze";
+import { AVVERTENZA_CONSULENZA } from "@/lib/avvertenza";
 
 const campo = "mt-1 w-full rounded-md border-2 border-line bg-surface px-4 py-3 text-[17px] focus:border-ink focus:outline-none";
 const etichetta = "block text-[15px] font-bold";
@@ -166,6 +167,7 @@ export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { g
 
       <fieldset className="space-y-3 rounded-md border-2 border-ink bg-surface-raised p-5 text-[15px] leading-[22px]">
         <legend className="px-1 text-[20px] font-extrabold">4. Conferma e paga</legend>
+        <p className="rounded-md border-2 border-ink p-3">{AVVERTENZA_CONSULENZA}</p>
         <label className="flex gap-3">
           <input type="checkbox" checked={conferme.maggiorenne} onChange={(e) => setConferme({ ...conferme, maggiorenne: e.target.checked })} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
           <span>Ho almeno 18 anni e faccio io la prenotazione.</span>

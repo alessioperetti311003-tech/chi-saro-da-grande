@@ -5,6 +5,7 @@ import { Illustrazione, Pulsante } from "@/components/ui";
 import { caricaProfilo } from "@/lib/profili";
 import { DURATA, liberaOrario, orariLiberi } from "@/lib/consulenze";
 import { consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
+import { AVVERTENZA_CONSULENZA } from "@/lib/avvertenza";
 
 export const metadata: Metadata = { title: "Consulenza di orientamento — Chi Sarò Da Grande", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -34,7 +35,7 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
                 Una consulenza di orientamento, a partire dal tuo <span className="evidenzia">profilo</span>
               </h1>
               <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-                {prezzoConsulenzaTesto()}, una volta sola. È un colloquio di orientamento: non è una consulenza psicologica e non decide al posto tuo.
+                {prezzoConsulenzaTesto()}, una volta sola. {AVVERTENZA_CONSULENZA} Le scelte restano tue.
               </p>
             </div>
             <Illustrazione nome="idea" className="hidden h-40 w-auto shrink-0 sm:block" />

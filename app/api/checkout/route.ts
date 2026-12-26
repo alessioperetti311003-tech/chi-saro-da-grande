@@ -4,6 +4,7 @@ import { caricaProfilo, linkProfilo, stripe } from "@/lib/profili";
 import { emailValida } from "@/lib/accesso";
 import { indirizzoSito, prezzoCentesimi, stripeAttivo } from "@/lib/servizi";
 import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
+import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 
 export const runtime = "nodejs";
 const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: false, errore: messaggio }, { status: stato });
@@ -40,7 +41,7 @@ export async function POST(req: Request) {
     ],
     metadata: { risultatoId: profilo.id, maggiorenne: "1", rinunciaRecesso: "1" },
     payment_intent_data: { metadata: { risultatoId: profilo.id } },
-    custom_text: { submit: { message: "Acquisto riservato ai maggiorenni. Il profilo si sblocca subito dopo il pagamento." } },
+    custom_text: { submit: { message: `Acquisto riservato ai maggiorenni. Il profilo si sblocca subito dopo il pagamento. ${AVVERTENZA_QUESTIONARIO}` } },
     success_url: `${link}&sessione={CHECKOUT_SESSION_ID}`,
     cancel_url: `${link}&annullato=1`,
   });

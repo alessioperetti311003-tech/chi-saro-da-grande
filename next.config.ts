@@ -24,6 +24,7 @@ const nextConfig: NextConfig = {
       { source: "/acquista", destination: "/questionario", permanent: false },
       { source: "/acquista/fatto", destination: "/profilo", permanent: false },
       { source: "/cookie", destination: "/privacy#cookie", permanent: false },
+      { source: "/trasparenza", destination: "/termini#trasparenza", permanent: false },
       { source: "/recesso", destination: "/termini#recesso", permanent: false },
       // Carriere tolte dal catalogo il 7 dicembre 2026: portano alla più vicina.
       { source: "/carriere/analista-osint", destination: "/carriere/esperto-cybersecurity", permanent: false },

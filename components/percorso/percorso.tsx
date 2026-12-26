@@ -28,6 +28,7 @@ import { reportParti } from "@/lib/report";
 import { ricordaProfilo } from "@/lib/dispositivo";
 import { evento } from "@/lib/consenso";
 import { Illustrazione } from "@/components/ui";
+import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
 export const CHIAVE_PERCORSO = "csdg-questionario-v4";
@@ -271,6 +272,7 @@ export function Percorso({
             <p className="mt-2 text-[18px] leading-[28px] text-ink-muted">
               L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti.
             </p>
+            {!chiediEmail && <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>}
             <div role="radiogroup" aria-label="Dove sei adesso" className="mt-6 grid gap-3 sm:grid-cols-2">
               {FASCE.map((f) => {
                 const def = domande.fasce[f];
@@ -369,6 +371,7 @@ function SchermataEmail({
           ? "Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro."
           : "Salviamo il profilo con questo indirizzo e alla fine ti diamo il link personale per riaprirlo: conservalo. Non usiamo l'email per altro."}
       </p>
+      <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>
       {servizi.pagamento && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
           Rispondere è gratuito. Il profilo con i risultati costa {servizi.prezzo}, una volta sola: lo sblocca un maggiorenne alla fine del
