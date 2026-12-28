@@ -1,6 +1,6 @@
 // Istruzioni per i motori di ricerca. Finché SITO_PUBBLICO non vale 1, il sito resta fuori da tutto.
 import type { MetadataRoute } from "next";
-import { indirizzoSito, sitoPubblico } from "@/lib/servizi";
+import { indirizzoSito, sitoPubblico } from "@/lib/sito";
 
 
 export default function robots(): MetadataRoute.Robots {
@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
       // Pagine personali o di servizio: niente da cercare lì.
-      disallow: ["/api/", "/profilo", "/account", "/accedi"],
+      disallow: ["/api/", "/profilo"],
     },
     sitemap: `${sito}/sitemap.xml`,
     host: sito,

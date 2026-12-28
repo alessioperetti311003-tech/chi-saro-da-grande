@@ -13,12 +13,13 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 - Tutto il sito è in italiano. Si dà del «tu» ai ragazzi; con i genitori tono adulto e rassicurante.
 - Frasi brevi e concrete, niente emoji, niente superlativi, niente frasi che mettono ansia.
 - Mai «test psicologico», «attitudinale», «diagnosi», «verdetto»: lo strumento si chiama «questionario» e produce un «profilo di orientamento». Unica eccezione: l'avvertenza che dice cosa non è («non è un test psicologico» e non è offerto da uno psicologo), scelta di Alessio del 24 dicembre 2026. Il testo è in `lib/avvertenza.ts` e compare prima del questionario, nel profilo, nel PDF, nel piè di pagina; per esteso, con le norme, in /termini#orientamento: non si toglie.
+- Mai «misura», «valuta», «attitudini» o risultati certi: il questionario esplora interessi e lavori, il profilo è un punto di partenza.
 - Testi che spiegano, non che motivano: prima cosa fa il sito, poi il resto.
 - Frase principale: «Trova il lavoro che ti somiglia.» (home, titolo del sito, banner, bio). Seconda frase: «Dal lavoro che sogni alla strada per arrivarci.» (catalogo, piè di pagina, LinkedIn, bio). Mai «il primo» o «la prima»: ci si mette prima degli enti istituzionali di orientamento, non contro (scelta di Alessio del 12 dicembre 2026).
 - Nessuna informazione su corsi, concorsi o requisiti senza una fonte ufficiale e una data di verifica.
 - Il catalogo delle carriere è in `data/`: schema e regole in `data/LEGGIMI.md`. `npm run valida` lo controlla e gira da solo prima di ogni build.
 - Il numero delle carriere è sempre tondo: finisce per 0, 3 o 5. Le 305 carriere di oggi sono definitive: il catalogo è stato chiuso a 300 l'8 dicembre 2026 e lo stesso giorno Alessio ha aggiunto cinque lavori dei trasporti (autista di autobus, istruttore di scuola guida, tassista e NCC, corriere, capotreno). Non se ne aggiungono, salvo eventi eccezionali. Il controllo automatico verifica il numero.
-- Le proposte di modifica degli utenti arrivano come issue in un repository privato e vanno online solo dopo la revisione: procedura in `docs/PROPOSTE.md`. Mai token o chiavi nel codice.
+- Niente proposte di modifica degli utenti: il sito deve andare avanti senza interventi di Alessio (scelta del 28 dicembre 2026). Mai token o chiavi nel codice.
 
 ## Stile
 
@@ -33,11 +34,11 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 
 ## Percorso, servizi e pagine legali
 
-- Il sito è totalmente gratuito, profilo completo compreso (scelta di Alessio del 28 dicembre 2026): niente prezzi, pagamenti, consulenze o recesso, né nel codice né nei testi. Per il resto è il sito di prima: aspetto, struttura e cento domande in quattro parti non si toccano senza una sua richiesta.
+- Il sito è totalmente gratuito, profilo completo compreso (scelta di Alessio del 28 dicembre 2026): niente prezzi, pagamenti, consulenze o recesso, né nel codice né nei testi. Si dice che è gratis dove si invita al questionario, senza ripeterlo ovunque. Per il resto è il sito di prima: aspetto, struttura e cento domande in quattro parti non si toccano senza una sua richiesta.
 - Il questionario (/questionario, 100 domande in quattro parti da 25, 44 interessi) è in `data/percorso/` e `lib/percorso.ts`: regole in `docs/PERCORSO.md`. Ogni risposta deve essere collegata alle carriere e ogni carriera deve poter uscire al primo posto: dopo ogni modifica si rifà la prova descritta lì.
 - Profilo di esempio (/profilo/esempio): Luca, persona inventata, sempre dichiarata come tale; si rigenera dopo ogni modifica al questionario (`docs/PERCORSO.md`). Catalogo e schede invitano al questionario («Questo lavoro fa per te?»), e dicono che è gratis.
-- «Il mio profilo» (/profilo, voce fissa nel menu) raccoglie profili, report e PDF: con l'email da ogni dispositivo, senza accesso i profili aperti su questo browser.
-- Account ed email (Gmail via SMTP) si accendono con le variabili d'ambiente: `docs/SERVIZI.md`.
+- «Il mio profilo» (/profilo, voce fissa nel menu) raccoglie i profili salvati in questo browser, con report, PDF e link personale (`lib/dispositivo.ts`, `lib/link-profilo.ts`).
+- Niente account, email, database o servizi che scadono: risposte e profilo restano nel browser. Variabili in `docs/SERVIZI.md`. Non si aggiungono funzioni che chiedono un intervento periodico.
 - Social: indirizzi in `data/social.json`, sezione «Seguici» in home, voce nel menu e icone nel piè di pagina (`components/social.tsx`). Un social senza indirizzo non compare. Su tutti escono gli stessi contenuti (la home non promette un ritmo né una data di uscita): mai descriverli come diversi tra loro. Solo link: mai riquadri o script dei social.
 - Pagine legali: sono due, /privacy (con i cookie) e /termini («Condizioni e trasparenza»: cosa offre il sito, orientamento non psicologico, AI); /trasparenza rimanda lì (scelta di Alessio del 26 dicembre 2026). In fondo a ogni pagina resta il comando «Preferenze cookie», chiesto dalle norme. Se cambia il trattamento dei dati, si aggiornano insieme al codice.
 - Messa online e motori di ricerca: `docs/PUBBLICAZIONE.md`.
@@ -45,6 +46,5 @@ Piattaforma di orientamento per ragazzi dai 13 ai 25 anni (pubblico principale 1
 ## Privacy
 
 - Il pubblico comprende minori: raccogliere solo i dati indispensabili, niente tracciamento pubblicitario, font e risorse serviti dal sito stesso.
-- Banner dei cookie (`components/cookie.tsx`, `lib/consenso.ts`): «Rifiuta», «Personalizza», «Accetta» con lo stesso peso, la × vale come rifiuto, la scelta dura 6 mesi. Statistiche (Vercel Web Analytics e Speed Insights, senza cookie) ed eventi (`evento()`) solo dopo il consenso; mai sulle pagine del profilo e dell'accesso. Pubblicità: oggi no; se arriva, consenso a parte con una CMP certificata e mai pubblicità basata sul profilo ai minori.
-- Le route che mandano email passano da `lib/limiti.ts` (limiti per IP ed email, solo impronte cifrate).
+- Banner dei cookie (`components/cookie.tsx`, `lib/consenso.ts`): «Rifiuta», «Personalizza», «Accetta» con lo stesso peso, la × vale come rifiuto, la scelta dura 6 mesi. Statistiche (Vercel Web Analytics e Speed Insights, senza cookie) ed eventi (`evento()`) solo dopo il consenso; mai sulle pagine del profilo. Pubblicità: oggi no; se arriva, consenso a parte con una CMP certificata e mai pubblicità basata sul profilo ai minori.
 - Il sito resta `noindex` finché non decidiamo di aprirlo a Google: si apre con `SITO_PUBBLICO=1` (robots, sitemap e meta), poi Redeploy.

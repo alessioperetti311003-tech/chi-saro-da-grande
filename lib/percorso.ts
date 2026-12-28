@@ -1,6 +1,6 @@
 // Il questionario, versione 5: 100 domande per fascia in quattro parti da 25, su 44 interessi; un solo calcolo e un solo
 // tipo di risultato. Ogni risposta è collegata alle carriere; l'ultima parte mette a confronto i lavori candidati.
-// Funzioni pure, senza accesso a file: le usa il browser mentre si risponde e il server quando salva.
+// Funzioni pure, senza accesso a file: il calcolo gira tutto nel browser di chi risponde.
 // Pesi e soglie sono provvisori fino alla taratura con le prime risposte.
 
 import type { Fase } from "@/lib/carriere";
@@ -63,7 +63,7 @@ export type Domanda =
   | { id: string; tipo: "carriera"; testo: string; max?: number; facoltativa?: boolean };
 
 export type PaginaDomande = { parte: number; titolo: string; sotto: string; domande: string[] };
-export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagaGenitore: boolean; pagine: PaginaDomande[] };
+export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagine: PaginaDomande[] };
 export type Scala = { slug: string; area: SlugArea; nome: string; duelli: string[] };
 export type Valore = { slug: string; nome: string; frase: string; conta: string };
 export type Offerta = { id: string; titolo: string; testo: string; pro: string[]; contro: string[] };
@@ -298,6 +298,12 @@ export function avanzamento(d: Domande, r: Risposte) {
   }).length;
   return { fatte, totale: ids.length || 100 };
 }
+
+// Ha risposto a tutto?
+export const finito = (d: Domande, r: Risposte) => {
+  const a = avanzamento(d, r);
+  return r.fascia !== null && a.fatte === a.totale;
+};
 
 // --- Interessi ----------------------------------------------------------------------------------
 
@@ -786,11 +792,30 @@ export function prossimeSfide(d: Domande, r: Risposte, carriere: CarrieraPerIlPe
   return { pool, coppie: [...coppie, ...nuove] };
 }
 
-// Sintesi breve da salvare o mandare via email: le prime cinque carriere e gli interessi più forti.
-export function sintesi(ris: Risultato) {
-  return {
-    carriere: ris.tutte.slice(0, 5).map((a) => ({ slug: a.carriera.slug, nome: a.carriera.nome, pallini: a.pallini })),
-    interessi: ris.profilo.scale.slice(0, 3).map((s) => s.slug),
-    valori: ris.profilo.valori.slice(0, 3).map((v) => v.slug),
-  };
+// Le prime cinque carriere, per l'elenco dei profili.
+export const primeCinque = (ris: Risultato) => ris.tutte.slice(0, 5).map((a) => ({ slug: a.carriera.slug, nome: a.carriera.nome }));
+
+// Controllo delle risposte che arrivano da un link: forma, domande e tipi noti. Chiunque può scrivere un link a mano.
+export function risposteValide(d: Domande, x: unknown): x is Risposte {
+  if (!x || typeof x !== "object") return false;
+  const r = x as Risposte;
+  const testi = (v: unknown, max: number): v is string[] => Array.isArray(v) && v.length <= max && v.every((y) => typeof y === "string" && y.length <= 60);
+  const coppie = (v: unknown) => Array.isArray(v) && v.length <= 20 && v.every((c) => testi(c, 2) && c.length === 2);
+  const scale = new Set(d.scale.map((s) => s.slug));
+  return (
+    r.versione === d.versione &&
+    FASCE.includes(r.fascia as Fascia) &&
+    !!r.v &&
+    typeof r.v === "object" &&
+    Object.entries(r.v).every(([k, v]) => {
+      if (!Object.hasOwn(d.domande, k)) return false;
+      if (v === null) return d.domande[k].tipo === "materia";
+      if (typeof v === "number") return Number.isFinite(v) && Math.abs(v) <= 10;
+      if (typeof v === "string") return v.length <= 60;
+      if (Array.isArray(v)) return testi(v, 20);
+      return typeof v === "object" && [0, 1, 2].includes(v.piace) && [0, 1, 2].includes(v.riesce);
+    }) &&
+    (r.duelli === undefined || (coppie(r.duelli) && r.duelli.flat().every((s) => scale.has(s)))) &&
+    (r.sfide === undefined || (!!r.sfide && testi(r.sfide.pool, 20) && coppie(r.sfide.coppie)))
+  );
 }

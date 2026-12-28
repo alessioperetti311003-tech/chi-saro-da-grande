@@ -2,7 +2,7 @@
 // Si genera alla build: dopo aver cambiato SITO_PUBBLICO su Vercel serve un Redeploy.
 import type { MetadataRoute } from "next";
 import { CARRIERE, schedaDaSlug } from "@/lib/carriere";
-import { indirizzoSito, sitoPubblico } from "@/lib/servizi";
+import { indirizzoSito, sitoPubblico } from "@/lib/sito";
 
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${sito}/`, lastModified: oggi, changeFrequency: "weekly", priority: 1 },
     { url: `${sito}/questionario`, lastModified: oggi, changeFrequency: "monthly", priority: 0.9 },
     { url: `${sito}/carriere`, lastModified: oggi, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${sito}/contribuisci`, changeFrequency: "monthly", priority: 0.4 },
     { url: `${sito}/privacy`, changeFrequency: "yearly", priority: 0.2 },
     { url: `${sito}/termini`, changeFrequency: "yearly", priority: 0.2 },
   ];

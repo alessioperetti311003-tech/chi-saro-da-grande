@@ -1,7 +1,7 @@
 "use client";
 
 import type { Fase } from "@/lib/carriere";
-import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
+import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risposte, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
 import { AzioniRisultato } from "@/components/percorso/azioni";
 import type { ParteReport } from "@/lib/report";
 import { AVVERTENZA_PROFILO } from "@/lib/avvertenza";
@@ -107,6 +107,7 @@ export function Risultato({
   primiPassi,
   aree,
   report,
+  risposte,
   onRicomincia,
   esempio,
 }: {
@@ -116,6 +117,7 @@ export function Risultato({
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
   aree: AreaVista[];
   report?: ParteReport[];
+  risposte?: Risposte; // servono per il link personale; il profilo di esempio non lo ha
   onRicomincia?: () => void;
   esempio?: boolean;
 }) {
@@ -188,7 +190,7 @@ export function Risultato({
             ["#lavori", "I lavori più vicini"],
             ...(report?.length ? [["#report", "Il report"]] : []),
             ["#interessi", "Interessi e aree"],
-            ["#pdf", "Il PDF"],
+            ["#pdf", risposte ? "PDF e link" : "Il PDF"],
           ].map(([href, nome]) => (
             <li key={href}>
               <a href={href} className="inline-block rounded-pill border-2 border-line bg-surface-raised px-3 py-1.5 hover:border-ink">
@@ -199,7 +201,7 @@ export function Risultato({
         </ul>
       </nav>
 
-      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} esempio={esempio} />
+      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} risposte={risposte} />
 
       <section id="lavori" className="mt-8 scroll-mt-32" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">

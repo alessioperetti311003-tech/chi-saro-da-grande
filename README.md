@@ -26,8 +26,7 @@ Poi apri http://localhost:3000.
 | --- | --- |
 | `app/page.tsx` | La pagina iniziale |
 | `app/carriere/` | Catalogo delle carriere (`/carriere`) e pagina di ogni carriera (`/carriere/<slug>`) |
-| `app/contribuisci/`, `app/api/proposte/` | Proposte di modifica alle schede, revisionate prima di andare online (vedi `docs/PROPOSTE.md`) |
-| `components/proponi.tsx`, `components/modulo-proposta.tsx` | Banner «Proponi una modifica», link di approfondimento e modulo |
+| `components/approfondimenti.tsx` | Link di approfondimento nelle schede |
 | `data/` | Settori, indice delle carriere e schede complete in JSON (vedi `data/LEGGIMI.md`) |
 | `scripts/valida-dati.mjs` | Controllo del catalogo, gira prima di ogni build (`npm run valida`) |
 | `app/globals.css` | Token di colore, raggi e font; evidenziatore e sentiero tratteggiato |

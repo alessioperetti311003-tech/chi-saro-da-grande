@@ -55,12 +55,11 @@ sfide giocate a favore della carriera. Esiti dell'8 dicembre 2026 nelle ultime d
 
 ## Flusso
 
-1. Con gli account attivi, prima di iniziare si chiede l'email con la conferma «almeno 14 anni, oppure un genitore è d'accordo».
+1. Si parte dalla fascia. Non si chiedono email, nome o età.
 2. Le risposte restano nel browser (chiave `csdg-questionario-v4`, con la versione dentro) fino alla fine.
-3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
-   `/profilo/[id]?k=chiave`.
-4. Il profilo completo si apre subito, per tutti. La colonna `sbloccato` della tabella `risultati` non si usa più.
-5. Senza account il risultato si calcola nel browser e si scarica in PDF.
+3. Alla fine il calcolo gira nel browser e il profilo si salva lì (`lib/dispositivo.ts`, al massimo dieci). Se il browser non lo permette,
+   il profilo si vede lo stesso, con l'invito a scaricare il PDF.
+4. Il link personale contiene le risposte dopo il simbolo # (`lib/link-profilo.ts`): il browser non le manda al sito.
 
 ## Report parte per parte
 

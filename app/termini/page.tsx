@@ -43,11 +43,11 @@ export default function Termini() {
               Il profilo di orientamento, gratuito: tutti i lavori in ordine con il loro perché, il report del questionario parte per parte,
               interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF.
             </li>
-            <li>Il link al profilo è personale: chi ce l&apos;ha può vederlo, quindi va tenuto per sé.</li>
+            <li>Il profilo resta nel tuo browser. Se copi il link personale, chi ce l&apos;ha può vederlo: tienilo per te.</li>
           </ul>
           <p>
             Il questionario non è un test psicologico, non è offerto da uno psicologo e non è una valutazione psicologica: i dettagli sono in{" "}
-            <a href="#orientamento">Orientamento, non psicologia</a>. Il profilo non garantisce risultati di studio o di lavoro. Prima di decidere, controlla le
+            <a href="#orientamento">Orientamento, non psicologia</a>. Il profilo è un punto di partenza per esplorare: non prevede come andrà, non dice cosa sai fare e non garantisce risultati di studio o di lavoro. Prima di decidere, controlla le
             fonti ufficiali indicate nelle schede.
           </p>
         </Parte>
@@ -89,7 +89,7 @@ export default function Termini() {
         <Parte titolo="Il sito è scritto anche con l'AI">
           <p>
             Codice, testi, domande e bozze delle schede sono scritti con l&apos;aiuto di un&apos;intelligenza artificiale (Claude, di
-            Anthropic), sotto la guida di {SITO.titolare}, che decide cosa pubblicare e ne risponde. Ogni scheda va online solo dopo il
+            Anthropic), sotto la guida di {SITO.titolare}, che decide cosa pubblicare e ne risponde. Ogni scheda è andata online dopo il
             controllo delle fonti ufficiali, con la data di verifica. Lo diciamo anche se il Regolamento europeo sull&apos;AI (art. 50) lo chiede
             solo per i testi che nessuno rivede.
           </p>
@@ -118,15 +118,17 @@ export default function Termini() {
       <Parte titolo="Fonti e correzioni">
         <p>
           Ogni informazione su corsi, concorsi e requisiti indica una fonte ufficiale e la data di verifica. Nei link mettiamo solo canali e
-          siti noti o ufficiali; se un autore vende corsi, lo scriviamo. Hai trovato un errore? Usa <a href="/contribuisci">Contribuisci</a> o
-          scrivi a <a href={`mailto:${SITO.email}`}>{SITO.email}</a>.
+          siti noti o ufficiali; se un autore vende corsi, lo scriviamo. Il catalogo non è aggiornato di continuo:
+          vale la data scritta su ogni scheda, e prima di una scelta importante fanno fede le fonti ufficiali.
+        </p>
+        <p>
+          Se un contenuto è illecito o lede un tuo diritto, scrivi a <a href={`mailto:${SITO.email}`}>{SITO.email}</a>.
         </p>
       </Parte>
 
       <Parte titolo="Contenuti e legge applicabile">
         <p>
-          Testi, grafica, omini e calcolo sono di Chi Sarò Da Grande e non si possono copiare per usi commerciali. Le proposte inviate con
-          «Contribuisci» possono essere modificate e pubblicate nelle schede, senza compenso. Si applica la legge italiana; per i consumatori
+          Testi, grafica, omini e calcolo sono di Chi Sarò Da Grande e non si possono copiare per usi commerciali. Si applica la legge italiana; per i consumatori
           è competente il giudice del luogo di residenza. Prima di andare per vie legali, scrivici.
         </p>
       </Parte>
