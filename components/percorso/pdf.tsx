@@ -12,7 +12,6 @@ import {
   type Domande,
   type Fascia,
   type Risultato,
-  contaMeno,
 } from "@/lib/percorso";
 import { ADESSO, NOMI_PARTI, type AreaVista } from "@/components/percorso/risultato";
 import { MARCHIO_PDF } from "@/components/percorso/marchio-pdf";
@@ -272,7 +271,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
             </Text>
           ))}
         </View>
-        {contaMeno(p) && <Text style={s.muted}>Per ora conta meno: {minuscola(valore[contaMeno(p)!].nome)}.</Text>}
+        <Text style={s.muted}>Per ora conta meno: {minuscola(valore[p.valori[p.valori.length - 1].slug].nome)}.</Text>
 
         <Text style={s.h2}>Come vuoi lavorare</Text>
         {p.luoghi.length > 0 && (
@@ -316,7 +315,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
           ))}
         </View>
         <Text style={[s.muted, { fontSize: 8.5, marginTop: 8, lineHeight: 1.4 }]}>
-          {AVVERTENZA_PROFILO} Le schede delle carriere, con fonti ufficiali e date di verifica, sono su {window.location.host}.
+          {AVVERTENZA_PROFILO} Le schede delle carriere, con fonti ufficiali e date di verifica, sono su chi-saro-da-grande.vercel.app.
         </Text>
         <Piede data={data} />
       </Page>

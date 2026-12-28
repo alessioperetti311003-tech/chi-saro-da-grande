@@ -1,50 +1,31 @@
-// I profili stanno solo su questo dispositivo (localStorage): risposte e risultato non arrivano mai al server.
-// Per aprirli altrove c'è il link personale (lib/link-profilo.ts), per conservarli il PDF.
-import type { Fascia, Risposte } from "@/lib/percorso";
+// I profili aperti su questo dispositivo: solo nel browser (localStorage), per ritrovarli da «Il mio profilo»
+// senza entrare con l'email. Niente di questo arriva al server finché non si apre la pagina del profilo.
+export const CHIAVE_PROFILI = "csdg-profili";
+export const CHIAVE_ULTIMO = "csdg-ultimo-profilo";
+export type ProfiloRicordato = { id: string; chiave: string; visto: string };
 
-const CHIAVE_PROFILI = "csdg-profili-v2";
-const MASSIMO = 10;
-
-export type ProfiloSalvato = {
-  id: string;
-  creato: string;
-  fascia: Fascia;
-  completo: boolean; // ha risposto anche alle altre domande
-  versione: string;
-  carriere: { slug: string; nome: string }[]; // le prime cinque: si leggono anche se il questionario cambia versione
-  risposte: Risposte;
-};
-
-export function profiliSalvati(): ProfiloSalvato[] {
+export function profiliRicordati(): ProfiloRicordato[] {
   try {
-    const lista = JSON.parse(localStorage.getItem(CHIAVE_PROFILI) ?? "[]");
-    return Array.isArray(lista) ? lista.filter((p) => typeof p?.id === "string" && p.risposte?.v && Array.isArray(p.carriere)) : [];
+    const lista = JSON.parse(localStorage.getItem(CHIAVE_PROFILI) ?? "[]") as ProfiloRicordato[];
+    const ultimo = JSON.parse(localStorage.getItem(CHIAVE_ULTIMO) ?? "null") as { id: string; chiave: string } | null;
+    if (ultimo && !lista.some((p) => p.id === ultimo.id)) lista.push({ ...ultimo, visto: "" });
+    return lista.filter((p) => typeof p?.id === "string" && typeof p?.chiave === "string").slice(0, 10);
   } catch {
     return [];
   }
 }
 
-export const profiloSalvato = (id: string | null) => profiliSalvati().find((p) => p.id === id) ?? null;
-
-// Salva o aggiorna un profilo. Restituisce false se il browser non permette di salvare (navigazione privata, memoria piena).
-export function salvaProfilo(p: ProfiloSalvato): boolean {
+export function ricordaProfilo(id: string, chiave: string) {
   try {
-    const altri = profiliSalvati().filter((x) => x.id !== p.id);
-    localStorage.setItem(CHIAVE_PROFILI, JSON.stringify([p, ...altri].slice(0, MASSIMO)));
-    return profiloSalvato(p.id) !== null;
-  } catch {
-    return false;
-  }
-}
-
-export function cancellaProfilo(id: string) {
-  try {
-    localStorage.setItem(CHIAVE_PROFILI, JSON.stringify(profiliSalvati().filter((p) => p.id !== id)));
-    localStorage.removeItem(chiaveContinua(id));
+    const altri = profiliRicordati().filter((p) => p.id !== id);
+    localStorage.setItem(CHIAVE_PROFILI, JSON.stringify([{ id, chiave, visto: new Date().toISOString() }, ...altri].slice(0, 10)));
   } catch {}
 }
 
-// Le altre 80 domande in corso di un profilo.
-export const chiaveContinua = (id: string) => `csdg-continua-${id}`;
-
-export const nuovoId = () => Array.from(crypto.getRandomValues(new Uint8Array(9)), (b) => b.toString(16).padStart(2, "0")).join("");
+export function dimenticaProfilo(id: string) {
+  try {
+    localStorage.setItem(CHIAVE_PROFILI, JSON.stringify(profiliRicordati().filter((p) => p.id !== id)));
+    const ultimo = JSON.parse(localStorage.getItem(CHIAVE_ULTIMO) ?? "null");
+    if (ultimo?.id === id) localStorage.removeItem(CHIAVE_ULTIMO);
+  } catch {}
+}

@@ -1,7 +1,6 @@
 // Inviti al questionario nelle pagine del catalogo e delle schede: dicono cosa si scopre rispondendo
-// e che è gratis.
+// e dove vedere un profilo di esempio.
 import { Illustrazione, Pulsante } from "@/components/ui";
-import { DOMANDE_PRIMA } from "@/lib/sito";
 
 const TOTALE = 305;
 
@@ -13,10 +12,11 @@ function Spunta() {
   );
 }
 
+// Riga sotto i pulsanti: è tutto gratuito, e c'è un esempio da guardare.
 export function NotaGratis({ esempio = true }: { esempio?: boolean }) {
   return (
     <p className="text-[14px] leading-[21px] text-ink-muted">
-      È gratis e non serve registrarsi.
+      Rispondere e vedere il profilo è gratis.
       {esempio && (
         <>
           {" "}
@@ -40,24 +40,22 @@ export function InvitoScheda() {
             Questo lavoro <span className="evidenzia">fa per te</span>?
           </h2>
           <p className="mt-2 text-[17px] leading-[26px]">
-            La scheda ti dice com&apos;è questo lavoro. Il questionario ti dice quali lavori somigliano a te.
+            La scheda ti dice com&apos;è questo lavoro. Il questionario ti dice quanto somiglia a te.
           </p>
           <ul className="mt-4 space-y-2 text-[16px] leading-[24px]">
             <li className="flex gap-2">
               <Spunta />
               <span>
-                Scopri <strong>quali lavori ti somigliano di più</strong> tra i {TOTALE} del catalogo, e perché.
+                Se ci stai già pensando, indicalo: scopri <strong>a che posto arriva per te</strong> tra i {TOTALE} lavori, e perché.
               </span>
             </li>
             <li className="flex gap-2">
               <Spunta />
-              <span>
-                Vedi anche i tuoi interessi più forti e altre strade vicine: magari un lavoro a cui non avevi mai pensato.
-              </span>
+              <span>Trovi i lavori più vicini a te, in ordine: magari uno a cui non avevi mai pensato.</span>
             </li>
             <li className="flex gap-2">
               <Spunta />
-              <span>{DOMANDE_PRIMA} domande su cosa ti piace, cosa conta per te e come vuoi lavorare. Ti puoi fermare e riprendere in qualsiasi momento: le risposte restano salvate.</span>
+              <span>Cento domande su cosa ti piace, cosa conta per te e come vuoi lavorare. Ti puoi fermare e riprendere in qualsiasi momento: le risposte restano salvate.</span>
             </li>
           </ul>
         </div>
@@ -80,7 +78,7 @@ export function InvitoFineScheda() {
       <h2 className="text-[22px] font-extrabold leading-[28px]">Hai letto tutto. Ora la domanda vera: fa per te?</h2>
       <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
         Il questionario confronta i tuoi interessi, quello che conta per te e il modo in cui vuoi lavorare con questo e con gli altri{" "}
-        {TOTALE - 1} lavori del catalogo. Alla fine vedi i più vicini a te, con il perché.
+        {TOTALE - 1} lavori del catalogo. Se ci stai pensando, indicalo: nel profilo vedi a che posto arriva per te e perché.
       </p>
       <div className="mt-4 flex flex-col gap-3">
         <div>

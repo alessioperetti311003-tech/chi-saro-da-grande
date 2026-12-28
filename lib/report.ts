@@ -1,6 +1,6 @@
 // Il report del questionario, parte per parte: cosa è emerso, in poche frasi, dalle risposte date.
-// Serve a rileggere il questionario senza rifarlo e a parlarne con chi vuoi. Testi descrittivi, mai giudizi.
-import { contaMeno, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, esitoSfide, minuscola, type Domande, type Opzione, type Risposte, type Risultato } from "@/lib/percorso";
+// Serve a rileggere il questionario senza rifarlo e a parlarne con qualcuno. Testi descrittivi, mai giudizi.
+import { EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, esitoSfide, minuscola, type Domande, type Opzione, type Risposte, type Risultato } from "@/lib/percorso";
 
 export type ParteReport = { numero: number; titolo: string; testo: string };
 
@@ -70,13 +70,13 @@ export function reportParti(d: Domande, r: Risposte, ris: Risultato): ParteRepor
   const sfumate = dim.filter((k) => Math.abs(p.modo[k] ?? 0) === 1).map(frase);
   if (nette.length) due.push(`Sul modo di lavorare hai preferenze nette: ${elenco(nette)}.`);
   if (sfumate.length) due.push(`${nette.length ? "Più sfumate" : "Sul modo di lavorare hai preferenze sfumate"}: ${elenco(sfumate)}.`);
-  if (!nette.length && !sfumate.length && dim.every((k) => p.modo[k] != null)) due.push("Sul modo di lavorare non hai preferenze nette: ti adatti a situazioni diverse.");
+  if (!nette.length && !sfumate.length) due.push("Sul modo di lavorare non hai preferenze nette: ti adatti a situazioni diverse.");
   const ruolo = scelte("ruolo")[0];
   if (ruolo) due.push(`In un progetto di gruppo prenderesti questa parte: ${citazione(ruolo.testo)}.`);
   if (p.evita.length) due.push(`Vorresti evitare di ${elenco(p.evita.map((e) => EVITA_BREVE[e] ?? e))}.`);
   if (p.valori.length >= 3)
     due.push(
-      `Nel lavoro metti al primo posto ${minuscola(valore[p.valori[0].slug]?.nome ?? "")}, poi ${minuscola(valore[p.valori[1].slug]?.nome ?? "")} e ${minuscola(valore[p.valori[2].slug]?.nome ?? "")}${contaMeno(p) ? `; per ora conta meno ${minuscola(valore[contaMeno(p)!]?.nome ?? "")}` : ""}.`,
+      `Nel lavoro metti al primo posto ${minuscola(valore[p.valori[0].slug]?.nome ?? "")}, poi ${minuscola(valore[p.valori[1].slug]?.nome ?? "")} e ${minuscola(valore[p.valori[2].slug]?.nome ?? "")}; per ora conta meno ${minuscola(valore[p.valori[p.valori.length - 1].slug]?.nome ?? "")}.`,
     );
   const offerta = (id: string) => d.offerte.find((o) => o.id === v[id]);
   const meglio = offerta("offerta-meglio");
@@ -182,5 +182,5 @@ export function reportParti(d: Domande, r: Risposte, ris: Risultato): ParteRepor
     { numero: 2, titolo: "Come vuoi lavorare", testo: due.join(" ") },
     { numero: 3, titolo: "Dove sei oggi", testo: tre.slice(0, 8).join(" ") },
     { numero: 4, titolo: "Questo o quello", testo: quattro.join(" ") },
-  ].filter((x) => x.testo);
+  ];
 }

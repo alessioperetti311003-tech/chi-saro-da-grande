@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { PaginaLegale, Parte } from "@/components/legale";
-import { DOMANDE_DOPO, DOMANDE_PRIMA, SITO } from "@/lib/sito";
+import { SITO } from "@/lib/sito";
 
-export const metadata: Metadata = { title: "Condizioni e trasparenza — Chi Sarò Da Grande", alternates: { canonical: "/termini" } };
+export const metadata: Metadata = { title: "Condizioni e trasparenza — Chi Sarò Da Grande" };
 
 const INDICE = [
-  ["Cosa offre il sito", "#offerta"],
+  ["Cosa offre il sito", "#sito"],
   ["Orientamento, non psicologia", "#orientamento"],
   ["Trasparenza e AI", "#trasparenza"],
 ] as const;
@@ -16,7 +16,7 @@ export default function Termini() {
     <PaginaLegale
       occhiello="Condizioni"
       titolo={<>Condizioni e <span className="evidenzia">trasparenza</span></>}
-      intro="Cosa offre il sito e cosa no, come nascono schede e profilo, chi c'è dietro."
+      intro="Cosa offre il sito e cosa no, e come nascono schede e profilo."
     >
       <nav aria-label="In questa pagina">
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[15px]">
@@ -30,29 +30,25 @@ export default function Termini() {
 
       <Parte titolo="Chi cura il sito">
         <p>
-          Chi Sarò Da Grande è un progetto gratuito di {SITO.titolare}, {SITO.citta}. Contatti: {mail}.
+          {SITO.titolare}, {SITO.citta}. Contatti: {mail}.
         </p>
       </Parte>
 
-      <section id="offerta" className="scroll-mt-24">
+      <section id="sito" className="scroll-mt-24">
         <Parte titolo="Cosa offre il sito">
           <ul>
-            <li>Il catalogo delle carriere, con le fonti ufficiali e la data di verifica.</li>
+            <li>Il catalogo delle carriere, gratuito, con le fonti ufficiali e la data di verifica.</li>
+            <li>Il questionario, gratuito.</li>
             <li>
-              Il questionario: {DOMANDE_PRIMA} domande per avere il profilo e altre {DOMANDE_DOPO}, facoltative, per renderlo più preciso.
+              Il profilo di orientamento, gratuito: tutti i lavori in ordine con il loro perché, il report del questionario parte per parte,
+              interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF.
             </li>
-            <li>
-              Il profilo di orientamento: i lavori più vicini con il loro perché, il report del questionario parte per parte, interessi, valori, modo di
-              lavorare, studi, strade per arrivarci e il PDF.
-            </li>
+            <li>Il link al profilo è personale: chi ce l&apos;ha può vederlo, quindi va tenuto per sé.</li>
           </ul>
           <p>
-            È tutto gratuito e senza registrazione. Sul sito non si vende niente. Il profilo non garantisce risultati di studio o di lavoro: prima di decidere,
-            controlla le fonti ufficiali indicate nelle schede. Facciamo il possibile perché le informazioni siano corrette e aggiornate, ma bandi, date e
-            requisiti possono cambiare dopo la nostra verifica.
-          </p>
-          <p>
-            Il profilo resta nel tuo browser. Il link personale contiene le tue risposte: chi ce l&apos;ha può vedere il profilo, quindi dallo solo a chi vuoi.
+            Il questionario non è un test psicologico, non è offerto da uno psicologo e non è una valutazione psicologica: i dettagli sono in{" "}
+            <a href="#orientamento">Orientamento, non psicologia</a>. Il profilo non garantisce risultati di studio o di lavoro. Prima di decidere, controlla le
+            fonti ufficiali indicate nelle schede.
           </p>
         </Parte>
       </section>
@@ -60,8 +56,8 @@ export default function Termini() {
       <section id="orientamento" className="scroll-mt-24">
         <Parte titolo="Orientamento, non psicologia">
           <p>
-            {SITO.titolare}, che cura il sito, non è uno psicologo e non è iscritto all&apos;Albo degli psicologi. Il questionario e il profilo sono strumenti
-            di orientamento allo studio e al lavoro: non sono un test psicologico e non sono offerti da uno psicologo.
+            {SITO.titolare}, che cura il sito, non è uno psicologo e non è iscritto all&apos;Albo degli psicologi. Il questionario e il
+            profilo sono strumenti di orientamento allo studio e al lavoro.
           </p>
           <ul>
             <li>
@@ -71,8 +67,8 @@ export default function Termini() {
               <strong>Cosa non facciamo:</strong> test psicologici, valutazioni della personalità, diagnosi, sostegno psicologico, terapia.
             </li>
             <li>
-              <strong>Se serve altro:</strong> se la scelta ti fa stare male, parlane con una persona di cui ti fidi, con il tuo medico o con uno psicologo iscritto
-              all&apos;Albo.
+              <strong>Se serve altro:</strong> se stai attraversando un momento difficile, parlane con uno psicologo iscritto all&apos;Albo o con il
+              tuo medico.
             </li>
           </ul>
           <p>Le norme di riferimento, verificate il 26 dicembre 2026:</p>
@@ -112,10 +108,10 @@ export default function Termini() {
         </Parte>
       </section>
 
-      <Parte titolo="Come si sostiene il sito">
+      <Parte titolo="Un sito gratuito">
         <p>
-          È un progetto personale e lo paga chi lo cura. Non vendiamo dati, nelle schede non ci sono link sponsorizzati e non c&apos;è pubblicità. Le
-          statistiche sulle visite, anonime, partono solo se le accetti: i dettagli sono nella pagina <a href="/privacy#cookie">Privacy e cookie</a>.
+          Il sito è gratuito per tutti e non vende niente. Non vendiamo dati, nelle schede non ci sono link sponsorizzati e oggi non c&apos;è pubblicità. Le statistiche sulle
+          visite, anonime, partono solo se le accetti: i dettagli sono nella pagina <a href="/privacy#cookie">Privacy e cookie</a>.
         </p>
       </Parte>
 
@@ -130,8 +126,8 @@ export default function Termini() {
       <Parte titolo="Contenuti e legge applicabile">
         <p>
           Testi, grafica, omini e calcolo sono di Chi Sarò Da Grande e non si possono copiare per usi commerciali. Le proposte inviate con
-          «Contribuisci» possono essere modificate e pubblicate nelle schede, senza compenso. Si applica la legge italiana; se qualcosa non va,
-          scrivici: rispondiamo.
+          «Contribuisci» possono essere modificate e pubblicate nelle schede, senza compenso. Si applica la legge italiana; per i consumatori
+          è competente il giudice del luogo di residenza. Prima di andare per vie legali, scrivici.
         </p>
       </Parte>
     </PaginaLegale>

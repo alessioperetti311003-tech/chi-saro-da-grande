@@ -1,20 +1,12 @@
 # Il questionario di orientamento
 
-Sul sito si chiama **questionario** (/questionario). È tutto gratuito, profilo compreso.
-
-## Due tempi: 20 domande per il profilo, altre 80 per renderlo più preciso
-
-Scelta di Alessio del 28 dicembre 2026: cento domande di seguito erano troppe. Le prime 20 (`diBreve` in `lib/percorso.ts`) sono le 13
-scelte multiple, che coprono tutti i 44 interessi, più luoghi, mondi, con chi, cose da evitare, classifica dei valori, mani o testa e
-anni di studio (a chi lavora: titolo e tempo, senza mani o testa). Danno il profilo completo. Le altre 80 sono facoltative e aperte a
-tutti: si aggiungono allo stesso profilo e il calcolo si rifà con tutte le risposte. Prova su persone simulate:
-`npx tsx scripts/prova-breve.ts` (con 20 domande il primo lavoro è tra i primi tre del calcolo completo circa 9 volte su 10). Sono
-simulazioni, non ragazzi veri.
+Sul sito si chiama **questionario** (/questionario). Il questionario e il
+profilo completo sono gratuiti (vedi «Flusso»).
 
 ## Come è fatto: quattro fasce da 100 domande, quattro parti da 25
 
 Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le parti coincidono con i quarti: alla fine di ognuna compare una tappa
-(illustrazione «scala», all'ultima «gioia»), solo nelle altre 80 domande. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
+(illustrazione «scala», all'ultima «gioia») al 25, 50, 75 e 100%. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
 
 | Parte | Domande | Com'è fatta |
 |---|---|---|
@@ -63,24 +55,17 @@ sfide giocate a favore della carriera. Esiti dell'8 dicembre 2026 nelle ultime d
 
 ## Flusso
 
-Tutto succede nel browser: il server consegna pagine uguali per tutti e non riceve risposte.
-
-1. Si sceglie la fascia e si risponde. Le risposte in corso stanno nel browser (`csdg-questionario-v6`; per le altre 80
-   `csdg-continua-<id>`), per fermarsi e riprendere.
-2. Alla fine il profilo si salva sul dispositivo (`lib/dispositivo.ts`, al massimo dieci) e si apre `/profilo/aperto?p=<id>`. Se il
-   browser non permette di salvare, il profilo si vede subito nella stessa pagina.
-3. «Copia il link personale» scrive le risposte compresse dopo il `#` dell'indirizzo (`lib/link-profilo.ts`): il browser non manda
-   quella parte al server. Chi apre il link vede il profilo e può salvarlo sul suo dispositivo. Le risposte lette da un link si
-   controllano sempre con `risposteValide`.
-4. «Il mio profilo» elenca i profili del dispositivo: aprire, continuare le domande, cancellare.
-
-Se cambiano domande o abbinamenti, si alza `versione` in `domande.json`: i profili vecchi restano nell'elenco con i lavori di allora, i
-link vecchi non si aprono più.
+1. Con gli account attivi, prima di iniziare si chiede l'email con la conferma «almeno 14 anni, oppure un genitore è d'accordo».
+2. Le risposte restano nel browser (chiave `csdg-questionario-v4`, con la versione dentro) fino alla fine.
+3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
+   `/profilo/[id]?k=chiave`.
+4. Il profilo completo si apre subito, per tutti. La colonna `sbloccato` della tabella `risultati` non si usa più.
+5. Senza account il risultato si calcola nel browser e si scarica in PDF.
 
 ## Report parte per parte
 
 `lib/report.ts` scrive, dalle risposte, un paragrafo per ognuna delle quattro parti (interessi, modo di lavorare e valori, situazione
-di oggi, duelli). Compare nel profilo e nel PDF: serve a rileggere il questionario e a parlarne con chi si vuole.
+di oggi, duelli). Compare nel profilo e nel PDF: serve a rileggere il questionario e a parlarne con qualcuno.
 
 ## Risultato e PDF
 
@@ -167,4 +152,4 @@ casuali (2.000): 230 carriere escono almeno una volta prime e 305 su 305 almeno 
 
 ## Profilo di esempio
 
-`/profilo/esempio` mostra il profilo di Luca, una persona inventata (liceo scientifico, volontario in ambulanza, pensa a medicina o a psicologia), calcolato con il motore vero. Serve a far vedere com'è fatto un profilo prima di rispondere, senza mostrare risultati di nessuno. Le risposte sono in `data/percorso/esempio.json`: dopo ogni modifica alle domande si rigenerano con `npx tsx scripts/genera-esempio.ts` e si controlla che i primi lavori restino coerenti con la persona (oggi: medico, psicologo, psicoterapeuta: lavori molto cercati, scelti apposta).
+`/profilo/esempio` mostra il profilo di Luca, una persona inventata (liceo scientifico, volontario in ambulanza, pensa a medicina o a psicologia), calcolato con il motore vero. Serve a far vedere com'è fatto un profilo prima di pagare, senza mostrare risultati di nessuno. Le risposte sono in `data/percorso/esempio.json`: dopo ogni modifica alle domande si rigenerano con `npx tsx scripts/genera-esempio.ts` e si controlla che i primi lavori restino coerenti con la persona (oggi: medico, psicologo, psicoterapeuta: lavori molto cercati, scelti apposta).

@@ -29,7 +29,7 @@ export default function ProfiloEsempio() {
           <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Profilo di esempio</p>
           <p className="mt-1 text-[19px] font-extrabold leading-[26px]">Luca è una persona inventata.</p>
           <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">
-            Ha risposto a tutte le 100 domande. Fa il quarto anno di liceo scientifico, è volontario in ambulanza e pensa a medicina o a psicologia. Le risposte le abbiamo date noi; il calcolo è quello vero
+            Fa il quarto anno di liceo scientifico, è volontario in ambulanza e pensa a medicina o a psicologia. Le risposte le abbiamo date noi; il calcolo è quello vero
             del questionario. Il tuo profilo sarà diverso, perché parte dalle tue risposte.
           </p>
         </div>
@@ -45,7 +45,7 @@ export default function ProfiloEsempio() {
         <section data-senza-invito className="mx-auto mt-10 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-6">
           <h2 className="text-[24px] font-extrabold leading-[30px]">E il tuo, come viene?</h2>
           <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-            Si comincia da 20 domande: il risultato parte da quello che piace a te, da quello che conta per te e da come vuoi lavorare.
+            Rispondi alle cento domande: il profilo parte da quello che piace a te, da quello che conta per te e da come vuoi lavorare.
           </p>
           <div className="mt-4 flex flex-col gap-3">
             <div>

@@ -868,12 +868,12 @@
  "tappe": [
   {
    "soglia": 25,
-   "titolo": "Prima parte fatta",
+   "titolo": "Un quarto è fatto",
    "testo": "Ci hai detto cosa ti piace fare. Adesso qualche domanda su come vuoi lavorare e su cosa conta per te."
   },
   {
    "soglia": 50,
-   "titolo": "Seconda parte fatta",
+   "titolo": "Sei a metà",
    "testo": "Adesso tocca a dove sei oggi: la scuola, gli studi o il lavoro."
   },
   {
@@ -884,7 +884,7 @@
   {
    "soglia": 100,
    "titolo": "Fatto",
-   "testo": "Tutte le domande hanno una risposta. Adesso aggiorniamo il tuo profilo."
+   "testo": "Cento risposte. Adesso mettiamo insieme il tuo profilo."
   }
  ],
  "domande": {
@@ -5682,6 +5682,7 @@
    "fase": "medie",
    "nome": "Sono alle medie",
    "descrizione": "Devo scegliere la scuola superiore",
+   "pagaGenitore": true,
    "pagine": [
     {
      "parte": 3,
@@ -5777,6 +5778,7 @@
    "fase": "superiori",
    "nome": "Sono alle superiori",
    "descrizione": "Devo scegliere cosa fare dopo il diploma",
+   "pagaGenitore": true,
    "pagine": [
     {
      "parte": 3,
@@ -5865,6 +5867,7 @@
    "fase": "formazione",
    "nome": "Sono all'università",
    "descrizione": "Studio dopo il diploma: università, ITS Academy o accademia",
+   "pagaGenitore": false,
    "pagine": [
     {
      "parte": 3,
@@ -5953,6 +5956,7 @@
    "fase": "lavoro",
    "nome": "Lavoro o cerco lavoro",
    "descrizione": "Voglio crescere, cambiare strada o ripartire",
+   "pagaGenitore": false,
    "pagine": [
     {
      "parte": 3,

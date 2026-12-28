@@ -1,30 +1,14 @@
 import type { NextConfig } from "next";
 
 // Intestazioni di sicurezza su tutte le pagine: niente incorporamento in altri siti, niente sniffing dei tipi,
-// niente fotocamera, microfono o posizione, referrer ridotto. La CSP lascia parlare le pagine solo con questo sito:
-// le risposte del questionario non possono uscire dal browser nemmeno per errore. «unsafe-inline» serve agli script di Next.js,
-// «wasm-unsafe-eval», blob e data al PDF creato nel browser. In sviluppo Next.js ha bisogno anche di eval.
-const CSP = [
-  "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""}`,
-  "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
-  "font-src 'self' data:",
-  "connect-src 'self' data: blob:",
-  "worker-src 'self' blob:",
-  "base-uri 'self'",
-  "object-src 'none'",
-  "frame-src 'none'",
-  "frame-ancestors 'none'",
-  "form-action 'self'",
-].join("; ");
+// niente fotocamera, microfono o posizione, referrer ridotto. La CSP è limitata a ciò che non rompe Next.js.
 const SICUREZZA = [
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "DENY" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   { key: "Strict-Transport-Security", value: "max-age=31536000" },
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), browsing-topics=()" },
-  { key: "Content-Security-Policy", value: CSP },
+  { key: "Content-Security-Policy", value: "base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'" },
 ];
 
 const nextConfig: NextConfig = {
@@ -38,15 +22,12 @@ const nextConfig: NextConfig = {
       { source: "/percorso", destination: "/questionario", permanent: false },
       { source: "/percorso/inizia", destination: "/questionario", permanent: false },
       { source: "/acquista", destination: "/questionario", permanent: false },
-      { source: "/acquista/fatto", destination: "/questionario", permanent: false },
+      { source: "/acquista/fatto", destination: "/profilo", permanent: false },
       { source: "/cookie", destination: "/privacy#cookie", permanent: false },
       { source: "/trasparenza", destination: "/termini#trasparenza", permanent: false },
       { source: "/recesso", destination: "/termini", permanent: false },
-      // Pagine tolte il 28 dicembre 2026, quando il sito è diventato gratuito e senza account.
-      { source: "/consulenza/:resto*", destination: "/", permanent: false },
-      { source: "/accedi", destination: "/profilo", permanent: false },
-      { source: "/account/:resto*", destination: "/profilo", permanent: false },
-      { source: "/profilo/:id([0-9a-f]{8}-[0-9a-f-]{27})", destination: "/profilo", permanent: false },
+      { source: "/consulenza", destination: "/profilo", permanent: false },
+      { source: "/consulenza/fatto", destination: "/profilo", permanent: false },
       // Carriere tolte dal catalogo il 7 dicembre 2026: portano alla più vicina.
       { source: "/carriere/analista-osint", destination: "/carriere/esperto-cybersecurity", permanent: false },
       { source: "/carriere/consulente-filosofico", destination: "/carriere/filosofo", permanent: false },

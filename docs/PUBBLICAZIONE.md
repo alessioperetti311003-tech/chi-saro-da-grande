@@ -1,28 +1,38 @@
 # Messa online: la lista di controllo
 
-Il sito è gratuito e senza dati personali: per andare online non servono partita IVA, Stripe, email o piano Vercel a pagamento. Il piano
-Hobby di Vercel vale per i progetti personali e non commerciali: se un giorno arrivano vendite, pubblicità o donazioni, va rivisto.
+Questa è la lista da seguire il giorno in cui il sito si apre ai motori di ricerca. Il sito è gratuito e non vende niente.
+Nessuna chiave va scritta nel codice o in chat: si incolla solo nei pannelli di Vercel e Supabase.
 
-## 1. Pubblicare
+## 1. Piano Vercel
 
-1. `npm run build` passa, il sito di anteprima è stato guardato da Alessio e c'è il suo sì.
-2. Unire la pull request su `main`: Vercel pubblica da solo.
-3. Provare online: home, 20 domande, PDF, link personale su un altro dispositivo, una proposta da «Contribuisci».
-4. Eliminare il database e le variabili che non servono più (`docs/SERVIZI.md`).
+Il piano Hobby va bene finché il progetto è personale e non commerciale: niente vendite, pubblicità o donazioni.
 
-## 2. Aprire a Google
+## 2. Email
 
-1. Con un dominio proprio: Vercel → Domains → collega il dominio, reindirizza `vercel.app`, imposta `SITO_URL=https://<dominio>`. Meglio
-   prima di aprire a Google, così non si cambia indirizzo dopo.
-2. `SITO_PUBBLICO=1` solo in Production, poi Redeploy. Controlla `/robots.txt` e `/sitemap.xml` (311 indirizzi).
-3. Google Search Console → aggiungi il sito → Sitemap → `sitemap.xml`. Bing Webmaster Tools → importa da Search Console.
+- Gmail va bene per partire (circa 500 email al giorno). Con il dominio proprio: Resend, dominio verificato (SPF, DKIM, DMARC),
+  `RESEND_API_KEY` e `EMAIL_MITTENTE`.
+- Prova: questionario finito, email con il profilo, link di accesso.
 
-## 3. Statistiche
+## 3. Dominio
 
-Vercel → progetto → Analytics → Enable; Speed Insights → Enable. Partono solo per chi accetta nel banner. Eventi: «Questionario
-iniziato», «Questionario finito», «Domande finite».
+- Vercel → Domains → acquista o collega il dominio, imposta il reindirizzamento da `vercel.app` al dominio.
+- `SITO_URL=https://<dominio>`; Supabase → Authentication → URL Configuration con il nuovo indirizzo.
 
-## 4. Ogni mese
+## 4. Statistiche
+
+- Vercel → progetto → Analytics → Enable; Speed Insights → Enable. Partono solo per chi accetta nel banner.
+- Eventi misurati: «Questionario iniziato», «Questionario finito».
+
+## 5. Motori di ricerca
+
+1. `SITO_PUBBLICO=1`, poi Redeploy. Controlla `/robots.txt` e `/sitemap.xml`.
+2. Google Search Console → aggiungi proprietà «Dominio» → verifica con il record TXT nei DNS di Vercel → Sitemap → `sitemap.xml`.
+3. Bing Webmaster Tools → importa da Search Console.
+4. Controlla dopo qualche giorno: pagine indicizzate, errori, ricerche.
+
+## 6. Sicurezza, ogni mese
 
 - `npm audit` a zero, richieste di Dependabot approvate dopo la build.
-- `GITHUB_TOKEN`: scade dopo un anno, va rinnovato. Se finisce in chat, in un file o in uno screenshot, si cambia subito.
+- Chiavi: tutte Sensitive su Vercel, ruotate se finiscono in chat, in un file o in uno screenshot.
+- Limite di spesa e avvisi su Vercel e Supabase.
+- `/api/stato` deve dire «collegato» per tutto ciò che serve.

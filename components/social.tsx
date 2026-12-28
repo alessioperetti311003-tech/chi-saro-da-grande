@@ -48,7 +48,7 @@ export function SezioneSocial() {
             <span className="evidenzia">Seguici</span> sui social
           </h2>
           <p className="mt-3 text-[18px] leading-[28px]">
-            Video e caroselli sui lavori e su come arrivarci. I contenuti sono gli stessi ovunque: scegli il social che usi di più.
+            Trovi i contenuti di Chi Sarò Da Grande su questi social. Sono gli stessi ovunque: scegli quello che usi di più.
           </p>
           <div className="mt-6 flex items-end gap-1" aria-hidden>
             <Omino nome="omino-designer" alt="" className="h-24 w-auto md:h-28" />

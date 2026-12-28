@@ -1,8 +1,8 @@
 # Chi Sarò Da Grande
 
-Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. **Trova il lavoro che ti somiglia**: un questionario, un profilo e 305 schede con la strada per arrivarci. È un progetto gratuito, senza registrazione: risposte e profilo restano nel browser di chi li fa.
+Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. Lo slogan è **«Parti dalla fine.»**: scegli il lavoro che vuoi fare e scopri cosa fare adesso, da dove sei, per arrivarci.
 
-Online: https://chi-saro-da-grande.vercel.app (fuori da Google finché `SITO_PUBBLICO` non vale 1, vedi `docs/PUBBLICAZIONE.md`).
+Online: https://chi-saro-da-grande.vercel.app (fuori da Google finché il sito è in costruzione).
 
 ## Stack
 
@@ -26,7 +26,6 @@ Poi apri http://localhost:3000.
 | --- | --- |
 | `app/page.tsx` | La pagina iniziale |
 | `app/carriere/` | Catalogo delle carriere (`/carriere`) e pagina di ogni carriera (`/carriere/<slug>`) |
-| `app/questionario/`, `app/profilo/`, `lib/percorso.ts` | Questionario, profilo e calcolo, tutto nel browser (vedi `docs/PERCORSO.md`) |
 | `app/contribuisci/`, `app/api/proposte/` | Proposte di modifica alle schede, revisionate prima di andare online (vedi `docs/PROPOSTE.md`) |
 | `components/proponi.tsx`, `components/modulo-proposta.tsx` | Banner «Proponi una modifica», link di approfondimento e modulo |
 | `data/` | Settori, indice delle carriere e schede complete in JSON (vedi `data/LEGGIMI.md`) |

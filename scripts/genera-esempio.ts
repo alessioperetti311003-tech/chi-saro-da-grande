@@ -1,7 +1,7 @@
 // Profilo di esempio: genera le risposte coerenti di una persona inventata (Luca, liceo scientifico, volontario in ambulanza, pensa a medicina o psicologia)
 // e le salva in data/percorso/esempio.json. Si lancia dalla cartella del progetto con: npx tsx scripts/genera-esempio.ts
 import { writeFileSync } from "node:fs";
-import { idDomande, rispostaValida, coppieDuelli, prossimeSfide, calcola, domandaVisibile, type Risposte } from "../lib/percorso";
+import { pagine, rispostaValida, coppieDuelli, prossimeSfide, calcola, domandaVisibile, type Risposte } from "../lib/percorso";
 import { reportParti } from "../lib/report";
 import { DOMANDE, carrierePercorso } from "../lib/percorso-dati";
 const d: any = DOMANDE; const car = carrierePercorso();
@@ -23,7 +23,7 @@ const materie: Record<string, any> = { "s-bio": { piace: 2, riesce: 2 }, "s-chi"
   "s-inf": { piace: 0, riesce: 1 }, "s-art": { piace: 0, riesce: 1 }, "s-dir": null, "s-lab": null, "s-mus": null };
 let r: Risposte = { versione: d.versione, fascia: "superiori", v: {} };
 const predefinite: string[] = [];
-for (const id of idDomande(d, "superiori")) {
+for (const p of pagine(d, "superiori") as any[]) for (const id of p.domande ?? []) {
   const q: any = d.domande[id];
   if (!domandaVisibile(r, q)) continue;
   if (id in fisse) r.v[id] = fisse[id];

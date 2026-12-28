@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${titolo} — Chi Sarò Da Grande`,
     description: c.inBreve,
     alternates: { canonical: `/carriere/${c.slug}` },
-    openGraph: { title: titolo, description: c.inBreve, url: `/carriere/${c.slug}`, type: "article", locale: "it_IT", siteName: "Chi Sarò Da Grande", images: ["/opengraph-image.png"] },
+    openGraph: { title: titolo, description: c.inBreve, url: `/carriere/${c.slug}`, type: "article" },
   };
 }
 
