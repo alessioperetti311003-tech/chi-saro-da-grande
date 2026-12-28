@@ -76,13 +76,13 @@ VERSIONI = {
     "studenti": MEDIE | dict(bivi=["Che superiori scelgo?", "Che università faccio?", "Che lavoro faccio?"]),
 }
 
-# L'offerta, dal 28 dicembre 2026: anteprima gratis, profilo completo compreso nella consulenza.
+# L'offerta, dal 28 dicembre 2026: 20 domande e anteprima gratis, altre 80 domande dopo la prenotazione, profilo completo compreso nella consulenza.
 # «gratis» è la riserva se il commercialista non conferma: OFFERTA=gratis python3 scripts/volantino.py
 OFFERTE = {
     "consulenza": dict(
         riquadro="Un’anteprima<br>del tuo profilo",
-        testo="<b>Parti da 100 domande, gratis.</b><br>Il profilo completo è nella consulenza di 45 minuti, 29,99 €.",
-        fronte="Questionario e anteprima sono gratis. Il profilo completo è compreso nella consulenza, 29,99 €."),
+        testo="<b>Parti da 20 domande, gratis.</b><br>Il profilo completo è nella consulenza di 45 minuti, 29,99 €.",
+        fronte="Le prime 20 domande e l’anteprima sono gratis. Il profilo completo è compreso nella consulenza, 29,99 €."),
     "gratis": dict(
         riquadro="I lavori che ti somigliano<br>e come arrivarci",
         testo="<b>Parti da 100 domande, gratis.</b><br>La consulenza di 45 minuti è facoltativa, 29,99 €.",
