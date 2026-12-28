@@ -33,7 +33,7 @@ export function salvaScelta(x: { statistiche: boolean; marketing?: boolean }) {
 // Riapre il banner (link «Preferenze cookie» in fondo alla pagina).
 export const apriPreferenze = () => window.dispatchEvent(new Event("csdg-preferenze"));
 
-// Eventi per le statistiche (questionario iniziato e finito, pagamento avviato, consulenza prenotata).
+// Eventi per le statistiche (questionario iniziato e finito).
 // Senza consenso lo script non è caricato e la chiamata non fa nulla. Mai dati personali nelle proprietà.
 export async function evento(nome: string, proprieta?: Record<string, string | number | boolean>) {
   if (typeof window === "undefined" || !leggiScelta()?.statistiche) return;

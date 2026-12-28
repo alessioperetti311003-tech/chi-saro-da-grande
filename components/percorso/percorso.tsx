@@ -33,7 +33,7 @@ import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
 export const CHIAVE_PERCORSO = "csdg-questionario-v4";
 export const CHIAVE_ULTIMO = "csdg-ultimo-profilo";
-type Stato = { risposte: Risposte; pagina: number; tappe: number[]; email: string; consenso: boolean };
+type Stato = { risposte: Risposte; pagina: number; tappe: number[]; email: string; consenso: boolean; senza?: boolean };
 
 function leggi(versione: string): Stato | null {
   try {
@@ -49,7 +49,7 @@ function scrivi(chiave: string, valore: unknown) {
   } catch {}
 }
 
-export type Servizi = { account: boolean; email: boolean; pagamento: boolean; prezzo: string; utente: string | null };
+export type Servizi = { account: boolean; email: boolean; utente: string | null };
 
 const serveSfida = (p: Pagina, r: Risposte) =>
   p.tipo === "domande" && p.domande.some((id) => id.startsWith("sfida-") && Number(id.split("-")[1]) >= (r.sfide?.coppie.length ?? 0));
@@ -73,6 +73,7 @@ export function Percorso({
   const [tappa, setTappa] = useState<Tappa | null>(null);
   const [email, setEmail] = useState("");
   const [consenso, setConsenso] = useState(false);
+  const [senza, setSenza] = useState(false); // senza email: il profilo non si salva, resta su questo dispositivo
   const [emailOk, setEmailOk] = useState(false);
   const [ultimo, setUltimo] = useState<{ id: string; chiave: string } | null>(null);
   const [salvataggio, setSalvataggio] = useState<"" | "invio" | "errore">("");
@@ -80,6 +81,7 @@ export function Percorso({
   const cima = useRef<HTMLDivElement>(null);
   const pagine = useMemo(() => costruisciPagine(domande, risposte.fascia), [domande, risposte.fascia]);
   const chiediEmail = servizi.account && !servizi.utente;
+  const salva = servizi.account && (!senza || !!servizi.utente);
 
   useEffect(() => {
     const s = leggi(domande.versione);
@@ -89,7 +91,8 @@ export function Percorso({
       setTappe(s.tappe);
       setEmail(s.email);
       setConsenso(s.consenso);
-      setEmailOk(!!s.email && s.consenso);
+      setSenza(!!s.senza);
+      setEmailOk(!!s.senza || (!!s.email && s.consenso));
     }
     try {
       setUltimo(JSON.parse(localStorage.getItem(CHIAVE_ULTIMO) ?? "null"));
@@ -98,8 +101,8 @@ export function Percorso({
   }, [domande.versione]);
 
   useEffect(() => {
-    if (pronto) scrivi(CHIAVE_PERCORSO, { risposte, pagina, tappe, email, consenso });
-  }, [risposte, pagina, tappe, email, consenso, pronto]);
+    if (pronto) scrivi(CHIAVE_PERCORSO, { risposte, pagina, tappe, email, consenso, senza });
+  }, [risposte, pagina, tappe, email, consenso, senza, pronto]);
 
   const p = pagine[Math.min(pagina, pagine.length - 1)];
 
@@ -115,12 +118,13 @@ export function Percorso({
 
   // Finito: il profilo si salva sul server e si apre la sua pagina.
   useEffect(() => {
-    if (!pronto || p.tipo !== "risultato" || !servizi.account || salvataggio) return;
+    if (!pronto || p.tipo !== "risultato" || !salva || salvataggio) return;
     setSalvataggio("invio");
     fetch("/api/risultati", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ risposte, email }),
+      signal: AbortSignal.timeout?.(20_000),
     })
       .then(async (r) => {
         const x = await r.json().catch(() => ({}));
@@ -132,7 +136,7 @@ export function Percorso({
         window.location.href = `/profilo/${x.id}?k=${x.chiave}&nuovo=1`;
       })
       .catch(() => setSalvataggio("errore"));
-  }, [p, pronto, servizi.account, salvataggio, risposte, email]);
+  }, [p, pronto, salva, salvataggio, risposte, email]);
 
   const vai = (n: number) => {
     setPagina(n);
@@ -144,6 +148,8 @@ export function Percorso({
       const nuove = { ...r.v };
       if (v === undefined) delete nuove[id];
       else nuove[id] = v;
+      // La stessa offerta non può essere insieme la migliore e la peggiore: la seconda si sceglie di nuovo.
+      if (id === "offerta-meglio" && nuove["offerta-peggio"] === v) delete nuove["offerta-peggio"];
       return { ...r, v: nuove };
     });
   const ricomincia = () => {
@@ -186,35 +192,46 @@ export function Percorso({
           setConsenso={setConsenso}
           servizi={servizi}
           ultimo={ultimo}
-          onContinua={() => setEmailOk(true)}
+          onContinua={() => {
+            setSenza(false);
+            setEmailOk(true);
+          }}
+          onSenza={() => {
+            setEmail("");
+            setConsenso(false);
+            setSenza(true);
+            setEmailOk(true);
+          }}
         />
       </main>
     );
   }
 
   if (p.tipo === "risultato") {
-    if (servizi.account) {
+    if (salva && salvataggio !== "errore") {
       return (
         <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-12">
-          <div className="mx-auto max-w-xl text-center" aria-live="polite">
-            {salvataggio === "errore" ? (
-              <>
-                <h1 className="text-[28px] font-extrabold">Non sono riuscito a salvare il profilo</h1>
-                <p className="mt-3 text-[17px] text-ink-muted">Le risposte sono ancora qui. Controlla la connessione e riprova.</p>
-                <button type="button" onClick={() => setSalvataggio("")} className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold">
-                  Riprova
-                </button>
-              </>
-            ) : (
-              <h1 className="text-[28px] font-extrabold">Sto preparando il tuo profilo…</h1>
-            )}
-          </div>
+          <h1 className="text-center text-[28px] font-extrabold" aria-live="polite">
+            Sto preparando il tuo profilo…
+          </h1>
         </main>
       );
     }
     const ris = calcola(domande, risposte, carriere);
     return (
       <main ref={cima} className="scroll-mt-20 px-6 pb-16 pt-8">
+        <div className="mx-auto mb-8 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]" role="status">
+          {salva ? (
+            <>
+              <p>In questo momento non riusciamo a salvare il profilo né a mandartelo via email. Eccolo qui: scarica il PDF per tenerlo.</p>
+              <button type="button" onClick={() => setSalvataggio("")} className="mt-3 rounded-pill border-2 border-ink bg-surface px-5 py-2 text-[15px] font-extrabold">
+                Riprova a salvarlo
+              </button>
+            </>
+          ) : (
+            <p>Questo profilo resta solo in questo browser: scarica il PDF per tenerlo. Lo rivedi tornando sul questionario, finché non lo ricominci.</p>
+          )}
+        </div>
         <Risultato
           domande={domande}
           fascia={risposte.fascia ?? "superiori"}
@@ -270,7 +287,7 @@ export function Percorso({
           <section>
             <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[40px] md:leading-[46px]">Dove sei adesso?</h1>
             <p className="mt-2 text-[18px] leading-[28px] text-ink-muted">
-              L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti.
+              L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti ed è gratis.
             </p>
             {!chiediEmail && <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>}
             <div role="radiogroup" aria-label="Dove sei adesso" className="mt-6 grid gap-3 sm:grid-cols-2">
@@ -351,6 +368,7 @@ function SchermataEmail({
   servizi,
   ultimo,
   onContinua,
+  onSenza,
 }: {
   email: string;
   setEmail: (x: string) => void;
@@ -359,6 +377,7 @@ function SchermataEmail({
   servizi: Servizi;
   ultimo: { id: string; chiave: string } | null;
   onContinua: () => void;
+  onSenza: () => void;
 }) {
   const valida = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
   return (
@@ -368,16 +387,10 @@ function SchermataEmail({
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
         {servizi.email
-          ? "Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro."
+          ? "Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «Il mio profilo». È tutto gratis e non la usiamo per altro."
           : "Salviamo il profilo con questo indirizzo e alla fine ti diamo il link personale per riaprirlo: conservalo. Non usiamo l'email per altro."}
       </p>
       <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>
-      {servizi.pagamento && (
-        <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
-          Rispondere è gratuito. Il profilo con i risultati costa {servizi.prezzo}, una volta sola: lo sblocca un maggiorenne alla fine del
-          questionario.
-        </p>
-      )}
       <form
         className="mt-6"
         onSubmit={(e) => {
@@ -401,7 +414,7 @@ function SchermataEmail({
         <label className="mt-4 flex gap-3 text-[15px] leading-[22px]">
           <input type="checkbox" checked={consenso} onChange={(e) => setConsenso(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
           <span>
-            Ho almeno 14 anni, oppure un genitore sa che faccio il questionario. Ho letto l&apos;
+            Ho almeno 14 anni e ho letto l&apos;
             <a href="/privacy" className="font-bold underline">
               informativa privacy
             </a>
@@ -416,6 +429,15 @@ function SchermataEmail({
           Continua
         </button>
       </form>
+      <div className="mt-8 rounded-md border-2 border-line bg-surface-raised p-4">
+        <p className="text-[16px] font-extrabold">Hai meno di 14 anni, o non vuoi lasciare l&apos;email?</p>
+        <p className="mt-1 text-[15px] leading-[22px] text-ink-muted">
+          Il questionario e il profilo sono gli stessi. Il profilo però resta solo su questo dispositivo e lo tieni in PDF.
+        </p>
+        <button type="button" onClick={onSenza} className="mt-3 rounded-pill border-2 border-line bg-surface px-5 py-2.5 text-[15px] font-extrabold hover:border-ink">
+          Continua senza email
+        </button>
+      </div>
       <p className="mt-6 text-[15px] text-ink-muted">
         Hai già fatto il questionario?{" "}
         {ultimo ? (

@@ -1,45 +1,28 @@
 # Messa online: la lista di controllo
 
-Questa è la lista da seguire il giorno in cui il sito passa dai pagamenti di prova a quelli veri e si apre ai motori di ricerca.
-La guida passo per passo, con le spiegazioni, è nel documento «Chi Sarò Da Grande: guida alla messa online» (8 dicembre 2026).
-Nessuna chiave va scritta nel codice o in chat: si incolla solo nei pannelli di Vercel, Stripe e Supabase.
+Il sito è gratuito: per andare online non servono partita IVA, Stripe o piano Vercel a pagamento. Il piano
+Hobby di Vercel vale per i progetti personali e non commerciali: se un giorno arrivano vendite, pubblicità o donazioni, va rivisto.
 
-## 1. Prima di vendere (obbligatorio)
+## 1. Pubblicare
 
-1. Partita IVA aperta (con il commercialista: codice ATECO e regime) e dati scritti in `lib/sito.ts` (`sede`, `partitaIva`).
-2. Vercel: piano **Pro** (il piano Hobby è solo per uso non commerciale).
-3. Stripe in modalità live: account verificato, IBAN, descrittore dell'estratto conto chiaro (per esempio `CHISARODAGRANDE`),
-   Radar attivo. Su Vercel: `STRIPE_SECRET_KEY` live (Sensitive).
-4. Webhook live su `https://<sito>/api/stripe/webhook`, eventi `checkout.session.completed` e
-   `checkout.session.async_payment_succeeded`; il segreto in `STRIPE_WEBHOOK_SECRET` (Sensitive).
-5. `PAGAMENTO_ATTIVO=1`, poi Redeploy. Prova un acquisto vero da 9,99 € e rimborsalo da Stripe.
+1. `npm run build` passa, il sito di anteprima è stato guardato da Alessio e c'è il suo sì.
+2. Unire la pull request su `main`: Vercel pubblica da solo.
+3. Provare online: home, questionario con email e senza, arrivo dell'email, PDF, accesso, cancellazione. `/api/stato` deve dire «ok».
+4. Togliere le variabili che non servono più (`docs/SERVIZI.md`).
 
-## 2. Email
+## 2. Aprire a Google
 
-- Gmail va bene per partire (circa 500 email al giorno). Con il dominio proprio: Resend, dominio verificato (SPF, DKIM, DMARC),
-  `RESEND_API_KEY` e `EMAIL_MITTENTE`.
-- Prova: questionario finito, link di accesso, conferma d'ordine, conferma della consulenza, ricevuta di recesso.
+1. Con un dominio proprio: Vercel → Domains → collega il dominio, reindirizza `vercel.app`, imposta `SITO_URL=https://<dominio>`. Meglio
+   prima di aprire a Google, così non si cambia indirizzo dopo.
+2. `SITO_PUBBLICO=1` solo in Production, poi Redeploy. Controlla `/robots.txt` e `/sitemap.xml` (310 indirizzi).
+3. Google Search Console → aggiungi il sito → Sitemap → `sitemap.xml`. Bing Webmaster Tools → importa da Search Console.
 
-## 3. Dominio
+## 3. Statistiche
 
-- Vercel → Domains → acquista o collega il dominio, imposta il reindirizzamento da `vercel.app` al dominio.
-- `SITO_URL=https://<dominio>`; Supabase → Authentication → URL Configuration con il nuovo indirizzo; webhook Stripe aggiornato.
+Vercel → progetto → Analytics → Enable; Speed Insights → Enable. Partono solo per chi accetta nel banner. Eventi: «Questionario
+iniziato», «Questionario finito».
 
-## 4. Statistiche
+## 4. Dopo
 
-- Vercel → progetto → Analytics → Enable; Speed Insights → Enable. Partono solo per chi accetta nel banner.
-- Eventi misurati: «Questionario iniziato», «Questionario finito», «Pagamento profilo avviato», «Consulenza avviata».
-
-## 5. Motori di ricerca
-
-1. `SITO_PUBBLICO=1`, poi Redeploy. Controlla `/robots.txt` e `/sitemap.xml`.
-2. Google Search Console → aggiungi proprietà «Dominio» → verifica con il record TXT nei DNS di Vercel → Sitemap → `sitemap.xml`.
-3. Bing Webmaster Tools → importa da Search Console.
-4. Controlla dopo qualche giorno: pagine indicizzate, errori, ricerche.
-
-## 6. Sicurezza, ogni mese
-
-- `npm audit` a zero, richieste di Dependabot approvate dopo la build.
-- Chiavi: tutte Sensitive su Vercel, ruotate se finiscono in chat, in un file o in uno screenshot.
-- Limite di spesa e avvisi su Vercel e Supabase; Stripe → Radar → controlla i pagamenti segnalati.
-- `/api/stato` deve dire «collegato» per tutto ciò che serve.
+Il sito va avanti da solo; i pochi casi in cui serve un intervento sono in `docs/SERVIZI.md`. Le schede dichiarano la data di verifica e
+rimandano alle fonti.

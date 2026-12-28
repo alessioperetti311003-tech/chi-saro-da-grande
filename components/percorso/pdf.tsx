@@ -315,7 +315,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
           ))}
         </View>
         <Text style={[s.muted, { fontSize: 8.5, marginTop: 8, lineHeight: 1.4 }]}>
-          {AVVERTENZA_PROFILO} Le schede delle carriere, con fonti ufficiali e date di verifica, sono su chi-saro-da-grande.vercel.app.
+          {AVVERTENZA_PROFILO} Le schede delle carriere, con fonti ufficiali e date di verifica, sono su {window.location.host}.
         </Text>
         <Piede data={data} />
       </Page>

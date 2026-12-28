@@ -1,13 +1,13 @@
-// «Il mio profilo»: tutti i profili, il report, il PDF e le consulenze in un posto solo.
+// «Il mio profilo»: tutti i profili, il report e il PDF in un posto solo.
 // Senza accesso mostra i profili aperti su questo dispositivo; con l'email li ritrovi ovunque.
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
-import { CancellaRisultato, Esci, ModuloAccesso } from "@/components/account";
+import { CancellaRisultato, CancellaTutto, Esci, ModuloAccesso } from "@/components/account";
 import { ProfiliDispositivo, SchedaProfilo } from "@/components/profilo";
 import { Icona } from "@/components/home";
 import { supabaseSessione } from "@/lib/supabase/server";
 import { riepiloga } from "@/lib/riepilogo-profili";
-import { accountAttivi, consulenzeAttive, emailAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
+import { accountAttivi, emailAttive } from "@/lib/servizi";
 
 export const metadata: Metadata = {
   title: "Il mio profilo — Chi Sarò Da Grande",
@@ -28,26 +28,16 @@ const SCORCIATOIE = [
     testo: "Tutti i lavori, con il percorso per arrivarci.",
     icona: "segnaposto",
   },
-  {
-    href: "/contribuisci",
-    nome: "Contribuisci",
-    testo: "Hai visto un dato da correggere? Segnalalo.",
-    icona: "persone",
-  },
 ];
 
 export default async function PaginaMioProfilo() {
   const sb = await supabaseSessione();
   const { data: u } = sb ? await sb.auth.getUser() : { data: { user: null } };
-  const consulenza = {
-    attiva: consulenzeAttive(),
-    prezzo: prezzoConsulenzaTesto(),
-  };
   const righe =
     u.user && sb
-      ? ((await sb.from("risultati").select("id, chiave, creato, fascia, versione, sbloccato, risposte").order("creato", { ascending: false })).data ?? [])
+      ? ((await sb.from("risultati").select("id, chiave, creato, fascia, versione, risposte").order("creato", { ascending: false })).data ?? [])
       : [];
-  const profili = u.user ? await riepiloga(righe, u.user.email) : [];
+  const profili = u.user ? riepiloga(righe) : [];
   const accesso = accountAttivi() && emailAttive();
 
   return (
@@ -63,7 +53,7 @@ export default async function PaginaMioProfilo() {
               {u.user && <Esci />}
             </div>
             <p className="mt-3 max-w-2xl text-[18px] leading-[28px]">
-              Qui ritrovi tutto: i lavori più vicini, il report del questionario parte per parte, il PDF e le consulenze.
+              Qui ritrovi tutto: i lavori più vicini, il report del questionario parte per parte, e il PDF.
             </p>
             {u.user && <p className="mt-2 text-[15px] text-ink-muted">Sei entrato come {u.user.email}.</p>}
           </div>
@@ -86,23 +76,25 @@ export default async function PaginaMioProfilo() {
                 ) : (
                   <div className="space-y-4">
                     {profili.map((p) => (
-                      <SchedaProfilo key={p.id} p={p} consulenza={consulenza} azione={<CancellaRisultato id={p.id} />} />
+                      <SchedaProfilo key={p.id} p={p} azione={<CancellaRisultato id={p.id} />} />
                     ))}
                   </div>
                 )}
+                <div className="mt-4">
+                  <CancellaTutto profili={profili.map((p) => p.id)} />
+                </div>
               </section>
             )}
 
             <ProfiliDispositivo
               escludi={profili.map((p) => p.id)}
-              consulenza={consulenza}
               titolo={u.user ? "Aperti su questo dispositivo" : "I tuoi profili"}
               vuoto={
                 u.user ? null : (
                   <section className="rounded-md border-2 border-ink bg-surface-raised p-6">
                     <h2 className="text-[22px] font-extrabold">Non hai ancora un profilo qui</h2>
                     <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">
-                      Il profilo nasce dal questionario: 100 domande in quattro parti. Se l&apos;hai già fatto, entra con la tua email qui sotto oppure apri il
+                      Il profilo nasce dal questionario: 100 domande in quattro parti, gratis. Se l&apos;hai già fatto, entra con la tua email qui sotto oppure apri il
                       link che ti è arrivato per posta.
                     </p>
                     <a href="/questionario" className="mt-4 inline-block rounded-pill border-2 border-ink bg-highlight px-5 py-2.5 text-[16px] font-extrabold">
@@ -119,7 +111,7 @@ export default async function PaginaMioProfilo() {
                   Ritrova tutto con la tua email
                 </h2>
                 <p className="mt-2 text-[16px] leading-[24px]">
-                  Ti mandiamo un link: lo apri e vedi tutti i profili e le consulenze fatti con quella email, anche da un altro telefono o computer.
+                  Ti mandiamo un link: lo apri e vedi tutti i profili fatti con quella email, anche da un altro telefono o computer.
                 </p>
                 {accesso ? (
                   <ModuloAccesso prossima="/profilo" />
@@ -132,7 +124,7 @@ export default async function PaginaMioProfilo() {
             )}
 
             <section aria-label="Scorciatoie">
-              <ul className="grid gap-3 sm:grid-cols-3">
+              <ul className="grid gap-3 sm:grid-cols-2">
                 {SCORCIATOIE.map((s) => (
                   <li key={s.href}>
                     <a href={s.href} className="flex h-full flex-col gap-2 rounded-md border-2 border-line bg-surface-raised p-4 hover:border-ink">
@@ -147,7 +139,7 @@ export default async function PaginaMioProfilo() {
 
             <p className="text-[14px] leading-[21px] text-ink-muted">
               Questo dispositivo ricorda i profili che apri, solo nel browser, per ritrovarli qui. Chi usa lo stesso dispositivo li può vedere: se non è il tuo,
-              usa «Togli da questo dispositivo».
+              usa «Togli da questo dispositivo». Per cancellare un profilo per sempre, entra con la tua email.
             </p>
           </div>
         </div>

@@ -1,5 +1,5 @@
 // Client Supabase sul server. «sessione» legge l'utente dai cookie tecnici di accesso;
-// «amministratore» usa la chiave segreta e serve solo per operazioni del server (acquisti, link personali).
+// «amministratore» usa la chiave segreta e serve solo per operazioni del server (salvataggio, link personali).
 import { createServerClient } from "@supabase/ssr";
 import { createClient } from "@supabase/supabase-js";
 import { cookies } from "next/headers";

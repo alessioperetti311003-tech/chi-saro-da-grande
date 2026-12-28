@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
       // Pagine personali o di servizio: niente da cercare lì.
-      disallow: ["/api/", "/profilo", "/account", "/accedi", "/consulenza"],
+      disallow: ["/api/", "/profilo", "/account", "/accedi"],
     },
     sitemap: `${sito}/sitemap.xml`,
     host: sito,

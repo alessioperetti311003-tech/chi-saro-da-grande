@@ -1,7 +1,6 @@
 // Inviti al questionario nelle pagine del catalogo e delle schede: dicono cosa si scopre rispondendo
-// e quanto costa il profilo, senza inviti rivolti ai minori a comprare.
+// e dove vedere un profilo di esempio.
 import { Illustrazione, Pulsante } from "@/components/ui";
-import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
 
 const TOTALE = 305;
 
@@ -13,13 +12,11 @@ function Spunta() {
   );
 }
 
-// Riga sul prezzo: chi risponde sa subito cosa è gratis e cosa si paga.
-export function NotaPrezzo({ esempio = true }: { esempio?: boolean }) {
+// Riga sotto i pulsanti: è tutto gratuito, e c'è un esempio da guardare.
+export function NotaGratis({ esempio = true }: { esempio?: boolean }) {
   return (
     <p className="text-[14px] leading-[21px] text-ink-muted">
-      {pagamentoObbligatorio()
-        ? `Rispondere è gratis. Il profilo completo costa ${prezzoTesto()}, una volta sola.`
-        : "Rispondere e vedere il profilo è gratis."}
+      Rispondere e vedere il profilo è gratis.
       {esempio && (
         <>
           {" "}
@@ -68,7 +65,7 @@ export function InvitoScheda() {
         <div>
           <Pulsante href="/questionario">Scoprilo con il questionario</Pulsante>
         </div>
-        <NotaPrezzo />
+        <NotaGratis />
       </div>
     </section>
   );
@@ -87,7 +84,7 @@ export function InvitoFineScheda() {
         <div>
           <Pulsante href="/questionario">Inizia il questionario</Pulsante>
         </div>
-        <NotaPrezzo />
+        <NotaGratis />
       </div>
     </section>
   );
@@ -109,7 +106,7 @@ export function InvitoCatalogo() {
           Il questionario li mette in ordine per te, dal più vicino ai tuoi interessi e a quello che conta per te.
         </p>
         <div className="mt-2">
-          <NotaPrezzo />
+          <NotaGratis />
         </div>
       </div>
       <div className="shrink-0">

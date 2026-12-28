@@ -16,7 +16,6 @@ create table if not exists public.risultati (
 alter table public.risultati add column if not exists email text;
 alter table public.risultati add column if not exists chiave text;
 alter table public.risultati add column if not exists sbloccato boolean not null default true;
-alter table public.risultati drop column if exists acquisto_id cascade;
 update public.risultati set chiave = replace(gen_random_uuid()::text, '-', '') where chiave is null;
 create index if not exists risultati_email on public.risultati (lower(email));
 alter table public.risultati enable row level security;
@@ -28,35 +27,6 @@ drop policy if exists "cancello i miei risultati" on public.risultati;
 create policy "cancello i miei risultati" on public.risultati for delete
   using (auth.uid() = user_id or lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
 
--- Acquisti: li scrive solo il server, dopo la conferma di Stripe. Un acquisto sblocca un profilo.
-create table if not exists public.acquisti (
-  id uuid primary key default gen_random_uuid(),
-  stripe_sessione text unique not null,
-  email text not null,
-  importo integer not null,
-  creato timestamptz not null default now()
-);
-alter table public.acquisti add column if not exists risultato_id uuid references public.risultati(id) on delete set null;
-alter table public.acquisti drop column if exists codice;
-alter table public.acquisti drop column if exists fascia;
-alter table public.acquisti drop column if exists per_altri;
-alter table public.acquisti enable row level security;
-drop policy if exists "leggo i miei acquisti" on public.acquisti;
-create policy "leggo i miei acquisti" on public.acquisti for select
-  using (lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
-
--- Richieste di recesso: le scrive solo il server.
-create table if not exists public.recessi (
-  id uuid primary key default gen_random_uuid(),
-  email text not null,
-  riferimento text,
-  messaggio text,
-  creato timestamptz not null default now()
-);
-alter table public.recessi add column if not exists nome text;
-alter table public.recessi add column if not exists contratto text;
-alter table public.recessi enable row level security;
-
 -- Limiti contro gli abusi (troppe email o richieste dallo stesso indirizzo). Si salva solo un'impronta cifrata,
 -- mai l'indirizzo IP in chiaro; le righe più vecchie di un giorno si cancellano da sole. Solo il server le usa.
 create table if not exists public.limiti (
@@ -67,25 +37,15 @@ create table if not exists public.limiti (
 create index if not exists limiti_chiave_creato on public.limiti (chiave, creato);
 alter table public.limiti enable row level security;
 
--- Consulenze individuali di orientamento: un orario alla volta, confermato dopo il pagamento.
--- Solo il server le legge e le scrive (nessuna policy per gli utenti).
-create table if not exists public.consulenze (
-  id uuid primary key default gen_random_uuid(),
-  risultato_id uuid references public.risultati(id) on delete set null,
-  inizio timestamptz not null,
-  durata int not null default 50,
-  nome text not null,
-  cognome text not null,
-  email text not null,
-  telefono text not null,
-  minorenne boolean not null default false,
-  note text,
-  stato text not null default 'in_attesa',
-  scadenza timestamptz,
-  stripe_sessione text unique,
-  importo int,
-  video text,
-  creato timestamptz not null default now()
-);
-create unique index if not exists consulenze_orario_occupato on public.consulenze (inizio) where stato in ('in_attesa', 'confermata');
-alter table public.consulenze enable row level security;
+-- Scadenza automatica: «aperto» è l'ultima volta che il profilo è stato aperto. La funzione «pulizia» gira da sola ogni giorno
+-- (vercel.json) e cancella i profili non aperti da 24 mesi, gli account non usati da 24 mesi e quelli mai confermati da 30 giorni.
+alter table public.risultati add column if not exists aperto timestamptz not null default now();
+create or replace function public.pulizia() returns void language plpgsql security definer set search_path = '' as $$
+begin
+  delete from public.limiti where creato < now() - interval '1 day';
+  delete from public.risultati where aperto < now() - interval '24 months';
+  delete from auth.users where coalesce(last_sign_in_at, created_at) < now() - interval '24 months'
+    or (last_sign_in_at is null and created_at < now() - interval '30 days');
+end $$;
+revoke all on function public.pulizia() from public, anon, authenticated;
+grant execute on function public.pulizia() to service_role;

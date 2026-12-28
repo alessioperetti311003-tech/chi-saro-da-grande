@@ -15,11 +15,10 @@ export default function Privacy() {
     >
       <Riquadro titolo="In breve">
         <ul>
-          <li>Per il questionario ti chiediamo solo l&apos;email, per mandarti il profilo e farti rientrare. Niente nome, foto o posizione.</li>
-          <li>Nome, cognome e telefono li chiediamo solo a chi prenota una consulenza.</li>
-          <li>Mentre rispondi, le risposte restano sul tuo dispositivo. Arrivano a noi solo alla fine, per calcolare e salvare il profilo.</li>
+          <li>Per il questionario ti chiediamo solo l&apos;email, per mandarti il profilo e farti rientrare. Se preferisci, continui senza email. Niente nome, foto o posizione.</li>
+          <li>Mentre rispondi, le risposte restano sul tuo dispositivo. Se hai lasciato l&apos;email, arrivano a noi alla fine, per calcolare e salvare il profilo. Senza email non ci arrivano.</li>
           <li>Niente pubblicità e niente cookie di profilazione. Le statistiche sulle visite, anonime e senza cookie, partono solo se le accetti nel banner.</li>
-          <li>Sotto i 14 anni serve che un genitore sia d&apos;accordo. Puoi cancellare tutto quando vuoi.</li>
+          <li>Sotto i 14 anni il questionario si fa senza email. Puoi cancellare tutto da solo, quando vuoi.</li>
         </ul>
       </Riquadro>
 
@@ -36,20 +35,7 @@ export default function Privacy() {
             Base giuridica: il servizio che chiedi (art. 6.1.b GDPR).
           </li>
           <li>
-            <strong>Pagamento</strong>, se sblocchi il profilo completo: email, importo, data e codice della transazione. I dati della carta li
-            tratta Stripe e non passano dal sito. Basi giuridiche: contratto e obblighi fiscali (art. 6.1.b e 6.1.c).
-          </li>
-          <li>
-            <strong>Consulenza di orientamento</strong>, se la prenoti: nome, cognome, email, telefono, data e ora, eventuali note e il collegamento
-            con il tuo profilo, per organizzarla e svolgerla. Base giuridica: contratto (art. 6.1.b). La videochiamata non viene registrata.
-          </li>
-          <li>
-            <strong>Proposte con «Contribuisci»</strong>: solo quello che scrivi, in un archivio privato che vede il team. Base giuridica:
-            legittimo interesse a migliorare le schede (art. 6.1.f).
-          </li>
-          <li>
-            <strong>Recesso</strong>, se lo chiedi: nome, email, contratto, riferimento, messaggio, data e ora, per gestirlo e mandarti la
-            ricevuta. Base giuridica: obbligo di legge (art. 6.1.c).
+            <strong>Email che ci scrivi</strong>: indirizzo e messaggio, per risponderti. Base giuridica: legittimo interesse a rispondere (art. 6.1.f).
           </li>
           <li>
             <strong>Dati tecnici di navigazione</strong> (indirizzo IP, browser, pagine richieste), registrati dal servizio che ospita il sito
@@ -59,9 +45,8 @@ export default function Privacy() {
           </li>
           <li>
             <strong>Statistiche sulle visite</strong>, solo se le accetti: quali pagine si aprono, da quale tipo di dispositivo e paese, quanto
-            è veloce il sito, e alcuni passaggi (questionario iniziato, finito, pagamento avviato). Usiamo Vercel Web Analytics e Speed Insights,
-            che non usano cookie e non riconoscono la stessa persona da un giorno all&apos;altro. Le pagine del profilo, dell&apos;accesso e della
-            consulenza sono escluse, e dagli indirizzi togliamo i codici personali. Base giuridica: consenso (art. 6.1.a), che puoi ritirare
+            è veloce il sito, e alcuni passaggi (questionario iniziato e finito). Usiamo Vercel Web Analytics e Speed Insights,
+            che non usano cookie e non riconoscono la stessa persona da un giorno all&apos;altro. Le pagine del profilo e dell&apos;accesso sono escluse, e dagli indirizzi togliamo i codici personali. Base giuridica: consenso (art. 6.1.a), che puoi ritirare
             quando vuoi.
           </li>
         </ul>
@@ -75,8 +60,10 @@ export default function Privacy() {
       <Parte titolo="Minori">
         <p>
           In Italia chi ha almeno 14 anni può acconsentire da sé ai servizi online; sotto i 14 anni serve chi esercita la responsabilità
-          genitoriale (art. 2-quinquies del Codice privacy). Per questo, prima di iniziare, chiediamo di confermare di avere almeno 14 anni
-          oppure che un genitore sia d&apos;accordo. Il pagamento è riservato ai maggiorenni.
+          genitoriale (art. 2-quinquies del Codice privacy). Per questo l&apos;email la chiediamo solo a chi
+          conferma di avere almeno 14 anni. Chi ne ha meno sceglie «Continua senza email»: risposte e profilo restano sul suo dispositivo e non ci
+          arriva nessun dato. Se scopri che un minore di 14 anni ha lasciato la sua email, entrando con quella email in{" "}
+          <a href="/profilo">Il mio profilo</a> si cancella tutto subito. Anche le statistiche, sotto i 14 anni, vanno rifiutate.
         </p>
       </Parte>
 
@@ -84,10 +71,7 @@ export default function Privacy() {
         <ul>
           <li>Vercel Inc., che ospita il sito e, se le accetti, misura le statistiche sulle visite;</li>
           <li>Supabase Inc., database e accesso con email, con i dati in un centro dati nell&apos;Unione europea;</li>
-          <li>Google Ireland Ltd. (Gmail) o Resend, per inviare le email;</li>
-          <li>GitHub Inc., archivio privato delle proposte;</li>
-          <li>Stripe Payments Europe Ltd., per i pagamenti, come titolare autonomo dei dati di pagamento;</li>
-          <li>Google Ireland Ltd. (Google Meet), per le videochiamate delle consulenze.</li>
+          <li>Google Ireland Ltd. (Gmail) o Resend, per inviare le email.</li>
         </ul>
         <p>
           Alcuni fornitori hanno sede negli Stati Uniti: i trasferimenti si basano sull&apos;EU-U.S. Data Privacy Framework o sulle clausole
@@ -97,11 +81,10 @@ export default function Privacy() {
 
       <Parte titolo="Per quanto tempo">
         <ul>
-          <li>Profili salvati: finché non li cancelli; se non li apri per 24 mesi, li cancelliamo noi.</li>
-          <li>Pagamenti: 10 anni, per gli obblighi fiscali (art. 2220 del Codice civile).</li>
-          <li>Prenotazioni delle consulenze: 24 mesi dopo la consulenza, salvo i dati di pagamento.</li>
-          <li>Dichiarazioni di recesso: 10 anni, per la prescrizione ordinaria (art. 2946 del Codice civile).</li>
-          <li>Proposte: finché servono a migliorare le schede. Dati tecnici: pochi giorni, secondo il fornitore di hosting; impronte contro gli abusi: un giorno.</li>
+          <li>Profili salvati: finché non li cancelli; dopo 24 mesi senza aprirli si cancellano da soli.</li>
+          <li>Account: finché non lo cancelli; dopo 24 mesi senza entrare si cancella da solo. Se chiedi il link e non entri mai, dopo 30 giorni.</li>
+          <li>Email che ci scrivi: finché servono a risponderti.</li>
+          <li>Dati tecnici: pochi giorni, secondo il fornitore di hosting; impronte contro gli abusi: un giorno.</li>
           <li>Scelta sui cookie: 6 mesi, poi te la chiediamo di nuovo.</li>
         </ul>
       </Parte>
@@ -109,7 +92,7 @@ export default function Privacy() {
       <Parte titolo="I tuoi diritti">
         <p>
           Puoi vedere, correggere, cancellare, limitare, portare con te i tuoi dati, opporti e revocare un consenso (artt. 15-22 GDPR). Scrivi a{" "}
-          {mail}: rispondiamo entro un mese. I profili li puoi cancellare anche da solo in <a href="/profilo">Il mio profilo</a>. Puoi fare
+          {mail}: rispondiamo entro un mese. Profili e account li cancelli da solo, subito, entrando con la tua email in <a href="/profilo">Il mio profilo</a>. Puoi fare
           reclamo al Garante per la protezione dei dati personali: <a href="https://www.garanteprivacy.it">garanteprivacy.it</a>.
         </p>
       </Parte>
@@ -138,10 +121,6 @@ export default function Privacy() {
             <li>
               <strong>Pubblicità e marketing</strong>: non li usiamo. Se un giorno li aggiungeremo, te lo chiederemo prima con una scelta a
               parte, e non useremo mai pubblicità basata sul profilo per chi è minorenne.
-            </li>
-            <li>
-              <strong>Pagamento</strong>: sulle pagine di Stripe valgono i suoi cookie di sicurezza (
-              <a href="https://stripe.com/it/legal/cookies-policy">informativa di Stripe</a>).
             </li>
           </ul>
           <p>

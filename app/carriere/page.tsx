@@ -43,13 +43,6 @@ export default function PaginaCarriere() {
           <div className="mt-8">
             <Catalogo carriere={voci} settori={SETTORI} />
           </div>
-          <div className="mt-10 flex flex-col gap-4 rounded-md border-2 border-dashed border-ink-muted p-6 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <h2 className="text-[20px] font-extrabold leading-[26px]">Manca un lavoro, o in una scheda c'è da correggere?</h2>
-              <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">Dillo a noi: controlliamo ogni proposta sulle fonti ufficiali prima di pubblicarla.</p>
-            </div>
-            <Pulsante href="/contribuisci?tipo=nuova-carriera#modulo" variante="secondario">Proponi una carriera</Pulsante>
-          </div>
         </div>
       </main>
       <InvitoFisso />

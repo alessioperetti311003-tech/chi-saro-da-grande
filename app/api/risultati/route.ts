@@ -7,7 +7,7 @@ import { calcola, sintesi } from "@/lib/percorso";
 import { inviaEmail, modello } from "@/lib/email";
 import { emailValida } from "@/lib/accesso";
 import { linkProfilo, nuovaChiave } from "@/lib/profili";
-import { indirizzoSito, pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { indirizzoSito } from "@/lib/servizi";
 import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
 
 export const runtime = "nodejs";
@@ -28,10 +28,9 @@ export async function POST(req: Request) {
   const ris = calcola(DOMANDE, risposte, carrierePercorso());
   const breve = sintesi(ris);
   const chiave = nuovaChiave();
-  const bloccato = pagamentoObbligatorio();
   const { data, error } = await db
     .from("risultati")
-    .insert({ user_id: u.user?.id ?? null, email, fascia: risposte.fascia, versione: risposte.versione, risposte, sintesi: breve, chiave, sbloccato: !bloccato })
+    .insert({ user_id: u.user?.id ?? null, email, fascia: risposte.fascia, versione: risposte.versione, risposte, sintesi: breve, chiave })
     .select("id")
     .single();
   if (error || !data) {
@@ -41,15 +40,10 @@ export async function POST(req: Request) {
   const link = linkProfilo(indirizzoSito(req), { id: data.id, chiave });
   const m = modello({
     titolo: "Il tuo profilo è pronto",
-    paragrafi: bloccato
-      ? [
-          "Hai finito il questionario: il tuo profilo di orientamento è pronto e salvato.",
-          `Dal link qui sotto lo puoi sbloccare (${prezzoTesto()}, una volta sola, solo da un maggiorenne): i lavori più vicini in ordine con il perché, il report del questionario parte per parte, il primo passo da fare e il PDF.`,
-        ]
-      : ["Hai finito il questionario. Ecco i lavori più vicini a te, in ordine. Nel profilo trovi il perché di ognuno, il primo passo da fare e il PDF."],
-    elenco: bloccato ? undefined : breve.carriere.slice(0, 3).map((c) => c.nome),
+    paragrafi: ["Hai finito il questionario. Ecco i lavori più vicini a te, in ordine. Nel profilo trovi il perché di ognuno, il primo passo da fare e il PDF."],
+    elenco: breve.carriere.slice(0, 3).map((c) => c.nome),
     pulsante: { testo: "Apri il profilo", url: link },
-    nota: "Il link è personale: chi lo ha può vedere il profilo. Lo ritrovi anche entrando nel sito con questa email.",
+    nota: "Il link è personale: chi lo ha può vedere il profilo. Lo ritrovi anche entrando in «Il mio profilo» con questa email: da lì lo puoi cancellare quando vuoi. Dopo 24 mesi senza aprirlo si cancella da solo.",
   });
   const posta = await inviaEmail({ a: email, oggetto: "Il tuo profilo Chi Sarò Da Grande", ...m });
   return NextResponse.json({ ok: true, id: data.id, chiave, email: posta.ok });

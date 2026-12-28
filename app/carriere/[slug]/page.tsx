@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { PercorsoARitroso } from "@/components/percorso-a-ritroso";
-import { BannerProponi, ElencoApprofondimenti } from "@/components/proponi";
+import { ElencoApprofondimenti } from "@/components/approfondimenti";
 import { InvitoFineScheda, InvitoScheda } from "@/components/invito-questionario";
 import { InvitoFisso } from "@/components/invito-fisso";
 import {
@@ -279,7 +279,7 @@ export default async function PaginaCarriera({ params }: Props) {
               )}
 
               <Blocco titolo="Per approfondire" id="approfondire">
-                <ElencoApprofondimenti voci={s.approfondimenti} slug={c.slug} />
+                <ElencoApprofondimenti voci={s.approfondimenti} />
               </Blocco>
 
               {vicine.length > 0 && (
@@ -308,18 +308,12 @@ export default async function PaginaCarriera({ params }: Props) {
                 </ol>
                 <p className="mt-4 text-[14px] font-semibold text-ink-muted">Informazioni verificate il {dataEstesa(s.verificatoIl)}. I testi della scheda sono nostri.</p>
                 <p className="mt-2 text-[14px] text-ink-muted">
-                  Le norme e i numeri cambiano: se noti un dato non aggiornato o una piccola imprecisione,{" "}
-                  <a href={`/contribuisci?scheda=${c.slug}&tipo=correzione#modulo`} className="font-bold text-ink underline">
-                    proponi una correzione
-                  </a>
-                  . Ogni proposta viene controllata prima di andare online.
+                  Dopo quella data norme, requisiti, scadenze e numeri possono essere cambiati: prima di decidere, controlla sulle fonti qui sopra.
                 </p>
                 {s.grazieA && s.grazieA.length > 0 && (
                   <p className="mt-2 text-[14px] text-ink-muted">Hanno contribuito a questa scheda: {s.grazieA.join(", ")}. Grazie.</p>
                 )}
               </Blocco>
-
-              <BannerProponi slug={c.slug} completa />
             </>
           ) : (
             <>
@@ -369,7 +363,7 @@ export default async function PaginaCarriera({ params }: Props) {
                   </dl>
                   <p className="mt-4 text-[14px] leading-[21px] text-ink-muted">
                     Sono le caratteristiche che usiamo per confrontare questo lavoro con le risposte al questionario: una nostra stima, non una
-                    descrizione ufficiale. Se fai questo lavoro e qualcosa non torna, proponi una correzione.
+                    descrizione ufficiale.
                   </p>
                 </Blocco>
               )}
@@ -410,8 +404,6 @@ export default async function PaginaCarriera({ params }: Props) {
                   </ul>
                 </Blocco>
               )}
-
-              <BannerProponi slug={c.slug} completa={false} />
             </>
           )}
 

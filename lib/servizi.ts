@@ -7,26 +7,9 @@ export const supabaseChiavePubblica = () =>
 export const supabaseChiaveSegreta = () => process.env.SUPABASE_SECRET_KEY ?? process.env.SUPABASE_SERVICE_ROLE_KEY ?? "";
 
 export const accountAttivi = () => !!(supabaseUrl() && supabaseChiavePubblica() && supabaseChiaveSegreta());
-export const stripeAttivo = () => !!process.env.STRIPE_SECRET_KEY && accountAttivi();
-// Il profilo completo si sblocca con il pagamento solo quando PAGAMENTO_ATTIVO=1 (con le chiavi Stripe vere).
-export const pagamentoObbligatorio = () => stripeAttivo() && process.env.PAGAMENTO_ATTIVO === "1";
 // Email: SMTP (per esempio Gmail con una password per le app) oppure Resend.
 export const smtpAttivo = () => !!(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS);
 export const emailAttive = () => smtpAttivo() || !!process.env.RESEND_API_KEY;
-export const prezzoCentesimi = () => {
-  const n = Number(process.env.PREZZO_CENTESIMI ?? 999);
-  return Number.isInteger(n) && n >= 100 ? n : 999;
-};
-export const prezzoTesto = () => `${(prezzoCentesimi() / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
-
-// Consulenza di orientamento: si prenota e si paga dopo aver sbloccato il profilo.
-export const consulenzeAttive = () => stripeAttivo() && emailAttive() && process.env.CONSULENZA_ATTIVA !== "0";
-export const prezzoConsulenzaCentesimi = () => {
-  const n = Number(process.env.CONSULENZA_CENTESIMI ?? 2999);
-  return Number.isInteger(n) && n >= 100 ? n : 2999;
-};
-export const prezzoConsulenzaTesto = () =>
-  `${(prezzoConsulenzaCentesimi() / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
 
 // Il sito va nei motori di ricerca solo con SITO_PUBBLICO=1 (robots, sitemap e meta noindex lo seguono).
 export const sitoPubblico = () => process.env.SITO_PUBBLICO === "1";

@@ -63,7 +63,7 @@ export type Domanda =
   | { id: string; tipo: "carriera"; testo: string; max?: number; facoltativa?: boolean };
 
 export type PaginaDomande = { parte: number; titolo: string; sotto: string; domande: string[] };
-export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagaGenitore: boolean; pagine: PaginaDomande[] };
+export type DefinizioneFascia = { fase: Fase; nome: string; descrizione: string; pagine: PaginaDomande[] };
 export type Scala = { slug: string; area: SlugArea; nome: string; duelli: string[] };
 export type Valore = { slug: string; nome: string; frase: string; conta: string };
 export type Offerta = { id: string; titolo: string; testo: string; pro: string[]; contro: string[] };

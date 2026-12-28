@@ -1,12 +1,12 @@
 // Profilo di esempio: una persona inventata, con risposte date da noi e il calcolo vero del questionario.
-// Serve a far vedere com'è fatto un profilo prima di pagare. Le risposte sono in data/percorso/esempio.json:
+// Serve a far vedere com'è fatto un profilo prima di rispondere. Le risposte sono in data/percorso/esempio.json:
 // dopo ogni modifica al questionario si rigenerano (docs/PERCORSO.md, «Profilo di esempio»).
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Risultato } from "@/components/percorso/risultato";
 import { reportParti } from "@/lib/report";
 import { Pulsante } from "@/components/ui";
-import { NotaPrezzo } from "@/components/invito-questionario";
+import { NotaGratis } from "@/components/invito-questionario";
 import { InvitoFisso } from "@/components/invito-fisso";
 import { DOMANDE, areeVista, carrierePercorso, primiPassi } from "@/lib/percorso-dati";
 import { calcola, type Risposte } from "@/lib/percorso";
@@ -51,7 +51,7 @@ export default function ProfiloEsempio() {
             <div>
               <Pulsante href="/questionario">Inizia il questionario</Pulsante>
             </div>
-            <NotaPrezzo esempio={false} />
+            <NotaGratis esempio={false} />
           </div>
         </section>
       </main>

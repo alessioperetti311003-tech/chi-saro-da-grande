@@ -1,7 +1,5 @@
 import { Logo } from "@/components/ui";
 import { SITO } from "@/lib/sito";
-import { SOCIAL } from "@/lib/social";
-import { IconeSocial } from "@/components/social";
 import { PreferenzeCookie } from "@/components/cookie";
 import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
 
@@ -14,8 +12,6 @@ export function Intestazione() {
         </a>
         <nav className="flex items-center gap-3 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
           <a href="/carriere" className="hidden hover:underline min-[480px]:inline">Carriere</a>
-          {SOCIAL.length > 0 && <a href="/#seguici" className="hidden hover:underline md:inline">Seguici</a>}
-          <a href="/contribuisci" className="hidden hover:underline lg:inline">Contribuisci</a>
           <a href="/profilo" className="flex items-center gap-1.5 whitespace-nowrap rounded-pill bg-highlight-soft px-3 py-2 hover:underline" aria-label="Il mio profilo">
             <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" aria-hidden>
               <circle cx="12" cy="7" r="3.5" />
@@ -35,7 +31,7 @@ export function Intestazione() {
 }
 
 const LINK = [
-  { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["Il mio profilo", "/profilo"]] },
+  { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Il mio profilo", "/profilo"]] },
   { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni e trasparenza", "/termini"]] },
 ] as const;
 
@@ -51,7 +47,6 @@ export function PieDiPagina() {
           <p className="mt-2">
             <a href={`mailto:${SITO.email}`} className="font-bold underline">{SITO.email}</a>
           </p>
-          <IconeSocial />
         </div>
         {LINK.map((g) => (
           <nav key={g.titolo} aria-label={g.titolo}>
@@ -70,14 +65,12 @@ export function PieDiPagina() {
         {AVVERTENZA_BREVE}{" "}
         <a href="/termini#orientamento" className="font-bold underline hover:text-ink">Le norme di riferimento</a>
       </p>
-      {/* Due comandi, non pagine: il recesso online (art. 54-bis del Codice del consumo) e la revisione delle scelte sui cookie
-          (Linee guida del Garante del 10 giugno 2021) devono restare raggiungibili da ogni pagina. */}
+      {/* La revisione delle scelte sui cookie (Linee guida del Garante del 10 giugno 2021) resta raggiungibile da ogni pagina. */}
       <p className="mx-auto mt-4 flex max-w-5xl flex-wrap gap-x-6 gap-y-2 text-[14px] font-bold text-ink">
-        <a href="/termini#recesso" className="underline">Recedere dal contratto qui</a>
         <PreferenzeCookie className="underline" />
       </p>
       <p className="mx-auto mt-2 max-w-5xl text-[13px] text-ink-muted">
-        © 2026 Chi Sarò Da Grande{SITO.partitaIva ? ` · ${SITO.titolare}, ${SITO.sede || SITO.citta} · P. IVA ${SITO.partitaIva}` : ""}
+        © Chi Sarò Da Grande
       </p>
     </footer>
   );

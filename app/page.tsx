@@ -1,16 +1,10 @@
 import { AREE, CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
 import { CARRIERE } from "@/lib/carriere";
-import { consulenzeAttive, pagamentoObbligatorio, prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
-import { DURATA } from "@/lib/consulenze";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Illustrazione, Omino, Pulsante, type NomeIllustrazione } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 import { InvitoFisso } from "@/components/invito-fisso";
-import { SezioneSocial } from "@/components/social";
-import { SITO } from "@/lib/sito";
 import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
-
-export const dynamic = "force-dynamic";
 
 const TAPPE = [
   { quando: "Alle medie", domanda: "Che superiori scelgo?" },
@@ -42,7 +36,7 @@ const PASSI: { titolo: string; testo: string; illustrazione?: NomeIllustrazione;
 // Tinte chiare a rotazione per icone e tappe: un po' di colore, sempre con testo ink.
 const TINTE = ["bg-area-sociale-soft", "bg-area-investigativa-soft", "bg-area-intraprendente-soft", "bg-area-realistica-soft"];
 
-const MISURA = [
+const COSA_GUARDA = [
   { icona: "cuore", titolo: "Cosa ti piace fare", testo: "Le attività che ti attirano: aggiustare un motore, risolvere un problema di logica, disegnare, ascoltare qualcuno." },
   { icona: "cursori", titolo: "Come vuoi lavorare", testo: "In ufficio o all'aperto, con persone, animali o macchine, in squadra o da solo, e quanta responsabilità vuoi." },
   { icona: "bilancia", titolo: "Cosa conta per te", testo: "Quando non puoi avere tutto, cosa metti prima tra guadagno, stabilità, tempo libero, autonomia e aiutare gli altri." },
@@ -57,24 +51,21 @@ const PARTI = [
 ];
 
 export default function Home() {
-  const pagamento = pagamentoObbligatorio();
   const DA_SAPERE = [
     {
       icona: "persone",
       titolo: "Se hai meno di 18 anni",
-      testo: pagamento
-        ? "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il pagamento lo può fare solo un adulto: il link al profilo arriva via email."
-        : "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il link al profilo arriva via email, da guardare anche insieme.",
+      testo: "Da 14 anni puoi rispondere da solo. Sotto i 14 anni si fa senza lasciare l'email: il profilo resta sul dispositivo e si scarica in PDF, da guardare anche insieme ai genitori.",
     },
     {
       icona: "foglio",
       titolo: "Cosa non è",
-      testo: `${AVVERTENZA_BREVE} Servono a orientarti e non decidono al posto tuo.`,
+      testo: `${AVVERTENZA_BREVE} Serve a orientarti e non decide al posto tuo.`,
     },
     {
       icona: "lucchetto",
       titolo: "I tuoi dati",
-      testo: "Ti chiediamo solo l'email. Niente pubblicità; le statistiche sulle visite, anonime, solo se le accetti. Puoi cancellare il profilo quando vuoi.",
+      testo: "Ti chiediamo solo l'email, e puoi anche non darla. Niente pubblicità; le statistiche sulle visite, anonime, solo se le accetti. Puoi cancellare tutto da solo, quando vuoi.",
     },
   ];
 
@@ -85,11 +76,9 @@ export default function Home() {
       risposta: "Sono cento domande in quattro parti. Ti puoi fermare e riprendere in qualsiasi momento: le risposte in corso restano salvate sul tuo dispositivo.",
     },
     {
-      icona: "euro",
-      domanda: "Cosa è gratis e cosa si paga?",
-      risposta: pagamento
-        ? `Rispondere è gratis, come il catalogo delle carriere. Si paga una volta sola (${prezzoTesto()}) per vedere il profilo completo; la consulenza di orientamento è facoltativa.`
-        : "Rispondere è gratis, come il catalogo delle carriere. La consulenza di orientamento è facoltativa e a pagamento.",
+      icona: "bilancia",
+      domanda: "È gratis?",
+      risposta: "Sì, tutto e per tutti: il questionario, il profilo completo, il PDF e il catalogo delle carriere. Non c'è niente da comprare.",
     },
     {
       icona: "segnaposto",
@@ -101,13 +90,13 @@ export default function Home() {
       icona: "persone",
       domanda: "Ho meno di 18 anni: posso farlo?",
       risposta:
-        "Sì. Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Pagamenti e prenotazioni li fa un adulto.",
+        "Sì. Da 14 anni puoi rispondere da solo. Se ne hai meno, scegli «Continua senza email»: il questionario è lo stesso e il profilo lo scarichi in PDF.",
     },
     {
       icona: "lucchetto",
       domanda: "Che cosa fate con le mie risposte?",
       risposta:
-        "Servono solo a calcolare il tuo profilo e a mandartelo via email. Non le vendiamo e non le usiamo per la pubblicità; puoi cancellare il profilo quando vuoi.",
+        "Servono solo a calcolare il tuo profilo e a mandartelo via email. Non le vendiamo e non le usiamo per la pubblicità. Entrando con la tua email puoi cancellare il profilo quando vuoi.",
     },
     {
       icona: "foglio",
@@ -121,12 +110,6 @@ export default function Home() {
           .
         </>
       ),
-    },
-    {
-      icona: "bilancia",
-      domanda: "Che differenza c'è tra profilo e consulenza?",
-      risposta:
-        "Il profilo lo leggi da solo, quando vuoi. La consulenza è un colloquio in videochiamata con il tuo profilo davanti, per chi vuole parlarne con qualcuno.",
     },
   ];
 
@@ -145,7 +128,7 @@ export default function Home() {
               </h1>
               <p className="mt-5 text-[26px] font-extrabold leading-[32px] md:text-[30px] md:leading-[36px]">Trova il lavoro che ti somiglia.</p>
               <p className="mt-3 max-w-xl text-[20px] leading-[30px]">
-                Un questionario di orientamento che ti mostra i lavori più vicini a te e la strada per arrivarci, partendo da dove sei oggi.
+                Un questionario di orientamento gratuito che ti mostra i lavori più vicini a te e la strada per arrivarci, partendo da dove sei oggi.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Pulsante href="/questionario">Inizia il questionario</Pulsante>
@@ -215,7 +198,7 @@ export default function Home() {
         <Fascia chiara id="cosa-guarda">
           <Testata occhiello="Cosa guarda il questionario" titolo="Quattro cose su di te" />
           <div className="grid gap-4 sm:grid-cols-2">
-            {MISURA.map((m, i) => (
+            {COSA_GUARDA.map((m, i) => (
               <div key={m.titolo} className="flex gap-4 rounded-md border-2 border-line bg-surface p-5">
                 <span className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-pill border-2 border-ink text-ink ${TINTE[i % TINTE.length]}`}>
                   <Icona nome={m.icona} className="h-8 w-8" />
@@ -234,7 +217,7 @@ export default function Home() {
           <Testata
             occhiello="Gli interessi"
             titolo="Sei aree"
-            testo="Il questionario misura 44 interessi, raggruppati in sei aree. Quasi tutti hanno due o tre aree forti: il risultato guarda la tua combinazione di interessi, non solo l'area più alta."
+            testo="Il questionario parte da 44 interessi, raggruppati in sei aree. Quasi tutti hanno due o tre aree forti: il risultato guarda la tua combinazione di interessi, non solo l'area più alta."
           />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {AREE.map((a) => (
@@ -322,31 +305,23 @@ export default function Home() {
           </div>
         </Fascia>
 
-        <SezioneSocial />
-
-        {/* Quanto costa: prima il profilo, poi, se serve, la consulenza */}
-        <Fascia tinta="bg-highlight-soft" id="prezzi">
+        {/* Cosa ricevi alla fine: il profilo */}
+        <Fascia tinta="bg-highlight-soft" id="profilo">
           <Testata
-            occhiello="Quanto costa"
-            titolo="Prima il profilo. Poi, se vuoi, una consulenza"
-            testo="Rispondere al questionario è gratuito. Si paga per vedere i risultati; la consulenza è un passo in più, del tutto facoltativo."
+            occhiello="Il profilo"
+            titolo="Cosa ricevi alla fine"
+            testo="Finito il questionario, il profilo completo si apre subito, gratis. Il link ti arriva anche via email, per riaprirlo quando vuoi."
           />
-          <div className="grid items-stretch gap-4 md:grid-cols-[1fr_auto_1fr]">
-            <div className="flex flex-col rounded-md border-2 border-ink bg-surface-raised p-6">
-              <div className="flex items-center gap-2">
-                <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-highlight text-[18px] font-extrabold">1</span>
-                <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il punto di partenza</p>
-              </div>
-              <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">Il profilo di orientamento</h3>
-              <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{pagamento ? prezzoTesto() : "Gratis"}</p>
-              <p className="text-[14px] font-bold text-ink-muted">{pagamento ? "Una volta sola, alla fine del questionario" : "Alla fine del questionario"}</p>
+          <div className="flex items-center gap-8 rounded-md border-2 border-ink bg-surface-raised p-6 md:p-10">
+            <div className="min-w-0 flex-1">
+              <h3 className="text-[22px] font-extrabold leading-[28px]">Il profilo di orientamento</h3>
               <ul className="mt-4 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
                 <li>i lavori più vicini a te, in ordine, con il perché</li>
                 <li>il report del questionario, parte per parte</li>
                 <li>interessi, valori e modo di lavorare</li>
                 <li>il primo passo da fare e il PDF da tenere</li>
               </ul>
-              <div className="mt-auto flex flex-col gap-3 pt-6">
+              <div className="flex flex-col gap-3 pt-6">
                 <div>
                   <Pulsante href="/questionario">Inizia il questionario</Pulsante>
                 </div>
@@ -355,32 +330,7 @@ export default function Home() {
                 </a>
               </div>
             </div>
-
-            {consulenzeAttive() && (
-              <>
-                <div className="flex items-center justify-center gap-2 py-1 md:flex-col md:px-1" aria-hidden>
-                  <span className="text-[13px] font-extrabold uppercase tracking-wider text-ink-muted">Se non basta</span>
-                  <svg viewBox="0 0 48 24" className="h-6 w-12 rotate-90 md:rotate-0" fill="none" stroke="currentColor" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M4 12 H40 M30 4 L42 12 L30 20" strokeDasharray="0" />
-                  </svg>
-                </div>
-
-                <div className="flex flex-col rounded-md border-2 border-dashed border-ink bg-surface-raised p-6">
-                  <div className="flex items-center gap-2">
-                    <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-surface-raised text-[18px] font-extrabold">2</span>
-                    <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Facoltativa</p>
-                  </div>
-                  <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">La consulenza di orientamento</h3>
-                  <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{prezzoConsulenzaTesto()}</p>
-                  <p className="text-[14px] font-bold text-ink-muted">{DURATA} minuti in videochiamata su Google Meet</p>
-                  <Illustrazione nome="idea" className="mt-4 h-32 w-auto self-start" />
-                  <p className="mt-4 text-[16px] leading-[24px]">
-                    A tu per tu, con il tuo profilo davanti: si guardano i lavori più vicini, i dubbi e le scelte da fare adesso. Si prenota dal
-                    profilo, quando è sbloccato.
-                  </p>
-                </div>
-              </>
-            )}
+            <Illustrazione nome="idea" className="hidden h-44 w-auto shrink-0 md:block" />
           </div>
         </Fascia>
 
@@ -409,17 +359,8 @@ export default function Home() {
                 Prima di <span className="evidenzia">iniziare</span>
               </h2>
               <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-                I dubbi che ci arrivano più spesso, dai ragazzi e dai genitori. Tocca una domanda per aprire la risposta.
+                Le risposte ai dubbi più comuni, per i ragazzi e per i genitori. Tocca una domanda per aprire la risposta.
               </p>
-              <div className="mt-6">
-                <div className="rounded-md border-2 border-dashed border-ink-muted p-4 text-[15px] leading-[22px] text-ink-muted">
-                  Non trovi la tua domanda? Scrivici a{" "}
-                  <a href={`mailto:${SITO.email}`} className="font-bold text-ink underline">
-                    {SITO.email}
-                  </a>
-                  .
-                </div>
-              </div>
               <div className="mt-6">
                 <Pulsante href="/questionario">Inizia il questionario</Pulsante>
               </div>
@@ -456,7 +397,7 @@ export default function Home() {
             <div className="flex-1">
               <h2 className="text-[28px] font-extrabold leading-[34px] md:text-[36px] md:leading-[42px]">Il primo passo è il questionario</h2>
               <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-                Dal telefono o dal computer. Alla fine vedi i lavori più vicini a te e la strada per arrivarci.
+                È gratis e si fa dal telefono o dal computer. Alla fine vedi i lavori più vicini a te e la strada per arrivarci.
               </p>
             </div>
             <div className="shrink-0">

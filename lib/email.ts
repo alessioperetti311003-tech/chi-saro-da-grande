@@ -6,7 +6,7 @@ import { smtpAttivo } from "@/lib/servizi";
 
 const mittente = () => process.env.EMAIL_MITTENTE ?? `Chi Sarò Da Grande <${process.env.SMTP_USER ?? ""}>`;
 
-export async function inviaEmail(x: { a: string; oggetto: string; testo: string; html: string; rispondiA?: string; ics?: string }) {
+export async function inviaEmail(x: { a: string; oggetto: string; testo: string; html: string; rispondiA?: string }) {
   try {
     if (smtpAttivo()) {
       const porta = Number(process.env.SMTP_PORT ?? 465);
@@ -23,7 +23,6 @@ export async function inviaEmail(x: { a: string; oggetto: string; testo: string;
         text: x.testo,
         html: x.html,
         replyTo: x.rispondiA,
-        ...(x.ics ? { icalEvent: { method: "REQUEST", filename: "consulenza.ics", content: x.ics } } : {}),
       });
       return { ok: true, motivo: "" };
     }
@@ -38,8 +37,7 @@ export async function inviaEmail(x: { a: string; oggetto: string; testo: string;
           text: x.testo,
           html: x.html,
           ...(x.rispondiA ? { reply_to: x.rispondiA } : {}),
-          ...(x.ics ? { attachments: [{ filename: "consulenza.ics", content: Buffer.from(x.ics).toString("base64") }] } : {}),
-        }),
+          }),
       });
       return { ok: r.ok, motivo: r.ok ? "" : `Resend ${r.status}` };
     }

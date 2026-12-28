@@ -4,7 +4,8 @@ import { supabaseAmministratore } from "@/lib/supabase/server";
 import { inviaEmail, modello } from "@/lib/email";
 
 export const emailValida = (x: unknown): x is string => typeof x === "string" && x.length < 200 && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x.trim());
-const prossimaSicura = (p: string) => (p.startsWith("/") && !p.startsWith("//") ? p : "/profilo");
+// Solo pagine di questo sito: niente «//altrosito» né barre rovesciate, che il browser legge come barre.
+export const prossimaSicura = (p: string) => (/^\/(?![/\\])/.test(p) ? p : "/profilo");
 
 export async function linkAccesso(email: string, prossima: string, sito: string): Promise<string | null> {
   const db = supabaseAmministratore();

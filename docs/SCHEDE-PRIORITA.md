@@ -97,7 +97,7 @@ autotrasportatore, macchinista, biologo-marino, economista, funzionario-organizz
 ## Dopo il lotto 11
 
 Non ci sono più schede da scrivere: il lavoro diventa la manutenzione. A ogni nuovo bando o decreto citato si aggiorna la frase e la
-data di verifica (vedi le voci «Da ricontrollare» qui sotto). Le proposte degli utenti seguono `docs/PROPOSTE.md`.
+data di verifica (vedi le voci «Da ricontrollare» qui sotto).
 
 ## Note sui lotti
 

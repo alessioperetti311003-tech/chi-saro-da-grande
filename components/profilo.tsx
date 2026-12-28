@@ -1,27 +1,19 @@
 "use client";
 
-// «Il mio profilo»: le schede dei profili salvati, con le scorciatoie a lavori, report, PDF e consulenza.
+// «Il mio profilo»: le schede dei profili salvati, con le scorciatoie a lavori, report e PDF.
 import { useEffect, useState } from "react";
 import { Icona } from "@/components/home";
 import { dimenticaProfilo, profiliRicordati, ricordaProfilo } from "@/lib/dispositivo";
 import type { ProfiloRiepilogo } from "@/lib/riepilogo-profili";
 
-export type InfoConsulenza = { attiva: boolean; prezzo: string };
-
 const dataLunga = (iso: string) => new Date(iso).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" });
-const quando = (iso: string) =>
-  new Date(iso).toLocaleString("it-IT", { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
 
-export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; consulenza: InfoConsulenza; azione?: React.ReactNode }) {
+export function SchedaProfilo({ p, azione }: { p: ProfiloRiepilogo; azione?: React.ReactNode }) {
   const base = `/profilo/${p.id}?k=${p.chiave}`;
-  const prossima = p.consulenze.find((c) => c.futura);
   const tessere = [
     { href: `${base}#lavori`, nome: "I lavori più vicini", icona: "segnaposto" },
     { href: `${base}#report`, nome: "Il report", icona: "cursori" },
     { href: `${base}#pdf`, nome: "Il PDF", icona: "foglio" },
-    ...(consulenza.attiva && !prossima
-      ? [{ href: `/consulenza?profilo=${p.id}&k=${p.chiave}`, nome: `Consulenza, ${consulenza.prezzo}`, icona: "persone" }]
-      : []),
   ];
   return (
     <article className="overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
@@ -31,15 +23,13 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
             Profilo del {dataLunga(p.creato)}
           </a>
         </h3>
-        <span className="rounded-pill border-2 border-ink px-3 py-1 text-[13px] font-extrabold">
-          {p.sbloccato ? "Completo" : "Da sbloccare"}
-        </span>
+        <span className="rounded-pill border-2 border-ink px-3 py-1 text-[13px] font-extrabold">Completo</span>
       </div>
       <div className="p-5">
         <p className="text-[15px] text-ink-muted">{p.fascia}</p>
         {!p.aggiornato ? (
           <p className="mt-2 text-[16px] leading-[24px]">Fatto con una versione precedente del questionario: lo apri per vedere i lavori di allora, o lo rifai.</p>
-        ) : p.sbloccato ? (
+        ) : (
           <>
             {p.carriere.length > 0 && (
               <p className="mt-2 text-[16px] leading-[24px]">
@@ -47,7 +37,7 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
                 {p.carriere.join(", ")}
               </p>
             )}
-            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
               {tessere.map((t) => (
                 <li key={t.nome}>
                   <a href={t.href} className="flex h-full flex-col gap-2 rounded-md border-2 border-line bg-surface p-3 text-[15px] font-extrabold leading-[19px] hover:border-ink">
@@ -58,29 +48,6 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
               ))}
             </ul>
           </>
-        ) : (
-          <div className="mt-3">
-            <p className="text-[16px] leading-[24px]">Il profilo è pronto e salvato. Lo apri dopo lo sblocco, fatto da un maggiorenne.</p>
-            <a href={base} className="mt-3 inline-block rounded-pill border-2 border-ink bg-highlight px-5 py-2.5 text-[16px] font-extrabold">
-              Vai allo sblocco
-            </a>
-          </div>
-        )}
-        {p.consulenze.length > 0 && (
-          <ul className="mt-4 space-y-2">
-            {p.consulenze.map((c) => (
-              <li key={c.inizio} className="flex flex-wrap items-center gap-3 rounded-md border-2 border-line bg-surface px-4 py-3 text-[15px]">
-                <span>
-                  <span className="font-extrabold">Consulenza</span> {c.futura ? "di" : "fatta"} {quando(c.inizio)}
-                </span>
-                {c.futura && c.video && (
-                  <a href={c.video} target="_blank" rel="noopener noreferrer" className="rounded-pill border-2 border-ink bg-surface-raised px-4 py-1.5 text-[14px] font-extrabold">
-                    Entra su Google Meet
-                  </a>
-                )}
-              </li>
-            ))}
-          </ul>
         )}
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
           <a href={base} className="text-[16px] font-extrabold underline">
@@ -100,7 +67,7 @@ export function RicordaProfilo({ id, chiave }: { id: string; chiave: string }) {
 }
 
 // I profili aperti su questo dispositivo, con il loro stato aggiornato.
-export function ProfiliDispositivo({ escludi = [], consulenza, titolo, vuoto }: { escludi?: string[]; consulenza: InfoConsulenza; titolo?: string; vuoto?: React.ReactNode }) {
+export function ProfiliDispositivo({ escludi = [], titolo, vuoto }: { escludi?: string[]; titolo?: string; vuoto?: React.ReactNode }) {
   const [profili, setProfili] = useState<ProfiloRiepilogo[] | null>(null);
   useEffect(() => {
     const elenco = profiliRicordati().filter((p) => !escludi.includes(p.id));
@@ -121,7 +88,6 @@ export function ProfiliDispositivo({ escludi = [], consulenza, titolo, vuoto }: 
           <SchedaProfilo
             key={p.id}
             p={p}
-            consulenza={consulenza}
             azione={
               <button
                 type="button"

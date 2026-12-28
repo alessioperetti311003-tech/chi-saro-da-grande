@@ -1,12 +1,12 @@
 // Arrivo dal link nell'email: si conferma l'accesso e si torna alla pagina giusta.
 import { NextResponse } from "next/server";
 import type { EmailOtpType } from "@supabase/supabase-js";
+import { prossimaSicura } from "@/lib/accesso";
 import { supabaseSessione } from "@/lib/supabase/server";
 
 export async function GET(req: Request) {
   const u = new URL(req.url);
-  const prossima = u.searchParams.get("prossima") ?? "/profilo";
-  const sicura = prossima.startsWith("/") && !prossima.startsWith("//") ? prossima : "/profilo";
+  const sicura = prossimaSicura(u.searchParams.get("prossima") ?? "/profilo");
   const sb = await supabaseSessione();
   const tokenHash = u.searchParams.get("token_hash");
   const codice = u.searchParams.get("code");

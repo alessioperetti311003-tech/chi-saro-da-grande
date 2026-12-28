@@ -47,7 +47,7 @@ Una nuova voce entra nel catalogo solo se vale almeno una di queste cose: i raga
   Niente video caricati da canali piccoli, anche quando parlano di persone note. Se non c'è niente di questo livello, la lista resta vuota: meglio nessun link che un canale sconosciuto. Se l'autore vende corsi o usa link di affiliazione, lo scriviamo nella `nota`.
 - `soldi` ha `guadagno`, `costi`, facoltativo `lavoro` (ognuno `{ testo, fonte? }`) e `verificatoIl`. Ogni cifra in euro o in percentuale deve citare una fonte ufficiale (AlmaLaurea, Excelsior, ministeri, contratti nazionali): il controllo automatico blocca i numeri senza fonte. Le medie si presentano come riferimento, mai come promessa.
 - `proContro` (`pro` e `contro`, tre voci brevi ciascuno), `stradeMigliori` (cosa aiuta ad arrivarci) e `ai` (come l'intelligenza artificiale cambia il lavoro) sono testi descrittivi, senza numeri e senza toni allarmistici.
-- `grazieA` è facoltativo: i nomi o nickname di chi ha proposto modifiche approvate e ha chiesto di comparire (vedi `docs/PROPOSTE.md`).
+- `grazieA` è facoltativo: i nomi o nickname di chi ha proposto modifiche approvate e ha chiesto di comparire.
 
 ## Regole per scrivere
 

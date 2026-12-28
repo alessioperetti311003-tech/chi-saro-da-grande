@@ -14,7 +14,8 @@ try {
   await client.connect();
   await client.query(readFileSync(new URL("../supabase/schema.sql", import.meta.url), "utf8"));
   const { rows } = await client.query("select count(*)::int as n from public.risultati");
-  console.log(`Database: schema aggiornato (${rows[0].n} profili salvati).`);
+  const p = await client.query("select has_table_privilege(current_user, 'auth.users', 'delete') as ok");
+  console.log(`Database: schema aggiornato (${rows[0].n} profili salvati). Pulizia degli account: ${p.rows[0].ok ? "ok" : "permesso mancante"}.`);
 } catch (e) {
   console.warn("Database: schema NON aggiornato:", e.message);
 } finally {
