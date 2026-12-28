@@ -1,6 +1,7 @@
 // Il profilo prima del pagamento: nessun risultato, nemmeno parziale. Si vede cosa contiene e si sblocca.
 // Il testo descrive il contenuto, senza inviti rivolti ai minori a comprare o a chiedere ai genitori.
 import { Sblocca } from "@/components/percorso/azioni";
+import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 import type { Blocco } from "@/components/percorso/risultato";
 
 const DENTRO = [
@@ -47,12 +48,39 @@ function Anteprima() {
   );
 }
 
+// Finché le vendite non sono aperte: niente pulsante e niente dati da inserire.
+function PrestoDisponibile({ blocco }: { blocco: Blocco }) {
+  return (
+    <section className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-5" aria-labelledby="titolo-presto">
+      <h2 id="titolo-presto" className="text-[24px] font-extrabold leading-[30px]">
+        Il profilo completo sarà disponibile a <span className="evidenzia">breve</span>
+      </h2>
+      <p className="mt-2 text-[17px] leading-[26px]">
+        Oggi non si può ancora acquistare e non ti chiediamo nessun pagamento. Quando sarà disponibile costerà {blocco.prezzo}, una volta sola.
+      </p>
+      <p className="mt-2 text-[17px] leading-[26px]">
+        Le tue risposte sono salvate: non devi rifare il questionario.{" "}
+        {blocco.posta ? "Per tornare qui usa il link nell'email che hai ricevuto." : "Per tornare qui conserva il link di questa pagina."}
+      </p>
+      <div className="mt-4 flex flex-wrap items-center gap-4">
+        <a href="/carriere" className="rounded-pill border-2 border-ink bg-highlight px-5 py-3 text-[16px] font-extrabold">
+          Esplora le carriere, gratis
+        </a>
+        <a href="/profilo/esempio" className="text-[15px] font-bold underline">
+          Guarda un profilo di esempio
+        </a>
+      </div>
+      <p className="mt-4 text-[15px] leading-[22px] text-ink-muted">{AVVERTENZA_QUESTIONARIO}</p>
+    </section>
+  );
+}
+
 export function ProfiloBloccato({ blocco, lavori }: { blocco: Blocco; lavori: number }) {
   return (
     <div className="mx-auto max-w-3xl">
       <p className="mb-2 text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il tuo profilo di orientamento</p>
       <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[44px] md:leading-[50px]">
-        Il tuo profilo è <span className="evidenzia">pronto</span>
+        {blocco.pagamentiAttivi ? <>Il tuo profilo è <span className="evidenzia">pronto</span></> : "Le tue risposte sono salvate"}
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
         Abbiamo confrontato le tue risposte con i {lavori} lavori del catalogo. Il risultato è salvato e resta tuo: lo riapri quando vuoi da
@@ -86,13 +114,13 @@ export function ProfiloBloccato({ blocco, lavori }: { blocco: Blocco; lavori: nu
         </ul>
       </section>
 
-      <Sblocca blocco={blocco} />
+      {blocco.pagamentiAttivi ? <Sblocca blocco={blocco} /> : <PrestoDisponibile blocco={blocco} />}
 
-      <ul className="mt-6 grid gap-2 text-[15px] font-bold text-ink-muted sm:grid-cols-3">
+      {blocco.pagamentiAttivi && <ul className="mt-6 grid gap-2 text-[15px] font-bold text-ink-muted sm:grid-cols-3">
         <li>Una volta sola, niente abbonamenti</li>
         <li>Pagamento con Stripe</li>
         <li>Il link al profilo resta tuo</li>
-      </ul>
+      </ul>}
     </div>
   );
 }

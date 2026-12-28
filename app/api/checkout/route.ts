@@ -2,7 +2,7 @@
 import { NextResponse } from "next/server";
 import { caricaProfilo, linkProfilo, stripe } from "@/lib/profili";
 import { emailValida } from "@/lib/accesso";
-import { indirizzoSito, prezzoCentesimi, stripeAttivo } from "@/lib/servizi";
+import { indirizzoSito, prezzoCentesimi, venditeAperte } from "@/lib/servizi";
 import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
 import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 
@@ -11,7 +11,7 @@ const errore = (stato: number, messaggio: string) => NextResponse.json({ ok: fal
 
 export async function POST(req: Request) {
   const s = stripe();
-  if (!s || !stripeAttivo()) return errore(503, "I pagamenti non sono ancora attivi.");
+  if (!s || !venditeAperte()) return errore(503, "Il profilo completo non si può ancora acquistare.");
   const dati = await req.json().catch(() => null);
   if (!dati) return errore(400, "Richiesta non valida.");
   if (!(await consentito("checkout", indirizzoDi(req), 20, 60))) return troppe();

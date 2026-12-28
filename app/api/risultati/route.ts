@@ -7,7 +7,7 @@ import { calcola, sintesi } from "@/lib/percorso";
 import { inviaEmail, modello } from "@/lib/email";
 import { emailValida } from "@/lib/accesso";
 import { linkProfilo, nuovaChiave } from "@/lib/profili";
-import { indirizzoSito, pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { indirizzoSito, pagamentoObbligatorio, prezzoTesto, venditeAperte } from "@/lib/servizi";
 import { consentito, indirizzoDi, troppe } from "@/lib/limiti";
 
 export const runtime = "nodejs";
@@ -40,11 +40,13 @@ export async function POST(req: Request) {
   }
   const link = linkProfilo(indirizzoSito(req), { id: data.id, chiave });
   const m = modello({
-    titolo: "Il tuo profilo è pronto",
+    titolo: bloccato && !venditeAperte() ? "Le tue risposte sono salvate" : "Il tuo profilo è pronto",
     paragrafi: bloccato
       ? [
-          "Hai finito il questionario: il tuo profilo di orientamento è pronto e salvato.",
-          `Dal link qui sotto lo puoi sbloccare (${prezzoTesto()}, una volta sola, solo da un maggiorenne): i lavori più vicini in ordine con il perché, il report del questionario parte per parte, il primo passo da fare e il PDF.`,
+          "Hai finito il questionario: le tue risposte sono salvate.",
+          !venditeAperte()
+            ? `Il profilo completo sarà disponibile a breve (${prezzoTesto()}, una volta sola, acquistabile solo da un maggiorenne). Le risposte restano salvate: conserva il link qui sotto per tornarci.`
+            : `Dal link qui sotto lo puoi sbloccare (${prezzoTesto()}, una volta sola, solo da un maggiorenne): i lavori più vicini in ordine con il perché, il report del questionario parte per parte, il primo passo da fare e il PDF.`,
         ]
       : ["Hai finito il questionario. Ecco i lavori più vicini a te, in ordine. Nel profilo trovi il perché di ognuno, il primo passo da fare e il PDF."],
     elenco: bloccato ? undefined : breve.carriere.slice(0, 3).map((c) => c.nome),

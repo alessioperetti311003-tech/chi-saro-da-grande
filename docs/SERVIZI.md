@@ -15,6 +15,8 @@ ci sono le variabili giuste (vedi `lib/servizi.ts`). Nessuna chiave va scritta n
 | Sito pubblico | apertura a Google e Bing: robots, sitemap, meta | `SITO_PUBBLICO=1` (senza resta `noindex`), `SITO_URL` (indirizzo definitivo, per esempio `https://www.chisarodagrande.it`) | — |
 | Statistiche | visite e velocità, solo con consenso | nessuna: si accendono dal pannello Vercel (Analytics e Speed Insights) | Hobby gratis, Pro a consumo |
 
+Con `PAGAMENTO_ATTIVO=1` ma chiavi Stripe di prova il sito dice «presto disponibile» e non apre nessun pagamento, nemmeno per la
+consulenza: si apre da solo con la chiave live. Per i controlli con la carta di test: `STRIPE_PROVA=1`, mai in produzione.
 Finché `PAGAMENTO_ATTIVO` non vale `1`, il profilo completo è gratuito anche con Stripe collegato. Dopo ogni cambio di variabile:
 Redeploy. Lo stato dei collegamenti si vede su `/api/stato` (nessun segreto, solo «collegato» o no).
 

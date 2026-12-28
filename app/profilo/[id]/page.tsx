@@ -7,7 +7,7 @@ import { Pulsante } from "@/components/ui";
 import { DOMANDE, areeVista, carrierePercorso, primiPassi } from "@/lib/percorso-dati";
 import { calcola } from "@/lib/percorso";
 import { caricaProfilo, sbloccaDaSessione, stripe } from "@/lib/profili";
-import { indirizzoSito, prezzoTesto, stripeAttivo, emailAttive, consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
+import { indirizzoSito, prezzoTesto, venditeAperte, emailAttive, consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
 import { headers } from "next/headers";
 import { RicordaProfilo } from "@/components/profilo";
 
@@ -92,7 +92,7 @@ export default async function PaginaProfilo({
           <RicordaProfilo id={riga.id} chiave={riga.chiave} />
           <ProfiloBloccato
             lavori={carrierePercorso().length}
-            blocco={{ id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }}
+            blocco={{ id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: venditeAperte(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }}
           />
         </main>
         <PieDiPagina />

@@ -1,7 +1,7 @@
 // Inviti al questionario nelle pagine del catalogo e delle schede: dicono cosa si scopre rispondendo
 // e quanto costa il profilo, senza inviti rivolti ai minori a comprare.
 import { Illustrazione, Pulsante } from "@/components/ui";
-import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { pagamentoObbligatorio, prezzoTesto, venditeAperte } from "@/lib/servizi";
 
 const TOTALE = 305;
 
@@ -18,7 +18,9 @@ export function NotaPrezzo({ esempio = true }: { esempio?: boolean }) {
   return (
     <p className="text-[14px] leading-[21px] text-ink-muted">
       {pagamentoObbligatorio()
-        ? `Rispondere è gratis. Il profilo completo costa ${prezzoTesto()}, una volta sola.`
+        ? venditeAperte()
+          ? `Rispondere è gratis. Il profilo completo costa ${prezzoTesto()}, una volta sola.`
+          : `Rispondere è gratis. Il profilo completo sarà disponibile a breve, a ${prezzoTesto()}.`
         : "Rispondere e vedere il profilo è gratis."}
       {esempio && (
         <>

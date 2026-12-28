@@ -1,6 +1,6 @@
 import { AREE, CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
 import { CARRIERE } from "@/lib/carriere";
-import { consulenzeAttive, pagamentoObbligatorio, prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
+import { consulenzeAttive, pagamentoObbligatorio, prezzoConsulenzaTesto, prezzoTesto, venditeAperte } from "@/lib/servizi";
 import { DURATA } from "@/lib/consulenze";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Illustrazione, Omino, Pulsante, type NomeIllustrazione } from "@/components/ui";
@@ -58,6 +58,7 @@ const PARTI = [
 
 export default function Home() {
   const pagamento = pagamentoObbligatorio();
+  const presto = pagamento && !venditeAperte();
   const DA_SAPERE = [
     {
       icona: "persone",
@@ -88,7 +89,7 @@ export default function Home() {
       icona: "euro",
       domanda: "Cosa è gratis e cosa si paga?",
       risposta: pagamento
-        ? `Rispondere è gratis, come il catalogo delle carriere. Si paga una volta sola (${prezzoTesto()}) per vedere il profilo completo; la consulenza di orientamento è facoltativa.`
+        ? `Rispondere è gratis, come il catalogo delle carriere. Si paga una volta sola (${prezzoTesto()}) per vedere il profilo completo; la consulenza di orientamento è facoltativa.${presto ? " Il profilo completo e la consulenza saranno disponibili a breve: per ora non si possono acquistare." : ""}`
         : "Rispondere è gratis, come il catalogo delle carriere. La consulenza di orientamento è facoltativa e a pagamento.",
     },
     {
@@ -328,8 +329,12 @@ export default function Home() {
         <Fascia tinta="bg-highlight-soft" id="prezzi">
           <Testata
             occhiello="Quanto costa"
-            titolo="Prima il profilo. Poi, se vuoi, una consulenza"
-            testo="Rispondere al questionario è gratuito. Si paga per vedere i risultati; la consulenza è un passo in più, del tutto facoltativo."
+            titolo={presto ? "Rispondere è gratis. Il profilo arriva a breve" : "Prima il profilo. Poi, se vuoi, una consulenza"}
+            testo={
+              presto
+                ? "Il profilo con i risultati non si può ancora acquistare. Puoi già rispondere: le risposte restano salvate."
+                : "Rispondere al questionario è gratuito. Si paga per vedere i risultati; la consulenza è un passo in più, del tutto facoltativo."
+            }
           />
           <div className="grid items-stretch gap-4 md:grid-cols-[1fr_auto_1fr]">
             <div className="flex flex-col rounded-md border-2 border-ink bg-surface-raised p-6">
@@ -339,7 +344,7 @@ export default function Home() {
               </div>
               <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">Il profilo di orientamento</h3>
               <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{pagamento ? prezzoTesto() : "Gratis"}</p>
-              <p className="text-[14px] font-bold text-ink-muted">{pagamento ? "Una volta sola, alla fine del questionario" : "Alla fine del questionario"}</p>
+              <p className="text-[14px] font-bold text-ink-muted">{presto ? "Disponibile a breve, una volta sola" : pagamento ? "Una volta sola, alla fine del questionario" : "Alla fine del questionario"}</p>
               <ul className="mt-4 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
                 <li>i lavori più vicini a te, in ordine, con il perché</li>
                 <li>il report del questionario, parte per parte</li>

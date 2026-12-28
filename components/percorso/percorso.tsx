@@ -49,7 +49,7 @@ function scrivi(chiave: string, valore: unknown) {
   } catch {}
 }
 
-export type Servizi = { account: boolean; email: boolean; pagamento: boolean; prezzo: string; utente: string | null };
+export type Servizi = { account: boolean; email: boolean; pagamento: boolean; vendite: boolean; prezzo: string; utente: string | null };
 
 const serveSfida = (p: Pagina, r: Risposte) =>
   p.tipo === "domande" && p.domande.some((id) => id.startsWith("sfida-") && Number(id.split("-")[1]) >= (r.sfide?.coppie.length ?? 0));
@@ -273,6 +273,11 @@ export function Percorso({
               L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti.
             </p>
             {!chiediEmail && <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>}
+            {!chiediEmail && servizi.pagamento && !servizi.vendite && (
+              <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
+                Il profilo con i risultati non è ancora disponibile: lo sarà a breve. Se rispondi adesso, le risposte restano salvate.
+              </p>
+            )}
             <div role="radiogroup" aria-label="Dove sei adesso" className="mt-6 grid gap-3 sm:grid-cols-2">
               {FASCE.map((f) => {
                 const def = domande.fasce[f];
@@ -367,15 +372,18 @@ function SchermataEmail({
         Prima di iniziare, la tua <span className="evidenzia">email</span>
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-        {servizi.email
+        {servizi.email && servizi.pagamento && !servizi.vendite
+          ? "Alla fine ti mandiamo a questo indirizzo il link per ritrovare le tue risposte. Non la usiamo per altro."
+          : servizi.email
           ? "Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro."
           : "Salviamo il profilo con questo indirizzo e alla fine ti diamo il link personale per riaprirlo: conservalo. Non usiamo l'email per altro."}
       </p>
       <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>
       {servizi.pagamento && (
         <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
-          Rispondere è gratuito. Il profilo con i risultati costa {servizi.prezzo}, una volta sola: lo sblocca un maggiorenne alla fine del
-          questionario.
+          {servizi.vendite
+            ? `Rispondere è gratuito. Il profilo con i risultati costa ${servizi.prezzo}, una volta sola: lo sblocca un maggiorenne alla fine del questionario.`
+            : `Rispondere è gratuito. Il profilo con i risultati non è ancora disponibile: lo sarà a breve e costerà ${servizi.prezzo}, una volta sola. Se rispondi adesso, le risposte restano salvate.`}
         </p>
       )}
       <form
