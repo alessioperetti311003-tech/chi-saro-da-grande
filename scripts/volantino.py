@@ -2,7 +2,7 @@
 
 Parlano sempre allo studente (13-25 anni). Per l'università c'è anche la locandina A3 da appendere.
 
-Il fronte parte dal problema (dato con fonte), il retro mette i 9,99 € accanto a una pizza e una bibita.
+Il fronte parte dal problema (dato con fonte), il retro mette una pizza e una bibita accanto a quello che si ha gratis.
 Lo leggono anche minori: l'invito è a rispondere gratis, il prezzo è un'informazione. Mai «compra» o «fattelo pagare»
 (Codice del consumo, art. 26, lett. e), mai promesse di risultato.
 
@@ -76,6 +76,21 @@ VERSIONI = {
     "studenti": MEDIE | dict(bivi=["Che superiori scelgo?", "Che università faccio?", "Che lavoro faccio?"]),
 }
 
+# L'offerta, dal 28 dicembre 2026: anteprima gratis, profilo completo compreso nella consulenza.
+# «gratis» è la riserva se il commercialista non conferma: OFFERTA=gratis python3 scripts/volantino.py
+OFFERTE = {
+    "consulenza": dict(
+        riquadro="Un’anteprima<br>del tuo profilo",
+        testo="<b>Parti da 100 domande, gratis.</b><br>Il profilo completo è nella consulenza di 45 minuti, 29,99 €.",
+        fronte="Questionario e anteprima sono gratis. Il profilo completo è compreso nella consulenza, 29,99 €."),
+    "gratis": dict(
+        riquadro="I lavori che ti somigliano<br>e come arrivarci",
+        testo="<b>Parti da 100 domande, gratis.</b><br>La consulenza di 45 minuti è facoltativa, 29,99 €.",
+        fronte="Questionario e profilo sono gratis. La consulenza è facoltativa, 29,99 €."),
+}
+OFFERTA = OFFERTE[os.environ.get("OFFERTA", "consulenza")]
+AVVERTENZA = re.search(r'AVVERTENZA_BREVE =\s*"([^"]+)"', (RADICE / "lib/avvertenza.ts").read_text()).group(1)
+
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Nunito;color:#1e1b18;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -96,7 +111,7 @@ h1{font-weight:800;font-size:43pt;line-height:1;letter-spacing:-.03em}
 .qr{position:absolute;right:11mm;bottom:17mm;width:46mm;background:#fff;border-radius:4mm;padding:1mm 1mm 3mm;text-align:center}
 .qr img{display:block;width:100%}
 .qr b{display:block;font-weight:800;font-size:13pt;line-height:1.1}
-.fonte{position:absolute;left:11mm;right:11mm;bottom:7mm;font-size:6.5pt;line-height:1.3}
+.fonte{position:absolute;left:11mm;right:11mm;bottom:5.5mm;font-size:6.5pt;line-height:1.3}
 h2{font-weight:800;font-size:32pt;line-height:1.08;letter-spacing:-.025em}
 h2+h2{margin-top:4mm}
 .evidenzia{position:relative;z-index:0;white-space:nowrap}
@@ -129,7 +144,7 @@ PIZZA = (
 def html(v, b):
     omini = "".join(SU if i in v["su"] else GIU for i in range(v["totale"]))
     bivi = "".join(f"<span>{x}</span>" for x in v["bivi"]) if len(v["bivi"]) > 1 else v["bivi"][0]
-    minori = "Se hai meno di 14 anni serve l’accordo di un genitore. Paga solo un adulto. " if v["minori"] else ""
+    minori = "Se hai meno di 14 anni serve l’accordo di un genitore. Prenota e paga solo un adulto. " if v["minori"] else ""
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Volantino Chi Sarò Da Grande</title><style>{font}
 @page{{size:{L + 2 * b}mm {A + 2 * b}mm;margin:0}}{CSS}
 .foglio{{width:{L + 2 * b}mm;height:{A + 2 * b}mm}}.area{{left:{b}mm;top:{b}mm}}</style></head><body>
@@ -139,16 +154,16 @@ def html(v, b):
 <p class="dato">{v['dato']}</p>
 <div class="basso"><p class="spinta">{v['spinta']}</p><p class="nome">Chi Sarò Da Grande</p></div>
 <a class="qr" href="{INDIRIZZO}"><img src="{QR}" alt="QR code verso {VISIBILE}"><b>Inquadra e inizia</b></a>
-<p class="fonte">{v['fonte']}<br>Rispondere è gratis, il profilo con i risultati costa 9,99 €. Non è un test psicologico e non è offerto da uno psicologo.</p>
+<p class="fonte">{v['fonte']}<br>{OFFERTA['fronte']}<br>{AVVERTENZA}</p>
 </div></section>
 <section class="foglio"><div class="area">
 <h2>Una pizza e una bibita finiscono stasera.</h2>
 <h2>Quello che farai nella tua vita, <span class="evidenzia">no.</span></h2>
 <div class="confronto"><div>{PIZZA}<p>Una pizza e una bibita</p><strong>circa 12 €</strong></div>
-<div class="futuro"><img src="{dati('public/brand/illustrazioni/fiero.svg', 'image/svg+xml')}" alt=""><p>I lavori che ti somigliano<br>e come arrivarci</p><strong>9,99 €</strong></div></div>
+<div class="futuro"><img src="{dati('public/brand/illustrazioni/fiero.svg', 'image/svg+xml')}" alt=""><p>{OFFERTA['riquadro']}</p><strong>Gratis</strong></div></div>
 <div class="bivi {'uno' if len(v['bivi']) == 1 else ''}">{bivi}</div>
-<p class="dentro"><b>Parti da 100 domande: rispondere è gratis.</b><br>Il profilo con i risultati costa 9,99 €, una volta sola.</p>
-<div class="piede"><div><p>{minori}Il questionario non è un test psicologico e non è offerto da uno psicologo. Pizza e bibita: media di 30 città, Altroconsumo su dati Mimit, 2026.</p>
+<p class="dentro">{OFFERTA['testo']}</p>
+<div class="piede"><div><p>{minori}{AVVERTENZA} Pizza e bibita: media di 30 città, Altroconsumo su dati Mimit, 2026.</p>
 <p><b>Alessio Peretti, Genova</b> · <a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="{INDIRIZZO}"><b>{VISIBILE}</b></a></p></div>
 <a href="{INDIRIZZO}"><img src="{QR}" alt="QR code verso {VISIBILE}"></a></div>
 </div></section></body></html>"""
