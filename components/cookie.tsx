@@ -7,9 +7,9 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { apriPreferenze, leggiScelta, salvaScelta, type Scelta } from "@/lib/consenso";
 
-// Le pagine dei profili non servono a nessuna statistica.
+// Indirizzi che non servono a nessuna statistica: link personali dei profili e accesso.
 // Il profilo di esempio non è privato: si misura come le altre pagine.
-const PRIVATI = /^\/profilo(?!\/esempio(\/|$))(\/|$)/;
+const PRIVATI = /^\/(profilo(?!\/esempio(\/|$))|account|accedi)(\/|$)/;
 
 export function Cookie() {
   const [scelta, setScelta] = useState<Scelta | null>(null);
@@ -88,7 +88,7 @@ export function Cookie() {
             <div className="mt-4 space-y-3 text-[15px] leading-[22px]">
               <div className="rounded-md border-2 border-line bg-surface p-3">
                 <p className="font-extrabold">Necessari: sempre attivi</p>
-                <p className="text-ink-muted">Risposte in corso e profili salvati, solo su questo dispositivo. Senza, il sito non funziona.</p>
+                <p className="text-ink-muted">Risposte in corso, profili aperti e accesso. Senza, il sito non funziona.</p>
               </div>
               <label className="flex items-start gap-3 rounded-md border-2 border-line bg-surface p-3">
                 <input

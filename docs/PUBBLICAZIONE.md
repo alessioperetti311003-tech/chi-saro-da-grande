@@ -1,14 +1,14 @@
 # Messa online: la lista di controllo
 
-Il sito è gratuito e senza dati personali: per andare online non servono partita IVA, Stripe, email o piano Vercel a pagamento. Il piano
+Il sito è gratuito: per andare online non servono partita IVA, Stripe o piano Vercel a pagamento. Il piano
 Hobby di Vercel vale per i progetti personali e non commerciali: se un giorno arrivano vendite, pubblicità o donazioni, va rivisto.
 
 ## 1. Pubblicare
 
 1. `npm run build` passa, il sito di anteprima è stato guardato da Alessio e c'è il suo sì.
 2. Unire la pull request su `main`: Vercel pubblica da solo.
-3. Provare online: home, questionario, PDF, link personale su un altro dispositivo.
-4. Eliminare il database e le variabili che non servono più (`docs/SERVIZI.md`).
+3. Provare online: home, questionario con email e senza, arrivo dell'email, PDF, accesso, cancellazione. `/api/stato` deve dire «ok».
+4. Togliere le variabili che non servono più (`docs/SERVIZI.md`).
 
 ## 2. Aprire a Google
 
@@ -24,5 +24,5 @@ iniziato», «Questionario finito».
 
 ## 4. Dopo
 
-Niente da fare: il sito resta online da solo. Le schede dichiarano la data di verifica e rimandano alle fonti. Si interviene solo per un dominio
-da rinnovare o per una richiesta vera arrivata all'email di contatto.
+Il sito va avanti da solo; i pochi casi in cui serve un intervento sono in `docs/SERVIZI.md`. Le schede dichiarano la data di verifica e
+rimandano alle fonti.

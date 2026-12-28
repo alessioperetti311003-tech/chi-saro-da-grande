@@ -4,7 +4,6 @@ import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Illustrazione, Omino, Pulsante, type NomeIllustrazione } from "@/components/ui";
 import { Bandierina, Fascia, Icona, Testata } from "@/components/home";
 import { InvitoFisso } from "@/components/invito-fisso";
-import { SezioneSocial } from "@/components/social";
 import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
 
 const TAPPE = [
@@ -56,7 +55,7 @@ export default function Home() {
     {
       icona: "persone",
       titolo: "Se hai meno di 18 anni",
-      testo: "Puoi rispondere da solo: non ti chiediamo chi sei. Il profilo si scarica in PDF, da guardare anche insieme ai tuoi genitori.",
+      testo: "Da 14 anni puoi rispondere da solo. Sotto i 14 anni si fa senza lasciare l'email: il profilo resta sul dispositivo e si scarica in PDF, da guardare anche insieme ai genitori.",
     },
     {
       icona: "foglio",
@@ -66,7 +65,7 @@ export default function Home() {
     {
       icona: "lucchetto",
       titolo: "I tuoi dati",
-      testo: "Niente registrazione, nome o email. Risposte e profilo restano nel tuo browser. Niente pubblicità; le statistiche sulle visite, anonime, solo se le accetti.",
+      testo: "Ti chiediamo solo l'email, e puoi anche non darla. Niente pubblicità; le statistiche sulle visite, anonime, solo se le accetti. Puoi cancellare tutto da solo, quando vuoi.",
     },
   ];
 
@@ -79,7 +78,7 @@ export default function Home() {
     {
       icona: "bilancia",
       domanda: "È gratis?",
-      risposta: "Sì, tutto e per tutti: il questionario, il profilo completo, il PDF e il catalogo delle carriere. Non serve registrarsi e non c'è niente da comprare.",
+      risposta: "Sì, tutto e per tutti: il questionario, il profilo completo, il PDF e il catalogo delle carriere. Non c'è niente da comprare.",
     },
     {
       icona: "segnaposto",
@@ -91,13 +90,13 @@ export default function Home() {
       icona: "persone",
       domanda: "Ho meno di 18 anni: posso farlo?",
       risposta:
-        "Sì. Non serve registrarsi e non ti chiediamo dati personali. Se vuoi, guarda il profilo insieme a un genitore o a un insegnante.",
+        "Sì. Da 14 anni puoi rispondere da solo. Se ne hai meno, scegli «Continua senza email»: il questionario è lo stesso e il profilo lo scarichi in PDF.",
     },
     {
       icona: "lucchetto",
       domanda: "Che cosa fate con le mie risposte?",
       risposta:
-        "Restano nel tuo browser e servono solo a calcolare il profilo: noi non le riceviamo. Le puoi cancellare quando vuoi da «Il mio profilo».",
+        "Servono solo a calcolare il tuo profilo e a mandartelo via email. Non le vendiamo e non le usiamo per la pubblicità. Entrando con la tua email puoi cancellare il profilo quando vuoi.",
     },
     {
       icona: "foglio",
@@ -306,14 +305,12 @@ export default function Home() {
           </div>
         </Fascia>
 
-        <SezioneSocial />
-
         {/* Cosa ricevi alla fine: il profilo */}
         <Fascia tinta="bg-highlight-soft" id="profilo">
           <Testata
             occhiello="Il profilo"
             titolo="Cosa ricevi alla fine"
-            testo="Finito il questionario, il profilo completo si apre subito, gratis. Resta nel tuo browser e lo puoi scaricare in PDF."
+            testo="Finito il questionario, il profilo completo si apre subito, gratis. Il link ti arriva anche via email, per riaprirlo quando vuoi."
           />
           <div className="flex items-center gap-8 rounded-md border-2 border-ink bg-surface-raised p-6 md:p-10">
             <div className="min-w-0 flex-1">

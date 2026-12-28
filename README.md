@@ -1,8 +1,8 @@
 # Chi Sarò Da Grande
 
-Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. Lo slogan è **«Parti dalla fine.»**: scegli il lavoro che vuoi fare e scopri cosa fare adesso, da dove sei, per arrivarci.
+Piattaforma di orientamento per ragazzi dai 13 ai 25 anni e per i loro genitori. **«Trova il lavoro che ti somiglia.»** Catalogo di 305 carriere, questionario e profilo, tutto gratuito.
 
-Online: https://chi-saro-da-grande.vercel.app (fuori da Google finché il sito è in costruzione).
+Online: https://chi-saro-da-grande.vercel.app (fuori da Google finché non si imposta `SITO_PUBBLICO=1`).
 
 ## Stack
 

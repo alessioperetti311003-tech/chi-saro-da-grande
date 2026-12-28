@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 // Intestazioni di sicurezza su tutte le pagine: niente incorporamento in altri siti, niente sniffing dei tipi,
 // niente fotocamera, microfono o posizione, referrer ridotto. La CSP lascia parlare le pagine solo con questo sito:
-// le risposte del questionario non possono uscire dal browser nemmeno per errore. «unsafe-inline» serve agli script di Next.js,
+// le risposte del questionario non possono finire su altri siti nemmeno per errore. «unsafe-inline» serve agli script di Next.js,
 // «wasm-unsafe-eval», blob e data al PDF creato nel browser. In sviluppo Next.js ha bisogno anche di eval.
 const CSP = [
   "default-src 'self'",
@@ -42,12 +42,9 @@ const nextConfig: NextConfig = {
       { source: "/cookie", destination: "/privacy#cookie", permanent: false },
       { source: "/trasparenza", destination: "/termini#trasparenza", permanent: false },
       { source: "/recesso", destination: "/termini", permanent: false },
-      // Pagine tolte il 28 dicembre 2026, quando il sito è diventato gratuito, senza account e senza proposte di modifica.
+      // Pagine tolte il 28 dicembre 2026, quando il sito è diventato gratuito e senza proposte di modifica.
       { source: "/consulenza/:resto*", destination: "/", permanent: false },
       { source: "/contribuisci", destination: "/carriere", permanent: false },
-      { source: "/accedi", destination: "/profilo", permanent: false },
-      { source: "/account/:resto*", destination: "/profilo", permanent: false },
-      { source: "/profilo/:id([0-9a-f]{8}-[0-9a-f-]{27})", destination: "/profilo", permanent: false },
       // Carriere tolte dal catalogo il 7 dicembre 2026: portano alla più vicina.
       { source: "/carriere/analista-osint", destination: "/carriere/esperto-cybersecurity", permanent: false },
       { source: "/carriere/consulente-filosofico", destination: "/carriere/filosofo", permanent: false },

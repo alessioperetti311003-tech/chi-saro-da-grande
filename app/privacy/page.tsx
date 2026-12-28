@@ -3,7 +3,7 @@ import { PaginaLegale, Parte, Riquadro } from "@/components/legale";
 import { SITO } from "@/lib/sito";
 import { PreferenzeCookie } from "@/components/cookie";
 
-export const metadata: Metadata = { title: "Privacy e cookie — Chi Sarò Da Grande", alternates: { canonical: "/privacy" } };
+export const metadata: Metadata = { title: "Privacy e cookie — Chi Sarò Da Grande" };
 
 export default function Privacy() {
   const mail = <a href={`mailto:${SITO.email}`}>{SITO.email}</a>;
@@ -15,9 +15,10 @@ export default function Privacy() {
     >
       <Riquadro titolo="In breve">
         <ul>
-          <li>Non serve registrarsi. Per il questionario non chiediamo nome, email o altri dati che dicano chi sei.</li>
-          <li>Le risposte e il profilo restano nel tuo browser: non arrivano a noi e non li possiamo vedere.</li>
+          <li>Per il questionario ti chiediamo solo l&apos;email, per mandarti il profilo e farti rientrare. Se preferisci, continui senza email. Niente nome, foto o posizione.</li>
+          <li>Mentre rispondi, le risposte restano sul tuo dispositivo. Se hai lasciato l&apos;email, arrivano a noi alla fine, per calcolare e salvare il profilo. Senza email non ci arrivano.</li>
           <li>Niente pubblicità e niente cookie di profilazione. Le statistiche sulle visite, anonime e senza cookie, partono solo se le accetti nel banner.</li>
+          <li>Sotto i 14 anni il questionario si fa senza email. Puoi cancellare tutto da solo, quando vuoi.</li>
         </ul>
       </Riquadro>
 
@@ -30,47 +31,47 @@ export default function Privacy() {
       <Parte titolo="Quali dati e perché">
         <ul>
           <li>
-            <strong>Risposte e profilo</strong>: li usa solo il tuo browser, per calcolare e mostrarti il risultato. Il sito non li riceve e non li salva.
+            <strong>Email, risposte e profilo calcolato</strong>, per salvare il profilo, mandartelo via email e mostrartelo quando rientri.
+            Base giuridica: il servizio che chiedi (art. 6.1.b GDPR).
           </li>
           <li>
-            <strong>Email che ci scrivi</strong>: indirizzo e messaggio, per risponderti. Base giuridica: la tua richiesta e il legittimo interesse a
-            rispondere (art. 6.1.f).
+            <strong>Email che ci scrivi</strong>: indirizzo e messaggio, per risponderti. Base giuridica: legittimo interesse a rispondere (art. 6.1.f).
           </li>
           <li>
             <strong>Dati tecnici di navigazione</strong> (indirizzo IP, browser, pagine richieste), registrati dal servizio che ospita il sito
-            per farlo funzionare e proteggerlo. Base giuridica: legittimo interesse alla sicurezza (art. 6.1.f).
+            per farlo funzionare e proteggerlo. Per fermare gli invii ripetuti (per esempio troppe email in un&apos;ora) salviamo per un giorno
+            solo un&apos;impronta cifrata dell&apos;indirizzo IP o dell&apos;email, che non permette di risalire a chi sei. Base giuridica:
+            legittimo interesse alla sicurezza (art. 6.1.f).
           </li>
           <li>
             <strong>Statistiche sulle visite</strong>, solo se le accetti: quali pagine si aprono, da quale tipo di dispositivo e paese, quanto
-            è veloce il sito, e alcuni passaggi (questionario iniziato e finito, con la fascia scelta: medie, superiori, università o lavoro). Usiamo Vercel Web Analytics e Speed Insights,
-            che non usano cookie e non riconoscono la stessa persona da un giorno all&apos;altro. Le pagine dei profili sono escluse. Base giuridica:
-            consenso (art. 6.1.a), che puoi ritirare quando vuoi.
+            è veloce il sito, e alcuni passaggi (questionario iniziato e finito). Usiamo Vercel Web Analytics e Speed Insights,
+            che non usano cookie e non riconoscono la stessa persona da un giorno all&apos;altro. Le pagine del profilo e dell&apos;accesso sono escluse, e dagli indirizzi togliamo i codici personali. Base giuridica: consenso (art. 6.1.a), che puoi ritirare
+            quando vuoi.
           </li>
         </ul>
         <p>
-          Il profilo nasce dalle tue risposte con regole fisse, spiegate nella pagina <a href="/termini#calcolo">Condizioni e trasparenza</a>. Serve solo a
-          mostrarti il risultato: nessuno lo usa per decidere qualcosa su di te.
-        </p>
-      </Parte>
-
-      <Parte titolo="Il link personale">
-        <p>
-          Se copi il link al tuo profilo, le risposte sono scritte dentro il link, nella parte dopo il simbolo #, che il browser non manda al sito. Il link lo
-          hai solo tu: chi lo riceve può vedere il profilo. Se lo mandi con una chat o un&apos;email, passa da quel servizio.
+          Il profilo nasce dalle tue risposte con regole fisse, spiegate nella pagina <a href="/termini#calcolo">Condizioni e trasparenza</a>. È
+          una profilazione che chiedi tu, serve solo a mostrarti il risultato e non produce decisioni con effetti giuridici su di te. Per
+          migliorare il calcolo possiamo usare le risposte in forma aggregata e anonima, senza email.
         </p>
       </Parte>
 
       <Parte titolo="Minori">
         <p>
-          Il sito si usa senza darci dati personali, a qualsiasi età. Le statistiche si possono accettare da soli dai 14 anni in su; sotto i 14 anni serve chi
-          esercita la responsabilità genitoriale (art. 2-quinquies del Codice privacy). In dubbio, scegli «Rifiuta»: il sito funziona allo stesso modo.
+          In Italia chi ha almeno 14 anni può acconsentire da sé ai servizi online; sotto i 14 anni serve chi esercita la responsabilità
+          genitoriale (art. 2-quinquies del Codice privacy). Per questo l&apos;email la chiediamo solo a chi
+          conferma di avere almeno 14 anni. Chi ne ha meno sceglie «Continua senza email»: risposte e profilo restano sul suo dispositivo e non ci
+          arriva nessun dato. Se scopri che un minore di 14 anni ha lasciato la sua email, entrando con quella email in{" "}
+          <a href="/profilo">Il mio profilo</a> si cancella tutto subito. Anche le statistiche, sotto i 14 anni, vanno rifiutate.
         </p>
       </Parte>
 
       <Parte titolo="A chi affidiamo i dati">
         <ul>
           <li>Vercel Inc., che ospita il sito e, se le accetti, misura le statistiche sulle visite;</li>
-          <li>Google Ireland Ltd. (Gmail), per le email che ci scrivi.</li>
+          <li>Supabase Inc., database e accesso con email, con i dati in un centro dati nell&apos;Unione europea;</li>
+          <li>Google Ireland Ltd. (Gmail) o Resend, per inviare le email.</li>
         </ul>
         <p>
           Alcuni fornitori hanno sede negli Stati Uniti: i trasferimenti si basano sull&apos;EU-U.S. Data Privacy Framework o sulle clausole
@@ -80,9 +81,10 @@ export default function Privacy() {
 
       <Parte titolo="Per quanto tempo">
         <ul>
-          <li>Risposte e profili: restano sul tuo dispositivo finché non li cancelli tu o il browser.</li>
+          <li>Profili salvati: finché non li cancelli; dopo 24 mesi senza aprirli si cancellano da soli.</li>
+          <li>Account: finché non lo cancelli; dopo 24 mesi senza entrare si cancella da solo. Se chiedi il link e non entri mai, dopo 30 giorni.</li>
           <li>Email che ci scrivi: finché servono a risponderti.</li>
-          <li>Dati tecnici: pochi giorni, secondo il fornitore di hosting.</li>
+          <li>Dati tecnici: pochi giorni, secondo il fornitore di hosting; impronte contro gli abusi: un giorno.</li>
           <li>Scelta sui cookie: 6 mesi, poi te la chiediamo di nuovo.</li>
         </ul>
       </Parte>
@@ -90,7 +92,7 @@ export default function Privacy() {
       <Parte titolo="I tuoi diritti">
         <p>
           Puoi vedere, correggere, cancellare, limitare, portare con te i tuoi dati, opporti e revocare un consenso (artt. 15-22 GDPR). Scrivi a{" "}
-          {mail}: rispondiamo entro un mese. I profili non li abbiamo noi: li cancelli tu in <a href="/profilo">Il mio profilo</a>. Puoi fare
+          {mail}: rispondiamo entro un mese. Profili e account li cancelli da solo, subito, entrando con la tua email in <a href="/profilo">Il mio profilo</a>. Puoi fare
           reclamo al Garante per la protezione dei dati personali: <a href="https://www.garanteprivacy.it">garanteprivacy.it</a>.
         </p>
       </Parte>
@@ -99,12 +101,15 @@ export default function Privacy() {
         <Parte titolo="Cookie e memoria del browser">
           <ul>
             <li>
-              <strong>Risposte in corso</strong>, nella memoria locale del browser, per fermarti e riprendere. Si cancellano da sole
-              quando finisci, oppure dalle impostazioni del browser.
+              <strong>Risposte in corso</strong>, nella memoria locale del browser, per fermarti e riprendere. Si cancellano con «Ricomincia da
+              capo» o dalle impostazioni del browser.
             </li>
             <li>
-              <strong>Profili salvati</strong>, nella memoria locale del browser: risposte e risultato (al massimo dieci profili), per ritrovarli in «Il mio
-              profilo». Restano solo su questo dispositivo; li togli con «Cancella» o dalle impostazioni del browser.
+              <strong>Profili aperti</strong>, nella memoria locale del browser: il link ai profili che apri (al massimo dieci), per ritrovarli in
+              «Il mio profilo». Restano solo su questo dispositivo; li togli con «Togli da questo dispositivo» o dalle impostazioni del browser.
+            </li>
+            <li>
+              <strong>Accesso</strong>: cookie tecnici di sessione, se entri con la tua email, finché non esci.
             </li>
             <li>
               <strong>La tua scelta sui cookie</strong>, nella memoria locale del browser, per non chiedertela a ogni pagina. Dura 6 mesi.

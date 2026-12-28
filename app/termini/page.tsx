@@ -43,7 +43,9 @@ export default function Termini() {
               Il profilo di orientamento, gratuito: tutti i lavori in ordine con il loro perché, il report del questionario parte per parte,
               interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF.
             </li>
-            <li>Il profilo resta nel tuo browser. Se copi il link personale, chi ce l&apos;ha può vederlo: tienilo per te.</li>
+            <li>Il profilo si salva con la tua email, oppure resta solo sul tuo dispositivo se scegli «Continua senza email».</li>
+            <li>Il link al profilo è personale: chi ce l&apos;ha può vederlo, quindi va tenuto per sé.</li>
+            <li>Il sito è offerto così com&apos;è, senza impegno di continuità: può fermarsi o chiudere. Scarica il PDF per tenere il tuo profilo.</li>
           </ul>
           <p>
             Il questionario non è un test psicologico, non è offerto da uno psicologo e non è una valutazione psicologica: i dettagli sono in{" "}

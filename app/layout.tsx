@@ -5,7 +5,7 @@ import "@fontsource/nunito/700.css";
 import "@fontsource/nunito/800.css";
 import "./globals.css";
 import { Cookie } from "@/components/cookie";
-import { indirizzoSito, sitoPubblico } from "@/lib/sito";
+import { indirizzoSito, sitoPubblico } from "@/lib/servizi";
 
 const descrizione =
   "Trova il lavoro che ti somiglia. Un questionario di orientamento gratuito ti mostra i lavori più vicini a te e la strada per arrivarci, dalle medie al primo lavoro.";
