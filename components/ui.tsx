@@ -72,7 +72,7 @@ export function Logo({ grande = false }: { grande?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2">
       <img src="/brand/marchio.svg" alt="" className={grande ? "h-12 w-12" : "h-10 w-10"} width={160} height={160} />
-      <span className={`${testo} font-extrabold tracking-tight`}>
+      <span className={`${testo} whitespace-nowrap font-extrabold tracking-tight`}>
         Chi Sarò
         <br />
         <span className="evidenzia">Da Grande</span>

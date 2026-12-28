@@ -1,6 +1,5 @@
 import { Logo } from "@/components/ui";
 import { SITO } from "@/lib/sito";
-import { SOCIAL } from "@/lib/social";
 import { IconeSocial } from "@/components/social";
 import { PreferenzeCookie } from "@/components/cookie";
 import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
@@ -8,25 +7,23 @@ import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
 export function Intestazione() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-5 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-4 py-3 sm:px-6">
         <a href="/" aria-label="Chi Sarò Da Grande, vai alla pagina iniziale">
           <Logo />
         </a>
-        <nav className="flex items-center gap-3 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
-          <a href="/carriere" className="hidden hover:underline min-[480px]:inline">Carriere</a>
-          {SOCIAL.length > 0 && <a href="/#seguici" className="hidden hover:underline md:inline">Seguici</a>}
-          <a href="/contribuisci" className="hidden hover:underline lg:inline">Contribuisci</a>
-          <a href="/profilo" className="flex items-center gap-1.5 whitespace-nowrap rounded-pill bg-highlight-soft px-3 py-2 hover:underline" aria-label="Il mio profilo">
+        <nav className="flex items-center gap-2 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
+          <a href="/consulenza" className="hidden hover:underline min-[375px]:inline">Consulenza</a>
+          <a href="/carriere" className="hidden hover:underline min-[560px]:inline">Carriere</a>
+          <a href="/profilo" className="flex items-center gap-1.5 whitespace-nowrap rounded-pill border-2 border-line bg-surface-raised px-2.5 py-2 hover:border-ink md:px-3" aria-label="Il mio profilo">
             <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" aria-hidden>
               <circle cx="12" cy="7" r="3.5" />
               <path d="M5 21 C5 15.5 8 13 12 13 C16 13 19 15.5 19 21" />
             </svg>
             <span className="hidden md:inline">Il mio profilo</span>
-            <span className="md:hidden">Profilo</span>
           </a>
-          <a href="/questionario" className="whitespace-nowrap rounded-pill border-2 border-ink bg-highlight px-4 py-2 text-[14px] font-extrabold sm:px-5 sm:text-[15px]">
+          <a href="/questionario" className="whitespace-nowrap rounded-pill border-2 border-ink bg-highlight px-3.5 py-2 text-[14px] font-extrabold sm:px-5 sm:text-[15px]">
             <span className="sm:hidden">Inizia</span>
-            <span className="hidden sm:inline">Inizia il questionario</span>
+            <span className="hidden sm:inline">Inizia le domande</span>
           </a>
         </nav>
       </div>
@@ -35,7 +32,7 @@ export function Intestazione() {
 }
 
 const LINK = [
-  { titolo: "Il sito", voci: [["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Contribuisci", "/contribuisci"], ["Il mio profilo", "/profilo"]] },
+  { titolo: "Il sito", voci: [["La consulenza", "/consulenza"], ["Il questionario", "/questionario"], ["Carriere", "/carriere"], ["Il mio profilo", "/profilo"], ["Seguici", "/#seguici"], ["Contribuisci", "/contribuisci"]] },
   { titolo: "Regole", voci: [["Privacy e cookie", "/privacy"], ["Condizioni e trasparenza", "/termini"]] },
 ] as const;
 
