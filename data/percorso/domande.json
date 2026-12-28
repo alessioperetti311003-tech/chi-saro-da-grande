@@ -5682,7 +5682,6 @@
    "fase": "medie",
    "nome": "Sono alle medie",
    "descrizione": "Devo scegliere la scuola superiore",
-   "pagaGenitore": true,
    "pagine": [
     {
      "parte": 3,
@@ -5778,7 +5777,6 @@
    "fase": "superiori",
    "nome": "Sono alle superiori",
    "descrizione": "Devo scegliere cosa fare dopo il diploma",
-   "pagaGenitore": true,
    "pagine": [
     {
      "parte": 3,
@@ -5867,7 +5865,6 @@
    "fase": "formazione",
    "nome": "Sono all'università",
    "descrizione": "Studio dopo il diploma: università, ITS Academy o accademia",
-   "pagaGenitore": false,
    "pagine": [
     {
      "parte": 3,
@@ -5956,7 +5953,6 @@
    "fase": "lavoro",
    "nome": "Lavoro o cerco lavoro",
    "descrizione": "Voglio crescere, cambiare strada o ripartire",
-   "pagaGenitore": false,
    "pagine": [
     {
      "parte": 3,

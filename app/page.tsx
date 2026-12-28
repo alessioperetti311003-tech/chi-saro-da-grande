@@ -1,19 +1,72 @@
-// La home porta alla consulenza: prima il questionario gratis, poi l'anteprima, poi la videochiamata.
+// La home porta al questionario: cosa si ottiene, come funziona, un profilo di esempio vero, poi catalogo e domande.
 import { CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
 import { CARRIERE } from "@/lib/carriere";
-import { consulenzeAttive, prezzoConsulenzaTesto, profiloInAnteprima, quandoSiApre } from "@/lib/servizi";
-import { DURATA } from "@/lib/consulenze";
-import { DOMANDE_ANTEPRIMA, DOMANDE_PREPARAZIONE } from "@/lib/offerta";
+import { DOMANDE_DOPO, DOMANDE_PRIMA, SITO } from "@/lib/sito";
+import { DOMANDE, carrierePercorso } from "@/lib/percorso-dati";
+import { calcola, type Risposte } from "@/lib/percorso";
+import esempio from "@/data/percorso/esempio.json";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Illustrazione, Omino, Pulsante } from "@/components/ui";
 import { Fascia, Icona } from "@/components/home";
-import { ChiTiAscolta, FasiConsulenza, GratisECompreso } from "@/components/offerta";
 import { InvitoFisso } from "@/components/invito-fisso";
 import { SezioneSocial } from "@/components/social";
-import { SITO } from "@/lib/sito";
-import { AVVERTENZA_CONSULENZA, AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
+import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
 
-export const dynamic = "force-dynamic";
+export const metadata = { alternates: { canonical: "/" } };
+
+const PASSI = [
+  {
+    titolo: `Rispondi a ${DOMANDE_PRIMA} domande`,
+    testo: "Cosa ti piace fare, dove ti vedi, cosa conta per te. Senza registrarti e senza lasciare l'email.",
+  },
+  {
+    titolo: "Leggi il tuo profilo",
+    testo: "Vedi subito i lavori più vicini a te, il perché di ognuno e i tuoi interessi più forti. Lo puoi scaricare in PDF.",
+  },
+  {
+    titolo: "Guarda la strada",
+    testo: "Ogni lavoro ha una scheda che parte da dove sei: scuole, corsi, concorsi, con le fonti ufficiali.",
+  },
+];
+
+const DOMANDE_FREQUENTI = [
+  {
+    icona: "euro",
+    domanda: "È davvero tutto gratis?",
+    risposta: "Sì: il catalogo delle carriere, il questionario, il profilo completo e il PDF. Sul sito non si compra niente e non c'è pubblicità.",
+  },
+  {
+    icona: "orologio",
+    domanda: "Quante domande sono?",
+    risposta: `Con ${DOMANDE_PRIMA} domande hai già il profilo. Se vuoi renderlo più preciso ce ne sono altre ${DOMANDE_DOPO}, gratis anche quelle. Ti puoi fermare e riprendere quando vuoi.`,
+  },
+  {
+    icona: "lucchetto",
+    domanda: "Che cosa fate con le mie risposte?",
+    risposta:
+      "Niente: non le riceviamo. Il profilo si calcola nel tuo browser e resta sul tuo dispositivo. Per aprirlo altrove copi il link personale, per tenerlo scarichi il PDF.",
+  },
+  {
+    icona: "bilancia",
+    domanda: "È un test psicologico?",
+    risposta: `No. ${AVVERTENZA_QUESTIONARIO}`,
+  },
+  {
+    icona: "persone",
+    domanda: "Ho meno di 14 anni: posso farlo?",
+    risposta: "Sì, perché non ti chiediamo dati personali. Il consiglio è di guardare il profilo insieme a un genitore: è un buon modo per parlarne.",
+  },
+  {
+    icona: "foglio",
+    domanda: "Da dove vengono le informazioni sui lavori?",
+    risposta: "Da ministeri, università, Ordini professionali e altre fonti ufficiali. Ogni scheda le elenca, con la data in cui le abbiamo controllate.",
+  },
+];
+
+// I primi tre lavori del profilo di esempio, con il calcolo vero.
+function lavoriEsempio() {
+  return calcola(DOMANDE, esempio as unknown as Risposte, carrierePercorso()).prime.map((a) => ({ nome: a.carriera.nome, inBreve: a.carriera.inBreve }));
+}
 
 function Titolo({ children, testo }: { children: React.ReactNode; testo?: string }) {
   return (
@@ -25,47 +78,7 @@ function Titolo({ children, testo }: { children: React.ReactNode; testo?: string
 }
 
 export default function Home() {
-  const prezzo = prezzoConsulenzaTesto();
-  const attive = consulenzeAttive();
-  const anteprima = profiloInAnteprima();
-  const DOMANDE_FREQUENTI = [
-    {
-      icona: "euro",
-      domanda: "Cosa è gratis e cosa si paga?",
-      risposta: anteprima
-        ? `Sono gratis il catalogo delle carriere, le prime ${DOMANDE_ANTEPRIMA} domande e l'anteprima del profilo. Si paga solo la consulenza: ${prezzo}, una volta sola, quando la prenoti. Il profilo completo e il PDF sono compresi e si aprono ${quandoSiApre()}.`
-        : !attive
-          ? "Il catalogo delle carriere, il questionario e il profilo con il PDF sono gratis. Oggi sul sito non si paga niente."
-          : `Sono gratis il catalogo delle carriere, il questionario e il profilo, con il PDF. Si paga solo la consulenza: ${prezzo}, una volta sola, quando la prenoti.`,
-    },
-    {
-      icona: "orologio",
-      domanda: "Perché ci sono altre domande dopo le prime?",
-      risposta: `Le prime ${DOMANDE_ANTEPRIMA} bastano per un primo risultato. Le altre ${DOMANDE_PREPARAZIONE} rendono il profilo più preciso${attive ? `: servono a preparare la videochiamata, così i ${DURATA} minuti si usano per ragionare` : ""}. Ti puoi fermare e riprendere quando vuoi.`,
-    },
-    {
-      icona: "persone",
-      domanda: "Ho meno di 18 anni: posso farlo?",
-      risposta:
-        "Il questionario sì: da 14 anni puoi rispondere da solo, sotto i 14 serve che un genitore sia d'accordo." +
-        (attive ? " La consulenza la prenota e la paga un maggiorenne; se partecipa un minorenne, un genitore è presente all'inizio della videochiamata." : ""),
-    },
-    {
-      icona: "bilancia",
-      domanda: attive ? "È una consulenza psicologica?" : "È un test psicologico?",
-      risposta: !attive ? AVVERTENZA_QUESTIONARIO : `No. ${AVVERTENZA_CONSULENZA} Anche il questionario non è un test psicologico: serve a orientarti tra i lavori.`,
-    },
-    {
-      icona: "segnaposto",
-      domanda: "E se devo spostare o annullare?",
-      risposta: "Rispondi all'email di conferma: fino a 48 ore prima puoi spostare la consulenza o annullarla con il rimborso completo.",
-    },
-    {
-      icona: "lucchetto",
-      domanda: "Che cosa fate con le mie risposte?",
-      risposta: "Servono solo a calcolare il profilo e, se la prenoti, a preparare la consulenza. Non le vendiamo e non le usiamo per la pubblicità; puoi cancellare il profilo quando vuoi.",
-    },
-  ];
+  const luca = lavoriEsempio();
 
   return (
     <>
@@ -79,14 +92,13 @@ export default function Home() {
                 Trova il lavoro che ti <span className="evidenzia">somiglia</span>.
               </h1>
               <p className="mt-5 max-w-xl text-[20px] leading-[30px]">
-                {attive
-                  ? `Rispondi a ${DOMANDE_ANTEPRIMA} domande e vedi gratis il lavoro più vicino a te. Poi, se vuoi, ne parli ${DURATA} minuti in videochiamata con chi ti aiuta a capire la strada.`
-                  : `Rispondi a ${DOMANDE_ANTEPRIMA} domande e vedi gratis i lavori più vicini a te, con il perché di ognuno e il primo passo da fare.`}
+                Rispondi a {DOMANDE_PRIMA} domande e vedi i lavori più vicini a te, il perché di ognuno e il primo passo da fare. È gratis e non serve
+                registrarsi.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Pulsante href="/questionario">Inizia le domande</Pulsante>
-                <Pulsante href={attive ? "/consulenza" : "/profilo/esempio"} variante="secondario">
-                  {attive ? "Com'è la consulenza" : "Guarda un profilo di esempio"}
+                <Pulsante href="/profilo/esempio" variante="secondario">
+                  Guarda un profilo di esempio
                 </Pulsante>
               </div>
             </div>
@@ -96,40 +108,49 @@ export default function Home() {
           </div>
         </section>
 
-        {attive && (
-          <>
-        {/* La consulenza, il cuore del sito */}
-        <Fascia chiara id="consulenza">
-          <Titolo testo={`Leggere una scheda aiuta. Parlarne con qualcuno, con le tue risposte davanti, aiuta a scegliere. Costa ${prezzo}, una volta sola.`}>
-            {DURATA} minuti per capire da dove partire
-          </Titolo>
-          <FasiConsulenza />
-          <div className="mt-12">
-            <ChiTiAscolta />
-          </div>
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-            <Pulsante href="/consulenza">{attive ? "Guarda i giorni liberi" : "Scopri la consulenza"}</Pulsante>
-            <p className="text-[15px] leading-[22px] text-ink-muted">La prenota un maggiorenne. {AVVERTENZA_CONSULENZA}</p>
-          </div>
+        <Fascia chiara id="come-funziona">
+          <Titolo>Dalle domande alla strada</Titolo>
+          <ol className="relative grid gap-8 md:grid-cols-3 md:gap-6">
+            <span aria-hidden className="absolute bottom-3 left-[11px] top-3 border-l-[3px] border-dashed border-ink md:hidden" />
+            <span aria-hidden className="absolute left-3 right-3 top-[11px] hidden border-t-[3px] border-dashed border-ink md:block" />
+            {PASSI.map((p, i) => (
+              <li key={p.titolo} className="relative pl-10 md:pl-0 md:pt-10">
+                <span aria-hidden className={`absolute left-0 top-0 h-6 w-6 rounded-pill border-[3px] border-ink ${i === PASSI.length - 1 ? "bg-highlight" : "bg-surface-raised"}`} />
+                <h3 className="text-[21px] font-extrabold leading-[27px]">{p.titolo}</h3>
+                <p className="mt-2 text-[16px] leading-[25px] text-ink-muted">{p.testo}</p>
+              </li>
+            ))}
+          </ol>
         </Fascia>
 
-        {/* Gratis e compreso */}
-        <Fascia id="prezzi">
-          <div className="grid items-center gap-10 md:grid-cols-[1fr_1.35fr] md:gap-14">
+        {/* Un profilo vero, di una persona inventata */}
+        <Fascia id="esempio">
+          <div className="grid items-center gap-10 md:grid-cols-[1fr_1.2fr] md:gap-14">
             <div>
-              <h2 className="text-[32px] font-extrabold leading-[37px] md:text-[44px] md:leading-[49px]">Cosa è gratis e cosa no</h2>
+              <h2 className="text-[32px] font-extrabold leading-[37px] md:text-[44px] md:leading-[49px]">Com&apos;è fatto un profilo</h2>
               <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-                Lo sai prima di iniziare. {anteprima ? "L'anteprima resta tua" : "Il profilo resta tuo"} anche se non prenoti niente.
+                Luca è una persona inventata: fa il liceo scientifico, è volontario in ambulanza e ha risposto a tutte le domande. Il calcolo è quello vero.
               </p>
               <a href="/profilo/esempio" className="mt-5 inline-block text-[17px] font-extrabold underline">
-                Guarda il profilo completo di Luca, una persona inventata
+                Apri il profilo completo di Luca
               </a>
             </div>
-            <GratisECompreso prezzo={prezzo} />
+            <div className="rounded-md border-2 border-ink bg-surface-raised p-5 md:p-7">
+              <p className="text-[15px] font-bold text-ink-muted">I tre lavori più vicini a Luca</p>
+              <ol className="mt-3 divide-y-2 divide-line">
+                {luca.map((l, i) => (
+                  <li key={l.nome} className="flex gap-4 py-4 last:pb-0">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-pill bg-ink text-[18px] font-extrabold text-on-dark">{i + 1}</span>
+                    <div className="min-w-0">
+                      <h3 className="text-[20px] font-extrabold leading-[26px]">{l.nome}</h3>
+                      <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">{l.inBreve}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </div>
         </Fascia>
-          </>
-        )}
 
         {/* Per i genitori */}
         <section id="genitori" className="scroll-mt-16 bg-area-investigativa-soft px-6 py-14 md:py-20">
@@ -138,16 +159,14 @@ export default function Home() {
             <div>
               <h2 className="text-[32px] font-extrabold leading-[37px] md:text-[44px] md:leading-[49px]">Se sei un genitore</h2>
               <p className="mt-4 text-[18px] leading-[28px]">
-                Ragazze e ragazzi arrivano alla scelta della scuola o dell&apos;università con tante informazioni e poche occasioni per ragionarci.{" "}
-                {attive ? "La consulenza" : "Il questionario"} parte da quello che piace a loro e lo collega a percorsi reali, con le fonti ufficiali.
+                Ragazze e ragazzi arrivano alla scelta della scuola o dell&apos;università con tante informazioni e poche occasioni per ragionarci. Il
+                questionario parte da quello che piace a loro e lo collega a percorsi reali, con le fonti ufficiali.
               </p>
               <p className="mt-3 text-[18px] leading-[28px]">
-                {attive
-                  ? "Se partecipa un minorenne, vi chiediamo di esserci all'inizio della videochiamata. Poi potete restare o lasciare spazio."
-                  : "Il profilo si può scaricare in PDF e guardare insieme, con calma. Le scelte restano vostre."}
+                Il profilo si può scaricare in PDF e guardare insieme, con calma. Non chiediamo dati personali e non vendiamo niente.
               </p>
-              <a href={attive ? "/consulenza" : "/profilo/esempio"} className="mt-5 inline-block text-[17px] font-extrabold underline">
-                {attive ? "Come si svolge la consulenza" : "Guarda un profilo di esempio"}
+              <a href="/privacy" className="mt-5 inline-block text-[17px] font-extrabold underline">
+                Come trattiamo i dati
               </a>
             </div>
           </div>
@@ -197,7 +216,7 @@ export default function Home() {
               </p>
             </div>
             <div className="faq overflow-hidden rounded-md border-2 border-ink bg-surface">
-              {DOMANDE_FREQUENTI.filter((d) => attive || d.icona !== "segnaposto").map((d, i) => (
+              {DOMANDE_FREQUENTI.map((d, i) => (
                 <details key={d.domanda} open={i === 0} className="group border-t-2 border-line first:border-t-0 open:bg-highlight-soft">
                   <summary className="flex cursor-pointer list-none items-center gap-4 px-5 py-4 transition-colors hover:bg-highlight-soft [&::-webkit-details-marker]:hidden">
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-pill border-2 border-ink bg-highlight-soft transition-colors group-open:bg-highlight">
@@ -226,8 +245,8 @@ export default function Home() {
         <section className="border-t border-line bg-highlight px-6 py-12 md:py-16">
           <div className="mx-auto flex max-w-5xl flex-col items-start gap-8 md:flex-row md:items-center">
             <div className="flex-1">
-              <h2 className="text-[34px] font-extrabold leading-[39px] md:text-[48px] md:leading-[52px]">Si parte da {DOMANDE_ANTEPRIMA} domande</h2>
-              <p className="mt-2 text-[19px] leading-[28px]">Dal telefono o dal computer, gratis. Alla fine vedi {anteprima ? "il lavoro più vicino" : "i lavori più vicini"} a te.</p>
+              <h2 className="text-[34px] font-extrabold leading-[39px] md:text-[48px] md:leading-[52px]">Si parte da {DOMANDE_PRIMA} domande</h2>
+              <p className="mt-2 text-[19px] leading-[28px]">Dal telefono o dal computer, gratis. Alla fine vedi i lavori più vicini a te.</p>
             </div>
             <a href="/questionario" className="rounded-pill border-2 border-ink bg-surface-raised px-6 py-3 text-[17px] font-extrabold">
               Inizia le domande

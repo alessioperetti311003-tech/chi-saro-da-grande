@@ -1,10 +1,10 @@
 "use client";
 
 import type { Fase } from "@/lib/carriere";
-import { DIMENSIONI, contaMeno, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
+import { DIMENSIONI, contaMeno, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risposte, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
 import { AzioniRisultato } from "@/components/percorso/azioni";
 import type { ParteReport } from "@/lib/report";
-import { AVVERTENZA_CONSULENZA, AVVERTENZA_PROFILO } from "@/lib/avvertenza";
+import { AVVERTENZA_PROFILO } from "@/lib/avvertenza";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string; tinta: string };
 
@@ -107,7 +107,7 @@ export function Risultato({
   primiPassi,
   aree,
   report,
-  consulenza,
+  risposte,
   onRicomincia,
   esempio,
 }: {
@@ -117,7 +117,7 @@ export function Risultato({
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
   aree: AreaVista[];
   report?: ParteReport[];
-  consulenza?: { href: string; prezzo: string };
+  risposte?: Risposte; // servono per il link personale; il profilo di esempio non lo ha
   onRicomincia?: () => void;
   esempio?: boolean;
 }) {
@@ -190,8 +190,7 @@ export function Risultato({
             ["#lavori", "I lavori più vicini"],
             ...(report?.length ? [["#report", "Il report"]] : []),
             ["#interessi", "Interessi e aree"],
-            ["#pdf", "Il PDF"],
-            ...(consulenza ? [["#consulenza", "Consulenza"]] : []),
+            ["#pdf", risposte ? "PDF e link" : "Il PDF"],
           ].map(([href, nome]) => (
             <li key={href}>
               <a href={href} className="inline-block rounded-pill border-2 border-line bg-surface-raised px-3 py-1.5 hover:border-ink">
@@ -202,7 +201,7 @@ export function Risultato({
         </ul>
       </nav>
 
-      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} esempio={esempio} />
+      <AzioniRisultato domande={domande} fascia={fascia} ris={ris} aree={aree} report={report} risposte={risposte} />
 
       <section id="lavori" className="mt-8 scroll-mt-32" aria-labelledby="titolo-prime">
         <h2 id="titolo-prime" className="text-[24px] font-extrabold">
@@ -393,26 +392,6 @@ export function Risultato({
               ))}
             </ul>
           </section>
-
-          {consulenza && (
-            <section id="consulenza" className="mt-10 scroll-mt-32 rounded-md border-2 border-ink bg-surface-raised p-6" aria-labelledby="titolo-consulenza">
-              <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il passo successivo</p>
-              <h2 id="titolo-consulenza" className="mt-1 text-[24px] font-extrabold leading-[30px]">
-                Una consulenza di orientamento, in videochiamata
-              </h2>
-              <p className="mt-2 text-[16px] leading-[24px]">
-                45 minuti a tu per tu su Google Meet, a partire da questo profilo e dal report: si guardano insieme i lavori più vicini, i dubbi e le scelte da
-                fare adesso, con le strade concrete per arrivarci.
-              </p>
-              <p className="mt-2 text-[15px] leading-[22px] text-ink-muted">{AVVERTENZA_CONSULENZA}</p>
-              <div className="mt-4 flex flex-wrap items-center gap-4">
-                <a href={consulenza.href} className="rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[16px] font-extrabold">
-                  Prenota la consulenza, {consulenza.prezzo}
-                </a>
-                <span className="text-[14px] text-ink-muted">Facoltativa. Scegli giorno e ora: il link alla videochiamata arriva via email.</span>
-              </div>
-            </section>
-          )}
 
           <p className="mt-8 rounded-md border-2 border-line bg-surface-raised p-4 text-[15px] leading-[22px]">{AVVERTENZA_PROFILO}</p>
 

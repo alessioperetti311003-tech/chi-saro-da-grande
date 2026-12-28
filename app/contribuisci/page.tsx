@@ -7,6 +7,7 @@ import { TIPI_PROPOSTA, type TipoProposta } from "@/lib/proposte";
 
 export const metadata: Metadata = {
   title: "Contribuisci — Chi Sarò Da Grande",
+  alternates: { canonical: "/contribuisci" },
   description: "Proponi una correzione, un canale da seguire o la tua esperienza di lavoro per le schede delle carriere: la controlliamo e, se è corretta, la pubblichiamo.",
 };
 

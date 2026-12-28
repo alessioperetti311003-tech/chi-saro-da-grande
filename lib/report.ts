@@ -1,5 +1,5 @@
 // Il report del questionario, parte per parte: cosa è emerso, in poche frasi, dalle risposte date.
-// Serve a rileggere il questionario senza rifarlo e a parlarne nella consulenza. Testi descrittivi, mai giudizi.
+// Serve a rileggere il questionario senza rifarlo e a parlarne con chi vuoi. Testi descrittivi, mai giudizi.
 import { contaMeno, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, esitoSfide, minuscola, type Domande, type Opzione, type Risposte, type Risultato } from "@/lib/percorso";
 
 export type ParteReport = { numero: number; titolo: string; testo: string };

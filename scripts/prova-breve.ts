@@ -1,4 +1,4 @@
-// Quante domande bastano per l'anteprima? Persone simulate che somigliano a un lavoro del catalogo rispondono a tutte le
+// Quante domande bastano per un primo profilo? Persone simulate che somigliano a un lavoro del catalogo rispondono a tutte le
 // domande, con un po' di rumore; poi si rifà il calcolo tenendo solo una parte delle risposte e si confrontano i risultati.
 // Sono simulazioni, non ragazzi veri. Si lancia con: npx tsx scripts/prova-breve.ts [persone per fascia]
 import { calcola, coppieDuelli, idDomande, prossimeSfide, type Fascia, type Risposte } from "../lib/percorso";
