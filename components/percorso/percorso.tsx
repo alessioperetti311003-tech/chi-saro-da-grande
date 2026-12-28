@@ -49,7 +49,13 @@ function scrivi(chiave: string, valore: unknown) {
   } catch {}
 }
 
-export type Servizi = { account: boolean; email: boolean; pagamento: boolean; prezzo: string; utente: string | null };
+export type Servizi = { account: boolean; email: boolean; anteprima: boolean; prezzoConsulenza: string; utente: string | null };
+
+// Detto prima di iniziare: cosa si riceve gratis alla fine e cosa no.
+const cosaRicevi = (s: Servizi) =>
+  s.anteprima
+    ? `Rispondere è gratis. Alla fine vedi gratis il lavoro più vicino a te, con il perché, e i tuoi interessi più forti. Il profilo completo e il PDF non sono compresi: arrivano con la consulenza di orientamento, facoltativa, che costa ${s.prezzoConsulenza} e la prenota un maggiorenne.`
+    : "Rispondere è gratis e alla fine vedi gratis tutto il profilo.";
 
 const serveSfida = (p: Pagina, r: Risposte) =>
   p.tipo === "domande" && p.domande.some((id) => id.startsWith("sfida-") && Number(id.split("-")[1]) >= (r.sfide?.coppie.length ?? 0));
@@ -273,6 +279,9 @@ export function Percorso({
               L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti.
             </p>
             {!chiediEmail && <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>}
+            {!chiediEmail && servizi.account && (
+              <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">{cosaRicevi(servizi)}</p>
+            )}
             <div role="radiogroup" aria-label="Dove sei adesso" className="mt-6 grid gap-3 sm:grid-cols-2">
               {FASCE.map((f) => {
                 const def = domande.fasce[f];
@@ -368,16 +377,13 @@ function SchermataEmail({
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
         {servizi.email
-          ? "Alla fine ti mandiamo il profilo a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro."
+          ? `Alla fine ti mandiamo ${servizi.anteprima ? "l'anteprima del profilo" : "il profilo"} a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro.`
           : "Salviamo il profilo con questo indirizzo e alla fine ti diamo il link personale per riaprirlo: conservalo. Non usiamo l'email per altro."}
       </p>
       <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>
-      {servizi.pagamento && (
-        <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
-          Rispondere è gratuito. Il profilo con i risultati costa {servizi.prezzo}, una volta sola: lo sblocca un maggiorenne alla fine del
-          questionario.
-        </p>
-      )}
+      <p className="mt-4 rounded-md border-2 border-dashed border-ink-muted p-4 text-[16px] leading-[24px]">
+        {cosaRicevi(servizi)}
+      </p>
       <form
         className="mt-6"
         onSubmit={(e) => {

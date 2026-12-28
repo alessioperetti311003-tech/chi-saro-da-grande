@@ -4,7 +4,7 @@ import { ModuloConsulenza } from "@/components/modulo-consulenza";
 import { Illustrazione, Pulsante } from "@/components/ui";
 import { caricaProfilo } from "@/lib/profili";
 import { DURATA, liberaOrario, orariLiberi } from "@/lib/consulenze";
-import { consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
+import { consulenzeAttive, prezzoConsulenzaTesto, profiloInAnteprima } from "@/lib/servizi";
 import { AVVERTENZA_CONSULENZA } from "@/lib/avvertenza";
 
 export const metadata: Metadata = { title: "Consulenza di orientamento — Chi Sarò Da Grande", robots: { index: false, follow: false } };
@@ -21,7 +21,7 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
   const profilo = id ? await caricaProfilo(id, k) : null;
   if (profilo && annullata) await liberaOrario(annullata, profilo.id);
   const attive = consulenzeAttive();
-  const giorni = attive && profilo?.sbloccato ? await orariLiberi() : [];
+  const giorni = attive && profilo ? await orariLiberi() : [];
 
   return (
     <>
@@ -35,7 +35,7 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
                 Una consulenza di orientamento, a partire dal tuo <span className="evidenzia">profilo</span>
               </h1>
               <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
-                {prezzoConsulenzaTesto()}, una volta sola. {AVVERTENZA_CONSULENZA} Le scelte restano tue.
+                {prezzoConsulenzaTesto()}, una volta sola{profiloInAnteprima() ? ", con il profilo completo compreso" : ""}. {AVVERTENZA_CONSULENZA} Le scelte restano tue.
               </p>
             </div>
             <Illustrazione nome="idea" className="hidden h-40 w-auto shrink-0 sm:block" />
@@ -51,10 +51,10 @@ export default async function PaginaConsulenza({ searchParams }: { searchParams:
 
           {!attive ? (
             <p className="mt-8 rounded-md border-2 border-dashed border-ink-muted p-5 text-[17px]">Le prenotazioni apriranno a breve.</p>
-          ) : !profilo || !profilo.sbloccato ? (
+          ) : !profilo ? (
             <div className="mt-8 rounded-md border-2 border-dashed border-ink-muted p-5">
               <p className="text-[17px] leading-[26px]">
-                La consulenza parte dal tuo profilo completo: apri questa pagina dal pulsante «Prenota la consulenza» che trovi nel profilo.
+                La consulenza parte dal tuo profilo: apri questa pagina dal pulsante «Prenota la consulenza» che trovi nel profilo.
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <Pulsante href="/profilo">Il mio profilo</Pulsante>

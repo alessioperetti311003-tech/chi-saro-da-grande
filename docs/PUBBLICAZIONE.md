@@ -12,7 +12,7 @@ Nessuna chiave va scritta nel codice o in chat: si incolla solo nei pannelli di 
    Radar attivo. Su Vercel: `STRIPE_SECRET_KEY` live (Sensitive).
 4. Webhook live su `https://<sito>/api/stripe/webhook`, eventi `checkout.session.completed` e
    `checkout.session.async_payment_succeeded`; il segreto in `STRIPE_WEBHOOK_SECRET` (Sensitive).
-5. `PAGAMENTO_ATTIVO=1`, poi Redeploy. Prova un acquisto vero da 9,99 € e rimborsalo da Stripe.
+5. Redeploy. Prova una consulenza vera da 29,99 € e rimborsala da Stripe.
 
 ## 2. Email
 
@@ -28,7 +28,7 @@ Nessuna chiave va scritta nel codice o in chat: si incolla solo nei pannelli di 
 ## 4. Statistiche
 
 - Vercel → progetto → Analytics → Enable; Speed Insights → Enable. Partono solo per chi accetta nel banner.
-- Eventi misurati: «Questionario iniziato», «Questionario finito», «Pagamento profilo avviato», «Consulenza avviata».
+- Eventi misurati: «Questionario iniziato», «Questionario finito», «Consulenza avviata».
 
 ## 5. Motori di ricerca
 

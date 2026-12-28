@@ -31,7 +31,7 @@ export async function POST(req: Request) {
   if (!emailValida(d.email)) return errore(400, "Scrivi un'email valida.");
   if (!/^[+0-9 ()-]{6,30}$/.test(telefono)) return errore(400, "Scrivi un numero di telefono valido.");
   const profilo = await caricaProfilo(testo(d.profilo, 40), testo(d.chiave, 60));
-  if (!profilo || !profilo.sbloccato) return errore(404, "Serve il link di un profilo completo.");
+  if (!profilo) return errore(404, "Serve il link del tuo profilo.");
   const inizio = testo(d.inizio, 40);
   if (Number.isNaN(Date.parse(inizio))) return errore(400, "Scegli giorno e ora.");
 

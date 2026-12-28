@@ -1,7 +1,6 @@
 # Il questionario di orientamento
 
-Sul sito si chiama **questionario** (/questionario). Il questionario è gratuito; con `PAGAMENTO_ATTIVO=1` il profilo completo si
-sblocca a pagamento alla fine (vedi «Flusso» e `docs/SERVIZI.md`).
+Sul sito si chiama **questionario** (/questionario). Il questionario è gratuito e il profilo non si vende (vedi «Flusso» e `docs/SERVIZI.md`).
 
 ## Come è fatto: quattro fasce da 100 domande, quattro parti da 25
 
@@ -56,19 +55,18 @@ sfide giocate a favore della carriera. Esiti dell'8 dicembre 2026 nelle ultime d
 ## Flusso
 
 1. Con gli account attivi, prima di iniziare si chiede l'email con la conferma «almeno 14 anni, oppure un genitore è d'accordo» e,
-   se il pagamento è attivo, il prezzo.
+   cosa si vede gratis alla fine.
 2. Le risposte restano nel browser (chiave `csdg-questionario-v4`, con la versione dentro) fino alla fine.
 3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
    `/profilo/[id]?k=chiave`.
-4. Se `PAGAMENTO_ATTIVO=1` il profilo è bloccato e non si vede nessun risultato (nemmeno il primo lavoro o gli interessi): la pagina
-   mostra cosa contiene e il pagamento. Lo sblocca un maggiorenne con Stripe (`/api/checkout`); il ritorno da Stripe e il webhook
-   chiamano `sbloccaDaSessione`.
+4. Con `ACCESSO_PROFILO` «gratis» si vede tutto il profilo. Con «anteprima» si vedono il primo lavoro e i tre interessi più forti
+   (`components/percorso/anteprima.tsx`); il resto si apre con la consulenza pagata (`confermaDaSessione` chiama `apriProfilo`).
 5. Senza account il risultato si calcola nel browser e si scarica in PDF.
 
 ## Report parte per parte
 
 `lib/report.ts` scrive, dalle risposte, un paragrafo per ognuna delle quattro parti (interessi, modo di lavorare e valori, situazione
-di oggi, duelli). Compare nel profilo sbloccato e nel PDF: serve a rileggere il questionario e a discuterne nella consulenza.
+di oggi, duelli). Compare nel profilo completo e nel PDF: serve a rileggere il questionario e a discuterne nella consulenza.
 
 ## Risultato e PDF
 

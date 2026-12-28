@@ -1,7 +1,7 @@
 // Inviti al questionario nelle pagine del catalogo e delle schede: dicono cosa si scopre rispondendo
-// e quanto costa il profilo, senza inviti rivolti ai minori a comprare.
+// e cosa è gratis, senza inviti rivolti ai minori a comprare.
 import { Illustrazione, Pulsante } from "@/components/ui";
-import { pagamentoObbligatorio, prezzoTesto } from "@/lib/servizi";
+import { profiloInAnteprima } from "@/lib/servizi";
 
 const TOTALE = 305;
 
@@ -17,8 +17,8 @@ function Spunta() {
 export function NotaPrezzo({ esempio = true }: { esempio?: boolean }) {
   return (
     <p className="text-[14px] leading-[21px] text-ink-muted">
-      {pagamentoObbligatorio()
-        ? `Rispondere è gratis. Il profilo completo costa ${prezzoTesto()}, una volta sola.`
+      {profiloInAnteprima()
+        ? "Rispondere è gratis, come l'anteprima del profilo. Il profilo completo è compreso nella consulenza, facoltativa."
         : "Rispondere e vedere il profilo è gratis."}
       {esempio && (
         <>
@@ -34,6 +34,7 @@ export function NotaPrezzo({ esempio = true }: { esempio?: boolean }) {
 
 // In alto nella scheda di ogni carriera.
 export function InvitoScheda() {
+  const anteprima = profiloInAnteprima();
   return (
     <section data-senza-invito aria-labelledby="titolo-invito" className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
       <div className="flex gap-5">
@@ -43,18 +44,30 @@ export function InvitoScheda() {
             Questo lavoro <span className="evidenzia">fa per te</span>?
           </h2>
           <p className="mt-2 text-[17px] leading-[26px]">
-            La scheda ti dice com&apos;è questo lavoro. Il questionario ti dice quanto somiglia a te.
+            La scheda ti dice com&apos;è questo lavoro. Il questionario {anteprima ? "ti dice quale lavoro ti somiglia di più" : "ti dice quanto somiglia a te"}.
           </p>
           <ul className="mt-4 space-y-2 text-[16px] leading-[24px]">
             <li className="flex gap-2">
               <Spunta />
               <span>
-                Se ci stai già pensando, indicalo: scopri <strong>a che posto arriva per te</strong> tra i {TOTALE} lavori, e perché.
+                {anteprima ? (
+                  <>
+                    Scopri <strong>il lavoro più vicino a te</strong> tra i {TOTALE} del catalogo, e perché. Può essere questo o un altro.
+                  </>
+                ) : (
+                  <>
+                    Se ci stai già pensando, indicalo: scopri <strong>a che posto arriva per te</strong> tra i {TOTALE} lavori, e perché.
+                  </>
+                )}
               </span>
             </li>
             <li className="flex gap-2">
               <Spunta />
-              <span>Trovi i lavori più vicini a te, in ordine: magari uno a cui non avevi mai pensato.</span>
+              <span>
+                {anteprima
+                  ? "Vedi i tuoi interessi più forti: ti aiutano a leggere le altre schede."
+                  : "Trovi i lavori più vicini a te, in ordine: magari uno a cui non avevi mai pensato."}
+              </span>
             </li>
             <li className="flex gap-2">
               <Spunta />
@@ -76,12 +89,13 @@ export function InvitoScheda() {
 
 // In fondo alla scheda, dopo aver letto tutto.
 export function InvitoFineScheda() {
+  const anteprima = profiloInAnteprima();
   return (
     <section data-senza-invito className="mt-8 rounded-md border-2 border-ink bg-surface-raised p-6">
       <h2 className="text-[22px] font-extrabold leading-[28px]">Hai letto tutto. Ora la domanda vera: fa per te?</h2>
       <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
         Il questionario confronta i tuoi interessi, quello che conta per te e il modo in cui vuoi lavorare con questo e con gli altri{" "}
-        {TOTALE - 1} lavori del catalogo. Se ci stai pensando, indicalo: nel profilo vedi a che posto arriva per te e perché.
+        {TOTALE - 1} lavori del catalogo. {anteprima ? "Alla fine vedi il più vicino a te, con il perché." : "Se ci stai pensando, indicalo: nel profilo vedi a che posto arriva per te e perché."}
       </p>
       <div className="mt-4 flex flex-col gap-3">
         <div>
@@ -103,10 +117,12 @@ export function InvitoCatalogo() {
     >
       <div className="min-w-0">
         <h2 id="titolo-invito-catalogo" className="text-[22px] font-extrabold leading-[28px]">
-          {TOTALE} lavori sono tanti. Quali sono <span className="evidenzia">i tuoi</span>?
+          {TOTALE} lavori sono tanti. {profiloInAnteprima() ? <>Qual è <span className="evidenzia">il tuo</span>?</> : <>Quali sono <span className="evidenzia">i tuoi</span>?</>}
         </h2>
         <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">
-          Il questionario li mette in ordine per te, dal più vicino ai tuoi interessi e a quello che conta per te.
+          {profiloInAnteprima()
+            ? "Il questionario li confronta con le tue risposte e ti mostra il più vicino a te, con il perché."
+            : "Il questionario li mette in ordine per te, dal più vicino ai tuoi interessi e a quello che conta per te."}
         </p>
         <div className="mt-2">
           <NotaPrezzo />

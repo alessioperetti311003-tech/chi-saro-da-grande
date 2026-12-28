@@ -63,7 +63,7 @@ export default async function PaginaMioProfilo() {
               {u.user && <Esci />}
             </div>
             <p className="mt-3 max-w-2xl text-[18px] leading-[28px]">
-              Qui ritrovi tutto: i lavori più vicini, il report del questionario parte per parte, il PDF e le consulenze.
+              Qui ritrovi tutto: i profili, con il report e il PDF quando sono completi, e le consulenze.
             </p>
             {u.user && <p className="mt-2 text-[15px] text-ink-muted">Sei entrato come {u.user.email}.</p>}
           </div>

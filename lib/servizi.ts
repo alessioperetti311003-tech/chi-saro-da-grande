@@ -8,18 +8,21 @@ export const supabaseChiaveSegreta = () => process.env.SUPABASE_SECRET_KEY ?? pr
 
 export const accountAttivi = () => !!(supabaseUrl() && supabaseChiavePubblica() && supabaseChiaveSegreta());
 export const stripeAttivo = () => !!process.env.STRIPE_SECRET_KEY && accountAttivi();
-// Il profilo completo si sblocca con il pagamento solo quando PAGAMENTO_ATTIVO=1 (con le chiavi Stripe vere).
-export const pagamentoObbligatorio = () => stripeAttivo() && process.env.PAGAMENTO_ATTIVO === "1";
+// Cosa si vede del profilo alla fine del questionario. Il profilo non si vende: si paga solo la consulenza (scelta di Alessio
+// del 28 dicembre 2026, per il codice ATECO 85.69.01). Per cambiare strada basta questa riga (o PROFILO_ACCESSO su Vercel):
+//   "anteprima" → il primo lavoro e gli interessi più forti; il profilo completo è compreso nella consulenza (la scelta di Alessio);
+//   "gratis"    → tutto il profilo, subito (il piano B, se il commercialista dice di no).
+export type AccessoProfilo = "gratis" | "anteprima";
+const ACCESSO_PROFILO: AccessoProfilo = "anteprima";
+// L'anteprima vale solo se la consulenza si può prenotare: altrimenti nessuno potrebbe aprire il profilo completo.
+export const profiloInAnteprima = () => (process.env.PROFILO_ACCESSO || ACCESSO_PROFILO) === "anteprima" && consulenzeAttive();
+// Il profilo si vede tutto se è aperto (sbloccato) oppure quando il sito dà il profilo gratis a tutti.
+export const profiloCompleto = (p: { sbloccato: boolean }) => p.sbloccato || !profiloInAnteprima();
 // Email: SMTP (per esempio Gmail con una password per le app) oppure Resend.
 export const smtpAttivo = () => !!(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS);
 export const emailAttive = () => smtpAttivo() || !!process.env.RESEND_API_KEY;
-export const prezzoCentesimi = () => {
-  const n = Number(process.env.PREZZO_CENTESIMI ?? 999);
-  return Number.isInteger(n) && n >= 100 ? n : 999;
-};
-export const prezzoTesto = () => `${(prezzoCentesimi() / 100).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`;
 
-// Consulenza di orientamento: si prenota e si paga dopo aver sbloccato il profilo.
+// Consulenza di orientamento: l'unico servizio a pagamento, si prenota dal profilo.
 export const consulenzeAttive = () => stripeAttivo() && emailAttive() && process.env.CONSULENZA_ATTIVA !== "0";
 export const prezzoConsulenzaCentesimi = () => {
   const n = Number(process.env.CONSULENZA_CENTESIMI ?? 2999);

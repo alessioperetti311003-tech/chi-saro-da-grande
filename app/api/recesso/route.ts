@@ -9,7 +9,6 @@ import { SITO } from "@/lib/sito";
 export const runtime = "nodejs";
 
 const CONTRATTI: Record<string, string> = {
-  profilo: "Profilo di orientamento",
   consulenza: "Consulenza di orientamento",
 };
 

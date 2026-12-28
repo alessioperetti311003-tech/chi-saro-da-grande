@@ -1,7 +1,8 @@
-// Il riepilogo dei profili per «Il mio profilo»: data, fascia, stato, i lavori più vicini (solo se sbloccato)
+// Il riepilogo dei profili per «Il mio profilo»: data, fascia, stato, i lavori più vicini (solo il primo se è in anteprima)
 // e le consulenze confermate. Il link alla videochiamata si dà solo per le consulenze che devono ancora esserci.
 import { supabaseAmministratore } from "@/lib/supabase/server";
 import { DOMANDE, carrierePercorso } from "@/lib/percorso-dati";
+import { profiloCompleto } from "@/lib/servizi";
 import { calcola, type Fascia } from "@/lib/percorso";
 
 export type ConsulenzaRiepilogo = { inizio: string; futura: boolean; video: string | null };
@@ -10,7 +11,7 @@ export type ProfiloRiepilogo = {
   chiave: string;
   creato: string;
   fascia: string;
-  sbloccato: boolean;
+  completo: boolean;
   aggiornato: boolean;
   carriere: string[];
   consulenze: ConsulenzaRiepilogo[];
@@ -43,17 +44,17 @@ export async function riepiloga(righe: Riga[], email?: string | null): Promise<P
     chiave: r.chiave,
     creato: r.creato,
     fascia: DOMANDE.fasce[r.fascia]?.nome ?? "",
-    sbloccato: r.sbloccato,
+    completo: profiloCompleto(r),
     aggiornato: r.versione === DOMANDE.versione,
     // Ricalcolati come nella pagina del profilo, così i nomi coincidono sempre.
-    carriere: r.sbloccato ? primiTre(r.risposte) : [],
+    carriere: primi(r.risposte, profiloCompleto(r) ? 3 : 1),
     consulenze: consulenze[r.id] ?? [],
   }));
 }
 
-function primiTre(risposte: Riga["risposte"]): string[] {
+function primi(risposte: Riga["risposte"], quanti: number): string[] {
   try {
-    return calcola(DOMANDE, risposte, carrierePercorso()).tutte.slice(0, 3).map((a) => a.carriera.nome);
+    return calcola(DOMANDE, risposte, carrierePercorso()).tutte.slice(0, quanti).map((a) => a.carriera.nome);
   } catch {
     return [];
   }

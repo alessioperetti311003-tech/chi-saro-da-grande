@@ -7,7 +7,6 @@ import type { ParteReport } from "@/lib/report";
 import { AVVERTENZA_CONSULENZA, AVVERTENZA_PROFILO } from "@/lib/avvertenza";
 
 export type AreaVista = { slug: string; nome: string; descrizione: string; sfondo: string; testo: string; bordo: string; tinta: string };
-export type Blocco = { id: string; chiave: string; prezzo: string; pagamentiAttivi: boolean; prova?: boolean; posta?: boolean; annullato?: boolean; email?: string | null };
 
 const PASSO: Record<Fase, string> = {
   medie: "Il primo passo, dalle medie",

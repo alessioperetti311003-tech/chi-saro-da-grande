@@ -32,14 +32,14 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
           </a>
         </h3>
         <span className="rounded-pill border-2 border-ink px-3 py-1 text-[13px] font-extrabold">
-          {p.sbloccato ? "Completo" : "Da sbloccare"}
+          {p.completo ? "Completo" : "Anteprima"}
         </span>
       </div>
       <div className="p-5">
         <p className="text-[15px] text-ink-muted">{p.fascia}</p>
         {!p.aggiornato ? (
           <p className="mt-2 text-[16px] leading-[24px]">Fatto con una versione precedente del questionario: lo apri per vedere i lavori di allora, o lo rifai.</p>
-        ) : p.sbloccato ? (
+        ) : p.completo ? (
           <>
             {p.carriere.length > 0 && (
               <p className="mt-2 text-[16px] leading-[24px]">
@@ -60,10 +60,13 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
           </>
         ) : (
           <div className="mt-3">
-            <p className="text-[16px] leading-[24px]">Il profilo è pronto e salvato. Lo apri dopo lo sblocco, fatto da un maggiorenne.</p>
-            <a href={base} className="mt-3 inline-block rounded-pill border-2 border-ink bg-highlight px-5 py-2.5 text-[16px] font-extrabold">
-              Vai allo sblocco
-            </a>
+            {p.carriere.length > 0 && (
+              <p className="text-[16px] leading-[24px]">
+                <span className="font-bold">Il più vicino: </span>
+                {p.carriere[0]}
+              </p>
+            )}
+            <p className="mt-1 text-[15px] leading-[22px] text-ink-muted">Il profilo completo è compreso nella consulenza, {consulenza.prezzo}.</p>
           </div>
         )}
         {p.consulenze.length > 0 && (

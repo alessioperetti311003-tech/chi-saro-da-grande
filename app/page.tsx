@@ -1,6 +1,6 @@
 import { AREE, CARRIERE_VETRINA, areaDaSlug } from "@/lib/aree";
 import { CARRIERE } from "@/lib/carriere";
-import { consulenzeAttive, pagamentoObbligatorio, prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
+import { consulenzeAttive, prezzoConsulenzaTesto, profiloInAnteprima } from "@/lib/servizi";
 import { DURATA } from "@/lib/consulenze";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Illustrazione, Omino, Pulsante, type NomeIllustrazione } from "@/components/ui";
@@ -57,13 +57,22 @@ const PARTI = [
 ];
 
 export default function Home() {
-  const pagamento = pagamentoObbligatorio();
+  const anteprima = profiloInAnteprima();
+  const consulenze = consulenzeAttive();
+  // In anteprima i passi dicono solo quello che si riceve gratis.
+  const passi = anteprima
+    ? [
+        PASSI[0],
+        { ...PASSI[1], titolo: "Guarda il lavoro più vicino a te", testo: "Ti diciamo perché è il primo tra i lavori del catalogo e quali sono i tuoi interessi più forti." },
+        { ...PASSI[2], testo: "Nella scheda del lavoro trovi le scelte che pesano di più, le strade possibili e le alternative." },
+      ]
+    : PASSI;
   const DA_SAPERE = [
     {
       icona: "persone",
       titolo: "Se hai meno di 18 anni",
-      testo: pagamento
-        ? "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il pagamento lo può fare solo un adulto: il link al profilo arriva via email."
+      testo: consulenze
+        ? "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il link al profilo arriva via email, da guardare anche insieme. La consulenza la prenota solo un adulto."
         : "Da 14 anni puoi rispondere da solo; sotto i 14 serve che un genitore sia d'accordo. Il link al profilo arriva via email, da guardare anche insieme.",
     },
     {
@@ -87,9 +96,9 @@ export default function Home() {
     {
       icona: "euro",
       domanda: "Cosa è gratis e cosa si paga?",
-      risposta: pagamento
-        ? `Rispondere è gratis, come il catalogo delle carriere. Si paga una volta sola (${prezzoTesto()}) per vedere il profilo completo; la consulenza di orientamento è facoltativa.`
-        : "Rispondere è gratis, come il catalogo delle carriere. La consulenza di orientamento è facoltativa e a pagamento.",
+      risposta: anteprima
+        ? `Sono gratis il catalogo delle carriere, il questionario e l'anteprima del profilo. Si paga solo la consulenza di orientamento (${prezzoConsulenzaTesto()}), facoltativa, che comprende il profilo completo.`
+        : `Sono gratis il catalogo delle carriere, il questionario e tutto il profilo. Si paga solo la consulenza di orientamento (${prezzoConsulenzaTesto()}), facoltativa.`,
     },
     {
       icona: "segnaposto",
@@ -145,7 +154,7 @@ export default function Home() {
               </h1>
               <p className="mt-5 text-[26px] font-extrabold leading-[32px] md:text-[30px] md:leading-[36px]">Trova il lavoro che ti somiglia.</p>
               <p className="mt-3 max-w-xl text-[20px] leading-[30px]">
-                Un questionario di orientamento che ti mostra i lavori più vicini a te e la strada per arrivarci, partendo da dove sei oggi.
+                Un questionario di orientamento che ti mostra {anteprima ? "il lavoro più vicino" : "i lavori più vicini"} a te e la strada per arrivarci, partendo da dove sei oggi.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Pulsante href="/questionario">Inizia il questionario</Pulsante>
@@ -190,7 +199,7 @@ export default function Home() {
         <Fascia id="come-funziona">
           <Testata occhiello="Come funziona" titolo="Tre passi" />
           <ol className="grid gap-4 md:grid-cols-3">
-            {PASSI.map((p, i) => (
+            {passi.map((p, i) => (
               <li key={p.titolo} className="flex flex-col overflow-hidden rounded-md border-2 border-ink bg-surface-raised">
                 <div className={`flex h-36 items-end justify-center gap-1 border-b-2 border-line px-4 pt-4 ${["bg-area-investigativa-soft", "bg-area-sociale-soft", "bg-highlight-soft"][i]}`}>
                   {p.illustrazione ? (
@@ -328,8 +337,12 @@ export default function Home() {
         <Fascia tinta="bg-highlight-soft" id="prezzi">
           <Testata
             occhiello="Quanto costa"
-            titolo="Prima il profilo. Poi, se vuoi, una consulenza"
-            testo="Rispondere al questionario è gratuito. Si paga per vedere i risultati; la consulenza è un passo in più, del tutto facoltativo."
+            titolo={anteprima ? "Il questionario è gratis. Si paga solo la consulenza" : "Il profilo è gratis. Si paga solo la consulenza"}
+            testo={
+              anteprima
+                ? "Rispondi e vedi subito un'anteprima del profilo. La consulenza è un passo in più, facoltativo, e comprende il profilo completo."
+                : "Rispondi e vedi subito tutto il profilo. La consulenza è un passo in più, del tutto facoltativo."
+            }
           />
           <div className="grid items-stretch gap-4 md:grid-cols-[1fr_auto_1fr]">
             <div className="flex flex-col rounded-md border-2 border-ink bg-surface-raised p-6">
@@ -337,14 +350,21 @@ export default function Home() {
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-pill border-2 border-ink bg-highlight text-[18px] font-extrabold">1</span>
                 <p className="text-[13px] font-bold uppercase tracking-wider text-ink-muted">Il punto di partenza</p>
               </div>
-              <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">Il profilo di orientamento</h3>
-              <p className="mt-1 text-[32px] font-extrabold leading-[38px]">{pagamento ? prezzoTesto() : "Gratis"}</p>
-              <p className="text-[14px] font-bold text-ink-muted">{pagamento ? "Una volta sola, alla fine del questionario" : "Alla fine del questionario"}</p>
+              <h3 className="mt-3 text-[22px] font-extrabold leading-[28px]">{anteprima ? "L'anteprima del profilo" : "Il profilo di orientamento"}</h3>
+              <p className="mt-1 text-[32px] font-extrabold leading-[38px]">Gratis</p>
+              <p className="text-[14px] font-bold text-ink-muted">Alla fine del questionario</p>
               <ul className="mt-4 list-disc space-y-1 pl-5 text-[16px] leading-[24px]">
-                <li>i lavori più vicini a te, in ordine, con il perché</li>
-                <li>il report del questionario, parte per parte</li>
-                <li>interessi, valori e modo di lavorare</li>
-                <li>il primo passo da fare e il PDF da tenere</li>
+                {(anteprima
+                  ? ["il lavoro più vicino a te, con il perché", "i tuoi interessi più forti", "le schede di tutti i lavori, con la strada per arrivarci"]
+                  : [
+                      "i lavori più vicini a te, in ordine, con il perché",
+                      "il report del questionario, parte per parte",
+                      "interessi, valori e modo di lavorare",
+                      "il primo passo da fare e il PDF da tenere",
+                    ]
+                ).map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
               </ul>
               <div className="mt-auto flex flex-col gap-3 pt-6">
                 <div>
@@ -356,7 +376,7 @@ export default function Home() {
               </div>
             </div>
 
-            {consulenzeAttive() && (
+            {consulenze && (
               <>
                 <div className="flex items-center justify-center gap-2 py-1 md:flex-col md:px-1" aria-hidden>
                   <span className="text-[13px] font-extrabold uppercase tracking-wider text-ink-muted">Se non basta</span>
@@ -376,7 +396,7 @@ export default function Home() {
                   <Illustrazione nome="idea" className="mt-4 h-32 w-auto self-start" />
                   <p className="mt-4 text-[16px] leading-[24px]">
                     A tu per tu, con il tuo profilo davanti: si guardano i lavori più vicini, i dubbi e le scelte da fare adesso. Si prenota dal
-                    profilo, quando è sbloccato.
+                    profilo.{anteprima && " Il profilo completo e il PDF sono compresi."}
                   </p>
                 </div>
               </>
@@ -456,7 +476,7 @@ export default function Home() {
             <div className="flex-1">
               <h2 className="text-[28px] font-extrabold leading-[34px] md:text-[36px] md:leading-[42px]">Il primo passo è il questionario</h2>
               <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
-                Dal telefono o dal computer. Alla fine vedi i lavori più vicini a te e la strada per arrivarci.
+                Dal telefono o dal computer. Alla fine vedi {anteprima ? "il lavoro più vicino" : "i lavori più vicini"} a te e la strada per arrivarci.
               </p>
             </div>
             <div className="shrink-0">

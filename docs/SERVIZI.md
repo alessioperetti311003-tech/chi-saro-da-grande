@@ -6,16 +6,18 @@ ci sono le variabili giuste (vedi `lib/servizi.ts`). Nessuna chiave va scritta n
 | Servizio | A cosa serve | Variabili | Costo per partire |
 |---|---|---|---|
 | Supabase | accesso con email, profili salvati, pagamenti, richieste di recesso | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (o `..._ANON_KEY`), `SUPABASE_SECRET_KEY` (o `SUPABASE_SERVICE_ROLE_KEY`), `POSTGRES_URL_NON_POOLING` per la migrazione | piano Free |
-| Stripe | sblocco del profilo completo e consulenze | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` (obbligatoria prima dei pagamenti veri) | commissioni sulle vendite |
+| Stripe | consulenze, l'unico servizio a pagamento | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` (obbligatoria prima dei pagamenti veri) | commissioni sulle vendite |
 | Email (Gmail) | link al profilo, link di accesso, conferme | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_MITTENTE` | gratis, circa 500 email al giorno |
 | Email (Resend, alternativa) | come sopra, con un dominio proprio | `RESEND_API_KEY`, `EMAIL_MITTENTE` | piano Free, dominio a pagamento |
 | GitHub | proposte di modifica come issue nel repository privato | `GITHUB_TOKEN`, `PROPOSTE_REPO` | gratis |
-| Interruttore | profilo completo a pagamento | `PAGAMENTO_ATTIVO=1`, prezzo `PREZZO_CENTESIMI` (predefinito 999) | — |
+| Interruttore | cosa si vede del profilo | facoltativa: `PROFILO_ACCESSO` = `gratis` o `anteprima`; senza vale `ACCESSO_PROFILO` in `lib/servizi.ts` | — |
 | Consulenza | consulenza di orientamento dopo il profilo | facoltative: `CONSULENZA_CENTESIMI` (predefinito 2999), `CONSULENZA_VIDEO` (stanza fissa di Google Meet; senza, una stanza Jitsi nuova per ogni consulenza), `CONSULENZA_EMAIL` (dove arrivano le prenotazioni; predefinito `SMTP_USER`), `CONSULENZA_ATTIVA=0` per spegnerla | — |
 | Sito pubblico | apertura a Google e Bing: robots, sitemap, meta | `SITO_PUBBLICO=1` (senza resta `noindex`), `SITO_URL` (indirizzo definitivo, per esempio `https://www.chisarodagrande.it`) | — |
 | Statistiche | visite e velocità, solo con consenso | nessuna: si accendono dal pannello Vercel (Analytics e Speed Insights) | Hobby gratis, Pro a consumo |
 
-Finché `PAGAMENTO_ATTIVO` non vale `1`, il profilo completo è gratuito anche con Stripe collegato. Dopo ogni cambio di variabile:
+Il profilo non si vende (28 dicembre 2026). Con `gratis` si vede tutto; con `anteprima` si vedono il primo lavoro e gli interessi più
+forti, e il profilo completo si apre dopo il pagamento della consulenza (se le consulenze sono spente, torna gratis).
+`PAGAMENTO_ATTIVO` e `PREZZO_CENTESIMI` non servono più: si possono togliere da Vercel. Dopo ogni cambio di variabile:
 Redeploy. Lo stato dei collegamenti si vede su `/api/stato` (nessun segreto, solo «collegato» o no).
 
 La tabella del database si crea e si aggiorna da sola a ogni build (`scripts/migra.mjs` applica `supabase/schema.sql`).
@@ -45,7 +47,7 @@ Prova: su /contribuisci invia una proposta; deve comparire come issue nel reposi
 1. Vercel → Marketplace → Stripe: arriva `STRIPE_SECRET_KEY` (sandbox). La prova con la carta di test la fai tu.
 2. Obbligatorio prima dei pagamenti veri: Stripe → Developers → Webhooks → `https://chi-saro-da-grande.vercel.app/api/stripe/webhook`, evento
    `checkout.session.completed`; il «Signing secret» va in Vercel come `STRIPE_WEBHOOK_SECRET`.
-3. Per incassare: collega l'account Stripe vero, compila `sede` e `partitaIva` in `lib/sito.ts`, poi `PAGAMENTO_ATTIVO=1` e Redeploy.
+3. Per incassare: collega l'account Stripe vero, compila `sede` e `partitaIva` in `lib/sito.ts`, poi Redeploy.
 
 ## 4. Email gratis con Gmail
 
@@ -65,12 +67,11 @@ variabili `SMTP_*`.
 |---|---|
 | niente | questionario gratuito, risultato nel browser, PDF |
 | + Supabase + email | email prima di iniziare, profilo salvato con link personale, «I miei risultati», recesso registrato |
-| + Stripe | pagina di pagamento pronta (sandbox) |
-| + `PAGAMENTO_ATTIVO=1` | il profilo completo si sblocca a pagamento alla fine del questionario |
+| + Stripe | prenotazione e pagamento della consulenza |
 
 ## Consulenza di orientamento (29,99 €, 45 minuti)
 
-- Si offre nel profilo sbloccato, con il pulsante «Prenota la consulenza»: pagina `/consulenza?profilo=…&k=…`.
+- Si offre nel profilo (completo o in anteprima), con il pulsante «Prenota la consulenza»: pagina `/consulenza?profilo=…&k=…`.
 - Orari disponibili: `data/consulenze.json` (giorni da 1 = lunedì a 7 = domenica, ore di Roma, durata, anticipo minimo, giorni chiusi).
 - Chi prenota sceglie giorno e ora, lascia nome, cognome, email e telefono e paga su Stripe. L'orario resta tenuto 35 minuti.
 - Dopo il pagamento: conferma sulla pagina `/consulenza/fatto`, email con il link alla videochiamata e l'invito per il calendario

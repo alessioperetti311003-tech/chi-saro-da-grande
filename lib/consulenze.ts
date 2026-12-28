@@ -8,7 +8,8 @@ import CONFIG from "@/data/consulenze.json";
 import { supabaseAmministratore } from "@/lib/supabase/server";
 import { inviaEmail, modello } from "@/lib/email";
 import { riepilogoOrdine } from "@/lib/ordini";
-import { linkProfilo } from "@/lib/profili";
+import { apriProfilo, linkProfilo } from "@/lib/profili";
+import { profiloInAnteprima } from "@/lib/servizi";
 import { SITO } from "@/lib/sito";
 
 const FUSO = CONFIG.fusoOrario;
@@ -190,6 +191,7 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
   const { data } = await db.from("consulenze").select("*").eq("id", id).maybeSingle();
   const c = data as RigaConsulenza | null;
   if (!c) return null;
+  if (c.risultato_id) await apriProfilo(c.risultato_id);
   if (c.stato === "confermata") return c;
   const video = c.video ?? stanzaVideo();
   const agg = await db
@@ -235,6 +237,7 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
       paragrafi: [
         `Ci vediamo ${quando(confermata.inizio)} (ora italiana), per ${confermata.durata} minuti in videochiamata.`,
         "Basta aprire il link qui sotto qualche minuto prima, dal computer o dal telefono. Tieni a portata di mano il tuo profilo.",
+        ...(profilo && profiloInAnteprima() ? [`Il profilo completo è compreso e adesso è aperto: ${linkProfilo(sito, profilo)}`] : []),
         ...(confermata.minorenne ? ["Chi partecipa è minorenne: all'inizio della videochiamata serve che sia presente anche un genitore."] : []),
       ],
       pulsante: { testo: "Apri la videochiamata", url: video },

@@ -10,7 +10,7 @@ export function ModuloRecesso() {
   const [aperto, setAperto] = useState(false);
   const [nome, setNome] = useState("");
   const [email, setEmail] = useState("");
-  const [contratto, setContratto] = useState("");
+  const [contratto, setContratto] = useState("consulenza");
   const [riferimento, setRiferimento] = useState("");
   const [messaggio, setMessaggio] = useState("");
   const [stato, setStato] = useState<"" | "invio" | string>("");
@@ -64,7 +64,6 @@ export function ModuloRecesso() {
         <legend className="font-bold">Da quale contratto vuoi recedere?</legend>
         <div className="mt-1 flex flex-wrap gap-4">
           {[
-            ["profilo", "Profilo di orientamento"],
             ["consulenza", "Consulenza di orientamento"],
           ].map(([id, testo]) => (
             <label key={id} className="flex items-center gap-2 text-[17px]">

@@ -3,7 +3,7 @@ import { PaginaLegale, Parte } from "@/components/legale";
 import { ModuloRecesso } from "@/components/modulo-recesso";
 import { RIFERIMENTO_LEGGE_4 } from "@/lib/avvertenza";
 import { SITO } from "@/lib/sito";
-import { prezzoConsulenzaTesto, prezzoTesto } from "@/lib/servizi";
+import { prezzoConsulenzaTesto, profiloInAnteprima } from "@/lib/servizi";
 
 export const metadata: Metadata = { title: "Condizioni e trasparenza — Chi Sarò Da Grande" };
 export const dynamic = "force-dynamic";
@@ -17,6 +17,7 @@ const INDICE = [
 ] as const;
 
 export default function Termini() {
+  const anteprima = profiloInAnteprima();
   const mail = <a href={`mailto:${SITO.email}`}>{SITO.email}</a>;
   return (
     <PaginaLegale
@@ -49,10 +50,14 @@ export default function Termini() {
           <li>Il catalogo delle carriere, gratuito, con le fonti ufficiali e la data di verifica.</li>
           <li>Il questionario: rispondere è gratuito.</li>
           <li>
-            Il profilo di orientamento, a pagamento: tutti i lavori in ordine con il loro perché, il report del questionario parte per parte,
-            interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF. Prima del pagamento non si vede nessun risultato.
+            {anteprima
+              ? "L'anteprima del profilo di orientamento, gratuita: il lavoro più vicino a te con il suo perché e i tuoi interessi più forti. Il profilo completo (tutti i lavori in ordine, il report del questionario parte per parte, interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF) non si vende da solo: è compreso nella consulenza."
+              : "Il profilo di orientamento, gratuito: tutti i lavori in ordine con il loro perché, il report del questionario parte per parte, interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF."}
           </li>
-          <li>La consulenza di orientamento, a pagamento, per chi ha il profilo completo.</li>
+          <li>
+            La consulenza di orientamento, a pagamento e facoltativa: è l&apos;unico servizio che si paga.
+            {anteprima && " Comprende il profilo completo."}
+          </li>
         </ul>
         <p>
           Il questionario non è un test psicologico, non è offerto da uno psicologo e non è una valutazione psicologica: i dettagli sono in{" "}
@@ -100,10 +105,12 @@ export default function Termini() {
 
       <Parte titolo="Prezzo e pagamento">
         <ul>
-          <li>Il profilo completo costa {prezzoTesto()}, IVA inclusa se dovuta, una volta sola: niente abbonamenti né rinnovi.</li>
-          <li>Il prezzo è indicato prima di iniziare il questionario e di nuovo prima di pagare.</li>
-          <li>Paga solo un maggiorenne. Se chi ha fatto il questionario è minorenne, il link al profilo arriva via email e lo può aprire un adulto.</li>
-          <li>Si paga sulle pagine di Stripe. Dopo il pagamento il profilo si sblocca subito e ricevi il link anche via email.</li>
+          <li>
+            Si paga solo la consulenza di orientamento: {prezzoConsulenzaTesto()}, IVA inclusa se dovuta, una volta sola. Niente abbonamenti né rinnovi.
+          </li>
+          <li>Il prezzo è indicato prima di iniziare la prenotazione e di nuovo prima di pagare. Paga solo un maggiorenne.</li>
+          <li>Si paga sulle pagine di Stripe. Dopo il pagamento ricevi via email la conferma dell&apos;ordine e il link alla videochiamata.</li>
+          {anteprima && <li>Il profilo completo si apre subito dopo il pagamento, dallo stesso link dell&apos;anteprima.</li>}
           <li>Il link al profilo è personale: chi ce l&apos;ha può vederlo, quindi va tenuto per sé.</li>
         </ul>
       </Parte>
@@ -111,18 +118,15 @@ export default function Termini() {
       <section id="recesso" className="scroll-mt-24">
         <Parte titolo="Diritto di recesso">
           <p>
-            Il profilo completo è un contenuto digitale che ricevi subito. Prima di pagare ti chiediamo di confermare che vuoi vederlo subito e
-            che, una volta sbloccato, perdi il diritto di recesso di 14 giorni (art. 59, comma 1, lettera o, del Codice del consumo). La
-            conferma è ripetuta nell&apos;email d&apos;ordine.
-          </p>
-          <p>
             Per la consulenza di orientamento hai 14 giorni dal pagamento; se la consulenza cade entro quei giorni e si svolge, il recesso non
-            vale più (vedi sotto).
+            vale più (<a href="#consulenza">vedi sotto</a>).
           </p>
-          <p>
-            Se il profilo non si sblocca, non si apre o il PDF non si scarica, hai comunque diritto a una soluzione o al rimborso (garanzia
-            legale, artt. 135-octies e seguenti del Codice del consumo).
-          </p>
+          {anteprima && (
+            <p>
+              Il profilo completo è compreso nel prezzo della consulenza. Se recedi o annulli in tempo ti rimborsiamo per intero, anche se l&apos;hai già
+              aperto. Se non si apre o il PDF non si scarica, scrivici: lo sistemiamo o ti rimborsiamo.
+            </p>
+          )}
           <p>
             <strong>Come recedere.</strong> Usa il pulsante «Recedere dal contratto qui»: scrivi nome, email e contratto, poi premi «Conferma
             recesso». Ti mandiamo subito una ricevuta via email con il contenuto della dichiarazione, la data e l&apos;ora (art. 54-bis del
@@ -208,8 +212,7 @@ export default function Termini() {
 
       <Parte titolo="Come si sostiene il sito">
         <p>
-          Il catalogo delle carriere e il questionario sono gratuiti. Il sito si sostiene con il profilo completo e con le consulenze di
-          orientamento. Non vendiamo dati, nelle schede non ci sono link sponsorizzati e oggi non c&apos;è pubblicità. Le statistiche sulle
+          {anteprima ? "Il catalogo delle carriere, il questionario e l'anteprima del profilo" : "Il catalogo delle carriere, il questionario e il profilo"} sono gratuiti. Il sito si sostiene con le consulenze di orientamento. Non vendiamo dati, nelle schede non ci sono link sponsorizzati e oggi non c&apos;è pubblicità. Le statistiche sulle
           visite, anonime, partono solo se le accetti: i dettagli sono nella pagina <a href="/privacy#cookie">Privacy e cookie</a>.
         </p>
       </Parte>

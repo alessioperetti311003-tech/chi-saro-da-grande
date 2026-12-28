@@ -8,7 +8,7 @@ import { Cookie } from "@/components/cookie";
 import { indirizzoSito, sitoPubblico } from "@/lib/servizi";
 
 const descrizione =
-  "Trova il lavoro che ti somiglia. Un questionario di orientamento ti mostra i lavori più vicini a te e la strada per arrivarci, dalle medie al primo lavoro.";
+  "Trova il lavoro che ti somiglia. Un questionario di orientamento ti mostra il lavoro più vicino a te e la strada per arrivarci, dalle medie al primo lavoro.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(indirizzoSito()),

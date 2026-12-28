@@ -1,9 +1,9 @@
-// Webhook di Stripe (facoltativo): sblocca il profilo anche se chi paga chiude la pagina prima di tornare al sito.
+// Webhook di Stripe (facoltativo): conferma la consulenza anche se chi paga chiude la pagina prima di tornare al sito.
 // Su Stripe: Sviluppatori > Webhook > https://<sito>/api/stripe/webhook, evento checkout.session.completed.
 // Il segreto di firma va su Vercel come STRIPE_WEBHOOK_SECRET.
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
-import { sbloccaDaSessione, stripe } from "@/lib/profili";
+import { stripe } from "@/lib/profili";
 import { confermaDaSessione } from "@/lib/consulenze";
 import { indirizzoSito } from "@/lib/servizi";
 
@@ -22,7 +22,6 @@ export async function POST(req: Request) {
   if (evento.type === "checkout.session.completed" || evento.type === "checkout.session.async_payment_succeeded") {
     const sessione = evento.data.object as Stripe.Checkout.Session;
     if (sessione.metadata?.tipo === "consulenza") await confermaDaSessione(sessione, indirizzoSito(req));
-    else await sbloccaDaSessione(sessione, indirizzoSito(req));
   }
   return NextResponse.json({ ok: true });
 }

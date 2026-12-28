@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import { Intestazione, PieDiPagina } from "@/components/cornice";
 import { Risultato } from "@/components/percorso/risultato";
-import { ProfiloBloccato } from "@/components/percorso/bloccato";
+import { AnteprimaProfilo } from "@/components/percorso/anteprima";
 import { reportParti } from "@/lib/report";
 import { Pulsante } from "@/components/ui";
 import { DOMANDE, areeVista, carrierePercorso, primiPassi } from "@/lib/percorso-dati";
 import { calcola } from "@/lib/percorso";
-import { caricaProfilo, sbloccaDaSessione, stripe } from "@/lib/profili";
-import { indirizzoSito, prezzoTesto, stripeAttivo, emailAttive, consulenzeAttive, prezzoConsulenzaTesto } from "@/lib/servizi";
-import { headers } from "next/headers";
+import { caricaProfilo } from "@/lib/profili";
+import { consulenzeAttive, prezzoConsulenzaTesto, profiloCompleto } from "@/lib/servizi";
 import { RicordaProfilo } from "@/components/profilo";
 
 export const metadata: Metadata = { title: "Il tuo profilo — Chi Sarò Da Grande", robots: { index: false, follow: false } };
@@ -19,20 +18,10 @@ export default async function PaginaProfilo({
   searchParams,
 }: {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ k?: string; sessione?: string; annullato?: string }>;
+  searchParams: Promise<{ k?: string }>;
 }) {
   const { id } = await params;
-  const { k, sessione, annullato } = await searchParams;
-  const h = await headers();
-  const sito = process.env.SITO_URL ?? `${h.get("x-forwarded-proto") ?? "https"}://${h.get("host")}`;
-  const s = stripe();
-  if (s && sessione?.startsWith("cs_")) {
-    try {
-      await sbloccaDaSessione(await s.checkout.sessions.retrieve(sessione), sito || indirizzoSito());
-    } catch (e) {
-      console.error("Verifica pagamento", e);
-    }
-  }
+  const { k } = await searchParams;
   const riga = await caricaProfilo(id, k);
 
   if (!riga) {
@@ -83,16 +72,22 @@ export default async function PaginaProfilo({
     );
   }
 
-  const pagato = !!sessione && riga.sbloccato;
-  if (!riga.sbloccato) {
+  const ris = calcola(DOMANDE, riga.risposte, carrierePercorso());
+  const prenota = `/consulenza?profilo=${riga.id}&k=${riga.chiave}`;
+  if (!profiloCompleto(riga)) {
+    // Al browser arriva solo quello che si vede: il primo lavoro e i tre interessi più forti.
+    const scale = Object.fromEntries(DOMANDE.scale.map((s) => [s.slug, s.nome]));
+    const primo = ris.prime[0];
     return (
       <>
         <Intestazione />
         <main className="px-6 pb-16 pt-8">
           <RicordaProfilo id={riga.id} chiave={riga.chiave} />
-          <ProfiloBloccato
+          <AnteprimaProfilo
             lavori={carrierePercorso().length}
-            blocco={{ id: riga.id, chiave: riga.chiave, prezzo: prezzoTesto(), pagamentiAttivi: stripeAttivo(), prova: !process.env.STRIPE_SECRET_KEY?.startsWith("sk_live"), posta: emailAttive(), annullato: !!annullato, email: riga.email }}
+            primo={{ nome: primo.carriera.nome, slug: primo.carriera.slug, inBreve: primo.carriera.inBreve, perche: primo.perche }}
+            interessi={ris.profilo.scale.slice(0, 3).map((s) => scale[s.slug])}
+            consulenza={{ href: prenota, prezzo: prezzoConsulenzaTesto() }}
           />
         </main>
         <PieDiPagina />
@@ -100,20 +95,11 @@ export default async function PaginaProfilo({
     );
   }
 
-  const ris = calcola(DOMANDE, riga.risposte, carrierePercorso());
   return (
     <>
       <Intestazione />
       <main className="px-6 pb-16 pt-8">
         <RicordaProfilo id={riga.id} chiave={riga.chiave} />
-        {pagato && (
-          <div className="mx-auto mb-8 max-w-3xl rounded-md border-2 border-ink bg-surface-raised p-5" role="status">
-            <p className="text-[19px] font-extrabold">Pagamento ricevuto: il profilo è sbloccato.</p>
-            <p className="mt-1 text-[16px] leading-[24px] text-ink-muted">
-              {emailAttive() ? "Ti abbiamo mandato il link anche via email. " : ""}Puoi riaprirlo quando vuoi da questo link o da «Il mio profilo», in alto nel sito.
-            </p>
-          </div>
-        )}
         <Risultato
           domande={DOMANDE}
           fascia={riga.fascia}
@@ -121,7 +107,7 @@ export default async function PaginaProfilo({
           report={reportParti(DOMANDE, riga.risposte, ris)}
           primiPassi={primiPassi()}
           aree={areeVista()}
-          consulenza={consulenzeAttive() ? { href: `/consulenza?profilo=${riga.id}&k=${riga.chiave}`, prezzo: prezzoConsulenzaTesto() } : undefined}
+          consulenza={consulenzeAttive() ? { href: prenota, prezzo: prezzoConsulenzaTesto() } : undefined}
         />
         <div className="mx-auto mt-8 max-w-3xl">
           <a href="/questionario" className="inline-block rounded-pill border-2 border-line bg-surface-raised px-5 py-3 text-[16px] font-extrabold hover:border-ink">

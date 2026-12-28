@@ -28,7 +28,7 @@ drop policy if exists "cancello i miei risultati" on public.risultati;
 create policy "cancello i miei risultati" on public.risultati for delete
   using (auth.uid() = user_id or lower(email) = lower(coalesce(auth.jwt() ->> 'email', '')));
 
--- Acquisti: li scrive solo il server, dopo la conferma di Stripe. Un acquisto sblocca un profilo.
+-- Acquisti del profilo, non più in vendita dal 28 dicembre 2026: la tabella resta come archivio, il sito non la scrive più.
 create table if not exists public.acquisti (
   id uuid primary key default gen_random_uuid(),
   stripe_sessione text unique not null,

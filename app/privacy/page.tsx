@@ -36,7 +36,7 @@ export default function Privacy() {
             Base giuridica: il servizio che chiedi (art. 6.1.b GDPR).
           </li>
           <li>
-            <strong>Pagamento</strong>, se sblocchi il profilo completo: email, importo, data e codice della transazione. I dati della carta li
+            <strong>Pagamento</strong>, se prenoti la consulenza: email, importo, data e codice della transazione. I dati della carta li
             tratta Stripe e non passano dal sito. Basi giuridiche: contratto e obblighi fiscali (art. 6.1.b e 6.1.c).
           </li>
           <li>
@@ -59,7 +59,7 @@ export default function Privacy() {
           </li>
           <li>
             <strong>Statistiche sulle visite</strong>, solo se le accetti: quali pagine si aprono, da quale tipo di dispositivo e paese, quanto
-            è veloce il sito, e alcuni passaggi (questionario iniziato, finito, pagamento avviato). Usiamo Vercel Web Analytics e Speed Insights,
+            è veloce il sito, e alcuni passaggi (questionario iniziato, finito, prenotazione avviata). Usiamo Vercel Web Analytics e Speed Insights,
             che non usano cookie e non riconoscono la stessa persona da un giorno all&apos;altro. Le pagine del profilo, dell&apos;accesso e della
             consulenza sono escluse, e dagli indirizzi togliamo i codici personali. Base giuridica: consenso (art. 6.1.a), che puoi ritirare
             quando vuoi.
