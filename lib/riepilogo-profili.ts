@@ -2,8 +2,9 @@
 // e le consulenze confermate. Il link alla videochiamata si dà solo per le consulenze che devono ancora esserci.
 import { supabaseAmministratore } from "@/lib/supabase/server";
 import { DOMANDE, carrierePercorso } from "@/lib/percorso-dati";
+import { aggiornaAperture } from "@/lib/profili";
 import { profiloCompleto } from "@/lib/servizi";
-import { calcola, type Fascia } from "@/lib/percorso";
+import { calcola, finito, type Fascia } from "@/lib/percorso";
 
 export type ConsulenzaRiepilogo = { inizio: string; futura: boolean; video: string | null };
 export type ProfiloRiepilogo = {
@@ -13,6 +14,7 @@ export type ProfiloRiepilogo = {
   fascia: string;
   completo: boolean;
   aggiornato: boolean;
+  daPreparare: boolean; // può rispondere alle altre domande e non l'ha ancora fatto
   carriere: string[];
   consulenze: ConsulenzaRiepilogo[];
 };
@@ -22,6 +24,7 @@ type Riga = { id: string; chiave: string; creato: string; fascia: Fascia; versio
 export async function riepiloga(righe: Riga[], email?: string | null): Promise<ProfiloRiepilogo[]> {
   const db = supabaseAmministratore();
   const ids = righe.map((r) => r.id);
+  const prenotate = await aggiornaAperture(righe);
   const consulenze: Record<string, ConsulenzaRiepilogo[]> = {};
   if (db && ids.length) {
     const campi = "id, risultato_id, inizio, video";
@@ -46,6 +49,7 @@ export async function riepiloga(righe: Riga[], email?: string | null): Promise<P
     fascia: DOMANDE.fasce[r.fascia]?.nome ?? "",
     completo: profiloCompleto(r),
     aggiornato: r.versione === DOMANDE.versione,
+    daPreparare: (profiloCompleto(r) || !!prenotate[r.id]) && r.versione === DOMANDE.versione && !finito(DOMANDE, r.risposte),
     // Ricalcolati come nella pagina del profilo, così i nomi coincidono sempre.
     carriere: primi(r.risposte, profiloCompleto(r) ? 3 : 1),
     consulenze: consulenze[r.id] ?? [],

@@ -868,12 +868,12 @@
  "tappe": [
   {
    "soglia": 25,
-   "titolo": "Un quarto è fatto",
+   "titolo": "Prima parte fatta",
    "testo": "Ci hai detto cosa ti piace fare. Adesso qualche domanda su come vuoi lavorare e su cosa conta per te."
   },
   {
    "soglia": 50,
-   "titolo": "Sei a metà",
+   "titolo": "Seconda parte fatta",
    "testo": "Adesso tocca a dove sei oggi: la scuola, gli studi o il lavoro."
   },
   {
@@ -884,7 +884,7 @@
   {
    "soglia": 100,
    "titolo": "Fatto",
-   "testo": "Cento risposte. Adesso mettiamo insieme il tuo profilo."
+   "testo": "Tutte le domande hanno una risposta. Adesso aggiorniamo il tuo profilo."
   }
  ],
  "domande": {

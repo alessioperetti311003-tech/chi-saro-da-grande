@@ -1,7 +1,8 @@
 "use client";
 
 // Prenotazione della consulenza: giorno, ora, dati di contatto, conferme, poi il pagamento su Stripe.
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { profiliRicordati } from "@/lib/dispositivo";
 import { evento } from "@/lib/consenso";
 import type { Giorno } from "@/lib/consulenze";
 import { AVVERTENZA_CONSULENZA } from "@/lib/avvertenza";
@@ -72,13 +73,20 @@ function Calendario({ giorni, scelto, onScegli }: { giorni: Giorno[]; scelto: st
   );
 }
 
-export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { giorni: Giorno[]; profilo: string; chiave: string; prezzo: string; prova: boolean }) {
+export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { giorni: Giorno[]; profilo?: string; chiave?: string; prezzo: string; prova: boolean }) {
   const [giorno, setGiorno] = useState(giorni[0]?.data ?? "");
   const [inizio, setInizio] = useState("");
   const [dati, setDati] = useState({ nome: "", cognome: "", email: "", telefono: "", note: "" });
   const [minorenne, setMinorenne] = useState(false);
   const [conferme, setConferme] = useState({ maggiorenne: false, condizioni: false, avvio: false });
   const [stato, setStato] = useState("");
+  // Si arriva anche senza profilo: se su questo dispositivo ce n'è uno, si propone di collegarlo.
+  const [ricordato, setRicordato] = useState<{ id: string; chiave: string } | null>(null);
+  const [collega, setCollega] = useState(true);
+  useEffect(() => {
+    if (!profilo) setRicordato(profiliRicordati()[0] ?? null);
+  }, [profilo]);
+  const daCollegare = profilo ? { profilo, chiave } : ricordato && collega ? { profilo: ricordato.id, chiave: ricordato.chiave } : {};
   const scelto = giorni.find((g) => g.data === giorno);
   const pronto = inizio && dati.nome && dati.cognome && dati.email && dati.telefono && conferme.maggiorenne && conferme.condizioni && conferme.avvio;
 
@@ -95,7 +103,7 @@ export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { g
     const r = await fetch("/api/consulenza", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...dati, ...conferme, minorenne, inizio, profilo, chiave }),
+      body: JSON.stringify({ ...dati, ...conferme, minorenne, inizio, ...daCollegare }),
     });
     const x = await r.json().catch(() => ({}));
     if (r.ok && x.url) {
@@ -163,6 +171,21 @@ export function ModuloConsulenza({ giorni, profilo, chiave, prezzo, prova }: { g
           <input type="checkbox" checked={minorenne} onChange={(e) => setMinorenne(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
           <span>Alla consulenza partecipa un minorenne. In questo caso un genitore è presente all&apos;inizio della videochiamata.</span>
         </label>
+        {ricordato && (
+          <label className="flex gap-3 text-[15px] leading-[22px]">
+            <input type="checkbox" checked={collega} onChange={(e) => setCollega(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--color-ink)]" />
+            <span>
+              Parti dall&apos;ultimo profilo aperto su questo dispositivo (
+              <a href={`/profilo/${ricordato.id}?k=${ricordato.chiave}`} className="font-bold underline">
+                guardalo
+              </a>
+              ). Togli la spunta se è di un&apos;altra persona.
+            </span>
+          </label>
+        )}
+        {!profilo && !(ricordato && collega) && (
+          <p className="text-[15px] leading-[22px] text-ink-muted">Il questionario si fa dopo la prenotazione: il link è nella pagina di conferma e nell&apos;email.</p>
+        )}
       </fieldset>
 
       <fieldset className="space-y-3 rounded-md border-2 border-ink bg-surface-raised p-5 text-[15px] leading-[22px]">

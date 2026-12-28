@@ -66,7 +66,7 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
                 {p.carriere[0]}
               </p>
             )}
-            <p className="mt-1 text-[15px] leading-[22px] text-ink-muted">Il profilo completo è compreso nella consulenza, {consulenza.prezzo}.</p>
+            <p className="mt-1 text-[15px] leading-[22px] text-ink-muted">{p.consulenze.length ? "Il profilo completo si apre con la consulenza prenotata." : `Il profilo completo è compreso nella consulenza, ${consulenza.prezzo}.`}</p>
           </div>
         )}
         {p.consulenze.length > 0 && (
@@ -86,9 +86,16 @@ export function SchedaProfilo({ p, consulenza, azione }: { p: ProfiloRiepilogo; 
           </ul>
         )}
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <a href={base} className="text-[16px] font-extrabold underline">
-            Apri il profilo
-          </a>
+          <span className="flex flex-wrap gap-x-5 gap-y-2 text-[16px] font-extrabold">
+            <a href={base} className="underline">
+              Apri il profilo
+            </a>
+            {p.daPreparare && (
+              <a href={`/questionario?profilo=${p.id}&k=${p.chiave}`} className="underline">
+                Continua le domande
+              </a>
+            )}
+          </span>
           {azione}
         </div>
       </div>

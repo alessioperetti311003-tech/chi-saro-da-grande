@@ -16,6 +16,7 @@ const PROVE: Record<string, (f: Fascia, ids: string[]) => string[]> = {
   "13 (tutti i 44 interessi)": () => MI,
   "15": (f) => [...MI, "valori-ordine", "luoghi"],
   "20": (f) => [...MI, "con-chi", "mondi", "luoghi", "valori-ordine", "evitare", "modo-mani", ANNI[f][0]],
+  "20 del sito": (f) => idDomande(d, f, "breve"),
   "20 con 4 sfide": (f) => [...MI, "luoghi", "mondi", "valori-ordine", "sfida-0", "sfida-1", "sfida-2", "sfida-3"].slice(0, 20),
   "25": (f) => [...MI, "con-chi", "mondi", "luoghi", "valori-ordine", "evitare", "modo-mani", "modo-squadra", "modo-movimento", "modo-regole", "modo-responsabilita", "ruolo", ANNI[f][0]],
   "50 (prime due parti)": (f, ids) => ids.slice(0, 50),

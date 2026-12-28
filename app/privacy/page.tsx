@@ -17,7 +17,7 @@ export default function Privacy() {
         <ul>
           <li>Per il questionario ti chiediamo solo l&apos;email, per mandarti il profilo e farti rientrare. Niente nome, foto o posizione.</li>
           <li>Nome, cognome e telefono li chiediamo solo a chi prenota una consulenza.</li>
-          <li>Mentre rispondi, le risposte restano sul tuo dispositivo. Arrivano a noi solo alla fine, per calcolare e salvare il profilo.</li>
+          <li>Mentre rispondi, le risposte restano sul tuo dispositivo. Arrivano a noi quando finisci: le prime 20, e le altre se prepari la consulenza.</li>
           <li>Niente pubblicità e niente cookie di profilazione. Le statistiche sulle visite, anonime e senza cookie, partono solo se le accetti nel banner.</li>
           <li>Sotto i 14 anni serve che un genitore sia d&apos;accordo. Puoi cancellare tutto quando vuoi.</li>
         </ul>
@@ -41,7 +41,7 @@ export default function Privacy() {
           </li>
           <li>
             <strong>Consulenza di orientamento</strong>, se la prenoti: nome, cognome, email, telefono, data e ora, eventuali note e il collegamento
-            con il tuo profilo, per organizzarla e svolgerla. Base giuridica: contratto (art. 6.1.b). La videochiamata non viene registrata.
+            con il tuo profilo, che chi tiene la consulenza vede per intero, per organizzarla e svolgerla. Base giuridica: contratto (art. 6.1.b). La videochiamata non viene registrata.
           </li>
           <li>
             <strong>Proposte con «Contribuisci»</strong>: solo quello che scrivi, in un archivio privato che vede il team. Base giuridica:
@@ -118,8 +118,8 @@ export default function Privacy() {
         <Parte titolo="Cookie e memoria del browser">
           <ul>
             <li>
-              <strong>Risposte in corso</strong>, nella memoria locale del browser, per fermarti e riprendere. Si cancellano con «Ricomincia da
-              capo» o dalle impostazioni del browser.
+              <strong>Risposte in corso</strong>, nella memoria locale del browser, per fermarti e riprendere. Si cancellano da sole
+              quando finisci, oppure dalle impostazioni del browser.
             </li>
             <li>
               <strong>Profili aperti</strong>, nella memoria locale del browser: il link ai profili che apri (al massimo dieci), per ritrovarli in

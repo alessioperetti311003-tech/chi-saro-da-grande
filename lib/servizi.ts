@@ -18,11 +18,18 @@ const ACCESSO_PROFILO: AccessoProfilo = "anteprima";
 export const profiloInAnteprima = () => (process.env.PROFILO_ACCESSO || ACCESSO_PROFILO) === "anteprima" && consulenzeAttive();
 // Il profilo si vede tutto se è aperto (sbloccato) oppure quando il sito dà il profilo gratis a tutti.
 export const profiloCompleto = (p: { sbloccato: boolean }) => p.sbloccato || !profiloInAnteprima();
+// Quando si apre il profilo compreso nella consulenza. Si paga sempre alla prenotazione; per cambiare basta questa riga:
+//   "inizio"    → all'ora della consulenza, così chi annulla prima non lo ha ancora visto;
+//   "pagamento" → appena la consulenza è pagata.
+export type Apertura = "inizio" | "pagamento";
+const APERTURA_PROFILO: Apertura = "inizio";
+export const aperturaProfilo = (): Apertura => APERTURA_PROFILO;
+export const quandoSiApre = () => (aperturaProfilo() === "inizio" ? "all'inizio della consulenza" : "appena prenoti la consulenza");
 // Email: SMTP (per esempio Gmail con una password per le app) oppure Resend.
 export const smtpAttivo = () => !!(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS);
 export const emailAttive = () => smtpAttivo() || !!process.env.RESEND_API_KEY;
 
-// Consulenza di orientamento: l'unico servizio a pagamento, si prenota dal profilo.
+// Consulenza di orientamento: l'unico servizio a pagamento. Si prenota da /consulenza, anche senza aver fatto il questionario.
 export const consulenzeAttive = () => stripeAttivo() && emailAttive() && process.env.CONSULENZA_ATTIVA !== "0";
 export const prezzoConsulenzaCentesimi = () => {
   const n = Number(process.env.CONSULENZA_CENTESIMI ?? 2999);

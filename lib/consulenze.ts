@@ -8,8 +8,11 @@ import CONFIG from "@/data/consulenze.json";
 import { supabaseAmministratore } from "@/lib/supabase/server";
 import { inviaEmail, modello } from "@/lib/email";
 import { riepilogoOrdine } from "@/lib/ordini";
-import { apriProfilo, linkProfilo } from "@/lib/profili";
-import { profiloInAnteprima } from "@/lib/servizi";
+import { linkOrganizzatore, linkPreparazione, linkProfilo, type RigaProfilo } from "@/lib/profili";
+import { profiloInAnteprima, quandoSiApre } from "@/lib/servizi";
+import { DOMANDE } from "@/lib/percorso-dati";
+import { finito } from "@/lib/percorso";
+import { DOMANDE_ANTEPRIMA, DOMANDE_PREPARAZIONE } from "@/lib/offerta";
 import { SITO } from "@/lib/sito";
 
 const FUSO = CONFIG.fusoOrario;
@@ -71,6 +74,8 @@ export async function orariLiberi(): Promise<Giorno[]> {
     if (CONFIG.giorniChiusi.includes(data)) continue;
     const settimana = String(((giorno.getUTCDay() + 6) % 7) + 1) as keyof typeof CONFIG.orari;
     for (const ora of CONFIG.orari[settimana] ?? []) {
+      // Impegni di Alessio in un giorno preciso: "2027-01-12 15:00" in «oreChiuse».
+      if ((CONFIG.oreChiuse as string[]).includes(`${data} ${ora}`)) continue;
       const [h, m] = ora.split(":").map(Number);
       const inizio = daOraDiRoma(giorno.getUTCFullYear(), giorno.getUTCMonth() + 1, giorno.getUTCDate(), h, m);
       if (inizio.getTime() >= minimo) candidati.push({ data, inizio, ora });
@@ -104,7 +109,7 @@ export async function orariLiberi(): Promise<Giorno[]> {
 
 // Tiene un orario per il tempo del pagamento. Se qualcuno l'ha appena preso, risponde null.
 export async function tieniOrario(x: {
-  risultatoId: string;
+  risultatoId: string | null;
   inizio: string;
   nome: string;
   cognome: string;
@@ -183,6 +188,62 @@ function invito(c: RigaConsulenza, video: string) {
   ].join("\r\n");
 }
 
+type ProfiloMinimo = Pick<RigaProfilo, "id" | "chiave" | "versione" | "risposte">;
+export async function profiloDi(c: Pick<RigaConsulenza, "risultato_id">): Promise<ProfiloMinimo | null> {
+  const db = supabaseAmministratore();
+  if (!db || !c.risultato_id) return null;
+  const { data } = await db.from("risultati").select("id, chiave, versione, risposte").eq("id", c.risultato_id).maybeSingle();
+  return data as ProfiloMinimo | null;
+}
+// Restano domande da fare prima della consulenza?
+export const daPreparare = (p: Pick<ProfiloMinimo, "versione" | "risposte">) => p.versione === DOMANDE.versione && !finito(DOMANDE, p.risposte);
+
+// Cosa fare prima della videochiamata, per l'email di conferma.
+function preparazione(consulenza: string, profilo: ProfiloMinimo | null, sito: string): string[] {
+  if (!profilo)
+    return [
+      `Per prepararti, rispondi alle domande del questionario: prima ${DOMANDE_ANTEPRIMA}, poi le altre ${DOMANDE_PREPARAZIONE}. Se partecipa un'altra persona, risponde lei. Si comincia da qui: ${sito}/questionario?consulenza=${consulenza}`,
+    ];
+  return [
+    ...(daPreparare(profilo) ? [`Per prepararti, rispondi alle altre ${DOMANDE_PREPARAZIONE} domande, anche in più volte: ${linkPreparazione(sito, profilo)}`] : []),
+    ...(profiloInAnteprima() ? [`Il profilo completo è compreso e si apre ${quandoSiApre()}, da questo link: ${linkProfilo(sito, profilo)}`] : []),
+  ];
+}
+
+// Una consulenza prenotata senza questionario, che aspetta il suo profilo.
+const idValido = (id: string) => /^[0-9a-f-]{36}$/.test(id);
+export async function consulenzaSenzaProfilo(id: string): Promise<boolean> {
+  const db = supabaseAmministratore();
+  if (!db || !idValido(id)) return false;
+  const { data } = await db.from("consulenze").select("id").eq("id", id).eq("stato", "confermata").is("risultato_id", null).maybeSingle();
+  return !!data;
+}
+// Chi ha prenotato prima di rispondere: a fine questionario il profilo si collega alla sua consulenza (una volta sola).
+export async function collegaProfilo(id: string, profilo: { id: string; chiave: string }, sito: string): Promise<boolean> {
+  const db = supabaseAmministratore();
+  if (!db || !idValido(id)) return false;
+  const { data } = await db
+    .from("consulenze")
+    .update({ risultato_id: profilo.id })
+    .eq("id", id)
+    .eq("stato", "confermata")
+    .is("risultato_id", null)
+    .select("*")
+    .maybeSingle();
+  const c = data as RigaConsulenza | null;
+  if (!c) return false;
+  await inviaEmail({
+    a: emailOrganizzatore(),
+    oggetto: `Profilo pronto: consulenza di ${c.nome} ${c.cognome}`,
+    ...modello({
+      titolo: "Il profilo per la consulenza è pronto",
+      paragrafi: [`${c.nome} ${c.cognome}, ${quando(c.inizio)}. Ha risposto alle prime ${DOMANDE_ANTEPRIMA} domande: il link mostra sempre le risposte più recenti.`],
+      pulsante: { testo: "Apri il profilo", url: linkOrganizzatore(sito, profilo) },
+    }),
+  });
+  return true;
+}
+
 // Dopo il pagamento: conferma l'orario, crea il link della videochiamata e manda le email con l'invito.
 export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito: string): Promise<RigaConsulenza | null> {
   const db = supabaseAmministratore();
@@ -191,7 +252,6 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
   const { data } = await db.from("consulenze").select("*").eq("id", id).maybeSingle();
   const c = data as RigaConsulenza | null;
   if (!c) return null;
-  if (c.risultato_id) await apriProfilo(c.risultato_id);
   if (c.stato === "confermata") return c;
   const video = c.video ?? stanzaVideo();
   const agg = await db
@@ -202,7 +262,7 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
     .select("*")
     .maybeSingle();
   const confermata = (agg.data as RigaConsulenza | null) ?? null;
-  const { data: profilo } = c.risultato_id ? await db.from("risultati").select("id, chiave").eq("id", c.risultato_id).maybeSingle() : { data: null };
+  const profilo = await profiloDi(c);
 
   if (!confermata) {
     // L'orario nel frattempo è stato preso da altri: si avvisa e si sceglie un altro momento insieme.
@@ -236,8 +296,8 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
       titolo: "La tua consulenza è confermata",
       paragrafi: [
         `Ci vediamo ${quando(confermata.inizio)} (ora italiana), per ${confermata.durata} minuti in videochiamata.`,
-        "Basta aprire il link qui sotto qualche minuto prima, dal computer o dal telefono. Tieni a portata di mano il tuo profilo.",
-        ...(profilo && profiloInAnteprima() ? [`Il profilo completo è compreso e adesso è aperto: ${linkProfilo(sito, profilo)}`] : []),
+        "Basta aprire il link qui sotto qualche minuto prima, dal computer o dal telefono.",
+        ...preparazione(confermata.id, profilo, sito),
         ...(confermata.minorenne ? ["Chi partecipa è minorenne: all'inizio della videochiamata serve che sia presente anche un genitore."] : []),
       ],
       pulsante: { testo: "Apri la videochiamata", url: video },
@@ -271,8 +331,9 @@ export async function confermaDaSessione(sessione: Stripe.Checkout.Session, sito
         `Quando: ${quando(confermata.inizio)}, ${confermata.durata} minuti.${confermata.minorenne ? " Partecipa un minorenne: serve un genitore all'inizio." : ""}`,
         ...(confermata.note ? [`Note: ${confermata.note}`] : []),
         `Videochiamata: ${video}`,
+        ...(profilo ? [] : ["Non ha ancora fatto il questionario: quando lo finisce ti arriva il link al profilo."]),
       ],
-      ...(profilo ? { pulsante: { testo: "Apri il profilo", url: linkProfilo(sito, profilo) } } : {}),
+      ...(profilo ? { pulsante: { testo: "Apri il profilo", url: linkOrganizzatore(sito, profilo) } } : {}),
     }),
   });
   return confermata;

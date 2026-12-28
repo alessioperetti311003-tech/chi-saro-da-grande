@@ -1,7 +1,7 @@
 "use client";
 
 import type { Fase } from "@/lib/carriere";
-import { DIMENSIONI, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
+import { DIMENSIONI, contaMeno, EVITA_BREVE, LUOGO_BREVE, MODO_BREVE, minuscola, type Abbinamento, type Domande, type Fascia, type PrimoPasso, type Risultato as RisultatoCalcolato } from "@/lib/percorso";
 import { AzioniRisultato } from "@/components/percorso/azioni";
 import type { ParteReport } from "@/lib/report";
 import { AVVERTENZA_CONSULENZA, AVVERTENZA_PROFILO } from "@/lib/avvertenza";
@@ -251,7 +251,7 @@ export function Risultato({
           <h2 id="titolo-report" className="text-[24px] font-extrabold">
             Il report del questionario
           </h2>
-          <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">Cosa è emerso in ognuna delle quattro parti, a partire dalle tue risposte.</p>
+          <p className="mt-2 text-[16px] leading-[24px] text-ink-muted">Cosa è emerso, parte per parte, dalle tue risposte.</p>
           <div className="mt-4 space-y-3">
             {report.map((r) => (
               <article key={r.numero} className="rounded-md border-2 border-line bg-surface-raised p-5">
@@ -338,7 +338,7 @@ export function Risultato({
                 </li>
               ))}
             </ol>
-            <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">Per ora conta meno: {minuscola(valore[p.valori[p.valori.length - 1].slug].nome)}.</p>
+            {contaMeno(p) && <p className="mt-3 text-[16px] leading-[24px] text-ink-muted">Per ora conta meno: {minuscola(valore[contaMeno(p)!].nome)}.</p>}
           </section>
 
           <section className="mt-10" aria-labelledby="titolo-modo">

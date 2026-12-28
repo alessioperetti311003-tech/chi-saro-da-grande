@@ -30,13 +30,14 @@ export async function POST(req: Request) {
   if (!nome || !cognome) return errore(400, "Scrivi nome e cognome.");
   if (!emailValida(d.email)) return errore(400, "Scrivi un'email valida.");
   if (!/^[+0-9 ()-]{6,30}$/.test(telefono)) return errore(400, "Scrivi un numero di telefono valido.");
-  const profilo = await caricaProfilo(testo(d.profilo, 40), testo(d.chiave, 60));
-  if (!profilo) return errore(404, "Serve il link del tuo profilo.");
+  // Il profilo è facoltativo: si può prenotare anche prima di fare il questionario.
+  const profilo = d.profilo ? await caricaProfilo(testo(d.profilo, 40), testo(d.chiave, 60)) : null;
+  if (d.profilo && !profilo) return errore(404, "Il profilo non si trova più. Apri di nuovo la pagina della consulenza dal menu e prenota senza collegarlo.");
   const inizio = testo(d.inizio, 40);
   if (Number.isNaN(Date.parse(inizio))) return errore(400, "Scegli giorno e ora.");
 
   const tenuto = await tieniOrario({
-    risultatoId: profilo.id,
+    risultatoId: profilo?.id ?? null,
     inizio,
     nome,
     cognome,
@@ -48,7 +49,7 @@ export async function POST(req: Request) {
   if (!tenuto) return errore(409, "Questo orario non è più libero. Scegline un altro.");
 
   const sito = indirizzoSito(req);
-  const ritorno = `${sito}/consulenza?profilo=${profilo.id}&k=${profilo.chiave}`;
+  const ritorno = `${sito}/consulenza?${profilo ? `profilo=${profilo.id}&k=${profilo.chiave}&` : ""}`;
   try {
     const sessione = await s.checkout.sessions.create({
       mode: "payment",
@@ -68,11 +69,11 @@ export async function POST(req: Request) {
           },
         },
       ],
-      metadata: { tipo: "consulenza", consulenzaId: tenuto.id, risultatoId: profilo.id },
+      metadata: { tipo: "consulenza", consulenzaId: tenuto.id, risultatoId: profilo?.id ?? "" },
       payment_intent_data: { metadata: { tipo: "consulenza", consulenzaId: tenuto.id } },
       custom_text: { submit: { message: `L'orario resta tenuto per 30 minuti. Dopo il pagamento ricevi la conferma e il link alla videochiamata. ${AVVERTENZA_CONSULENZA}` } },
       success_url: `${sito}/consulenza/fatto?id=${tenuto.id}&sessione={CHECKOUT_SESSION_ID}`,
-      cancel_url: `${ritorno}&annullata=${tenuto.id}`,
+      cancel_url: `${ritorno}annullata=${tenuto.id}`,
     });
     await collegaSessione(tenuto.id, sessione.id);
     return NextResponse.json({ ok: true, url: sessione.url });

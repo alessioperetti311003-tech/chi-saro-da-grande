@@ -2,10 +2,19 @@
 
 Sul sito si chiama **questionario** (/questionario). Il questionario è gratuito e il profilo non si vende (vedi «Flusso» e `docs/SERVIZI.md`).
 
+## Due tempi: 20 domande gratis, 80 per preparare la consulenza
+
+Scelta di Alessio del 28 dicembre 2026: cento domande di seguito erano troppe. Le 20 gratis (`diBreve` in `lib/percorso.ts`) sono le 13
+scelte multiple, che coprono tutti i 44 interessi, più luoghi, mondi, con chi, cose da evitare, classifica dei valori, mani o testa e
+anni di studio (a chi lavora: titolo e tempo, senza mani o testa). Danno l'anteprima. Le altre 80 si aprono a chi ha prenotato (o a
+tutti, se il profilo è gratis): si aggiungono allo stesso profilo con `/api/risultati/completa` e il calcolo si rifà con tutte le
+risposte. Prova su persone simulate: `npx tsx scripts/prova-breve.ts` (con 20 domande il primo lavoro è tra i primi tre del calcolo
+completo circa 9 volte su 10). Sono simulazioni: da ricontrollare con le risposte vere.
+
 ## Come è fatto: quattro fasce da 100 domande, quattro parti da 25
 
 Si parte da «Dove sei adesso?»: medie, superiori, università, lavoro. Le parti coincidono con i quarti: alla fine di ognuna compare una tappa
-(illustrazione «scala», all'ultima «gioia») al 25, 50, 75 e 100%. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
+(illustrazione «scala», all'ultima «gioia»), solo nelle 80 domande di preparazione. Generatore: `gen_percorso_v5.py` (fuori dal repository) → `data/percorso/domande.json`, versione `2026-12-08-v5`.
 
 | Parte | Domande | Com'è fatta |
 |---|---|---|
@@ -56,11 +65,11 @@ sfide giocate a favore della carriera. Esiti dell'8 dicembre 2026 nelle ultime d
 
 1. Con gli account attivi, prima di iniziare si chiede l'email con la conferma «almeno 14 anni, oppure un genitore è d'accordo» e,
    cosa si vede gratis alla fine.
-2. Le risposte restano nel browser (chiave `csdg-questionario-v4`, con la versione dentro) fino alla fine.
+2. Le risposte restano nel browser (chiave `csdg-questionario-v6`; per le altre 80 `csdg-preparazione-<id>`) fino alla fine.
 3. Alla fine `/api/risultati` salva risposte e sintesi con una `chiave` segreta e manda l'email con il link
    `/profilo/[id]?k=chiave`.
 4. Con `ACCESSO_PROFILO` «gratis» si vede tutto il profilo. Con «anteprima» si vedono il primo lavoro e i tre interessi più forti
-   (`components/percorso/anteprima.tsx`); il resto si apre con la consulenza pagata (`confermaDaSessione` chiama `apriProfilo`).
+   (`components/percorso/anteprima.tsx`); il resto si apre all'ora della consulenza confermata (`aggiornaAperture` in `lib/profili.ts`).
 5. Senza account il risultato si calcola nel browser e si scarica in PDF.
 
 ## Report parte per parte

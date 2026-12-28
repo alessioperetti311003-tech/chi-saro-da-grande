@@ -1,6 +1,7 @@
 "use client";
 
-// Il questionario: email, fascia, quattro parti con una tappa alla fine di ognuna, poi il profilo.
+// Il questionario in due tempi. Prima volta: email, fascia e 20 domande, poi il profilo (o la sua anteprima).
+// Con «continua»: le altre 80 domande di un profilo già salvato, in quattro parti con una tappa alla fine di ognuna.
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Fase } from "@/lib/carriere";
 import {
@@ -29,15 +30,17 @@ import { ricordaProfilo } from "@/lib/dispositivo";
 import { evento } from "@/lib/consenso";
 import { Illustrazione } from "@/components/ui";
 import { AVVERTENZA_QUESTIONARIO } from "@/lib/avvertenza";
+import { DOMANDE_ANTEPRIMA } from "@/lib/offerta";
 
 // Le risposte restano su questo dispositivo (localStorage) finché il questionario non è finito.
-export const CHIAVE_PERCORSO = "csdg-questionario-v4";
+export const CHIAVE_PERCORSO = "csdg-questionario-v6";
 export const CHIAVE_ULTIMO = "csdg-ultimo-profilo";
-type Stato = { risposte: Risposte; pagina: number; tappe: number[]; email: string; consenso: boolean };
+type Stato = { risposte: Risposte; pagina: number; tappe: number[]; email: string; consenso: boolean; consulenza?: string };
+export type Continua = { id: string; chiave: string; risposte: Risposte };
 
-function leggi(versione: string): Stato | null {
+function leggi(chiave: string, versione: string): Stato | null {
   try {
-    const x = JSON.parse(localStorage.getItem(CHIAVE_PERCORSO) ?? "null");
+    const x = JSON.parse(localStorage.getItem(chiave) ?? "null");
     if (x && x.risposte?.versione === versione) return { tappe: [], email: "", consenso: false, ...x };
   } catch {}
   return null;
@@ -54,8 +57,8 @@ export type Servizi = { account: boolean; email: boolean; anteprima: boolean; pr
 // Detto prima di iniziare: cosa si riceve gratis alla fine e cosa no.
 const cosaRicevi = (s: Servizi) =>
   s.anteprima
-    ? `Rispondere è gratis. Alla fine vedi gratis il lavoro più vicino a te, con il perché, e i tuoi interessi più forti. Il profilo completo e il PDF non sono compresi: arrivano con la consulenza di orientamento, facoltativa, che costa ${s.prezzoConsulenza} e la prenota un maggiorenne.`
-    : "Rispondere è gratis e alla fine vedi gratis tutto il profilo.";
+    ? `Le ${DOMANDE_ANTEPRIMA} domande sono gratis. Alla fine vedi gratis il lavoro più vicino a te, con il perché, e i tuoi interessi più forti. Il profilo completo e il PDF non sono compresi: arrivano con la consulenza di orientamento, facoltativa, che costa ${s.prezzoConsulenza} e la prenota un maggiorenne.`
+    : `Le ${DOMANDE_ANTEPRIMA} domande sono gratis e alla fine vedi gratis tutto il profilo.`;
 
 const serveSfida = (p: Pagina, r: Risposte) =>
   p.tipo === "domande" && p.domande.some((id) => id.startsWith("sfida-") && Number(id.split("-")[1]) >= (r.sfide?.coppie.length ?? 0));
@@ -66,14 +69,21 @@ export function Percorso({
   primiPassi,
   aree,
   servizi,
+  continua,
+  consulenza,
 }: {
   domande: Domande;
   carriere: CarrieraPerIlPercorso[];
   primiPassi: Record<string, Partial<Record<Fase, PrimoPasso>>>;
   aree: AreaVista[];
   servizi: Servizi;
+  continua?: Continua;
+  consulenza?: string; // prenotata prima del questionario: a fine domande il profilo si collega a questa
 }) {
-  const [risposte, setRisposte] = useState<Risposte>(() => risposteVuote(domande.versione));
+  const tempo = continua ? "resto" : "breve";
+  const memoria = continua ? `csdg-preparazione-${continua.id}` : CHIAVE_PERCORSO;
+  const [risposte, setRisposte] = useState<Risposte>(() => continua?.risposte ?? risposteVuote(domande.versione));
+  const [prenotata, setPrenotata] = useState(consulenza);
   const [pagina, setPagina] = useState(0);
   const [tappe, setTappe] = useState<number[]>([]);
   const [tappa, setTappa] = useState<Tappa | null>(null);
@@ -84,11 +94,11 @@ export function Percorso({
   const [salvataggio, setSalvataggio] = useState<"" | "invio" | "errore">("");
   const [pronto, setPronto] = useState(false);
   const cima = useRef<HTMLDivElement>(null);
-  const pagine = useMemo(() => costruisciPagine(domande, risposte.fascia), [domande, risposte.fascia]);
-  const chiediEmail = servizi.account && !servizi.utente;
+  const pagine = useMemo(() => costruisciPagine(domande, risposte.fascia, tempo), [domande, risposte.fascia, tempo]);
+  const chiediEmail = servizi.account && !servizi.utente && !continua;
 
   useEffect(() => {
-    const s = leggi(domande.versione);
+    const s = leggi(memoria, domande.versione);
     if (s) {
       setRisposte(s.risposte);
       setPagina(s.pagina);
@@ -96,16 +106,17 @@ export function Percorso({
       setEmail(s.email);
       setConsenso(s.consenso);
       setEmailOk(!!s.email && s.consenso);
+      if (!consulenza) setPrenotata(s.consulenza);
     }
     try {
       setUltimo(JSON.parse(localStorage.getItem(CHIAVE_ULTIMO) ?? "null"));
     } catch {}
     setPronto(true);
-  }, [domande.versione]);
+  }, [domande.versione, memoria, consulenza]);
 
   useEffect(() => {
-    if (pronto) scrivi(CHIAVE_PERCORSO, { risposte, pagina, tappe, email, consenso });
-  }, [risposte, pagina, tappe, email, consenso, pronto]);
+    if (pronto) scrivi(memoria, { risposte, pagina, tappe, email, consenso, consulenza: prenotata });
+  }, [risposte, pagina, tappe, email, consenso, prenotata, memoria, pronto]);
 
   const p = pagine[Math.min(pagina, pagine.length - 1)];
 
@@ -123,22 +134,22 @@ export function Percorso({
   useEffect(() => {
     if (!pronto || p.tipo !== "risultato" || !servizi.account || salvataggio) return;
     setSalvataggio("invio");
-    fetch("/api/risultati", {
+    fetch(continua ? "/api/risultati/completa" : "/api/risultati", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ risposte, email }),
+      body: JSON.stringify(continua ? { risposte, id: continua.id, chiave: continua.chiave } : { risposte, email, consulenza: prenotata }),
     })
       .then(async (r) => {
         const x = await r.json().catch(() => ({}));
         if (!r.ok || !x.id) throw new Error(x.errore);
         scrivi(CHIAVE_ULTIMO, { id: x.id, chiave: x.chiave });
         ricordaProfilo(x.id, x.chiave);
-        scrivi(CHIAVE_PERCORSO, null);
-        await Promise.race([evento("Questionario finito", { fascia: risposte.fascia ?? "" }), new Promise((r) => setTimeout(r, 400))]);
-        window.location.href = `/profilo/${x.id}?k=${x.chiave}&nuovo=1`;
+        scrivi(memoria, null);
+        if (!continua) await Promise.race([evento("Questionario finito", { fascia: risposte.fascia ?? "" }), new Promise((r) => setTimeout(r, 400))]);
+        window.location.href = `/profilo/${x.id}?k=${x.chiave}`;
       })
       .catch(() => setSalvataggio("errore"));
-  }, [p, pronto, servizi.account, salvataggio, risposte, email]);
+  }, [p, pronto, servizi.account, salvataggio, risposte, email, continua, prenotata, memoria]);
 
   const vai = (n: number) => {
     setPagina(n);
@@ -161,14 +172,13 @@ export function Percorso({
 
   if (!pronto) return <main className="min-h-[60vh]" />;
 
-  const { fatte, totale } = avanzamento(domande, risposte);
-  const percento = Math.round((fatte / totale) * 100);
+  const { fatte, totale } = avanzamento(domande, risposte, tempo);
 
-  // La tappa compare alla fine di ogni parte: 25, 50, 75 e 100%.
+  // Nella preparazione la tappa compare alla fine di ogni parte. Nelle 20 domande gratis si va dritti al risultato.
   const avanti = () => {
     const prossima = pagine[pagina + 1];
     if (p.tipo === "fascia") void evento("Questionario iniziato", { fascia: risposte.fascia ?? "" });
-    if (p.tipo === "domande") {
+    if (p.tipo === "domande" && continua) {
       const fine = !prossima || prossima.tipo !== "domande" || prossima.parte !== p.parte;
       const soglia = p.parte * 25;
       const t = domande.tappe.find((x) => x.soglia === soglia);
@@ -253,21 +263,22 @@ export function Percorso({
           <div className="mb-6">
             <div className="flex items-baseline justify-between gap-3 text-[14px] font-bold text-ink-muted">
               <span>
-                Parte {p.parte} di 4 · {parte?.nome}
+                {continua && `Parte ${p.parte} di 4 · `}
+                {parte?.nome}
               </span>
               <span className="shrink-0">
                 {fatte} di {totale}
               </span>
             </div>
-            <div className="mt-2 grid grid-cols-4 gap-1.5" aria-hidden>
-              {[1, 2, 3, 4].map((n) => (
-                <div key={n} className="h-2 overflow-hidden rounded-pill bg-line">
-                  <div
-                    className="h-full rounded-pill bg-ink transition-all"
-                    style={{ width: `${n < p.parte ? 100 : n > p.parte ? 0 : Math.min(100, Math.max(0, (percento - (n - 1) * 25) * 4))}%` }}
-                  />
-                </div>
-              ))}
+            <div className={`mt-2 grid gap-1.5 ${continua ? "grid-cols-4" : ""}`} aria-hidden>
+              {(continua ? [1, 2, 3, 4] : [undefined]).map((n) => {
+                const a = avanzamento(domande, risposte, tempo, n);
+                return (
+                  <div key={n ?? 0} className="h-2 overflow-hidden rounded-pill bg-line">
+                    <div className="h-full rounded-pill bg-ink transition-all" style={{ width: `${(a.fatte / Math.max(1, a.totale)) * 100}%` }} />
+                  </div>
+                );
+              })}
             </div>
           </div>
         )}
@@ -276,7 +287,7 @@ export function Percorso({
           <section>
             <h1 className="text-[32px] font-extrabold leading-[38px] md:text-[40px] md:leading-[46px]">Dove sei adesso?</h1>
             <p className="mt-2 text-[18px] leading-[28px] text-ink-muted">
-              L&apos;ultima parte delle domande cambia in base a dove sei. Il profilo finale ha la stessa forma per tutti.
+              Sono {DOMANDE_ANTEPRIMA} domande e alcune cambiano in base a dove sei. Ti puoi fermare e riprendere quando vuoi.
             </p>
             {!chiediEmail && <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>}
             {!chiediEmail && servizi.account && (
@@ -343,7 +354,7 @@ export function Percorso({
             onClick={avanti}
             className="rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink disabled:cursor-not-allowed disabled:border-line disabled:bg-line disabled:text-ink-muted"
           >
-            {p.tipo === "fascia" ? "Inizia" : pagine[pagina + 1]?.tipo === "risultato" ? "Vedi il tuo profilo" : "Avanti"}
+            {p.tipo === "fascia" ? "Inizia" : pagine[pagina + 1]?.tipo === "risultato" ? (!continua && servizi.anteprima ? "Vedi l'anteprima" : "Vedi il tuo profilo") : "Avanti"}
           </button>
         </div>
         {!completa && p.tipo !== "fascia" && <p className="mt-3 text-right text-[14px] text-ink-muted">Rispondi a tutto per andare avanti.</p>}
@@ -377,7 +388,7 @@ function SchermataEmail({
       </h1>
       <p className="mt-3 text-[18px] leading-[28px] text-ink-muted">
         {servizi.email
-          ? `Alla fine ti mandiamo ${servizi.anteprima ? "l'anteprima del profilo" : "il profilo"} a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «I miei risultati». Non la usiamo per altro.`
+          ? `Alla fine ti mandiamo ${servizi.anteprima ? "l'anteprima del profilo" : "il profilo"} a questo indirizzo e lo salviamo: potrai riaprirlo quando vuoi da «Il mio profilo». Non la usiamo per altro.`
           : "Salviamo il profilo con questo indirizzo e alla fine ti diamo il link personale per riaprirlo: conservalo. Non usiamo l'email per altro."}
       </p>
       <p className="mt-4 rounded-md border-2 border-ink bg-surface-raised p-4 text-[16px] leading-[24px]">{AVVERTENZA_QUESTIONARIO}</p>
@@ -465,7 +476,7 @@ function SchermataTappa({ tappa, tappe, onContinua }: { tappa: Tappa; tappe: Tap
         ))}
       </div>
       <p className="mt-4 text-[15px] font-bold text-ink-muted">
-        Parte {tappe.findIndex((t) => t.soglia === tappa.soglia) + 1} di {tappe.length} completata · {tappa.soglia}%
+        Parte {tappe.findIndex((t) => t.soglia === tappa.soglia) + 1} di {tappe.length} completata
       </p>
       <button type="button" onClick={onContinua} className="mt-6 rounded-pill border-2 border-ink bg-highlight px-6 py-3 text-[17px] font-extrabold text-ink">
         {tappa.soglia >= 100 ? "Vedi il tuo profilo" : "Continua"}

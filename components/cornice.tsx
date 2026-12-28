@@ -3,7 +3,9 @@ import { SITO } from "@/lib/sito";
 import { IconeSocial } from "@/components/social";
 import { PreferenzeCookie } from "@/components/cookie";
 import { AVVERTENZA_BREVE } from "@/lib/avvertenza";
+import { consulenzeAttive } from "@/lib/servizi";
 
+// Con le prenotazioni spente (CONSULENZA_ATTIVA=0) la consulenza sparisce dal menu e dal piè di pagina.
 export function Intestazione() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-surface/95 backdrop-blur">
@@ -12,8 +14,8 @@ export function Intestazione() {
           <Logo />
         </a>
         <nav className="flex items-center gap-2 text-[15px] font-bold sm:gap-5" aria-label="Sezioni">
-          <a href="/consulenza" className="hidden hover:underline min-[375px]:inline">Consulenza</a>
-          <a href="/carriere" className="hidden hover:underline min-[560px]:inline">Carriere</a>
+          {consulenzeAttive() && <a href="/consulenza" className="hidden hover:underline min-[375px]:inline">Consulenza</a>}
+          <a href="/carriere" className={`hidden hover:underline ${consulenzeAttive() ? "min-[560px]:inline" : "min-[375px]:inline"}`}>Carriere</a>
           <a href="/profilo" className="flex items-center gap-1.5 whitespace-nowrap rounded-pill border-2 border-line bg-surface-raised px-2.5 py-2 hover:border-ink md:px-3" aria-label="Il mio profilo">
             <svg viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" aria-hidden>
               <circle cx="12" cy="7" r="3.5" />
@@ -54,7 +56,7 @@ export function PieDiPagina() {
           <nav key={g.titolo} aria-label={g.titolo}>
             <p className="font-bold uppercase tracking-wider text-[12px]">{g.titolo}</p>
             <ul className="mt-2 space-y-1.5">
-              {g.voci.map(([nome, href]) => (
+              {g.voci.filter(([, href]) => href !== "/consulenza" || consulenzeAttive()).map(([nome, href]) => (
                 <li key={href}>
                   <a href={href} className="hover:text-ink hover:underline">{nome}</a>
                 </li>

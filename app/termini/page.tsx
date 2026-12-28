@@ -3,7 +3,8 @@ import { PaginaLegale, Parte } from "@/components/legale";
 import { ModuloRecesso } from "@/components/modulo-recesso";
 import { RIFERIMENTO_LEGGE_4 } from "@/lib/avvertenza";
 import { SITO } from "@/lib/sito";
-import { prezzoConsulenzaTesto, profiloInAnteprima } from "@/lib/servizi";
+import { aperturaProfilo, consulenzeAttive, prezzoConsulenzaTesto, profiloInAnteprima, quandoSiApre } from "@/lib/servizi";
+import { DOMANDE_ANTEPRIMA, DOMANDE_PREPARAZIONE } from "@/lib/offerta";
 
 export const metadata: Metadata = { title: "Condizioni e trasparenza — Chi Sarò Da Grande" };
 export const dynamic = "force-dynamic";
@@ -48,7 +49,7 @@ export default function Termini() {
       <Parte titolo="Cosa offre il sito">
         <ul>
           <li>Il catalogo delle carriere, gratuito, con le fonti ufficiali e la data di verifica.</li>
-          <li>Il questionario: rispondere è gratuito.</li>
+          <li>Il questionario: le prime {DOMANDE_ANTEPRIMA} domande sono gratuite; le altre {DOMANDE_PREPARAZIONE} preparano la consulenza{anteprima ? " e si aprono con la prenotazione" : ""}.</li>
           <li>
             {anteprima
               ? "L'anteprima del profilo di orientamento, gratuita: il lavoro più vicino a te con il suo perché e i tuoi interessi più forti. Il profilo completo (tutti i lavori in ordine, il report del questionario parte per parte, interessi, valori, modo di lavorare, studi, strade per arrivarci e il PDF) non si vende da solo: è compreso nella consulenza."
@@ -105,12 +106,13 @@ export default function Termini() {
 
       <Parte titolo="Prezzo e pagamento">
         <ul>
+          {!consulenzeAttive() && <li>Oggi le prenotazioni sono chiuse e sul sito non si paga niente. Queste regole valgono per chi ha già prenotato e per quando riapriranno.</li>}
           <li>
             Si paga solo la consulenza di orientamento: {prezzoConsulenzaTesto()}, IVA inclusa se dovuta, una volta sola. Niente abbonamenti né rinnovi.
           </li>
           <li>Il prezzo è indicato prima di iniziare la prenotazione e di nuovo prima di pagare. Paga solo un maggiorenne.</li>
-          <li>Si paga sulle pagine di Stripe. Dopo il pagamento ricevi via email la conferma dell&apos;ordine e il link alla videochiamata.</li>
-          {anteprima && <li>Il profilo completo si apre subito dopo il pagamento, dallo stesso link dell&apos;anteprima.</li>}
+          <li>Si paga al momento della prenotazione, sulle pagine di Stripe. Dopo il pagamento ricevi via email la conferma dell&apos;ordine e il link alla videochiamata.</li>
+          {anteprima && <li>Il profilo completo si apre {quandoSiApre()}, dallo stesso link dell&apos;anteprima.</li>}
           <li>Il link al profilo è personale: chi ce l&apos;ha può vederlo, quindi va tenuto per sé.</li>
         </ul>
       </Parte>
@@ -123,8 +125,7 @@ export default function Termini() {
           </p>
           {anteprima && (
             <p>
-              Il profilo completo è compreso nel prezzo della consulenza. Se recedi o annulli in tempo ti rimborsiamo per intero, anche se l&apos;hai già
-              aperto. Se non si apre o il PDF non si scarica, scrivici: lo sistemiamo o ti rimborsiamo.
+              Il profilo completo è compreso nel prezzo della consulenza. Se recedi o annulli in tempo ti rimborsiamo per intero{aperturaProfilo() === "pagamento" ? ", anche se l'hai già aperto" : " e il profilo resta in anteprima"}. Se non si apre o il PDF non si scarica, scrivici: lo sistemiamo o ti rimborsiamo.
             </p>
           )}
           <p>
@@ -212,7 +213,7 @@ export default function Termini() {
 
       <Parte titolo="Come si sostiene il sito">
         <p>
-          {anteprima ? "Il catalogo delle carriere, il questionario e l'anteprima del profilo" : "Il catalogo delle carriere, il questionario e il profilo"} sono gratuiti. Il sito si sostiene con le consulenze di orientamento. Non vendiamo dati, nelle schede non ci sono link sponsorizzati e oggi non c&apos;è pubblicità. Le statistiche sulle
+          {anteprima ? "Il catalogo delle carriere, il questionario e l'anteprima del profilo" : "Il catalogo delle carriere, il questionario e il profilo"} sono gratuiti. {consulenzeAttive() ? "Il sito si sostiene con le consulenze di orientamento." : ""} Non vendiamo dati, nelle schede non ci sono link sponsorizzati e oggi non c&apos;è pubblicità. Le statistiche sulle
           visite, anonime, partono solo se le accetti: i dettagli sono nella pagina <a href="/privacy#cookie">Privacy e cookie</a>.
         </p>
       </Parte>

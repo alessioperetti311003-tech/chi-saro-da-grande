@@ -2,11 +2,12 @@
 import { Illustrazione, type NomeIllustrazione } from "@/components/ui";
 import { DURATA } from "@/lib/consulenze";
 import { DOMANDE_PREPARAZIONE } from "@/lib/offerta";
+import { profiloInAnteprima } from "@/lib/servizi";
 import { SITO } from "@/lib/sito";
 
-const FASI = [
-  { quando: "Prima", titolo: "Ti prepari", testo: `Rispondi alle altre ${DOMANDE_PREPARAZIONE} domande, quando vuoi. Si apre il profilo completo, da cui parte la videochiamata.` },
-  { quando: "Durante", titolo: `${DURATA} minuti a tu per tu`, testo: "In videochiamata su Google Meet, con il profilo davanti: i lavori più vicini, i dubbi, le alternative, le scelte da fare adesso." },
+const fasi = () => [
+  { quando: "Prima", titolo: "Ti prepari", testo: `Prenoti e paghi, poi rispondi alle altre ${DOMANDE_PREPARAZIONE} domande quando vuoi: la videochiamata parte da lì.` },
+  { quando: "Durante", titolo: `${DURATA} minuti a tu per tu`, testo: `In videochiamata su Google Meet, con il profilo ${profiloInAnteprima() ? "completo " : ""}davanti: i lavori più vicini, i dubbi, le alternative, le scelte da fare adesso.` },
   { quando: "Dopo", titolo: "I prossimi passi", testo: "Hai un'idea più chiara di quali scuole, corsi o esperienze valutare e con chi parlare per capire di più. Il profilo e il PDF restano tuoi." },
 ];
 
@@ -15,7 +16,7 @@ export function FasiConsulenza() {
     <ol className="relative grid gap-8 md:grid-cols-3 md:gap-6">
       <span aria-hidden className="absolute bottom-3 left-[11px] top-3 border-l-[3px] border-dashed border-ink md:hidden" />
       <span aria-hidden className="absolute left-3 right-3 top-[11px] hidden border-t-[3px] border-dashed border-ink md:block" />
-      {FASI.map((f, i) => (
+      {fasi().map((f, i) => (
         <li key={f.quando} className="relative pl-10 md:pl-0 md:pt-10">
           <span aria-hidden className={`absolute left-0 top-0 h-6 w-6 rounded-pill border-[3px] border-ink ${i === 1 ? "bg-highlight" : "bg-surface-raised"}`} />
           <p className="text-[15px] font-bold text-ink-muted">{f.quando}</p>
@@ -64,6 +65,7 @@ function Segno({ si }: { si: boolean }) {
 }
 
 export function GratisECompreso({ prezzo }: { prezzo: string }) {
+  const tutto = !profiloInAnteprima();
   return (
     <table className="w-full table-fixed border-separate border-spacing-0 overflow-hidden rounded-md border-2 border-ink bg-surface-raised text-[16px] leading-[23px]">
       <thead>
@@ -80,10 +82,10 @@ export function GratisECompreso({ prezzo }: { prezzo: string }) {
         </tr>
       </thead>
       <tbody>
-        {VOCI.map(([nome, gratis]) => (
+        {VOCI.map(([nome, gratis], i) => (
           <tr key={nome}>
             <th scope="row" className="border-t-2 border-line p-3 text-left font-bold sm:px-5">{nome}</th>
-            <td className="border-t-2 border-line p-2"><Segno si={gratis} /></td>
+            <td className="border-t-2 border-line p-2"><Segno si={gratis || (tutto && i < VOCI.length - 1)} /></td>
             <td className="border-t-2 border-line bg-highlight-soft p-2"><Segno si /></td>
           </tr>
         ))}

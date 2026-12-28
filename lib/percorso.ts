@@ -1,5 +1,5 @@
 // Il questionario, versione 5: 100 domande per fascia in quattro parti da 25, su 44 interessi; un solo calcolo e un solo
-// tipo di risultato. Ogni risposta è collegata alle carriere; l'ultima parte mette a confronto i lavori candidati.
+// tipo di risultato. Si fa in due tempi: 20 domande gratis («breve») per l'anteprima, le altre 80 («resto») per chi prepara la consulenza. Ogni risposta è collegata alle carriere; l'ultima parte mette a confronto i lavori candidati.
 // Funzioni pure, senza accesso a file: le usa il browser mentre si risponde e il server quando salva.
 // Pesi e soglie sono provvisori fino alla taratura con le prime risposte.
 
@@ -231,18 +231,31 @@ export const minuscola = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 
 export type Pagina = { tipo: "fascia" } | ({ tipo: "domande" } & PaginaDomande) | { tipo: "risultato" };
 
-export function pagine(d: Domande, fascia: Fascia | null): Pagina[] {
+// Le 20 domande dell'anteprima: le 13 scelte multiple, che coprono tutti i 44 interessi, e le 7 che spostano di più il resto
+// del calcolo. Scelte con scripts/prova-breve.ts. A chi lavora servono insieme il titolo e il tempo per formarsi.
+export type Tempo = "breve" | "resto";
+const BREVI = ["luoghi", "mondi", "con-chi", "evitare", "valori-ordine"];
+const BREVI_FASCIA: Record<Fascia, string[]> = {
+  medie: ["modo-mani", "m-dopo"],
+  superiori: ["modo-mani", "s-anni"],
+  universita: ["modo-mani", "u-anni"],
+  lavoro: ["l-titolo", "l-tempo"],
+};
+const diBreve = (fascia: Fascia, id: string) => id.startsWith("mi-") || BREVI.includes(id) || BREVI_FASCIA[fascia].includes(id);
+
+export function pagine(d: Domande, fascia: Fascia | null, tempo: Tempo): Pagina[] {
   if (!fascia) return [{ tipo: "fascia" }];
-  return [
-    { tipo: "fascia" },
-    ...[...d.comuni, ...d.fasce[fascia].pagine, ...d.finali].map((p) => ({ tipo: "domande" as const, ...p })),
-    { tipo: "risultato" },
-  ];
+  const domande = [...d.comuni, ...d.fasce[fascia].pagine, ...d.finali]
+    .map((p) => ({ tipo: "domande" as const, ...p, domande: p.domande.filter((id) => diBreve(fascia, id) === (tempo === "breve")) }))
+    .filter((p) => p.domande.length > 0);
+  return [...(tempo === "breve" ? [{ tipo: "fascia" as const }] : []), ...domande, { tipo: "risultato" }];
 }
 
-export function idDomande(d: Domande, fascia: Fascia | null): string[] {
+// Tutte le domande di una fascia, oppure solo quelle di uno dei due tempi.
+export function idDomande(d: Domande, fascia: Fascia | null, tempo?: Tempo): string[] {
   if (!fascia) return [];
-  return [...d.comuni, ...d.fasce[fascia].pagine, ...d.finali].flatMap((p) => p.domande);
+  const ids = [...d.comuni, ...d.fasce[fascia].pagine, ...d.finali].flatMap((p) => p.domande);
+  return tempo ? ids.filter((id) => diBreve(fascia, id) === (tempo === "breve")) : ids;
 }
 
 // Le carriere indicate dalla persona come idea (fino a tre).
@@ -289,15 +302,22 @@ export function rispostaValida(d: Domande, r: Risposte, q: Domanda): boolean {
   }
 }
 
-export function avanzamento(d: Domande, r: Risposte) {
-  const ids = idDomande(d, r.fascia);
+export function avanzamento(d: Domande, r: Risposte, tempo?: Tempo, parte?: number) {
+  const pagineParte = r.fascia && parte ? [...d.comuni, ...d.fasce[r.fascia].pagine, ...d.finali].filter((p) => p.parte === parte).flatMap((p) => p.domande) : null;
+  const ids = idDomande(d, r.fascia, tempo).filter((id) => !pagineParte || pagineParte.includes(id));
   const fatte = ids.filter((id) => {
     const q = d.domande[id];
     if (q.tipo === "carriera") return r.v[id.replace("-quale", "")] != null;
     return rispostaValida(d, r, q);
   }).length;
-  return { fatte, totale: ids.length || 100 };
+  return { fatte, totale: ids.length };
 }
+
+// Ha risposto a tutto (o a tutte le domande di uno dei due tempi)?
+export const finito = (d: Domande, r: Risposte, tempo?: Tempo) => {
+  const a = avanzamento(d, r, tempo);
+  return a.totale > 0 && a.fatte === a.totale;
+};
 
 // --- Interessi ----------------------------------------------------------------------------------
 
@@ -499,6 +519,12 @@ export function profilo(d: Domande, r: Risposte): Profilo {
 
   return { scale, aree, simili, valori, classificaValori, luoghi, modo, evita: [...evita], materie, competenze };
 }
+
+// Il valore che conta meno: solo se uno è davvero in fondo da solo (con 20 domande molti restano alla pari).
+export const contaMeno = (p: Profilo): string | null => {
+  const [penultimo, ultimo] = p.valori.slice(-2);
+  return ultimo && penultimo.punteggio > ultimo.punteggio ? ultimo.slug : null;
+};
 
 // Da punteggio z medio degli interessi della carriera a 0-1 e oltre: lineare fino a 1 (z = 2), poi cresce a metà velocità.
 // Con 44 interessi chi ha gusti molto netti arriva a z alti: senza il tetto, chi coincide su tre interessi su tre resta davanti

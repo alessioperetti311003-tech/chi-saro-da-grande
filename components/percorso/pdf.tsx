@@ -12,6 +12,7 @@ import {
   type Domande,
   type Fascia,
   type Risultato,
+  contaMeno,
 } from "@/lib/percorso";
 import { ADESSO, NOMI_PARTI, type AreaVista } from "@/components/percorso/risultato";
 import { MARCHIO_PDF } from "@/components/percorso/marchio-pdf";
@@ -271,7 +272,7 @@ function Report({ domande, fascia, ris, aree, report }: { domande: Domande; fasc
             </Text>
           ))}
         </View>
-        <Text style={s.muted}>Per ora conta meno: {minuscola(valore[p.valori[p.valori.length - 1].slug].nome)}.</Text>
+        {contaMeno(p) && <Text style={s.muted}>Per ora conta meno: {minuscola(valore[contaMeno(p)!].nome)}.</Text>}
 
         <Text style={s.h2}>Come vuoi lavorare</Text>
         {p.luoghi.length > 0 && (

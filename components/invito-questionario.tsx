@@ -1,7 +1,8 @@
 // Inviti al questionario nelle pagine del catalogo e delle schede: dicono cosa si scopre rispondendo
 // e cosa è gratis, senza inviti rivolti ai minori a comprare.
 import { Illustrazione, Pulsante } from "@/components/ui";
-import { profiloInAnteprima } from "@/lib/servizi";
+import { DOMANDE_ANTEPRIMA } from "@/lib/offerta";
+import { consulenzeAttive, prezzoConsulenzaTesto, profiloInAnteprima } from "@/lib/servizi";
 
 const TOTALE = 305;
 
@@ -56,7 +57,7 @@ export function InvitoScheda() {
                   </>
                 ) : (
                   <>
-                    Se ci stai già pensando, indicalo: scopri <strong>a che posto arriva per te</strong> tra i {TOTALE} lavori, e perché.
+                    Scopri <strong>quali lavori ti somigliano di più</strong> tra i {TOTALE} del catalogo, e perché.
                   </>
                 )}
               </span>
@@ -71,7 +72,7 @@ export function InvitoScheda() {
             </li>
             <li className="flex gap-2">
               <Spunta />
-              <span>Cento domande su cosa ti piace, cosa conta per te e come vuoi lavorare. Ti puoi fermare e riprendere in qualsiasi momento: le risposte restano salvate.</span>
+              <span>{DOMANDE_ANTEPRIMA} domande su cosa ti piace, cosa conta per te e come vuoi lavorare. Ti puoi fermare e riprendere in qualsiasi momento: le risposte restano salvate.</span>
             </li>
           </ul>
         </div>
@@ -95,7 +96,7 @@ export function InvitoFineScheda() {
       <h2 className="text-[22px] font-extrabold leading-[28px]">Hai letto tutto. Ora la domanda vera: fa per te?</h2>
       <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">
         Il questionario confronta i tuoi interessi, quello che conta per te e il modo in cui vuoi lavorare con questo e con gli altri{" "}
-        {TOTALE - 1} lavori del catalogo. {anteprima ? "Alla fine vedi il più vicino a te, con il perché." : "Se ci stai pensando, indicalo: nel profilo vedi a che posto arriva per te e perché."}
+        {TOTALE - 1} lavori del catalogo. {anteprima ? "Alla fine vedi il più vicino a te, con il perché." : "Alla fine vedi i più vicini a te, con il perché."}
       </p>
       <div className="mt-4 flex flex-col gap-3">
         <div>
@@ -103,6 +104,15 @@ export function InvitoFineScheda() {
         </div>
         <NotaPrezzo />
       </div>
+      {consulenzeAttive() && (
+        <p className="mt-5 border-t-2 border-line pt-5 text-[17px] leading-[26px]">
+          Preferisci parlarne con qualcuno?{" "}
+          <a href="/consulenza" className="font-extrabold underline">
+            Guarda com&apos;è la consulenza
+          </a>
+          : 45 minuti in videochiamata, {prezzoConsulenzaTesto()}, la prenota un maggiorenne.
+        </p>
+      )}
     </section>
   );
 }
